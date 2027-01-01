@@ -79,6 +79,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | The journey, part 3: the circus, Highfort, Tunlan and the wise tree | [Part 3](story/journey-3.md) |
 | The journey, part 4: FarmTown, Windia, Mina and Evrai | [Part 4](story/journey-4.md) |
 | The journey, part 5: the tomb of the thieves, Bando, the cathedral and the return to Gate | [Part 5](story/journey-5.md) |
+| The journey, part 6: the last tower, the mother of Ryu and the endings | [Part 6](story/journey-6.md) |
 
 The [master index](master-index.md) lists every published chapter. [Search](search.md) accepts section numbers, filenames, addresses, project names and authors.
 

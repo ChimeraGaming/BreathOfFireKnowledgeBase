@@ -456,4 +456,4 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Whoever waits sees the first ending: the evil god breaks out on his own, and the world is lost. The writer of the diary calls it nothing more than a game over. [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 86](https://lparchive.org/Breath-of-Fire-II/Update%2086/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 6](journey-6.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

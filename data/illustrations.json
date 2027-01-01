@@ -52218,6 +52218,782 @@
     "scene": "bof2-journey-waitorfight"
   },
   {
+    "id": "bof2-journey-itrustyou-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22471",
+    "title": "あなたを‥信じます‥",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165930.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/07/21/172248",
+    "width": 1024,
+    "height": 768,
+    "alt": "The woman with wings, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.",
+    "caption": "The woman with wings, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バレリー",
+      "リュウ",
+      "ランド",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-itrustyou"
+  },
+  {
+    "id": "bof2-journey-itrustyou",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22471",
+    "title": "I trust in you",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/17-Breath_of_Fire_II_%28USA%29011.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The winged woman, who was the dragon until now, tells Ryu behind Gate that she trusts in him.",
+    "caption": "The winged woman, who was the dragon until now, tells Ryu behind Gate that she trusts in him.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Valerie",
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Nina",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-itrustyou"
+  },
+  {
+    "id": "bof2-journey-gateprice-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22471",
+    "title": "死ぬ気、だよ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170010.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/07/21/172248",
+    "width": 1024,
+    "height": 768,
+    "alt": "ランド (Rand) understands that the woman at the gate means to die.",
+    "caption": "ランド (Rand) understands that the woman at the gate means to die.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バレリー",
+      "リュウ",
+      "ランド",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-gateprice"
+  },
+  {
+    "id": "bof2-journey-gateprice",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22471",
+    "title": "The price of the gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2088/21-Breath_of_Fire_II_%28USA%29015.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
+    "width": 512,
+    "height": 448,
+    "alt": "The party remembers that one of the dragon people has to die to open the gate.",
+    "caption": "The party remembers that one of the dragon people has to die to open the gate.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Valerie",
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Nina",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-gateprice"
+  },
+  {
+    "id": "bof2-journey-dragontown-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22472",
+    "title": "ドラグニール",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154710.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/09/07/155859",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people.",
+    "caption": "リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-dragontown"
+  },
+  {
+    "id": "bof2-journey-dragontown",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22472",
+    "title": "The town of the dragon people",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2089/8-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2089/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu comes out at the foot of the tower. The town of the dragon people is called Dragnier in this translation.",
+    "caption": "Ryu comes out at the foot of the tower. The town of the dragon people is called Dragnier in this translation.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Dragnier",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-dragontown"
+  },
+  {
+    "id": "bof2-journey-couldonlywait-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22472",
+    "title": "待つ事しか‥ できなかったのだ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154707.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/09/07/155859",
+    "width": 1024,
+    "height": 768,
+    "alt": "The elder of ドラグニール tells how the dragon people could do nothing but wait.",
+    "caption": "The elder of ドラグニール tells how the dragon people could do nothing but wait.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "ドラグニール"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-couldonlywait"
+  },
+  {
+    "id": "bof2-journey-couldonlywait",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22472",
+    "title": "They had to wait",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2089/23-Breath_of_Fire_II_%28USA%29017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2089/",
+    "width": 512,
+    "height": 448,
+    "alt": "The elder tells how the dragon people had to wait until the Dark God took form.",
+    "caption": "The elder tells how the dragon people had to wait until the Dark God took form.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Dragnier"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-couldonlywait"
+  },
+  {
+    "id": "bof2-journey-firstsight-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "見も知らぬ 彼を",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154655.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/09/07/155859",
+    "width": 1024,
+    "height": 768,
+    "alt": "バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too.",
+    "caption": "バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バレリー",
+      "ガナー",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-firstsight"
+  },
+  {
+    "id": "bof2-journey-firstsight",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "Love at first sight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2090/11-Breath_of_Fire_II_%28USA%29009.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2090/",
+    "width": 512,
+    "height": 448,
+    "alt": "Valerie meets the priest Ganer in the church of Gate, and the Dragon's Tear shows that he has fallen in love with her.",
+    "caption": "Valerie meets the priest Ganer in the church of Gate, and the Dragon's Tear shows that he has fallen in love with her.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Valerie",
+      "Ganer",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-firstsight"
+  },
+  {
+    "id": "bof2-journey-childroom-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "ちびリュウと ちびユア",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154659.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/09/07/155859",
+    "width": 1024,
+    "height": 768,
+    "alt": "バレリー with her small children リュウ (Ryu) and ユア in their home in ゲイト村 (Gate).",
+    "caption": "バレリー with her small children リュウ (Ryu) and ユア in their home in ゲイト村 (Gate).",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バレリー",
+      "リュウ",
+      "ユア",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-childroom"
+  },
+  {
+    "id": "bof2-journey-childroom",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "In the children's room",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2090/20-Breath_of_Fire_II_%28USA%29017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2090/",
+    "width": 512,
+    "height": 448,
+    "alt": "Little Ryu asks his mother Valerie in their home in Gate if his brother is here yet.",
+    "caption": "Little Ryu asks his mother Valerie in their home in Gate if his brother is here yet.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Valerie",
+      "Ryu",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-childroom"
+  },
+  {
+    "id": "bof2-journey-monstersgate-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "ぶれえええええぞおおおんん！",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154703.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/09/07/155859",
+    "width": 1024,
+    "height": 768,
+    "alt": "A monster stops バレリー on her way through the fields behind ゲイト村 (Gate).",
+    "caption": "A monster stops バレリー on her way through the fields behind ゲイト村 (Gate).",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バレリー",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-monstersgate"
+  },
+  {
+    "id": "bof2-journey-monstersgate",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "Monsters in Gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2090/33-Breath_of_Fire_II_%28USA%29029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2090/",
+    "width": 512,
+    "height": 448,
+    "alt": "Valerie stands at the door of the church in Gate while monsters attack the village. Ganer fights them.",
+    "caption": "Valerie stands at the door of the church in Gate while monsters attack the village. Ganer fights them.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Valerie",
+      "Ganer",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-monstersgate"
+  },
+  {
+    "id": "bof2-journey-darkvoice-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "来たか‥ 使命の子、だな？",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171505.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
+    "width": 1024,
+    "height": 768,
+    "alt": "A voice in the dark asks リュウ (Ryu) if he is the 使命の子.",
+    "caption": "A voice in the dark asks リュウ (Ryu) if he is the 使命の子.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-darkvoice"
+  },
+  {
+    "id": "bof2-journey-darkvoice",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "The voice in the dark",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/36-Breath_of_Fire_II_%28USA%29033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "A voice in the dark greets Ryu as the Fated Child.",
+    "caption": "A voice in the dark greets Ryu as the Fated Child.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-darkvoice"
+  },
+  {
+    "id": "bof2-journey-barubaryback-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "お前の やくめも おわりだ‥",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171526.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
+    "width": 1024,
+    "height": 768,
+    "alt": "バルバロイ (Barubary) tells リュウ (Ryu) that his part is over, now that he has opened the gate.",
+    "caption": "バルバロイ (Barubary) tells リュウ (Ryu) that his part is over, now that he has opened the gate.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バルバロイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-barubaryback"
+  },
+  {
+    "id": "bof2-journey-barubaryback",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "Barubary again",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2093/48-Breath_of_Fire_II_%28USA%29043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2093/",
+    "width": 512,
+    "height": 448,
+    "alt": "Barubary, called Barbaroi in this translation, tells Ryu to strike if he wants to live.",
+    "caption": "Barubary, called Barbaroi in this translation, tells Ryu to strike if he wants to live.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Barubary",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-barubaryback"
+  },
+  {
+    "id": "bof2-journey-nicanor-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "使命の子よ‥ ニカノルよ‥",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171522.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
+    "width": 1024,
+    "height": 768,
+    "alt": "The old man, who is called 神 (God) here, greets リュウ (Ryu) with the name ニカノル.",
+    "caption": "The old man, who is called 神 (God) here, greets リュウ (Ryu) with the name ニカノル.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "デスエバン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-nicanor"
+  },
+  {
+    "id": "bof2-journey-nicanor",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "Nicanor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2094/11-Breath_of_Fire_II_%28USA%29005.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2094/",
+    "width": 512,
+    "height": 448,
+    "alt": "The old man, who is called God here, greets Ryu with the name Nicanor and thanks him for opening the gate.",
+    "caption": "The old man, who is called God here, greets Ryu with the name Nicanor and thanks him for opening the gate.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deathevn",
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-nicanor"
+  },
+  {
+    "id": "bof2-journey-godscream-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "リュウ をををを",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171529.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) has struck the old man down. デスエバン (Deathevn) screams his name.",
+    "caption": "リュウ (Ryu) has struck the old man down. デスエバン (Deathevn) screams his name.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "デスエバン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-godscream"
+  },
+  {
+    "id": "bof2-journey-godscream",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "The scream",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2094/65-Breath_of_Fire_II_%28USA%29059.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2094/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu has struck the old man down. Deathevn screams his name.",
+    "caption": "Ryu has struck the old man down. Deathevn screams his name.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deathevn",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-godscream"
+  },
+  {
+    "id": "bof2-journey-whywhy-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "なぜ‥ ほろびるのは いつも 私",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171519.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
+    "width": 1024,
+    "height": 768,
+    "alt": "The beaten デスエバン (Deathevn) asks why it is always he who must perish.",
+    "caption": "The beaten デスエバン (Deathevn) asks why it is always he who must perish.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "デスエバン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-whywhy"
+  },
+  {
+    "id": "bof2-journey-whywhy",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "Why?",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2094/79-Breath_of_Fire_II_%28USA%29071.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2094/",
+    "width": 512,
+    "height": 448,
+    "alt": "The beaten Deathevn asks why.",
+    "caption": "The beaten Deathevn asks why.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deathevn",
+      "Ryu",
+      "Bow",
+      "Katt",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-whywhy"
+  },
+  {
+    "id": "bof2-journey-newdragon-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22476",
+    "title": "何してる‥ それ‥？",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171512.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/11/30/215704",
+    "width": 1024,
+    "height": 768,
+    "alt": "タペタ (Jean) finds リュウ (Ryu) as a dragon in front of the gate and asks what he is doing.",
+    "caption": "タペタ (Jean) finds リュウ (Ryu) as a dragon in front of the gate and asks what he is doing.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "タペタ",
+      "リュウ",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-newdragon"
+  },
+  {
+    "id": "bof2-journey-newdragon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22476",
+    "title": "The new dragon at the gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2094/114-Breath_of_Fire_II_%28USA%29105.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2094/",
+    "width": 512,
+    "height": 448,
+    "alt": "Katt finds Ryu as a dragon in front of the gate and begs him to turn back.",
+    "caption": "Katt finds Ryu as a dragon in front of the gate and begs him to turn back.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Katt",
+      "Ryu",
+      "Gate"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-newdragon"
+  },
+  {
     "id": "bof3-party-dialogue",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/index.md",

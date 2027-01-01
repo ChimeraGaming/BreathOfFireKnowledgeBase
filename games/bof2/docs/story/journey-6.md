@@ -1,0 +1,251 @@
+# [22470] The Journey, Part 6: 無限の塔 and デスエバン (Deathevn)
+
+The party goes down to the evil god. The Japanese pictures are photos of the Game Boy Advance version from the play diary of きろえつれづれ. The English pictures are from Scintilla's playthrough, which uses a fan translation. A table of its names is in [part 1](journey.md). This page tells the endings.
+
+## [22471] The last gate
+
+If リュウ (Ryu) chooses to fight, the dragon turns into a woman with wings.
+
+<!-- illustration:bof2-journey-itrustyou-japanese -->
+![The woman with wings, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165930.jpg)
+
+*The woman with wings, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
+<!-- /illustration:bof2-journey-itrustyou-japanese -->
+
+<!-- illustration:bof2-journey-itrustyou -->
+![The winged woman, who was the dragon until now, tells Ryu behind Gate that she trusts in him.](https://lparchive.org/Breath-of-Fire-II/Update%2088/17-Breath_of_Fire_II_%28USA%29011.png)
+
+*The winged woman, who was the dragon until now, tells Ryu behind Gate that she trusts in him.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
+<!-- /illustration:bof2-journey-itrustyou -->
+
+<!-- illustration:bof2-journey-gateprice-japanese -->
+![ランド (Rand) understands that the woman at the gate means to die.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170010.jpg)
+
+*ランド (Rand) understands that the woman at the gate means to die.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
+<!-- /illustration:bof2-journey-gateprice-japanese -->
+
+<!-- illustration:bof2-journey-gateprice -->
+![The party remembers that one of the dragon people has to die to open the gate.](https://lparchive.org/Breath-of-Fire-II/Update%2088/21-Breath_of_Fire_II_%28USA%29015.png)
+
+*The party remembers that one of the dragon people has to die to open the gate.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
+<!-- /illustration:bof2-journey-gateprice -->
+
+She is his mother バレリー. Only the death of one of the dragon people opens the gate, so she walks into it herself. [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 88](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
+
+## [22472] ドラグニール
+
+The 無限の塔 leads down to the town where the dragon people have waited since the time of the first game.
+
+<!-- illustration:bof2-journey-dragontown-japanese -->
+![リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154710.jpg)
+
+*リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-journey-dragontown-japanese -->
+
+<!-- illustration:bof2-journey-dragontown -->
+![Ryu comes out at the foot of the tower. The town of the dragon people is called Dragnier in this translation.](https://lparchive.org/Breath-of-Fire-II/Update%2089/8-Breath_of_Fire_II_%28USA%29005.png)
+
+*Ryu comes out at the foot of the tower. The town of the dragon people is called Dragnier in this translation.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2089/).
+<!-- /illustration:bof2-journey-dragontown -->
+
+<!-- illustration:bof2-journey-couldonlywait-japanese -->
+![The elder of ドラグニール tells how the dragon people could do nothing but wait.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154707.jpg)
+
+*The elder of ドラグニール tells how the dragon people could do nothing but wait.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-journey-couldonlywait-japanese -->
+
+<!-- illustration:bof2-journey-couldonlywait -->
+![The elder tells how the dragon people had to wait until the Dark God took form.](https://lparchive.org/Breath-of-Fire-II/Update%2089/23-Breath_of_Fire_II_%28USA%29017.png)
+
+*The elder tells how the dragon people had to wait until the Dark God took form.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2089/).
+<!-- /illustration:bof2-journey-couldonlywait -->
+
+The elder tells that the goddess of the first game left something behind when she was beaten. It fed on the dark feelings of the people and grew. Its name is デスエバン (Deathevn), and nobody could fight it while it had no body. The playthrough notes that the town is called Dologany in the official English version. [diary entry of 2025-09-07](https://kiroe.hatenablog.com/entry/2025/09/07/155859), [playthrough part 88](https://lparchive.org/Breath-of-Fire-II/Update%2088/), [playthrough part 89](https://lparchive.org/Breath-of-Fire-II/Update%2089/).
+
+## [22473] The story of バレリー
+
+The player walks through the past as バレリー, the mother of リュウ (Ryu).
+
+<!-- illustration:bof2-journey-firstsight-japanese -->
+![バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154655.jpg)
+
+*バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-journey-firstsight-japanese -->
+
+<!-- illustration:bof2-journey-firstsight -->
+![Valerie meets the priest Ganer in the church of Gate, and the Dragon's Tear shows that he has fallen in love with her.](https://lparchive.org/Breath-of-Fire-II/Update%2090/11-Breath_of_Fire_II_%28USA%29009.png)
+
+*Valerie meets the priest Ganer in the church of Gate, and the Dragon's Tear shows that he has fallen in love with her.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2090/).
+<!-- /illustration:bof2-journey-firstsight -->
+
+<!-- illustration:bof2-journey-childroom-japanese -->
+![バレリー with her small children リュウ (Ryu) and ユア in their home in ゲイト村 (Gate).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154659.jpg)
+
+*バレリー with her small children リュウ (Ryu) and ユア in their home in ゲイト村 (Gate).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-journey-childroom-japanese -->
+
+<!-- illustration:bof2-journey-childroom -->
+![Little Ryu asks his mother Valerie in their home in Gate if his brother is here yet.](https://lparchive.org/Breath-of-Fire-II/Update%2090/20-Breath_of_Fire_II_%28USA%29017.png)
+
+*Little Ryu asks his mother Valerie in their home in Gate if his brother is here yet.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2090/).
+<!-- /illustration:bof2-journey-childroom -->
+
+<!-- illustration:bof2-journey-monstersgate-japanese -->
+![A monster stops バレリー on her way through the fields behind ゲイト村 (Gate).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154703.jpg)
+
+*A monster stops バレリー on her way through the fields behind ゲイト村 (Gate).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-journey-monstersgate-japanese -->
+
+<!-- illustration:bof2-journey-monstersgate -->
+![Valerie stands at the door of the church in Gate while monsters attack the village. Ganer fights them.](https://lparchive.org/Breath-of-Fire-II/Update%2090/33-Breath_of_Fire_II_%28USA%29029.png)
+
+*Valerie stands at the door of the church in Gate while monsters attack the village. Ganer fights them.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2090/).
+<!-- /illustration:bof2-journey-monstersgate -->
+
+Her father gives her the ドラゴンズティア (Dragon's Tear) and sends her up into the world to look for the evil god. In ゲイト村 (Gate) she marries the priest ガナー (Ganer), and リュウ and ユア are born. When monsters break through the gate she turns into a dragon and closes it with her body. [diary entry of 2025-09-07](https://kiroe.hatenablog.com/entry/2025/09/07/155859), [playthrough part 89](https://lparchive.org/Breath-of-Fire-II/Update%2089/), [playthrough part 90](https://lparchive.org/Breath-of-Fire-II/Update%2090/).
+
+## [22474] バルバロイ (Barubary)
+
+Below ドラグニール old men offer リュウ (Ryu) the greatest power of the dragon people if he gives up one of his friends.
+
+<!-- illustration:bof2-journey-darkvoice-japanese -->
+![A voice in the dark asks リュウ (Ryu) if he is the 使命の子.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171505.jpg)
+
+*A voice in the dark asks リュウ (Ryu) if he is the 使命の子.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
+<!-- /illustration:bof2-journey-darkvoice-japanese -->
+
+<!-- illustration:bof2-journey-darkvoice -->
+![A voice in the dark greets Ryu as the Fated Child.](https://lparchive.org/Breath-of-Fire-II/Update%2093/36-Breath_of_Fire_II_%28USA%29033.png)
+
+*A voice in the dark greets Ryu as the Fated Child.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
+<!-- /illustration:bof2-journey-darkvoice -->
+
+<!-- illustration:bof2-journey-barubaryback-japanese -->
+![バルバロイ (Barubary) tells リュウ (Ryu) that his part is over, now that he has opened the gate.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171526.jpg)
+
+*バルバロイ (Barubary) tells リュウ (Ryu) that his part is over, now that he has opened the gate.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
+<!-- /illustration:bof2-journey-barubaryback-japanese -->
+
+<!-- illustration:bof2-journey-barubaryback -->
+![Barubary, called Barbaroi in this translation, tells Ryu to strike if he wants to live.](https://lparchive.org/Breath-of-Fire-II/Update%2093/48-Breath_of_Fire_II_%28USA%29043.png)
+
+*Barubary, called Barbaroi in this translation, tells Ryu to strike if he wants to live.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
+<!-- /illustration:bof2-journey-barubaryback -->
+
+It is a test. In the playthrough he refuses every time, and the power is his. At the end of the way waits バルバロイ, the demon from the cave in which リュウ cowered as a child. He can be fought by the whole party or by リュウ alone. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 92](https://lparchive.org/Breath-of-Fire-II/Update%2092/), [playthrough part 93](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
+
+## [22475] デスエバン (Deathevn)
+
+An old man at the end of the last hall calls himself God.
+
+<!-- illustration:bof2-journey-nicanor-japanese -->
+![The old man, who is called 神 (God) here, greets リュウ (Ryu) with the name ニカノル.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171522.jpg)
+
+*The old man, who is called 神 (God) here, greets リュウ (Ryu) with the name ニカノル.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
+<!-- /illustration:bof2-journey-nicanor-japanese -->
+
+<!-- illustration:bof2-journey-nicanor -->
+![The old man, who is called God here, greets Ryu with the name Nicanor and thanks him for opening the gate.](https://lparchive.org/Breath-of-Fire-II/Update%2094/11-Breath_of_Fire_II_%28USA%29005.png)
+
+*The old man, who is called God here, greets Ryu with the name Nicanor and thanks him for opening the gate.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
+<!-- /illustration:bof2-journey-nicanor -->
+
+<!-- illustration:bof2-journey-godscream-japanese -->
+![リュウ (Ryu) has struck the old man down. デスエバン (Deathevn) screams his name.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171529.jpg)
+
+*リュウ (Ryu) has struck the old man down. デスエバン (Deathevn) screams his name.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
+<!-- /illustration:bof2-journey-godscream-japanese -->
+
+<!-- illustration:bof2-journey-godscream -->
+![Ryu has struck the old man down. Deathevn screams his name.](https://lparchive.org/Breath-of-Fire-II/Update%2094/65-Breath_of_Fire_II_%28USA%29059.png)
+
+*Ryu has struck the old man down. Deathevn screams his name.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
+<!-- /illustration:bof2-journey-godscream -->
+
+<!-- illustration:bof2-journey-whywhy-japanese -->
+![The beaten デスエバン (Deathevn) asks why it is always he who must perish.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171519.jpg)
+
+*The beaten デスエバン (Deathevn) asks why it is always he who must perish.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
+<!-- /illustration:bof2-journey-whywhy-japanese -->
+
+<!-- illustration:bof2-journey-whywhy -->
+![The beaten Deathevn asks why.](https://lparchive.org/Breath-of-Fire-II/Update%2094/79-Breath_of_Fire_II_%28USA%29071.png)
+
+*The beaten Deathevn asks why.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
+<!-- /illustration:bof2-journey-whywhy -->
+
+He locks the friends of リュウ (Ryu) in crystal and breaks them one by one. リュウ runs at him alone through the explosions, and the old man turns into his true form. The power that リュウ won in the test brings his friends back. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 94](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
+
+## [22476] The endings
+
+デスエバン (Deathevn) is beaten but not gone for ever, and リュウ (Ryu) stays behind at the gate.
+
+<!-- illustration:bof2-journey-newdragon-japanese -->
+![タペタ (Jean) finds リュウ (Ryu) as a dragon in front of the gate and asks what he is doing.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20251130/20251130171512.jpg)
+
+*タペタ (Jean) finds リュウ (Ryu) as a dragon in front of the gate and asks what he is doing.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/11/30/215704).
+<!-- /illustration:bof2-journey-newdragon-japanese -->
+
+<!-- illustration:bof2-journey-newdragon -->
+![Katt finds Ryu as a dragon in front of the gate and begs him to turn back.](https://lparchive.org/Breath-of-Fire-II/Update%2094/114-Breath_of_Fire_II_%28USA%29105.png)
+
+*Katt finds Ryu as a dragon in front of the gate and begs him to turn back.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
+<!-- /illustration:bof2-journey-newdragon -->
+
+He turns into a dragon like his mother and closes it. Which friend finds him depends on the party: in the diary it is the second member, タペタ (Jean).
+
+In the other ending this does not happen. ガナー (Ganer) must have been saved in the 大教会, and the party must bring an engineer to the machine under the well of 共同体 (TownShip) before the last fight. ガナー gives his life force to it, and the town flies. In the end he drops it on the gate and closes it in the place of his son. The writer of the diary finds the ending with the dragon the sadder one and calls it the bad ending. [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 94](https://lparchive.org/Breath-of-Fire-II/Update%2094/), [playthrough part 95](https://lparchive.org/Breath-of-Fire-II/Update%2095/).
+
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../playing/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)

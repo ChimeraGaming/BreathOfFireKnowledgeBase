@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.64 - 2027-01-01
+
+- Added the sixth and last part of the journey of II: the last gate, the town of the dragon people, the mother of Ryu, Deathevn and the endings.
+- It has 26 pictures, 13 scenes in Japanese and English each.
+
 ## 0.3.63 - 2027-01-01
 
 - Added the fifth part of the journey of II: the tomb of the thieves, the duel with Tiga, Bando, the cathedral and the return to Gate.
