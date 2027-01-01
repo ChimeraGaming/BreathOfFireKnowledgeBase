@@ -150,6 +150,13 @@
     "status": "published"
   },
   {
+    "id": "33100",
+    "title": "Story Scenes to the Ending",
+    "path": "story/ending.md",
+    "status": "published",
+    "group": "tools"
+  },
+  {
     "id": "32500",
     "title": "Research and Discoveries",
     "path": "research/index.md",

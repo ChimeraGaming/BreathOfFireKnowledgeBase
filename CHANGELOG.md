@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.74 - 2027-01-01
+
+- Added the seventh part of the journey of III, the first of the second half: Dauna Mine, Ogre Road, the reunion with Rei and Nina and the fight with Mikba.
+- It has 52 pictures, 26 scenes in Japanese and English each.
+- Added a chapter to III for the story scenes from Dauna Mine on.
+
 ## 0.3.73 - 2027-01-01
 
 - Added the sixth part of the journey of III: Mt. Zublo, Urkan Tapa, Angel Tower, the fight with Garr and the end of the childhood of Ryu.

@@ -251,4 +251,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The tower comes down on ガーランド (Garr), and リュウ disappears. Years pass before the story goes on. [diary day 11](https://labyrinthwalk.no-mania.com/Entry/774/), [diary entry of 2017-10-15](https://kiroe.hatenablog.com/entry/2017/10/15/174946), [playthrough part 13](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 7](journey-7.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

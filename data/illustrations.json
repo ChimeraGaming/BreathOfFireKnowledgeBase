@@ -71506,6 +71506,1575 @@
     "scene": "bof3-journey-kaiser"
   },
   {
+    "id": "bof3-journey-grown-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33111",
+    "title": "リュウ has grown up",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235490",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 415,
+    "alt": "The status screen shows リュウ (Ryu) as a young man after his return in ダウナ鉱山 (Dauna Mine).",
+    "caption": "The status screen shows リュウ (Ryu) as a young man after his return in ダウナ鉱山 (Dauna Mine).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "リュウ",
+      "ダウナ鉱山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-grown"
+  },
+  {
+    "id": "bof3-journey-grown",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33111",
+    "title": "Ryu has grown up",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/11-SLUS_004.22_21012013_233135_0607.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "The menu shows Ken (Ryu) as a young man after his return in Dauna Mine.",
+    "caption": "The menu shows Ken (Ryu) as a young man after his return in Dauna Mine.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dauna Mine"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-grown"
+  },
+  {
+    "id": "bof3-journey-dragon-zombie-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33111",
+    "title": "ドラゴンゾンビ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235495",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 459,
+    "alt": "In ダウナ鉱山 (Dauna Mine), ドラゴンゾンビ (Dragon Zombie) speaks to ガーランド (Garr), a Guardian, after 400 years. リュウ (Ryu) stands beside him.",
+    "caption": "In ダウナ鉱山 (Dauna Mine), ドラゴンゾンビ (Dragon Zombie) speaks to ガーランド (Garr), a Guardian, after 400 years. リュウ (Ryu) stands beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ドラゴンゾンビ",
+      "ガーランド",
+      "リュウ",
+      "ダウナ鉱山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-dragon-zombie"
+  },
+  {
+    "id": "bof3-journey-dragon-zombie",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33111",
+    "title": "Dragon Zombie",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/31-SLUS_004.22_22012013_135445_0715.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "In Dauna Mine, Dragon Zombie speaks to Garr, a Guardian. Ryu stands beside him.",
+    "caption": "In Dauna Mine, Dragon Zombie speaks to Garr, a Guardian. Ryu stands beside him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Dragon Zombie",
+      "Garr",
+      "Ryu",
+      "Dauna Mine"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-dragon-zombie"
+  },
+  {
+    "id": "bof3-journey-zombie-fight-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33111",
+    "title": "リュウ as a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235499",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 419,
+    "alt": "リュウ (Ryu) fights ドラゴンゾンビ (Dragon Zombie) as a dragon of fire. ガーランド (Garr) stands behind him.",
+    "caption": "リュウ (Ryu) fights ドラゴンゾンビ (Dragon Zombie) as a dragon of fire. ガーランド (Garr) stands behind him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ドラゴンゾンビ",
+      "リュウ",
+      "ガーランド",
+      "ダウナ鉱山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-zombie-fight"
+  },
+  {
+    "id": "bof3-journey-zombie-fight",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33111",
+    "title": "Ryu as a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/37-SLUS_004.22_22012013_135637_0179.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ken (Ryu) fights Dragon Zombie as the Behemoth, a dragon from the Miracle Gene and the Flame Gene.",
+    "caption": "Ken (Ryu) fights Dragon Zombie as the Behemoth, a dragon from the Miracle Gene and the Flame Gene.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Dragon Zombie",
+      "Ryu",
+      "Behemoth",
+      "Dauna Mine"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-zombie-fight"
+  },
+  {
+    "id": "bof3-journey-mine-map-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33112",
+    "title": "ダウナ鉱山 on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235508",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 638,
+    "height": 423,
+    "alt": "リュウ (Ryu) at ダウナ鉱山 (Dauna Mine) on the map. The chrysm mine gives the area around ウインディア (Wyndia) its energy.",
+    "caption": "リュウ (Ryu) at ダウナ鉱山 (Dauna Mine) on the map. The chrysm mine gives the area around ウインディア (Wyndia) its energy.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ダウナ鉱山",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-mine-map"
+  },
+  {
+    "id": "bof3-journey-mine-map",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33112",
+    "title": "Dauna Hills",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/59-SLUS_004.22_22012013_140044_0319.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu on the map of Dauna Hills, outside Dauna Mine.",
+    "caption": "Ryu on the map of Dauna Hills, outside Dauna Mine.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Dauna Hills",
+      "Dauna Mine",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-mine-map"
+  },
+  {
+    "id": "bof3-journey-cadis-scolds-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33112",
+    "title": "The fairies have waited",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235512",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 423,
+    "alt": "In the village of the fairies, a fairy tells リュウ (Ryu) that they will die if he does not look after them.",
+    "caption": "In the village of the fairies, a fairy tells リュウ (Ryu) that they will die if he does not look after them.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-cadis-scolds"
+  },
+  {
+    "id": "bof3-journey-cadis-scolds",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33112",
+    "title": "The faeries have waited",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/60-SLUS_004.22_22012013_140134_0382.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "In the faerie village, Cadis is angry with Ryu and Garr because they were gone for so long.",
+    "caption": "In the faerie village, Cadis is angry with Ryu and Garr because they were gone for so long.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Cadis",
+      "Ryu",
+      "Garr"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-cadis-scolds"
+  },
+  {
+    "id": "bof3-journey-syn-city-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33112",
+    "title": "闇市",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235520",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 639,
+    "height": 432,
+    "alt": "リュウ (Ryu) at 闇市 (Syn City) on the map, written やみ市 there. It is a market for illegal goods.",
+    "caption": "リュウ (Ryu) at 闇市 (Syn City) on the map, written やみ市 there. It is a market for illegal goods.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "闇市",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-syn-city"
+  },
+  {
+    "id": "bof3-journey-syn-city",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33112",
+    "title": "Syn City",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/64-SLUS_004.22_22012013_140219_0999.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu at Syn City on the map, a city famous for its black market and illicit goods.",
+    "caption": "Ryu at Syn City on the map, a city famous for its black market and illicit goods.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Syn City",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-syn-city"
+  },
+  {
+    "id": "bof3-journey-ogre-road-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "オウガー街道",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235529",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 634,
+    "height": 421,
+    "alt": "リュウ (Ryu) at オウガー街道 (Ogre Road) on the map, a road through a dim forest with talk of monsters.",
+    "caption": "リュウ (Ryu) at オウガー街道 (Ogre Road) on the map, a road through a dim forest with talk of monsters.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "オウガー街道",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-ogre-road"
+  },
+  {
+    "id": "bof3-journey-ogre-road",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "Ogre Road",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/70-SLUS_004.22_22012013_140513_0486.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu at Ogre Road on the map, a road through a dense, dark forest that may be haunted.",
+    "caption": "Ryu at Ogre Road on the map, a road through a dense, dark forest that may be haunted.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ogre Road",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-ogre-road"
+  },
+  {
+    "id": "bof3-journey-tiger-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "ワータイガー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586724",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 414,
+    "alt": "On オウガー街道 (Ogre Road), ガーランド (Garr) and リュウ (Ryu) meet the ワータイガー (Weretiger).",
+    "caption": "On オウガー街道 (Ogre Road), ガーランド (Garr) and リュウ (Ryu) meet the ワータイガー (Weretiger).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ワータイガー",
+      "ガーランド",
+      "リュウ",
+      "オウガー街道"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-tiger"
+  },
+  {
+    "id": "bof3-journey-tiger",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "The Weretiger",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/76-SLUS_004.22_22012013_140700_0837.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "On Ogre Road, Garr and Ryu meet the Weretiger.",
+    "caption": "On Ogre Road, Garr and Ryu meet the Weretiger.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Weretiger",
+      "Garr",
+      "Ryu",
+      "Ogre Road"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-tiger"
+  },
+  {
+    "id": "bof3-journey-levett-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "リヴェット山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586729",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 438,
+    "alt": "リュウ (Ryu) at リヴェット山 (Mt. Levett) on the map, a steep path between the mine and the main road.",
+    "caption": "リュウ (Ryu) at リヴェット山 (Mt. Levett) on the map, a steep path between the mine and the main road.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リヴェット山",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-levett"
+  },
+  {
+    "id": "bof3-journey-levett",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "Mt. Levett",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/79-SLUS_004.22_22012013_140842_0049.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu at Mt. Levett on the map, a steep mountain road between the mine and the main road.",
+    "caption": "Ryu at Mt. Levett on the map, a steep mountain road between the mine and the main road.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Mt. Levett",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-levett"
+  },
+  {
+    "id": "bof3-journey-yraall-again-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "Back in ウールオル",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586741",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 436,
+    "alt": "リュウ (Ryu) at ウールオル街道 (Yraall Road) on the map, one of the main roads between ウインディア (Wyndia) and the mine.",
+    "caption": "リュウ (Ryu) at ウールオル街道 (Yraall Road) on the map, one of the main roads between ウインディア (Wyndia) and the mine.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ウールオル街道",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-yraall-again"
+  },
+  {
+    "id": "bof3-journey-yraall-again",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33113",
+    "title": "Back in the Yraall Region",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/81-SLUS_004.22_22012013_140918_0549.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu is back on the map of the Yraall Region, where he grew up.",
+    "caption": "Ryu is back on the map of the Yraall Region, where he grew up.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Yraall Region",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-yraall-again"
+  },
+  {
+    "id": "bof3-journey-road-closed-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "The road is closed",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586745",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 439,
+    "alt": "Soldiers of ウインディア (Wyndia) have closed ウールオル街道 (Yraall Road). They let nobody pass until their inquiry is over, not even ガーランド (Garr) and リュウ (Ryu).",
+    "caption": "Soldiers of ウインディア (Wyndia) have closed ウールオル街道 (Yraall Road). They let nobody pass until their inquiry is over, not even ガーランド (Garr) and リュウ (Ryu).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ウールオル街道",
+      "ガーランド",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-road-closed"
+  },
+  {
+    "id": "bof3-journey-road-closed",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "The road is closed",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/82-SLUS_004.22_22012013_140926_0029.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Soldiers of Wyndia have closed the road. They ask Garr and Ryu to wait.",
+    "caption": "Soldiers of Wyndia have closed the road. They ask Garr and Ryu to wait.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Garr",
+      "Ryu",
+      "Yraall Road"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-road-closed"
+  },
+  {
+    "id": "bof3-journey-loki-again-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "ズルスル talks",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586756",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 640,
+    "height": 454,
+    "alt": "In マクニール村 (McNeil), ズルスル (Loki), in the green hood, tells a man that the mayor has done crooked things for a long time. リュウ (Ryu) stands next to him.",
+    "caption": "In マクニール村 (McNeil), ズルスル (Loki), in the green hood, tells a man that the mayor has done crooked things for a long time. リュウ (Ryu) stands next to him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ズルスル",
+      "リュウ",
+      "マクニール村"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-loki-again"
+  },
+  {
+    "id": "bof3-journey-loki-again",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "Loki talks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/85-SLUS_004.22_22012013_141009_0031.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "In McNeil, Loki, in the green hood, answers the questions of a man. Ryu stands next to him.",
+    "caption": "In McNeil, Loki, in the green hood, answers the questions of a man. Ryu stands next to him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Loki",
+      "Ryu",
+      "McNeil"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-loki-again"
+  },
+  {
+    "id": "bof3-journey-is-that-you-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "レイ is alive",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586760",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 413,
+    "alt": "At the old house in シーダの森 (Cedar Woods), レイ (Rei) asks if it is リュウ (Ryu).",
+    "caption": "At the old house in シーダの森 (Cedar Woods), レイ (Rei) asks if it is リュウ (Ryu).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ",
+      "シーダの森"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-is-that-you"
+  },
+  {
+    "id": "bof3-journey-is-that-you",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "Rei is alive",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/93-SLUS_004.22_22012013_141127_0948.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "At the old house in Cedar Woods, Rei asks if it is Ken (Ryu).",
+    "caption": "At the old house in Cedar Woods, Rei asks if it is Ken (Ryu).",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Cedar Woods"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-is-that-you"
+  },
+  {
+    "id": "bof3-journey-laughs-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "レイ laughs",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171021/20171021184828.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/21/191118",
+    "width": 1024,
+    "height": 768,
+    "alt": "レイ (Rei) laughs, because it was リュウ (Ryu) who beat him on オウガー街道 (Ogre Road).",
+    "caption": "レイ (Rei) laughs, because it was リュウ (Ryu) who beat him on オウガー街道 (Ogre Road).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ",
+      "シーダの森"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-laughs"
+  },
+  {
+    "id": "bof3-journey-laughs",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "Rei laughs",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/95-SLUS_004.22_22012013_141136_0077.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei laughs, because it was Ryu who beat him on Ogre Road.",
+    "caption": "Rei laughs, because it was Ryu who beat him on Ogre Road.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Cedar Woods"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-laughs"
+  },
+  {
+    "id": "bof3-journey-loki-down-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "ズルスル on the ground",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171022/20171022173208.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/22/173642",
+    "width": 1024,
+    "height": 768,
+    "alt": "Back in マクニール村 (McNeil), ズルスル (Loki) lies on the ground. リュウ (Ryu) and the villagers look on.",
+    "caption": "Back in マクニール村 (McNeil), ズルスル (Loki) lies on the ground. リュウ (Ryu) and the villagers look on.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ズルスル",
+      "リュウ",
+      "マクニール村"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-loki-down"
+  },
+  {
+    "id": "bof3-journey-loki-down",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "Loki on the ground",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/101-SLUS_004.22_22012013_141306_0358.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Back in McNeil, Loki lies on the ground. Ryu, Garr and the villagers look on.",
+    "caption": "Back in McNeil, Loki lies on the ground. Ryu, Garr and the villagers look on.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Loki",
+      "Ryu",
+      "Garr",
+      "McNeil"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-loki-down"
+  },
+  {
+    "id": "bof3-journey-it-hurts-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "ズルスル is in pain",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586854",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 640,
+    "height": 407,
+    "alt": "ズルスル (Loki) cries that it hurts. リュウ (Ryu) and ガーランド (Garr) stand around him.",
+    "caption": "ズルスル (Loki) cries that it hurts. リュウ (Ryu) and ガーランド (Garr) stand around him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ズルスル",
+      "リュウ",
+      "ガーランド",
+      "マクニール村"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-it-hurts"
+  },
+  {
+    "id": "bof3-journey-it-hurts",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33114",
+    "title": "Loki is in pain",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/102-SLUS_004.22_22012013_141309_0775.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Loki cries that it hurts. Ryu and Garr stand around him.",
+    "caption": "Loki cries that it hurts. Ryu and Garr stand around him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Loki",
+      "Ryu",
+      "Garr",
+      "McNeil"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-it-hurts"
+  },
+  {
+    "id": "bof3-journey-mcneil-arrest-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33115",
+    "title": "The mayor is arrested",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586873",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 640,
+    "height": 408,
+    "alt": "Soldiers of ウインディア (Wyndia) lead マクニール (McNeil) away. ニーナ (Nina), now grown up, stands on the left.",
+    "caption": "Soldiers of ウインディア (Wyndia) lead マクニール (McNeil) away. ニーナ (Nina), now grown up, stands on the left.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マクニール",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-mcneil-arrest"
+  },
+  {
+    "id": "bof3-journey-mcneil-arrest",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33115",
+    "title": "Mr. McNeil is arrested",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/104-SLUS_004.22_22012013_141342_0215.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Soldiers of Wyndia arrest Mr. McNeil for smuggling. Nina, now grown up, stands on the left.",
+    "caption": "Soldiers of Wyndia arrest Mr. McNeil for smuggling. Nina, now grown up, stands on the left.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "McNeil",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-mcneil-arrest"
+  },
+  {
+    "id": "bof3-journey-explain-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33115",
+    "title": "ニーナ wants to know",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-JaHw5BdNbTZ7WeUFPQtyoMAg.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ニーナ (Nina) wants リュウ (Ryu) and ガーランド (Garr) to explain everything.",
+    "caption": "ニーナ (Nina) wants リュウ (Ryu) and ガーランド (Garr) to explain everything.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-explain"
+  },
+  {
+    "id": "bof3-journey-explain",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33115",
+    "title": "Nina wants to know",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/107-SLUS_004.22_22012013_141424_0502.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina wants Ryu and Garr to tell her what is going on.",
+    "caption": "Nina wants Ryu and Garr to tell her what is going on.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Garr"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-explain"
+  },
+  {
+    "id": "bof3-journey-no-answer-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33115",
+    "title": "No answer in 闇市",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-QhvMTltOUwWKzJifSXD1I7Ya.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ニーナ (Nina) and ガーランド (Garr) look at a man on the ground in 闇市 (Syn City). He does not answer.",
+    "caption": "ニーナ (Nina) and ガーランド (Garr) look at a man on the ground in 闇市 (Syn City). He does not answer.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ガーランド",
+      "リュウ",
+      "闇市"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-no-answer"
+  },
+  {
+    "id": "bof3-journey-no-answer",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33115",
+    "title": "No answer in Syn City",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/115-SLUS_004.22_22012013_141735_0932.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina and Garr look at a dead man on the ground in Syn City.",
+    "caption": "Nina and Garr look at a dead man on the ground in Syn City.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Garr",
+      "Ryu",
+      "Syn City"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-no-answer"
+  },
+  {
+    "id": "bof3-journey-far-checkpoint-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "The northern 関所",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586884",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 640,
+    "height": 433,
+    "alt": "リュウ (Ryu) at the northern 関所 (Checkpoint) on the map. Hardly anyone passes here.",
+    "caption": "リュウ (Ryu) at the northern 関所 (Checkpoint) on the map. Hardly anyone passes here.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "関所",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-far-checkpoint"
+  },
+  {
+    "id": "bof3-journey-far-checkpoint",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "The northern Checkpoint",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/119-SLUS_004.22_22012013_141834_0556.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu at the outmost Checkpoint on the map, at the far end of the civilized world.",
+    "caption": "Ryu at the outmost Checkpoint on the map, at the far end of the civilized world.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Checkpoint",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-far-checkpoint"
+  },
+  {
+    "id": "bof3-journey-the-don-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "レイ and ミクバ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586959",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 429,
+    "alt": "At 関所 (Checkpoint), レイ (Rei) has found ミクバ (Mikba), the boss of the organization.",
+    "caption": "At 関所 (Checkpoint), レイ (Rei) has found ミクバ (Mikba), the boss of the organization.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "レイ",
+      "ミクバ",
+      "関所"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-the-don"
+  },
+  {
+    "id": "bof3-journey-the-don",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "Rei and Mikba",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/122-SLUS_004.22_22012013_141858_0122.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "At the Checkpoint, Rei has found Mikba, the don of Syn City.",
+    "caption": "At the Checkpoint, Rei has found Mikba, the don of Syn City.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Rei",
+      "Mikba",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-the-don"
+  },
+  {
+    "id": "bof3-journey-teepo-regret-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "リュウ and ニーナ arrive",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-r5qQXxlLOmUnPw08VcdKYTk1.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "レイ (Rei) wonders if ティーポ (Teepo) would still be alive. ミクバ (Mikba) stands behind him, リュウ (Ryu) and ニーナ (Nina) have just come.",
+    "caption": "レイ (Rei) wonders if ティーポ (Teepo) would still be alive. ミクバ (Mikba) stands behind him, リュウ (Ryu) and ニーナ (Nina) have just come.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ",
+      "ニーナ",
+      "ミクバ",
+      "関所"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-teepo-regret"
+  },
+  {
+    "id": "bof3-journey-teepo-regret",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "Ryu and Nina arrive",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/125-SLUS_004.22_22012013_141916_0481.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei thought that Ken (Ryu) might show up. Mikba stands behind him, and Nina is on the right.",
+    "caption": "Rei thought that Ken (Ryu) might show up. Mikba stands behind him, and Nina is on the right.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Nina",
+      "Mikba",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-teepo-regret"
+  },
+  {
+    "id": "bof3-journey-mikba-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "ミクバ shows his power",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360587011",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 640,
+    "height": 422,
+    "alt": "ミクバ (Mikba) has turned into a winged monster with an axe and struck レイ (Rei) down. リュウ (Ryu) and ニーナ (Nina) face him.",
+    "caption": "ミクバ (Mikba) has turned into a winged monster with an axe and struck レイ (Rei) down. リュウ (Ryu) and ニーナ (Nina) face him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ミクバ",
+      "レイ",
+      "リュウ",
+      "ニーナ",
+      "関所"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-mikba"
+  },
+  {
+    "id": "bof3-journey-mikba",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "Mikba shows his power",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/131-SLUS_004.22_22012013_142004_0237.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Mikba has turned into a winged monster with an axe and struck Rei down. Ryu and Nina face him.",
+    "caption": "Mikba has turned into a winged monster with an axe and struck Rei down. Ryu and Nina face him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Mikba",
+      "Rei",
+      "Ryu",
+      "Nina",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-mikba"
+  },
+  {
+    "id": "bof3-journey-power-of-brood-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "What レイ has done",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171022/20171022173319.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/22/173642",
+    "width": 1024,
+    "height": 768,
+    "alt": "After the fight, レイ (Rei) asks himself what it was all good for. ガーランド (Garr), リュウ (Ryu) and ニーナ (Nina) listen.",
+    "caption": "After the fight, レイ (Rei) asks himself what it was all good for. ガーランド (Garr), リュウ (Ryu) and ニーナ (Nina) listen.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "レイ",
+      "ガーランド",
+      "リュウ",
+      "ニーナ",
+      "関所"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-power-of-brood"
+  },
+  {
+    "id": "bof3-journey-power-of-brood",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "The power of the Brood",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/138-SLUS_004.22_22012013_142525_0311.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "After the fight, Rei hears of the power of the Brood. Garr, Ryu and Nina stand with him.",
+    "caption": "After the fight, Rei hears of the power of the Brood. Garr, Ryu and Nina stand with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Rei",
+      "Garr",
+      "Ryu",
+      "Nina",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-power-of-brood"
+  },
+  {
+    "id": "bof3-journey-own-power-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "The power of the tiger",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-KL8N1DrJjieYSC72Mc95dmpH.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "レイ (Rei) says that he could not control his power to become a tiger.",
+    "caption": "レイ (Rei) says that he could not control his power to become a tiger.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "レイ",
+      "ガーランド",
+      "リュウ",
+      "ニーナ",
+      "関所"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-own-power"
+  },
+  {
+    "id": "bof3-journey-own-power",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "Nina speaks up for Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/139-SLUS_004.22_22012013_142601_0408.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "Nina says that Ken (Ryu) is not going to destroy the world.",
+    "caption": "Nina says that Ken (Ryu) is not going to destroy the world.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Nina",
+      "Rei",
+      "Garr",
+      "Ryu",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-own-power"
+  },
+  {
+    "id": "bof3-journey-rei-tent-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "レイ in the tent",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171022/20171022173332.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/22/173642",
+    "width": 1024,
+    "height": 768,
+    "alt": "In the tent, レイ (Rei) tells リュウ (Ryu) that he has never heard a rumor about ティーポ (Teepo).",
+    "caption": "In the tent, レイ (Rei) tells リュウ (Ryu) that he has never heard a rumor about ティーポ (Teepo).",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-rei-tent"
+  },
+  {
+    "id": "bof3-journey-rei-tent",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-7.md",
+    "section": "33116",
+    "title": "Rei in the tent",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2014/141-SLUS_004.22_22012013_142844_0227.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2014/",
+    "width": 512,
+    "height": 384,
+    "alt": "In the tent, Rei tells Ryu that he looked into the organization for years.",
+    "caption": "In the tent, Rei tells Ryu that he looked into the organization for years.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-rei-tent"
+  },
+  {
     "id": "bof4-original-kham-battle",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/index.md",
