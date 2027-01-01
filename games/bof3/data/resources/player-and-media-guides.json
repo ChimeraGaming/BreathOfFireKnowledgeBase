@@ -3978,5 +3978,222 @@
     "evidence": [
       "https://plaza.rakuten.co.jp/guendren/diary/201108190000/"
     ]
+  },
+  {
+    "id": "bof3-kanzen-index",
+    "name": "ブレスオブファイア3 完全攻略",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/",
+    "canonicalUrl": "https://www.game-bof3.com/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese guide to III with characters, story, masters, genes, equipment and enemies.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/",
+    "limitations": [
+      "In Japanese.",
+      "Not every page was compared with other sources."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/"
+    ]
+  },
+  {
+    "id": "bof3-kanzen-blind",
+    "name": "【レベル上げ】目つぶし利用",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/level-up/lvup-metubusi/",
+    "canonicalUrl": "https://www.game-bof3.com/level-up/lvup-metubusi/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Which enemies give more experience when they are blinded, with the numbers and places.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/level-up/lvup-metubusi/",
+    "limitations": [
+      "In Japanese.",
+      "The numbers and tactics are those of the writer and were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/level-up/lvup-metubusi/"
+    ]
+  },
+  {
+    "id": "bof3-kanzen-zublo",
+    "name": "【レベル上げ】ズブロ火山",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/level-up/lvup-zuburokazan/",
+    "canonicalUrl": "https://www.game-bof3.com/level-up/lvup-zuburokazan/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "How fire raises the experience from two enemies of Mt. Zublo.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/level-up/lvup-zuburokazan/",
+    "limitations": [
+      "In Japanese.",
+      "The numbers and tactics are those of the writer and were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/level-up/lvup-zuburokazan/"
+    ]
+  },
+  {
+    "id": "bof3-kanzen-berserkr",
+    "name": "【強敵攻略】バーサーカー",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/hard-enemy/hard-berserker/",
+    "canonicalUrl": "https://www.game-bof3.com/hard-enemy/hard-berserker/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Party, equipment and tactics that beat the Berserkr of the Container Yard.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/hard-enemy/hard-berserker/",
+    "limitations": [
+      "In Japanese.",
+      "The numbers and tactics are those of the writer and were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/hard-enemy/hard-berserker/"
+    ]
+  },
+  {
+    "id": "bof3-kanzen-archmage",
+    "name": "【強敵攻略】マジックマスター",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/hard-enemy/hard-magicmaster/",
+    "canonicalUrl": "https://www.game-bof3.com/hard-enemy/hard-magicmaster/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Party, equipment and tactics that beat the ArchMage of the Container Yard.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/hard-enemy/hard-magicmaster/",
+    "limitations": [
+      "In Japanese.",
+      "The numbers and tactics are those of the writer and were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/hard-enemy/hard-magicmaster/"
+    ]
+  },
+  {
+    "id": "bof3-kanzen-enemies",
+    "name": "【敵データ】通常",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/enemy-data/enemy-zako/",
+    "canonicalUrl": "https://www.game-bof3.com/enemy-data/enemy-zako/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Zenny, experience and a short note for each ordinary enemy.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/enemy-data/enemy-zako/",
+    "limitations": [
+      "In Japanese.",
+      "The numbers and tactics are those of the writer and were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/enemy-data/enemy-zako/"
+    ]
+  },
+  {
+    "id": "bof3-kanzen-desert",
+    "name": "砂漠越えとアイテム(こうていの剣と命のよろいの場所)",
+    "author": "ブレスオブファイア3 完全攻略",
+    "originalUrl": "https://www.game-bof3.com/tips/sabakukoe-item/",
+    "canonicalUrl": "https://www.game-bof3.com/tips/sabakukoe-item/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "How to cross the desert to マンモ (Manmo), with the places of six items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.game-bof3.com/tips/sabakukoe-item/",
+    "limitations": [
+      "In Japanese.",
+      "The numbers and tactics are those of the writer and were not tested here."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.game-bof3.com/tips/sabakukoe-item/"
+    ]
   }
 ]

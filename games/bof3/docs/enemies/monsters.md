@@ -377,4 +377,39 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止05). [
 
 - トリックスター (Tricker) runs away when about a quarter of its HP is left. It also appears near ラパラ (Rhapala).
 
+## [31438] Enemies that give more EXP
+
+Some enemies give more experience when something is done to them first. ブレスオブファイア3 完全攻略 gives these numbers, and spells the Eye Bulb めだまバブル:
+
+<!-- illustration:bof3-journey-goos-in-31438-japanese -->
+![ティーポ (Teepo) and リュウ (Ryu) fight メイジグミ, ハレモノグミ and めだまグミ. A blinded グミ gives extra experience.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908652)
+
+*ティーポ (Teepo) and リュウ (Ryu) fight メイジグミ, ハレモノグミ and めだまグミ. A blinded グミ gives extra experience.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-journey-goos-in-31438-japanese -->
+
+<!-- illustration:bof3-journey-goos-in-31438-english -->
+![Ken (Ryu) picks Blind against Eye Goos. A blinded Eye Goo gives 20 experience.](https://lparchive.org/Breath-of-Fire-III/Update%2002/30-SLUS_004.22_17122012_152020_0910.jpg)
+
+*Ken (Ryu) picks Blind against Eye Goos. A blinded Eye Goo gives 20 experience.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2002/).
+<!-- /illustration:bof3-journey-goos-in-31438-english -->
+
+| Japanese | English | What to do | EXP |
+| --- | --- | --- | --- |
+| めだまグミ | Eye Goo | blind it with めつぶし (Blind) | 2 to 20 |
+| メイジグミ | Mage Goo | blind it with めつぶし (Blind) | 6 to 18 |
+| ハレモノグミ | Puff Goo | blind it with めつぶし (Blind) | 15 to 45 |
+| めだまバルブ | Eye Bulb | blind it with めつぶし (Blind) | 80 to 240 |
+| カザンガン | Vulcan | hit it with fire | 180 to 900 |
+| ラーバビースト | Lava Man | hit it with fire, as often as possible | rises each time |
+
+- リュウ (Ryu) can learn めつぶし (Blind) from めつつき (Ripper). The guide advises to use it while only リュウ and ティーポ (Teepo) are left, because both are behind レイ (Rei) in level.
+- ラーバビースト (Lava Man) also gets stronger with every fire hit, in everything but HP. In the middle of the game two or three hits make it too strong. The guide keeps this for late in the story, with three ぐれんのゆびわ (Ring of Fire) and many せいれい石 (Soul Gem).
+- ナイトロード (Vampire) gives more experience when ナイトバット (NightBat) is left alive.
+
+([【レベル上げ】目つぶし利用](https://www.game-bof3.com/level-up/lvup-metubusi/), [【レベル上げ】ズブロ火山](https://www.game-bof3.com/level-up/lvup-zuburokazan/), [【敵データ】通常](https://www.game-bof3.com/enemy-data/enemy-zako/))
+
 [Enemies and bosses](index.md) | [Enemies of the childhood](monsters.md) | [Enemies of the adult years](monsters-adult.md) | [Bosses](bosses.md) | [Armor](../items/armor.md) | [Magic](../combat/spells.md) | [Master index](../master-index.md)

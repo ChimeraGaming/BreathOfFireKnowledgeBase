@@ -422,6 +422,11 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 - バーサーカー (Berserkr) hits everyone for about 350. GAME大宝庫 advises to steal the ぶしんの小手 and run. It gives 300 zenny there and 3,000 on the English list.
 - マジックマスター (ArchMage) gets 1,500 HP back each turn. When two members are down it uses ベネディクション (Benediction), which can bring them back. Protection against lightning stops its バルハラー (Myollnir).
 
+The writer of ブレスオブファイア3 完全攻略 beat both with リュウ (Ryu), ニーナ (Nina) and モモ (Momo) at levels 46 and 47. リュウ stood alone in front, and everybody wore a せいれい石 (Soul Gem).
+
+- バーサーカー (Berserkr): everybody also wore a ぐれんのゆびわ (Ring of Fire), which absorbs its fire attack on the whole party. リュウ became ウォリアセカンド (Myrmidon) and used オーラスマッシュ (Aura) for about 1,200 to 1,500 each time. ニーナ used バトルソング (War Shout) and healed, and モモ cast ハサート (Speed) and restored the AP of リュウ. ([【強敵攻略】バーサーカー](https://www.game-bof3.com/hard-enemy/hard-berserker/))
+- マジックマスター (ArchMage): everybody also wore a 雷のゆびわ (Thunder Ring). リュウ became カイザードラゴン (Kaiser) to survive マインドソード (Mind Sword), used 気合ため (Focus) twice, then テラブレイク (Bonebreak) for about 2,700 and シャドウウォーク (Shadowwalk) for about 1,800 in the next turn. ([【強敵攻略】マジックマスター](https://www.game-bof3.com/hard-enemy/hard-magicmaster/))
+
 ## [31447] Station Myria, Laboratory and Eden
 
 GAME大宝庫 calls this place O-BARD. By RRPG some of these appear in the ラボラトリー (Laboratory) and before エデン (Eden).

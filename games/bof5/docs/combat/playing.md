@@ -172,7 +172,32 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 - Using an item costs no AP. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - Skill items teach new skills. Weapon skills go onto weapons, and shield skills work when the member is attacked. Skills with a padlock cannot be taken off. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - An Extra turn, a quick win and several enemies beaten at once give more experience. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+- A Japanese player lists the bonuses: 2% for hitting first, 3% for attacking an enemy that is eating bait and 5% for a win without damage. Another bonus is the time bonus times the number for the enemies beaten, as in the tables below. ([FFTを遊び続ける！レトロゲームやりこみ部屋](https://ameblo.jp/outi-asobi/entry-12766058784.html))
 - Party XP can be given to any member from the menu. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
+
+| Won in | Time bonus |
+| --- | ---: |
+| the Extra turn | 12% |
+| 1 turn | 10% |
+| 2 turns | 8% |
+| 3 turns | 6% |
+| 4 turns | 4% |
+| 5 turns | 2% |
+| 6 to 9 turns | 1% |
+| 10 turns or more | 0% |
+
+| Enemies beaten | Times |
+| --- | ---: |
+| 1 | 0.5 |
+| 2 | 2 |
+| 3 | 4 |
+| 4 | 6 |
+| 5 | 8 |
+| 6 | 10 |
+| 7 | 12 |
+| 8 | 14 |
+| 9 | 16 |
+| 10 or more | 20 |
 
 ## [51234] Ryu, Nina and Lin
 
@@ -371,6 +396,23 @@ The game then gives points for the clear time, opened chests, used Save Tokens, 
 | from 55 | 1/2048 |
 | from 50 | 1/4096 |
 | below 50 | 1/8192 |
+
+A Japanese player lists what each category needs. Clear time and saves are the most that is allowed, the others the least:
+
+| Points | Clear time | Extra turns | Map | Chests | Saves | ココン・ホレ (Kokon Horay) |
+| ---: | --- | --- | --- | ---: | ---: | --- |
+| 10 | 8 hours | 95% | 98% | 42 | 0 | B50F |
+| 9 | 9 hours | 90% | 96% | 39 | 1 | B46F |
+| 8 | 10 hours | 85% | 94% | 36 | 2 | B41F |
+| 7 | 11 hours | 80% | 92% | 33 | 3 | B36F |
+| 6 | 13 hours | 75% | 90% | 30 | 5 | B31F |
+| 5 | 15 hours | 70% | 88% | 25 | 7 | B26F |
+| 4 | 17 hours | 65% | 86% | 20 | 9 | B21F |
+| 3 | 20 hours | 60% | 84% | 15 | 11 | B16F |
+| 2 | 23 hours | 55% | 82% | 10 | 13 | B11F |
+| 1 | 26 hours | 50% | 80% | 5 | 15 | B6F |
+
+The game shows the clear time, but not the share of Extra turns, the map or the chests. Two normal playthroughs gave this player 1/1024 both times. The article was written before reaching 1/4 and revised after it. ([FFTを遊び続ける！レトロゲームやりこみ部屋](https://ameblo.jp/outi-asobi/entry-12766058784.html)) Other guides differ in small points, see [D-Ratio categories](ranking-and-sol.md#51221).
 
 A D-Ratio of 1/256 is enough for every door and every SOL scene. ([part 29](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/))
 

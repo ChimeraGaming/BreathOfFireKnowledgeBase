@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.151 - 2027-01-01
+
+- Breath of Fire III: a new section on enemies that give more EXP, and how one guide writer beat the Berserkr and the ArchMage.
+- Breath of Fire V: every step of the D-Ratio points, and the bonuses for experience after a fight.
+- Added seven pages of a Japanese guide to III and one article on the D-Ratio of V to the resources.
+
 ## 0.3.150 - 2027-01-01
 
 - Added Japanese pictures to five sections of Breath of Fire IV that had only English ones: helmets, accessories, guns, fishing ranks and the faerie village. マントル and グミオウ (Goo King) have pictures now too.

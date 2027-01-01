@@ -16,7 +16,7 @@ Kouli's Final FAQ, read through a named mirror, gives these top-band reference v
 | Kokon Horay | B50F | 10 |
 | Party level | Mean of Ryu, Nina and Lin, capped at 50 | 50 |
 
-The categories total 110 possible points. This is a guide-derived planning reference, not a complete transcription of every scoring band. [Kouli, Final FAQ, mirrored by CheatCodes.com](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/).
+The categories total 110 possible points. This is a guide-derived planning reference. A Japanese player gives [every step of each category](playing.md#51237), with 42 chests for the top step. [Kouli, Final FAQ, mirrored by CheatCodes.com](https://www.cheatcodes.com/guide/d-ratio-faq-breath-of-fire-dragon-quarter-ps2-34673/).
 
 ## [51222] Boundaries still needing code
 

@@ -103557,6 +103557,68 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-goos-in-31438-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31438",
+    "title": "目つぶし and the グミ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908652",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 640,
+    "height": 400,
+    "alt": "ティーポ (Teepo) and リュウ (Ryu) fight メイジグミ, ハレモノグミ and めだまグミ. A blinded グミ gives extra experience.",
+    "caption": "ティーポ (Teepo) and リュウ (Ryu) fight メイジグミ, ハレモノグミ and めだまグミ. A blinded グミ gives extra experience.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ティーポ",
+      "リュウ",
+      "メイジグミ",
+      "ハレモノグミ",
+      "めだまグミ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-goos-in-31438-english"
+  },
+  {
+    "id": "bof3-journey-goos-in-31438-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31438",
+    "title": "Blind and the Eye Goos",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2002/30-SLUS_004.22_17122012_152020_0910.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2002/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ken (Ryu) picks Blind against Eye Goos. A blinded Eye Goo gives 20 experience.",
+    "caption": "Ken (Ryu) picks Blind against Eye Goos. A blinded Eye Goo gives 20 experience.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Eye Goo",
+      "Blind"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-goos-in-31438-english"
+  },
+  {
     "id": "bof3-monster-07-10",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/monsters.md",
