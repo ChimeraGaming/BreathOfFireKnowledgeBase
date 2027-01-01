@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.173 - 2027-01-01
+
+- Breath of Fire IV: a page on the differences between Japan and the West, PlayStation and PC, with pictures side by side.
+
 ## 0.3.172 - 2027-01-01
 
 - Breath of Fire I: a page on the differences between the versions, with Japanese and English pictures side by side.

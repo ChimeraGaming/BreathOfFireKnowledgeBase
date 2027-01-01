@@ -2,6 +2,8 @@
 
 [How the Game Was Made](making-of.md) tells what the staff planned, changed and left out.
 
+[Differences between the versions](differences.md) compares Japan and the West, PlayStation and PC.
+
 [Official release history](history.md) distinguishes Japanese original dates from the GOG and Steam edition launches.
 
 PlayStation and Windows releases need separate records. A shared game title or save filename does not establish identical executables, assets or patch compatibility.

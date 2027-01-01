@@ -160064,5 +160064,353 @@
       "Nina"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof4-diff-rwolf-ps-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "Rwolf on the PlayStation",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-Utsurowazaru-Mono-PS1-Japan-Rwolf-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "On the Japanese PlayStation ラウルフ (Rwolf) speaks to リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) in クロクの谷 (Kurok). The picture is grainy and the letters are made of pixels.",
+    "caption": "On the Japanese PlayStation ラウルフ (Rwolf) speaks to リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) in クロクの谷 (Kurok). The picture is grainy and the letters are made of pixels.",
+    "version": "Japanese PlayStation version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ラウルフ",
+      "Rwolf",
+      "クロクの谷",
+      "Kurok"
+    ],
+    "language": "japanese",
+    "scene": "bof4-diff-rwolf-ps"
+  },
+  {
+    "id": "bof4-diff-rwolf-ps-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "Rwolf on the PlayStation",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PS1-USA-Rwolf-The-world-is-full-of-fools.-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "On the American PlayStation Rwolf speaks to Ryu, Nina and Ershin in Kurok. The picture is grainy and the letters are made of pixels.",
+    "caption": "On the American PlayStation Rwolf speaks to Ryu, Nina and Ershin in Kurok. The picture is grainy and the letters are made of pixels.",
+    "version": "American PlayStation version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ラウルフ",
+      "Rwolf",
+      "クロクの谷",
+      "Kurok"
+    ],
+    "language": "english",
+    "scene": "bof4-diff-rwolf-ps"
+  },
+  {
+    "id": "bof4-diff-rwolf-pc-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "Rwolf on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-Utsurowazaru-Mono-PC-Japan-Rwolf-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "The same talk with ラウルフ (Rwolf) on the Japanese PC version. The rocks are smooth and the letters are larger and finer.",
+    "caption": "The same talk with ラウルフ (Rwolf) on the Japanese PC version. The rocks are smooth and the letters are larger and finer.",
+    "version": "Japanese PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ラウルフ",
+      "Rwolf",
+      "クロクの谷",
+      "Kurok"
+    ],
+    "language": "japanese",
+    "scene": "bof4-diff-rwolf-pc"
+  },
+  {
+    "id": "bof4-diff-rwolf-pc-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "Rwolf on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Europe-Rwolf-The-world-is-full-of-fools.-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "The same talk with Rwolf on the European PC version. The rocks are smooth and the letters are larger and finer.",
+    "caption": "The same talk with Rwolf on the European PC version. The rocks are smooth and the letters are larger and finer.",
+    "version": "European PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ラウルフ",
+      "Rwolf",
+      "クロクの谷",
+      "Kurok"
+    ],
+    "language": "english",
+    "scene": "bof4-diff-rwolf-pc"
+  },
+  {
+    "id": "bof4-diff-goo-ps",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "A battle on the PlayStation",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PS1-USA-Battle-with-Eye-Goo-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "Ryu and Nina fight an Eye Goo on the PlayStation. The figures are sharp, and the menu says Enter Command.",
+    "caption": "Ryu and Nina fight an Eye Goo on the PlayStation. The figures are sharp, and the menu says Enter Command.",
+    "version": "American PlayStation version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Eye Goo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-diff-goo-pc",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "The same battle on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Europe-Battle-with-Eye-Goo-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "Ryu and Nina fight an Eye Goo on PC. The figures are blurred, the keys Z and D stand in for the buttons, and the menu says Input Command.",
+    "caption": "Ryu and Nina fight an Eye Goo on PC. The figures are blurred, the keys Z and D stand in for the buttons, and the menu says Input Command.",
+    "version": "European PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Eye Goo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-diff-title-pc-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40343",
+    "title": "The title on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Japan-Title-Screen-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "The Japanese title on PC: the Japanese name with うつろわざるもの, PRESS ENTER BUTTON and the years 2000 and 2003.",
+    "caption": "The Japanese title on PC: the Japanese name with うつろわざるもの, PRESS ENTER BUTTON and the years 2000 and 2003.",
+    "version": "Japanese PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ],
+    "language": "japanese",
+    "scene": "bof4-diff-title-pc"
+  },
+  {
+    "id": "bof4-diff-title-pc-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40343",
+    "title": "The title on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Europe-Title-Screen-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "The European title on PC has the Western name, which the PlayStation version in Europe did not have.",
+    "caption": "The European title on PC has the Western name, which the PlayStation version in Europe did not have.",
+    "version": "European PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ],
+    "language": "english",
+    "scene": "bof4-diff-title-pc"
+  },
+  {
+    "id": "bof4-diff-title-traditional",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40343",
+    "title": "The title in Traditional Chinese",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Asia-Traditional-Chinese-Title-Screen-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "The title of the version in Traditional Chinese: 龍戰士IV. The line below asks for the Enter key in Chinese.",
+    "caption": "The title of the version in Traditional Chinese: 龍戰士IV. The line below asks for the Enter key in Chinese.",
+    "version": "PC version in Traditional Chinese, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "龍戰士IV"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-diff-title-simplified",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40343",
+    "title": "The title of the Simplified Chinese version",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Asia-Simplified-Chinese-Title-Screen-1280x960-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 1280,
+    "height": 960,
+    "alt": "The version in Simplified Chinese keeps the Japanese title. Only the year 2000 is given.",
+    "caption": "The version in Simplified Chinese keeps the Japanese title. Only the year 2000 is given.",
+    "version": "PC version in Simplified Chinese, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-diff-launcher-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40343",
+    "title": "The start window on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Japan-Launcher-Window.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 642,
+    "height": 507,
+    "alt": "The start window of the Japanese PC version, with リュウ (Ryu) and フォウル (Fou-Lu).",
+    "caption": "The start window of the Japanese PC version, with リュウ (Ryu) and フォウル (Fou-Lu).",
+    "version": "Japanese PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "フォウル",
+      "Fou-Lu"
+    ],
+    "language": "japanese",
+    "scene": "bof4-diff-launcher"
+  },
+  {
+    "id": "bof4-diff-launcher-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40343",
+    "title": "The start window on PC",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Europe-Launcher-Window.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/",
+    "width": 642,
+    "height": 507,
+    "alt": "The start window of the European PC version, with Ryu and Fou-Lu.",
+    "caption": "The start window of the European PC version, with Ryu and Fou-Lu.",
+    "version": "European PC version of 2003, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "フォウル",
+      "Fou-Lu"
+    ],
+    "language": "english",
+    "scene": "bof4-diff-launcher"
   }
 ]
