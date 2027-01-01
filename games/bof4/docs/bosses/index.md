@@ -572,4 +572,42 @@ The ending depends on the fourth answer given to フォウル. 「そんなこ�
 
 The Japanese spellings are those of the walkthroughs. Two places have two spellings there.
 
+## [41310] Fights with only part of the party
+
+In these fights the strongest companions may be missing, so it helps to know them beforehand.
+
+<!-- illustration:bof4-checkpoint-command-japanese -->
+![At 関所 (the checkpoint), クレイ (Cray) uses めいれい (Command). One of the two guards answers "Yes Sir!" and attacks his companion.](https://assets.st-note.com/img/1728372723-k0zePlwRArO84pCi2KFtYDSd.png?width=1200)
+
+*At 関所 (the checkpoint), クレイ (Cray) uses めいれい (Command). One of the two guards answers "Yes Sir!" and attacks his companion.*
+
+Japanese version; release not stated. Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識). [Source](https://note.com/eklua/n/necc323bc235d).
+<!-- /illustration:bof4-checkpoint-command-japanese -->
+
+<!-- illustration:bof4-journey-checkpoint-fight-in-41310-english -->
+![Cray fights Y.Troop and G.Troop alone at the checkpoint.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/65-Breath_of_Fire_IV_01811.jpg)
+
+*Cray fights Y.Troop and G.Troop alone at the checkpoint.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-journey-checkpoint-fight-in-41310-english -->
+
+| Fight | Who fights |
+| --- | --- |
+| ジョ (Joh) | ニーナ (Nina). リュウ (Ryu) joins her after the fight |
+| ちゅんサン (Sparrow) | ニーナ (Nina) |
+| The attack on チェクの村 (Chek) | マスター (Ershin) |
+| シューイエロー (Y.Troop) and シューグリーン (G.Troop) at 関所 (the checkpoint) | クレイ (Cray) |
+| The night on the haunted ship | ニーナ (Nina) and アースラ (Ursula) |
+
+**The checkpoint with a weak Cray.** The two guards have 700 HP each and give 1,400 EXP and 200 zenny together. えくるあ won with Cray at level 7:
+
+1. G.Troop is the dangerous one, because of シーザ (Sever). Use めいれい (Command) to make Y.Troop attack it. The guards are not clever, so it works.
+2. Hurt G.Troop with items. Their damage does not depend on who uses them. It is weak to earth, and one 地雷玉 (Electrode) did 450.
+3. なまずのいかり (Dynamite) may beat G.Troop at once, but that was not tried.
+
+After the fight, push three carts side by side before the gate. Jump on them from the roof to get over it.
+
+Sources: [えくるあ on note](https://note.com/eklua/n/necc323bc235d), [Japanese diary of pu2014](https://ameblo.jp/pu2014/entry-12233394115.html), [bof4.kouryaku.red](https://bof4.kouryaku.red/entry4.html).
+
 [Combat](../combat/index.md) | [Story scenes](../story/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

@@ -116216,6 +116216,37 @@
     "scene": "bof4-play-shift"
   },
   {
+    "id": "bof4-west-map-chedo-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42310",
+    "title": "帝都 on the map",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/35/0f/j/o1080081015310856448.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu) at 帝都 (Chedo) on the world map of 西大陸南部, the south of the western continent.",
+    "caption": "リュウ (Ryu) at 帝都 (Chedo) on the world map of 西大陸南部, the south of the western continent.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "帝都",
+      "Chedo",
+      "西大陸南部",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-chapter-three-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-3.md",
@@ -120083,6 +120114,70 @@
       "皇城"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-checkpoint-command-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41310",
+    "title": "めいれい at the checkpoint",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1728372723-k0zePlwRArO84pCi2KFtYDSd.png?width=1200",
+    "sourcePage": "https://note.com/eklua/n/necc323bc235d",
+    "width": 640,
+    "height": 480,
+    "alt": "At 関所 (the checkpoint), クレイ (Cray) uses めいれい (Command). One of the two guards answers \"Yes Sir!\" and attacks his companion.",
+    "caption": "At 関所 (the checkpoint), クレイ (Cray) uses めいれい (Command). One of the two guards answers \"Yes Sir!\" and attacks his companion.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "abilities"
+    ],
+    "subjects": [
+      "クレイ",
+      "Cray",
+      "めいれい",
+      "Command",
+      "シューイエロー",
+      "シューグリーン"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-checkpoint-fight-in-41310-english"
+  },
+  {
+    "id": "bof4-journey-checkpoint-fight-in-41310-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41310",
+    "title": "Cray against the guards",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/65-Breath_of_Fire_IV_01811.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "Cray fights Y.Troop and G.Troop alone at the checkpoint.",
+    "caption": "Cray fights Y.Troop and G.Troop alone at the checkpoint.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Cray",
+      "Y.Troop",
+      "G.Troop",
+      "Checkpoint"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-checkpoint-fight-in-41310-english"
   },
   {
     "id": "bof4-solrappy-play-pung-ryong",
@@ -145323,6 +145418,38 @@
       "Abandoned village"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-rei-stall-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/shops.md",
+    "section": "41469",
+    "title": "レイ and ティーポ at their stall",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/17/sfc-2020/30/a2/j/o1080081015311015628.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811645315.html",
+    "width": 800,
+    "height": 600,
+    "alt": "レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall.",
+    "caption": "レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "characters"
+    ],
+    "subjects": [
+      "レイ",
+      "Rei",
+      "ティーポ",
+      "Teepo",
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-gear-fighting-robe",

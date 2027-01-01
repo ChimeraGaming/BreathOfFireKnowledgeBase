@@ -728,4 +728,18 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_�
 
 Sources: [Daeren's playthrough, part 32](https://lparchive.org/Breath-of-Fire-IV/Update%2032/), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/), [Japanese diary of pu2014](https://ameblo.jp/pu2014/entry-12233394115.html).
 
+## [42310] Going back east in the last chapter
+
+The player of one Japanese diary looked long for a way back to the eastern continent from 帝都 (Chedo), and found it only after the end.
+
+<!-- illustration:bof4-west-map-chedo-japanese -->
+![リュウ (Ryu) at 帝都 (Chedo) on the world map of 西大陸南部, the south of the western continent.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/35/0f/j/o1080081015310856448.jpg?caw=800)
+
+*リュウ (Ryu) at 帝都 (Chedo) on the world map of 西大陸南部, the south of the western continent.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020. [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-west-map-chedo-japanese -->
+
+Go to サルディン島 (Saldine). On the coast where the island is entered, a narrow path leads to the sea. From there the party can cross to the east, and the map shows a new route. The levels, treasures and weapons left behind there can still be had before the last fight. We have not tried this ourselves. Source: [sfc-2020](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

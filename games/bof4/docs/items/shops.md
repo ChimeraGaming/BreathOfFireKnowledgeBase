@@ -417,6 +417,14 @@ The faeries open an arms shop and an item shop. What they sell depends on the na
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 <!-- /illustration:bof4-gear-rei-shop -->
 
+<!-- illustration:bof4-rei-stall-japanese -->
+![レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall.](https://stat.ameba.jp/user_images/20230711/17/sfc-2020/30/a2/j/o1080081015311015628.jpg?caw=800)
+
+*レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
+<!-- /illustration:bof4-rei-stall-japanese -->
+
 Pictures from playthrough part [53](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 
 | Shop | Japanese | English | Zenny |

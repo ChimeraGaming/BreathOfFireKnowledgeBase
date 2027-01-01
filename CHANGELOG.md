@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.160 - 2027-01-01
+
+- Breath of Fire IV: the fights with only part of the party, how a weak Cray gets past the checkpoint, the way back east in the last chapter, and a Japanese picture of the stall of レイ (Rei), with 4 pictures.
+
 ## 0.3.159 - 2027-01-01
 
 - Breath of Fire IV: how to get and use ヒュール (Shift), the quick travel, with a Japanese and an English picture.
