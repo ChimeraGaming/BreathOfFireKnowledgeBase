@@ -100806,6 +100806,3996 @@
     "language": "english"
   },
   {
+    "id": "bof5-journey-title-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52411",
+    "title": "The Japanese title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggmSs9fsMFLbOhU426TVtouLUbcJfPbUfB7dGwMRk8N-XVE41DmavMH9npwJZihIDN7v8w9n52EM-0g287hyqejxExBRmRvs7F3aoDqDA_AZJH3y6mpN-AltJ9Wxo6Z_j-e1hVy_4n6VxS/s512/BoF5-1.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-2.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The title screen of the Japanese version. It carries the number V and ドラゴンクォーター in katakana.",
+    "caption": "The title screen of the Japanese version. It carries the number V and ドラゴンクォーター in katakana.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "ブレス オブ ファイア V ドラゴンクォーター",
+      "Title screen"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-title"
+  },
+  {
+    "id": "bof5-journey-title",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52411",
+    "title": "The English title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/4-004.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "The title screen of the PAL version, without the number V.",
+    "caption": "The title screen of the PAL version, without the number V.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "Breath of Fire: Dragon Quarter",
+      "Title screen"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-title"
+  },
+  {
+    "id": "bof5-journey-odjn-head-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52412",
+    "title": "The head of the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjE1NKFK_IP7QYa7wx5q63_zItvhFLi4781sn6OLwsfUmOoBJ23xJl1PzKfn15e56fvQBXA6FrHMsksOt_p2aLky7cFtcWclveSi0W9IZBiR3sIywQgbm2_suqjIq8WRjjKkVtj3SSXKO80/s512/BoF5-3.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The skull of the dragon that is fixed to the wall. A later scene names it アジーン (Odjn).",
+    "caption": "The skull of the dragon that is fixed to the wall. A later scene names it アジーン (Odjn).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アジーン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-odjn-head"
+  },
+  {
+    "id": "bof5-journey-odjn-head",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52412",
+    "title": "The head of the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/77-077.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "The head of the dragon on the wall. A later scene names it Odjn.",
+    "caption": "The head of the dragon on the wall. A later scene names it Odjn.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Odjn"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-odjn-head"
+  },
+  {
+    "id": "bof5-journey-odjn-wall-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52412",
+    "title": "The dragon on the wall",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKkgaoTci-7uJVP9G4QHLULaWaE6EpcZptFMRM2DF0elosaFEcpWWo8LnrCYHsFutDfd41rxLCmdqlQVaugo4MNl1uVcKmTVDxnF541kHO7sGJ9E5EqWq7DvzHOegaQs9nI98oXt-yc53D/s512/BoF5-2.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The remains of the dragon on the wall, in the vision of リュウ (Ryu).",
+    "caption": "The remains of the dragon on the wall, in the vision of リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アジーン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-odjn-wall"
+  },
+  {
+    "id": "bof5-journey-odjn-wall",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52412",
+    "title": "The dragon on the wall",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/80-080.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/",
+    "width": 696,
+    "height": 524,
+    "alt": "The remains of the dragon on the wall, in the vision of Ryu.",
+    "caption": "The remains of the dragon on the wall, in the vision of Ryu.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Odjn"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-odjn-wall"
+  },
+  {
+    "id": "bof5-journey-lift-train-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The lift on the bridge",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL_HtA6ap2OeKGNNzzAHf9Q_vzHlLeWtjs30C6pCA0f3mtBA8Ue9Tax4cO6GnYFrwJ-y8bblo3AwcZ1DGprMV5Mi715Me-EQkyG7YKGXEz_TdnEGsgIC8VWGGbEspov-rsj-MkawfEMhuY/s512/BoF5-4.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The lift carries the cargo over a bridge, with リュウ (Ryu) and ボッシュ (Bosch) as its guards.",
+    "caption": "The lift carries the cargo over a bridge, with リュウ (Ryu) and ボッシュ (Bosch) as its guards.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リフト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lift-train"
+  },
+  {
+    "id": "bof5-journey-lift-train",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The lift train on the bridge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/9-008.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "The lift train crosses a bridge with the cargo that Ryu and Bosch guard.",
+    "caption": "The lift train crosses a bridge with the cargo that Ryu and Bosch guard.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Lift train"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lift-train"
+  },
+  {
+    "id": "bof5-journey-bosch-regent-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "ボッシュ and his plan",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVqKz8e1BFrsscPMSQavHx1kvaa96F2MhKbDH2aiaD6g2pa7SCbTAiqsqgiUEw_WR-om_-JM8XUnT8frmJNZ-E5ClffLPsPvBBC8RnwMeBTfQIS8A4s31U12E25Za7yAfjhsXjLfr8KKtM/s512/BoF5-5.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells リュウ (Ryu) on the lift that he will become one of the メンバー (Regents), who rule this world.",
+    "caption": "ボッシュ (Bosch) tells リュウ (Ryu) on the lift that he will become one of the メンバー (Regents), who rule this world.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ",
+      "リフト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-regent"
+  },
+  {
+    "id": "bof5-journey-bosch-regent",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The plan of Bosch",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/20-018.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch 1/64 tells Ryu on the lift train what he wants to become.",
+    "caption": "Bosch 1/64 tells Ryu on the lift train what he wants to become.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Ryu",
+      "Lift train"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-regent"
+  },
+  {
+    "id": "bof5-journey-third-ranger-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "No higher than サード・レンジャー",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnvimZ1jUO8s_cLW2Bc6wLGUXzZoHOyBGkzJUaBMjJCytuFijCSOD8fKcSHdqwZgJM4Dum8SOQYzj1tQc70G2u6rc8XC0H2vYWVNqIKhA3zppNLwOnX2XMi71dCnJUSw3KhUsnDbn-PeXC/s512/BoF5-6.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells リュウ (Ryu) that he can never rise above サード・レンジャー (Third Ranger).",
+    "caption": "ボッシュ (Bosch) tells リュウ (Ryu) that he can never rise above サード・レンジャー (Third Ranger).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ",
+      "リフト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-third-ranger"
+  },
+  {
+    "id": "bof5-journey-third-ranger",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "Never past grunt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/22-020.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch tells Ryu that he will never make it past grunt.",
+    "caption": "Bosch tells Ryu that he will never make it past grunt.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Ryu",
+      "Lift train"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-third-ranger"
+  },
+  {
+    "id": "bof5-journey-trinity-attack-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The attack on the lift",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyOKl526EEMleHS-jT-XvBFsSs_SiN1uDkfpeSY-LN6RRdngmt9eeVhnoga-4sfz4O1siJNCtR5QzhicqWueexirB0wZbrcV6DEfOPq1ZZuWMpGVadloRufPMgCHxFMX9xqgP-3vdJDv7b/s512/BoF5-7.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) asks if the attacker on the lift is from トリニティ (Trinity).",
+    "caption": "ボッシュ (Bosch) asks if the attacker on the lift is from トリニティ (Trinity).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "トリニティ",
+      "リフト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-trinity-attack"
+  },
+  {
+    "id": "bof5-journey-trinity-attack",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The attack on the lift train",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/34-032.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch sees the war genic that attacks the lift train.",
+    "caption": "Bosch sees the war genic that attacks the lift train.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Lift train"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-trinity-attack"
+  },
+  {
+    "id": "bof5-journey-masked-lin-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The masked attacker",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg18d4g-HAnoOaDcZbCR6Or_i25E9lGhv4Euyz62pbAwlgQwjmI024KJnRZek24YpbUo9fmXeo9S15STICazVXOSp-WFZU4iP9K4m_cU_vP9rmtc9GCVv_Vt-c91ZaENDUk3735AFbwQygO/s512/BoF5-8.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The masked attacker aims a launcher at the lift. It is リン (Lin), who shows her face later.",
+    "caption": "The masked attacker aims a launcher at the lift. It is リン (Lin), who shows her face later.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "トリニティ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-masked-lin"
+  },
+  {
+    "id": "bof5-journey-masked-lin",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52413",
+    "title": "The masked attacker",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/46-044.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "The masked attacker with her launcher in the tunnel. It is Lin, who shows her face later.",
+    "caption": "The masked attacker with her launcher in the tunnel. It is Lin, who shows her face later.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Trinity"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-masked-lin"
+  },
+  {
+    "id": "bof5-journey-ryu-stabs-genic-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52414",
+    "title": "リュウ on the back of the monster",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-h6pQEEYJb_lds6xzGyk2rHdopOwVNjaYK-f-ycwtcCwh9j0AQcdelpBJNGFHlqNZpHVdyG1HLrd7M72WvKT9wRY61-tBsyBV5mwqU0crcrR5sLzN4JRH5l9H8NqghSAawxJE93umNwAa/s512/BoF5-9.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) stabs the monster that holds ニーナ (Nina).",
+    "caption": "リュウ (Ryu) stabs the monster that holds ニーナ (Nina).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "サイクロプス"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-stabs-genic"
+  },
+  {
+    "id": "bof5-journey-ryu-stabs-genic",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52414",
+    "title": "Ryu on the back of the genic",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/98-097.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu stabs the genic that holds Nina in the abandoned waste shaft.",
+    "caption": "Ryu stabs the genic that holds Nina in the abandoned waste shaft.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Cyclops"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-stabs-genic"
+  },
+  {
+    "id": "bof5-journey-ryu-saves-nina-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52414",
+    "title": "ニーナ is free",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR_xWOeXt0EptKazPPljSeUF25RM45zLv43CTnihV9elWmoXfyW5KnOlqqDXn5avG-MP3o4Z1IL3Ew9hu2NwrYI4L-KSAinxOvl1QxQWnZtp5SHLRzOrrycRGc1qDwkqL6Cj_sXWEypIGC/s512/BoF5-10.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-3.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) stands before ニーナ (Nina) after he has freed her from the monster.",
+    "caption": "リュウ (Ryu) stands before ニーナ (Nina) after he has freed her from the monster.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 3).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-saves-nina"
+  },
+  {
+    "id": "bof5-journey-ryu-saves-nina",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52414",
+    "title": "Nina is free",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/110-109.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu lays Nina on the ground after he has freed her from the genic.",
+    "caption": "Ryu lays Nina on the ground after he has freed her from the genic.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-saves-nina"
+  },
+  {
+    "id": "bof5-journey-nina-safe-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52414",
+    "title": "After the fight with サイクロプス",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcUji0wFK2sxgFt5xOQkOtcPzJZPRkH6xyj_3Qsyq3norB2eZ97G2viMv0Cikc089VV4UvnySW2oClEA0eRsbHKl-GagLdeIuy7_qqxRO6vj55OvpviQ0MAGCBCEPqLjgxxvEjz0eXUfyY/s512/BoF5-14.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-5.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) tells ニーナ (Nina) that it is all right and that he has beaten the monster.",
+    "caption": "リュウ (Ryu) tells ニーナ (Nina) that it is all right and that he has beaten the monster.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-nina-safe"
+  },
+  {
+    "id": "bof5-journey-nina-safe",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52414",
+    "title": "After the fight with the Cyclops",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/140-138.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu kneels beside Nina after the fight with the Cyclops.",
+    "caption": "Ryu kneels beside Nina after the fight with the Cyclops.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-nina-safe"
+  },
+  {
+    "id": "bof5-journey-bosch-zeno-deed-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52415",
+    "title": "ボッシュ asks for a bigger deed",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA6gk9cwEdhaqjrZ03oMzvj6fslkEwOgxJEUs_DIsevp67TbWxjE19eXJyUpSnLPhNPOsgaOVhhCV8gkkh4Nbxzr7RdWAzg4pxnMxNYJDs5Z7Gu8NsBBAg1vx0xb0nIwT796p-Mh8mklX9/s512/BoF5-11.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-4.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he needs a showier success.",
+    "caption": "ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he needs a showier success.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-zeno-deed"
+  },
+  {
+    "id": "bof5-journey-bosch-zeno-deed",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52415",
+    "title": "Bosch wants something bigger",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/45-044.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch tells Zeno in her office that he needs something bigger.",
+    "caption": "Bosch tells Zeno in her office that he needs something bigger.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Zeno"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-zeno-deed"
+  },
+  {
+    "id": "bof5-journey-bosch-zeno-position-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52415",
+    "title": "ボッシュ is satisfied",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhckPbYUqIxC0D-k3agBPEeGIkZcjMxjiRNHk4o6iaGFSY04oggvC9gfPtiP4885uyClK5edEW894VOnV2TbVsV-adXeWqrK4pxjYzRbsGW8uh6jM-R3uRzREBL1ypLycCzAE85MnrEyno_/s512/BoF5-12.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-4.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells ゼノ (Zeno) that it is fine as long as she understands.",
+    "caption": "ボッシュ (Bosch) tells ゼノ (Zeno) that it is fine as long as she understands.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-zeno-position"
+  },
+  {
+    "id": "bof5-journey-bosch-zeno-position",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52415",
+    "title": "Bosch and his position",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/50-049.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch tells Zeno that it is fine as long as she understands his position.",
+    "caption": "Bosch tells Zeno that it is fine as long as she understands his position.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Zeno"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-zeno-position"
+  },
+  {
+    "id": "bof5-journey-odjn-power-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52416",
+    "title": "The power of アジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgss4ONciK88x615j4F2G4kjtFmpEec4f4KOuzJZmhQmvujN1UfOtiuUXAIMUJwKqp7oP40I4Z_j7BLgHzE-jBB53exnCG5SdwZFeMA8KmmJjdRWxgHsZ9rXymsZUJT6OiPWR7P7pctFUqt/s512/BoF5-13.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-4.html",
+    "width": 512,
+    "height": 448,
+    "alt": "A voice speaks to リュウ (Ryu) in the white of the power of the dragon アジーン (Odjn).",
+    "caption": "A voice speaks to リュウ (Ryu) in the white of the power of the dragon アジーン (Odjn).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アジーン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-odjn-power"
+  },
+  {
+    "id": "bof5-journey-odjn-power",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52416",
+    "title": "The power of the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2031/45-048.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2031/",
+    "width": 696,
+    "height": 524,
+    "alt": "A voice speaks to Ryu of the power of the dragon. The scene shows only white and a faint figure.",
+    "caption": "A voice speaks to Ryu of the power of the dragon. The scene shows only white and a faint figure.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Odjn"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-odjn-power"
+  },
+  {
+    "id": "bof5-journey-lin-masked-gun-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52417",
+    "title": "リン tells him to leave ニーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkgVA8RGnYbb2qBe-xsvgA14DJItfsaGlqcJWzzdhT-eADZMDah3CEXrLDcH3SyNxp8KgSldUKC2LyF1dx3nGWdVr83DzAM0EZMq1Tu9jDvQ57Jq_XngTNkRO8wKxqO39zGmztrhbLrMkq/s512/BoF5-15.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-5.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin), still masked, tells リュウ (Ryu) to leave the girl and go.",
+    "caption": "リン (Lin), still masked, tells リュウ (Ryu) to leave the girl and go.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-masked-gun"
+  },
+  {
+    "id": "bof5-journey-lin-masked-gun",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52417",
+    "title": "The masked Lin and Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/74-074.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin, still masked, calls to Ryu while he holds up his sword.",
+    "caption": "Lin, still masked, calls to Ryu while he holds up his sword.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-masked-gun"
+  },
+  {
+    "id": "bof5-journey-lin-unmasked-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52417",
+    "title": "リン gives her name",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipLsWArIyS2fe0uW456jfMkitNCxKoIvMh84JLUK_aOQJu4RqOvJt78zArpIPOqGB5Ug5lo5hUTvQYXFCdhoTgkNmDjxHy9Ra4VDC2_oKshSTd6-p6xQELMFGQeDK0_W4A-yCbr1t_GvXh/s512/BoF5-16.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-5.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) has taken off her mask and tells リュウ (Ryu) her name.",
+    "caption": "リン (Lin) has taken off her mask and tells リュウ (Ryu) her name.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-unmasked"
+  },
+  {
+    "id": "bof5-journey-lin-unmasked",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52417",
+    "title": "Lin without the mask",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/90-088.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin has taken off her mask and says that they both want to protect Nina.",
+    "caption": "Lin has taken off her mask and says that they both want to protect Nina.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-unmasked"
+  },
+  {
+    "id": "bof5-journey-bosch-excuse-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52417",
+    "title": "ボッシュ defends himself",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfDoi5RhJ4FKchtVtpjKEo9YuUPf9IWnU7vgloJbfqxCa57FWUCUPlV1elgMDTfowmBunYMqNwWdHbbZvScA0EpabM5JVssiP-6rFCRLTYabOdXjsGI6wpCqGtWM4jjdG7TeS-5od-gHvO/s512/BoF5-17.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-5.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he was nearly killed.",
+    "caption": "ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he was nearly killed.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 5).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-excuse"
+  },
+  {
+    "id": "bof5-journey-bosch-excuse",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52417",
+    "title": "Zeno asks about the cargo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/100-096.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
+    "width": 696,
+    "height": 524,
+    "alt": "Zeno asks Bosch in her office what happened to the cargo.",
+    "caption": "Zeno asks Bosch in her office what happened to the cargo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-excuse"
+  },
+  {
+    "id": "bof5-journey-bunks-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52418",
+    "title": "リュウ and リン at the bunks",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6yOK2XOhzFIJO0rwYQd73zEWFCLrA0rI_4enL73ADEmJp7s08iAUPpyjBFCzUg8LKOzxkbJ26yq8C2-DLkMFlHKTBMMLW6rUjiroRsupVsC0SvyI34jvmd9ZO7mZbK0r4JA5bWgX_wkg7/s512/BoF5-18.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) tells リュウ (Ryu) that she has not been told much about ニーナ (Nina) either.",
+    "caption": "リン (Lin) tells リュウ (Ryu) that she has not been told much about ニーナ (Nina) either.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bunks"
+  },
+  {
+    "id": "bof5-journey-bunks",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52418",
+    "title": "Ryu and Lin at the bunks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2032/51-049.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2032/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin tells Ryu that she does not know either and was not told.",
+    "caption": "Lin tells Ryu that she does not know either and was not told.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bunks"
+  },
+  {
+    "id": "bof5-journey-station-order-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "The order at the station",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigAfcO2ExcSHJsJwLZHKhrmohkUBfhDjTEOqS_NI7xkWV_0-Y_LfS7Iwf5R_hj5quSOT90piPlqUAIczZDi3LaM-M4zDdupRrZdW3AGhNL44OOs7UITMiWXoQjjNgN6kdPYY5s7v3M2ALs/s512/BoF5-19.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells リュウ (Ryu) at the lift station that the order is to get rid of the cargo for good.",
+    "caption": "ボッシュ (Bosch) tells リュウ (Ryu) at the lift station that the order is to get rid of the cargo for good.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-station-order"
+  },
+  {
+    "id": "bof5-journey-station-order",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "The order at the station",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/55-045.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch tells Ryu at the lift station of EndSector that the orders are to get rid of the cargo.",
+    "caption": "Bosch tells Ryu at the lift station of EndSector that the orders are to get rid of the cargo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Ryu",
+      "EndSector"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-station-order"
+  },
+  {
+    "id": "bof5-journey-ryu-stabbed-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "リュウ is struck down",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUKKU6xMqb3tNiUGiC-txiVEuvqPhjRciww1sAEmDSpKfWqE73pYUGGSQgsgebiTKsCx7YhVx90wCaiOzxw4TsYLHXxER59IiCetjkh190IxxCeMqPCd9eRLbBvB38RBVWF9l0spukpv2J/s512/BoF5-20.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) at the lift station, just after the sword of ボッシュ (Bosch) has hit him in the throat.",
+    "caption": "リュウ (Ryu) at the lift station, just after the sword of ボッシュ (Bosch) has hit him in the throat.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-stabbed"
+  },
+  {
+    "id": "bof5-journey-ryu-stabbed",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "Ryu is struck down",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/74-065.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu at the lift station, just after Bosch has stabbed him in the throat.",
+    "caption": "Ryu at the lift station, just after Bosch has stabbed him in the throat.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "EndSector"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-stabbed"
+  },
+  {
+    "id": "bof5-journey-ryu-pulls-sword-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "リュウ takes hold of the sword",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjx0ME4sgd7Uv2_ykK6qAdKgSqTGDQODsZb1jceBB5yIdk5OuZNJoZiW-xyWAyxyIukUtQ6w9FiYSYb3PB-TwV8YDKEwAFha_rt1cDPdzJNVfPtih0e898cKipcMrBxIp5vjOFxNU35Lhzd/s512/BoF5-21.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) has the sword of ボッシュ (Bosch) in his hand, and his eye is red.",
+    "caption": "リュウ (Ryu) has the sword of ボッシュ (Bosch) in his hand, and his eye is red.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-pulls-sword"
+  },
+  {
+    "id": "bof5-journey-ryu-pulls-sword",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "Ryu takes hold of the sword",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/89-080.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu takes hold of the sword of Bosch and pulls it out.",
+    "caption": "Ryu takes hold of the sword of Bosch and pulls it out.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "EndSector"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-pulls-sword"
+  },
+  {
+    "id": "bof5-journey-ryu-changes-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "リュウ turns into the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8xA22AsXYTkKn1P7dzC1MpeLmErb1Zcz48fmG0PKTXh5ORrnVf_CpMuTUUQJ3lhhdQFXxSVIhGV9ynloCDqpVA2SKTF0-XI-ebLDbBsgPqh8WZaphJkJvC4jaQdBDfnpe50zBdaDM2BPb/s512/BoF5-22.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).",
+    "caption": "The power of the dragon wakes, and リュウ (Ryu) changes his form at the start of the fight with ボッシュ (Bosch).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-changes"
+  },
+  {
+    "id": "bof5-journey-ryu-changes",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52419",
+    "title": "Ryu turns into the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/101-092.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu changes into his dragon form at the start of the first fight with Bosch.",
+    "caption": "Ryu changes into his dragon form at the start of the first fight with Bosch.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-changes"
+  },
+  {
+    "id": "bof5-journey-bosch-not-failed-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52420",
+    "title": "ボッシュ will not give up",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZEyfWz9LHbPaEVSkiIGv0s6VZC5hp7tk3mL1d5SV3aAnepuyf5JYyd7ZhCOscTFwE_C0f0ZeYn36XuevWJ0QPhmEGOr1gq_AbYeV-IG8atUxursjluuBLnbvhw3zkmP-hO-vrfJe8D5Z/s512/BoF5-24.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-6.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells ゼノ (Zeno) that he has not failed his mission.",
+    "caption": "ボッシュ (Bosch) tells ゼノ (Zeno) that he has not failed his mission.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 6).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-not-failed"
+  },
+  {
+    "id": "bof5-journey-bosch-not-failed",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52420",
+    "title": "Bosch and his orders",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2009/157-011.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2009/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch asks Zeno whether he did not follow his orders.",
+    "caption": "Bosch asks Zeno whether he did not follow his orders.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-not-failed"
+  },
+  {
+    "id": "bof5-journey-fairy-thanks-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52421",
+    "title": "The 妖精 says thank you",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGuyy01RlPRu9kXwDoDbTr19JEh5admrtbqIGcMf2PVS7Z81toGPRtQvUyOSnmcjkW9VbR71AGBavGnNZIHKyaedWY390FwPflaRZr1PedZOn21d8B8gggZRBXaQj2U-haB-ivcAG-QIkm/s512/BoF5-25.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-7.html",
+    "width": 512,
+    "height": 448,
+    "alt": "A 妖精 (fairy) offers リュウ (Ryu) a reward for opening the door. He can take it or refuse.",
+    "caption": "A 妖精 (fairy) offers リュウ (Ryu) a reward for opening the door. He can take it or refuse.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "妖精",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-fairy-thanks"
+  },
+  {
+    "id": "bof5-journey-fairy-thanks",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52421",
+    "title": "The fairy says thank you",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/91-093.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/",
+    "width": 696,
+    "height": 524,
+    "alt": "The fairy behind the door of the BioCorp labs offers Ryu something for saving it.",
+    "caption": "The fairy behind the door of the BioCorp labs offers Ryu something for saving it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Fairy",
+      "Ryu",
+      "Nina",
+      "BioCorp"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-fairy-thanks"
+  },
+  {
+    "id": "bof5-journey-gas-bottle-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52421",
+    "title": "リュウ at the gas bottle",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbw61TMYtAlke9MK1vCojGqS-Ju4A4KsQNqp1jaMhGSg_sKZQcXNMT5sbBrZstgqnZmYeGh1F3PCYFxDdYKlSoQDWDhJKQySo1eN5getGMoCq91QxM993-Mz13BCIORNvpnZ8X5jEwXpqC/s512/BoF5-26.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-7.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) tries to stop the gas in 下層区街 (LowSector), but the valve is gone.",
+    "caption": "リュウ (Ryu) tries to stop the gas in 下層区街 (LowSector), but the valve is gone.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "下層区街"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-gas-bottle"
+  },
+  {
+    "id": "bof5-journey-gas-bottle",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52421",
+    "title": "Ryu at the gas bottle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/157-157.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu kneels at the gas bottle in LowSector and cannot stop the gas.",
+    "caption": "Ryu kneels at the gas bottle in LowSector and cannot stop the gas.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "LowSector"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-gas-bottle"
+  },
+  {
+    "id": "bof5-journey-nina-light-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52421",
+    "title": "ニーナ uses her power",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj7A7jv5NkT_VyJTc2pwTjNJJwcnYWS_DRk3DDUola4Cbg0BhM84hmElIPqyOaPUJ3tF8jV0G7aR5qFVPtHXBjf5lI0kliA7BvWXyAVDWjtJtvNWArndWHzDYpzV7QFaICgeRXlMgtmsl2/s512/BoF5-27.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-7.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ニーナ (Nina) raises her hands, and the gas in 下層区街 (LowSector) goes away.",
+    "caption": "ニーナ (Nina) raises her hands, and the gas in 下層区街 (LowSector) goes away.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "下層区街"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-nina-light"
+  },
+  {
+    "id": "bof5-journey-nina-light",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52421",
+    "title": "Nina uses her power",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/177-178.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina raises her hands in the light that clears the gas out of LowSector.",
+    "caption": "Nina raises her hands in the light that clears the gas out of LowSector.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "LowSector"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-nina-light"
+  },
+  {
+    "id": "bof5-journey-nina-window-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52422",
+    "title": "ニーナ at the window of the lab",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3DGYyZmewqEpYOp-x3iiCdIKOk9lj2vg4xgCg8YZguIGHldhet7f6NjTeelBr4bGN-oAc1VhhUktAsjTaZ-S6zwkR8ALxHCWBmZg1WrDHl8zYgR2xJEbl1pskQcPj-F_TEbzSY8g6St-p/s512/BoF5-28.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-8.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ニーナ (Nina) stands at a window in the lab of バイオ公社 (BioCorp), and リュウ (Ryu) looks at her.",
+    "caption": "ニーナ (Nina) stands at a window in the lab of バイオ公社 (BioCorp), and リュウ (Ryu) looks at her.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "バイオ公社"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-nina-window"
+  },
+  {
+    "id": "bof5-journey-nina-window",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52422",
+    "title": "Nina at the window of the lab",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/42-042.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina has run to the observation window in the BioCorp labs, and Ryu watches her.",
+    "caption": "Nina has run to the observation window in the BioCorp labs, and Ryu watches her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "BioCorp"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-nina-window"
+  },
+  {
+    "id": "bof5-journey-scientist-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52422",
+    "title": "The man in the lab",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDxqUoZSzmpv6y1j4UihZ4fhHxqyOTPXfXXy8JgsxHgMf3LZoVsXn_AG4WBK7Fd1ofjdLAsgZCGRBef1EYCLZhJB6OZGfzLpZHa6sfMUa4aqpXsQRvb4y0TB8vzeARW4rnkopNgwTnYdbH/s512/BoF5-29.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-8.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The man in the lab says that it is over for ニーナ (Nina) when she can no longer clean the air.",
+    "caption": "The man in the lab says that it is over for ニーナ (Nina) when she can no longer clean the air.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バイオ公社"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-scientist"
+  },
+  {
+    "id": "bof5-journey-scientist",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52422",
+    "title": "The scientist",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/74-072.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/",
+    "width": 696,
+    "height": 524,
+    "alt": "The scientist in the BioCorp labs says that it is only a matter of time.",
+    "caption": "The scientist in the BioCorp labs says that it is only a matter of time.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "BioCorp"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-scientist"
+  },
+  {
+    "id": "bof5-journey-ryu-sky-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52422",
+    "title": "リュウ and his promise",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyE5iSNVWZR0leyqsEEb9HTcTy9A1EiAc9TDW5fUK3jXybUFxE2MEeRU10KBVe2UuQZ8OetjNd_UwqpcJnFI6aAixJUitwdw3qaGyq3Gua2Q8I9nmnwKz4wje-dsyCopPHULsJV8bucNMM/s512/BoF5-30.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-8.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) tells ニーナ (Nina) that he will take her to the sky.",
+    "caption": "リュウ (Ryu) tells ニーナ (Nina) that he will take her to the sky.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-sky"
+  },
+  {
+    "id": "bof5-journey-ryu-sky",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey.md",
+    "section": "52422",
+    "title": "Ryu and his promise",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/81-079.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu looks up and tells Nina about the place where the air is clean.",
+    "caption": "Ryu looks up and tells Nina about the place where the air is clean.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-sky"
+  },
+  {
+    "id": "bof5-journey-frozen-road-talk-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52431",
+    "title": "The talk in 氷結廃道",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvn1FfAyzJsFAbAA6j_RkcHOWSjxX5Ja87Rn90JZjhwk9740s4-UIMSTf96lD44doPnTllZnWagGyIoSpbg5F35lu63qxiFbamlL0YUwQsUlYAAz-DcU3PTYcKpsP0Xo0qoIXA6ckms237/s512/BoF5-31.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) asks リン (Lin) in 氷結廃道 (the Frozen Road) if she thinks that ニーナ (Nina) is a thing that somebody made.",
+    "caption": "リュウ (Ryu) asks リン (Lin) in 氷結廃道 (the Frozen Road) if she thinks that ニーナ (Nina) is a thing that somebody made.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "リン",
+      "氷結廃道"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-frozen-road-talk"
+  },
+  {
+    "id": "bof5-journey-frozen-road-talk",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52431",
+    "title": "The talk in the Frozen Road",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2039/18-017.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2039/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu asks Lin in the Frozen Road whether she sees Nina as a \"thing\".",
+    "caption": "Ryu asks Lin in the Frozen Road whether she sees Nina as a \"thing\".",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Lin",
+      "Frozen Road"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-frozen-road-talk"
+  },
+  {
+    "id": "bof5-journey-zeno-state-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "ゼノ and ボッシュ stop リュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKbVDLlDDevdILu70Mi1T_ZM2-tSLQENILAQOP16vlH35ykRXg8NRTf5FLp2dlADRA2ZjOJ9TsTnZW7-1B1RGw0f4t9-92o-Kxjeu9oJbDYo-moKNG7QDUgzeNsjtTwXsVV1zUaiNmPNUD/s512/BoF5-32.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ゼノ (Zeno) says that everything リュウ (Ryu) has done comes from a confused mind. ボッシュ (Bosch) stands beside her.",
+    "caption": "ゼノ (Zeno) says that everything リュウ (Ryu) has done comes from a confused mind. ボッシュ (Bosch) stands beside her.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ゼノ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-zeno-state"
+  },
+  {
+    "id": "bof5-journey-zeno-state",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "Zeno and Bosch stop Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/38-035.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 696,
+    "height": 524,
+    "alt": "Zeno tells Ryu in the storage area that it is all due to his unstable state. Bosch stands beside her.",
+    "caption": "Zeno tells Ryu in the storage area that it is all due to his unstable state. Bosch stands beside her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Zeno",
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-zeno-state"
+  },
+  {
+    "id": "bof5-journey-zeno-offer-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "The offer to リュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ_Rd64sTHdKKBVqPb3gODBoVcDqDiquXws0UKkREVxU1erKDh7-31rKoTn7-r51i8e7KRSXcQh7xfmnOkZfMHzMKN8JX-nQMQOPNI2BrQgz26enZYDFCikyMv7T6G5LS6x9Eaq5527ukx/s512/BoF5-33.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) is told to give in and let the Rangers look after him. ニーナ (Nina) and リン (Lin) stand with him.",
+    "caption": "リュウ (Ryu) is told to give in and let the Rangers look after him. ニーナ (Nina) and リン (Lin) stand with him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-zeno-offer"
+  },
+  {
+    "id": "bof5-journey-zeno-offer",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "The offer to Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/42-039.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu is told to come along, because then he can be helped. Nina and Lin stand with him.",
+    "caption": "Ryu is told to come along, because then he can be helped. Nina and Lin stand with him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-zeno-offer"
+  },
+  {
+    "id": "bof5-journey-bosch-freak-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "ボッシュ is afraid",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_rJJ3_hyfZ_RiJW2-QHYqyQr8Y55JyfP6uZfuDR6JiF5rucf-CInG_uJ2mROkadvnM6sX7soKozr8cw8nozGYSKZoV6HHxTW2hdQ_IS0DG4nSjA9cww7ttrUj7N6bEE9YsASHqy2E3fzw/s512/BoF5-34.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) calls リュウ (Ryu) a monster.",
+    "caption": "ボッシュ (Bosch) calls リュウ (Ryu) a monster.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-freak"
+  },
+  {
+    "id": "bof5-journey-bosch-freak",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "Bosch is afraid",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/125-123.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch calls Ryu a freak after the second fight in the storage area.",
+    "caption": "Bosch calls Ryu a freak after the second fight in the storage area.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-freak"
+  },
+  {
+    "id": "bof5-journey-zeno-sword-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "ゼノ draws her sword",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-hDOpENk2AUUU6rGDdE7EPlCFxCzamimR7FaPGPqbl2FPvqxcMw09FOAEH1nZHjLQp9Gc4pw4Svv38Y5863gX7MJVTWzK6M-iePs0Pro4hzxKcpjQH6PGgcsk5kN7EL9VPkMtdRobZKcV/s512/BoF5-35.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ゼノ (Zeno) draws her sword before the last of the three fights.",
+    "caption": "ゼノ (Zeno) draws her sword before the last of the three fights.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-zeno-sword"
+  },
+  {
+    "id": "bof5-journey-zeno-sword",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "Zeno reaches for her sword",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/134-132.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 696,
+    "height": 524,
+    "alt": "Zeno reaches for her sword before the last of the three fights in the storage area.",
+    "caption": "Zeno reaches for her sword before the last of the three fights in the storage area.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Zeno"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-zeno-sword"
+  },
+  {
+    "id": "bof5-journey-ryu-odjn-voice-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "リュウ hears アジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOxFTyg-OSeCDFR9N6FQxjaWRaYKhLaj_twTK7XCABKrX2Jh6Domm780NSTfX2Jx-PcPQRVZP-6ZLxlioIHl7wHRV6aNa9wAucZG9PFHkOIVBOSCOxauOkUaJSNjWztbkQhxN4HmVD9OB_/s512/BoF5-36.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) asks the voice of アジーン (Odjn) what has become of him.",
+    "caption": "リュウ (Ryu) asks the voice of アジーン (Odjn) what has become of him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-odjn-voice"
+  },
+  {
+    "id": "bof5-journey-ryu-odjn-voice",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52432",
+    "title": "Ryu hears Odjn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2015/8-008.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2015/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu asks Odjn what is going on, after the fight with Zeno.",
+    "caption": "Ryu asks Odjn what is going on, after the fight with Zeno.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-odjn-voice"
+  },
+  {
+    "id": "bof5-journey-origin-seal-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52433",
+    "title": "The seal of オリジン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3ekUkXhRQMPwxmAD2T6uyChKC2s901PalrzqyWuTmkaEba8clZ5kwvy3vznMFSB_hS9rJlNqlElIDVaZzAxxyNPxta4TYNX_fIKdQMzG4CqCVjYPY71J9XQShhJyPhBfNIVs9n9pOa5OY/s512/BoF5-37.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "A letter with the seal of オリジン (Origin), the highest Regent.",
+    "caption": "A letter with the seal of オリジン (Origin), the highest Regent.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "オリジン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-origin-seal"
+  },
+  {
+    "id": "bof5-journey-origin-seal",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52433",
+    "title": "The seal of Origin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2039/47-046.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2039/",
+    "width": 696,
+    "height": 524,
+    "alt": "The letter with the seal of Origin, the High Regent.",
+    "caption": "The letter with the seal of Origin, the High Regent.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Origin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-origin-seal"
+  },
+  {
+    "id": "bof5-journey-dark-rangers-order-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52433",
+    "title": "The order for ネガティブ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijyqL_rhuO9z0f1foG6t5J8M8Exc8ic1JeXPNjsLV5-y_mY389jaJ7YPU9eYmmatUkbJ-QIRz2XaGtAbmyHtxJ-a9Yd9uDGt2ad5OsWscbtEwXV2ZsmuxL7H3rrJSSGWEzhhL0qoyCtiHL/s512/BoF5-38.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The three of ネガティブ (the Dark Rangers) receive an order from オリジン (Origin) himself. タントラ (Tantra) stands in the middle.",
+    "caption": "The three of ネガティブ (the Dark Rangers) receive an order from オリジン (Origin) himself. タントラ (Tantra) stands in the middle.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ネガティブ",
+      "タントラ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-dark-rangers-order"
+  },
+  {
+    "id": "bof5-journey-dark-rangers-order",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52433",
+    "title": "The order for the Dark Rangers",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2039/49-047.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2039/",
+    "width": 696,
+    "height": 524,
+    "alt": "The three Dark Rangers, with Tantra in the middle, ask if these are direct orders for them.",
+    "caption": "The three Dark Rangers, with Tantra in the middle, ask if these are direct orders for them.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Dark Rangers",
+      "Tantra"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-dark-rangers-order"
+  },
+  {
+    "id": "bof5-journey-mebeth-protect-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52433",
+    "title": "メベト talks about ニーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL7F-2c3M02aJYde6pPEzosaRfsKOoLD-xxUOUlROyBq27Fm9btiu9a0KFypVZkn-CH6i-HYGD8prxtVJpCHVD2kMpnWdV6m3Uc-h13jpbu4KJOrSZYRSF4nMJHEwFrZasijdzZAro2Hsb/s512/BoF5-39.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "メベト (Mebeth) says that トリニティ (Trinity) has to protect the girl.",
+    "caption": "メベト (Mebeth) says that トリニティ (Trinity) has to protect the girl.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "メベト",
+      "トリニティ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-mebeth-protect"
+  },
+  {
+    "id": "bof5-journey-mebeth-protect",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52433",
+    "title": "Mebeth talks about Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2041/16-016.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2041/",
+    "width": 696,
+    "height": 524,
+    "alt": "Mebeth tells Lin that Trinity must protect Nina.",
+    "caption": "Mebeth tells Lin that Trinity must protect Nina.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Mebeth",
+      "Trinity"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-mebeth-protect"
+  },
+  {
+    "id": "bof5-journey-tantra-begin-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52434",
+    "title": "タントラ waits in 工業区",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8NgtztCcP-NkdLOivuIOv1vglWscGO8_Wl0m3iRZyQm-1yFnPRE6oi6s7YZ9yXy-r66QtH1FMlt300fjKgCHQ3IVt4BMIERtMBLgmhdZCy87y_lDVpHf_A3YIFIuVNEFwbgo0yu3qvd4G/s512/BoF5-40.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "タントラ (Tantra) tells ニーナ (Nina), who leads the party, that it is time to begin.",
+    "caption": "タントラ (Tantra) tells ニーナ (Nina), who leads the party, that it is time to begin.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "タントラ",
+      "ニーナ",
+      "工業区"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-tantra-begin"
+  },
+  {
+    "id": "bof5-journey-tantra-begin",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52434",
+    "title": "Tantra waits in the Industrial Sector",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/11-010.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "Tantra laughs and says that they should begin. The first fight with him follows.",
+    "caption": "Tantra laughs and says that they should begin. The first fight with him follows.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tantra",
+      "Industrial Sector"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-tantra-begin"
+  },
+  {
+    "id": "bof5-journey-lin-dark-rangers-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52434",
+    "title": "リン has heard of ネガティブ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7x2LYCPgnq4mXFBR97MWw89hw1rJznmrb1g4MAcC2QHRIDrR7lEq-0FTu0T26z2YcLQunpJGfYGJvjQHrOP3y-hl1QcgyxpBXTOkdJgTA_liELhh_FOQVNNDTFtsbCN0IUI3QtvI6ZEpz/s512/BoF5-41.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) says after the fight that she has heard of a unit called ネガティブ.",
+    "caption": "リン (Lin) says after the fight that she has heard of a unit called ネガティブ.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "リュウ",
+      "ネガティブ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-dark-rangers"
+  },
+  {
+    "id": "bof5-journey-lin-dark-rangers",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52434",
+    "title": "Lin has heard of them",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/30-028.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin says after the fight that she has heard of a group of Rangers outside the ranks.",
+    "caption": "Lin says after the fight that she has heard of a group of Rangers outside the ranks.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Ryu",
+      "Dark Rangers"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-dark-rangers"
+  },
+  {
+    "id": "bof5-journey-lin-government-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52434",
+    "title": "リン and リュウ after the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX8nBS3lWK7QVvbyIJte19WdEQno7XNyHG7tUJOX0HS9F22tvFrtm91Dffec8reZfWVMxVBtNw6wQT-UDRqLD_BcvtQLZchTDo-9a3yB4PXhpF03WyYtUlq3X9wBCSI-o8CAwkyx_BXBOU/s512/BoF5-42.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) says that they have become something that must not exist, as the government sees it.",
+    "caption": "リン (Lin) says that they have become something that must not exist, as the government sees it.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-government"
+  },
+  {
+    "id": "bof5-journey-lin-government",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52434",
+    "title": "Lin and Ryu after the fight",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/33-030.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin guesses that the government is done keeping up appearances.",
+    "caption": "Lin guesses that the government is done keeping up appearances.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-government"
+  },
+  {
+    "id": "bof5-journey-council-decides-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "ネガティブ will be used",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLMD5V4Vgu7wcPY0tXKSDiUFlos7iad8d6epbDOAyARgm8kw_itrEiQU0_ed0FbFeNeTbTUnaQEbhYJAiq6W_keDnTBG-25JxYcRN4LM8vgWVcJKWYZoVtBNpMtGHmThtQxPciwD_BCUNt/s512/BoF5-43.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "One of the メンバー (Regents) says that they will use ネガティブ.",
+    "caption": "One of the メンバー (Regents) says that they will use ネガティブ.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "メンバー",
+      "ネガティブ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-council-decides"
+  },
+  {
+    "id": "bof5-journey-council-decides",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "The Dark Rangers will be sent",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/48-044.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "The same Regent answers no in the hall, before the choice falls on the Dark Rangers.",
+    "caption": "The same Regent answers no in the hall, before the choice falls on the Dark Rangers.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Regents",
+      "Dark Rangers"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-council-decides"
+  },
+  {
+    "id": "bof5-journey-council-objection-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "A Regent objects",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqFsoguuFZOXw-5OlTnIda6sB0rUL2Mb9hnNMMREc9rpHS2KLIbU3CULYc5SvDWCf28AhQFeDKq0uj-WCyZGqdfe2SHQzQrXxyses1yQTWy6YdDY0SDb4IsJ5HmA09ZfWRfsXXTSY36Waj/s512/BoF5-44.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "A Regent has stood up and asks why they take such a roundabout way.",
+    "caption": "A Regent has stood up and asks why they take such a roundabout way.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "メンバー"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-council-objection"
+  },
+  {
+    "id": "bof5-journey-council-objection",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "A Regent objects",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/53-047.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "A Regent has stood up and asks why they should beat around the bush.",
+    "caption": "A Regent has stood up and asks why they should beat around the bush.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Regents"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-council-objection"
+  },
+  {
+    "id": "bof5-journey-cupid-asks-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "クピト asks why",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTgFa6NkHqGsz97Z3l9RZbHVE7xtGQIo_7-ndsxrebE9lGwxnsWRQVufX-O9fd-z7ZrNbfAo68Se2ujDwdBqoEnM0DRuoPitXXYQsdRhHCVl7oo1WcBkuNiU-kbHULZcvdyQtuCrSuWFPT/s512/BoF5-45.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "クピト (Cupid) asks why they go so far as to use people like that.",
+    "caption": "クピト (Cupid) asks why they go so far as to use people like that.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クピト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-cupid-asks"
+  },
+  {
+    "id": "bof5-journey-cupid-asks",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "Cupid asks why",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2042/41-041.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2042/",
+    "width": 696,
+    "height": 524,
+    "alt": "Cupid asks why they must use their kind and go so far.",
+    "caption": "Cupid asks why they must use their kind and go so far.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cupid"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-cupid-asks"
+  },
+  {
+    "id": "bof5-journey-origin-answer-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "The answer of オリジン",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKpAiyxwM_OXhYDSi-qHBDWA_5mlN3OPfEsHI3E1MaHbroNImmhFCydGR68H0y_cVmWSbAUsCKMZ1IWNYcXv4aBjyLB5NnGbRePiCGVrJsfuXckzlZ0f7PZ1aF64u9yzae4b3B1jpveg3w/s512/BoF5-46.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "オリジン (Origin) speaks of people who go on struggling at the bottom of this dark world.",
+    "caption": "オリジン (Origin) speaks of people who go on struggling at the bottom of this dark world.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "オリジン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-origin-answer"
+  },
+  {
+    "id": "bof5-journey-origin-answer",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52435",
+    "title": "The answer of Origin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2042/46-046.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2042/",
+    "width": 696,
+    "height": 524,
+    "alt": "Origin says that he may want man to writhe.",
+    "caption": "Origin says that he may want man to writhe.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Origin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-origin-answer"
+  },
+  {
+    "id": "bof5-journey-tantra-returns-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52436",
+    "title": "タントラ returns",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgr4G9E0mcIIocjkqMmN4vvw7md0QjSKiHaKAqk1r4fcueN7lQvOcyA0xTAsGfZXW55o0BF4s2bjVo4H2WWkkoR8y7lOBp3stwW5Dx2MLOSCXbmwCsN1WAK9Lxl00K6a0n8lV-hWgElgtBI/s512/BoF5-47.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-10.html",
+    "width": 512,
+    "height": 448,
+    "alt": "タントラ (Tantra) calls for his fallen friend ディゴン (Deegon), whom the party beat in this diary.",
+    "caption": "タントラ (Tantra) calls for his fallen friend ディゴン (Deegon), whom the party beat in this diary.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "タントラ",
+      "ディゴン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-tantra-returns"
+  },
+  {
+    "id": "bof5-journey-tantra-returns",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52436",
+    "title": "Tantra returns",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/137-131.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/",
+    "width": 696,
+    "height": 524,
+    "alt": "Tantra calls for his fallen friend Geegagis, whom the party beat on this route.",
+    "caption": "Tantra calls for his fallen friend Geegagis, whom the party beat on this route.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tantra",
+      "Geegagis"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-tantra-returns"
+  },
+  {
+    "id": "bof5-journey-trinity-border-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52437",
+    "title": "The way to トリニティ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmM9DT_qVA34N9xV0UcX3l7zyWh8ZxtynOFz0jL1kMxKEw2PBaTT5JjkIuEwMBGps1oXTvX2I9PoQpxV0JTw4sOx15X89mV6QC4WV1bFaX0fD0uikUjgWkgbYlDG6xVvZZleiPo3yuF6XS/s512/BoF5-48.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The text says that the area of トリニティ (Trinity) begins here. ニーナ (Nina) and リュウ (Ryu) look at the stairs.",
+    "caption": "The text says that the area of トリニティ (Trinity) begins here. ニーナ (Nina) and リュウ (Ryu) look at the stairs.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "トリニティ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-trinity-border"
+  },
+  {
+    "id": "bof5-journey-trinity-border",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52437",
+    "title": "The way to Trinity",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/44-043.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina and Ryu look at the stairs that lead on to the area of Trinity.",
+    "caption": "Nina and Ryu look at the stairs that lead on to the area of Trinity.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Trinity"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-trinity-border"
+  },
+  {
+    "id": "bof5-journey-lin-startled-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52437",
+    "title": "リン at the stairs",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizQBJJJeEH2s4lkTsCjlwZ0byVAqtuBMRq4q5lP2stN-qAqhUYJuuSI1ynN2ZXmztQBVbzzr24yEPwB-O08CiUt0Xh80RLqUtwWKBClqrrDd6l7D16jc_2PDKr1HHx91t_tVsSSt-4EnnX/s512/BoF5-49.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) is startled at the top of the stairs, and ニーナ (Nina) and リュウ (Ryu) are behind her.",
+    "caption": "リン (Lin) is startled at the top of the stairs, and ニーナ (Nina) and リュウ (Ryu) are behind her.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-startled"
+  },
+  {
+    "id": "bof5-journey-lin-startled",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52437",
+    "title": "Lin at the stairs",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/54-051.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin is startled at the top of the stairs, and Nina and Ryu are behind her.",
+    "caption": "Lin is startled at the top of the stairs, and Nina and Ryu are behind her.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-startled"
+  },
+  {
+    "id": "bof5-journey-jezuit-watches-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52437",
+    "title": "ジェズイット watches",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjroY8X7_Qm3GzmF-r2wYIHZPk3UtBssty0r1OZhAkrPrfsxZRSCTk6r4wUmtLqCNUaYBrmf95PlKSkOpfsn6fw9tqj89zoyAVUSuyc2zuk2Ddz-klizvtiwmKL2MX78CRi8SFapulQwZMU/s512/BoF5-50.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ジェズイット (Jezuit) has watched the party from the stairs and talks about the Dragon and those who travel with him.",
+    "caption": "ジェズイット (Jezuit) has watched the party from the stairs and talks about the Dragon and those who travel with him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジェズイット"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-jezuit-watches"
+  },
+  {
+    "id": "bof5-journey-jezuit-watches",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52437",
+    "title": "Jezuit watches",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/58-055.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jezuit sits at the foot of the stairs and has watched the party pass.",
+    "caption": "Jezuit sits at the foot of the stairs and has watched the party pass.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Jezuit"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-jezuit-watches"
+  },
+  {
+    "id": "bof5-journey-nina-rests-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52438",
+    "title": "ニーナ sleeps",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvqPs0ZSIx1hLkyvomjOBu8IpwxXQGD6XQKp8zCGy9OV0PMbgJR54Rx_r92tKE3RgvL95shs02etp4R-HeN0gw9o2vGG_SGmKFzVfYtkbbkAEa04ViyLFlZK5RDyV9qIwL7ij_IaFjqDx-/s512/BoF5-51.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) says to リュウ (Ryu) in the base of トリニティ (Trinity) that they should let ニーナ (Nina) sleep a while.",
+    "caption": "リン (Lin) says to リュウ (Ryu) in the base of トリニティ (Trinity) that they should let ニーナ (Nina) sleep a while.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "リン",
+      "トリニティ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-nina-rests"
+  },
+  {
+    "id": "bof5-journey-nina-rests",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52438",
+    "title": "Nina sleeps",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2017/119-114.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2017/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin says to Ryu in the Trinity Pit that they should let Nina rest.",
+    "caption": "Lin says to Ryu in the Trinity Pit that they should let Nina rest.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Lin",
+      "Trinity Pit"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-nina-rests"
+  },
+  {
+    "id": "bof5-journey-mebeth-meets-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52438",
+    "title": "メベト greets リュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiHN_j-i_gGjDU_tVMm6VUuFlBK_aKFhbo5aM-D0hTY1K8zZK3h7JyjQee1rchOTp8zM79TJqqODDvs-BlNI84JvSQWmqvKgF6AK97A8ncJuMWi3gpsRBEhD7InPL1HzHLYbzR0LqLTOGy/s512/BoF5-52.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "メベト (Mebeth) says that he has heard about リュウ (Ryu).",
+    "caption": "メベト (Mebeth) says that he has heard about リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "メベト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-mebeth-meets"
+  },
+  {
+    "id": "bof5-journey-mebeth-meets",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52438",
+    "title": "Mebeth greets Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/23-024.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 696,
+    "height": 524,
+    "alt": "Mebeth greets Ryu in the Trinity Pit.",
+    "caption": "Mebeth greets Ryu in the Trinity Pit.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Mebeth",
+      "Trinity Pit"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-mebeth-meets"
+  },
+  {
+    "id": "bof5-journey-mebeth-ratio-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52438",
+    "title": "メベト 1／4",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhbocIgYRY_UzMYjVLDP5DzWMcRsm_lA6zrokWx1Px1wbAUoyrKuGSpuPsXEYMNhQB9iUanPmBeTyFpig3k6VaDwnyBt_2zV_3-Dlha06UzZclb3QHjHbGoNI9o8Zu4IUbNQUYxve1xT4V/s512/BoF5-53.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) says the name メベト 1／4 (Mebeth 1/4).",
+    "caption": "リュウ (Ryu) says the name メベト 1／4 (Mebeth 1/4).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "メベト"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-mebeth-ratio"
+  },
+  {
+    "id": "bof5-journey-mebeth-ratio",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52438",
+    "title": "Mebeth 1/4",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/26-026.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu knows the name Mebeth 1/4, the leader of Trinity.",
+    "caption": "Ryu knows the name Mebeth 1/4, the leader of Trinity.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Mebeth"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-mebeth-ratio"
+  },
+  {
+    "id": "bof5-journey-after-kidnap-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "After the attack on ニーナ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZO7xb7yurfWSpbUTZztxR_sfH8cbZJEtdj1jHwRcw1EzVd91ONLpYFTN9OB2fyjJbhskSY6cywlu9gfzf09-QqQwH5NSCaXfTFKmz3T8nYQyR194yqf_Kj-mpiWc21yIXjU12XP00INDv/s512/BoF5-54.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) kneels beside a fallen attacker. リュウ (Ryu) and ニーナ (Nina) stand on the right.",
+    "caption": "リン (Lin) kneels beside a fallen attacker. リュウ (Ryu) and ニーナ (Nina) stand on the right.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-after-kidnap"
+  },
+  {
+    "id": "bof5-journey-after-kidnap",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "After the attack on Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/139-134.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin walks up to a fallen attacker. Ryu and Nina stand on the right.",
+    "caption": "Lin walks up to a fallen attacker. Ryu and Nina stand on the right.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Ryu",
+      "Nina",
+      "Trinity Pit"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-after-kidnap"
+  },
+  {
+    "id": "bof5-journey-ryu-why-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "リュウ asks why",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj82E3xKn9cnSbsaZdra7jvByu9cZ5pslkNo-rAtSoa_5EE9J3zYzgW1v240T0dMy3WzBQ3fmb0GMZgazpfCSD5iNOaN3oB3QpqRpMXwe1s4xsp47e8d4wH8qQauQvvwaId49-rbwfBj2p_/s512/BoF5-55.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) asks メベト (Mebeth) why ニーナ (Nina) was attacked.",
+    "caption": "リュウ (Ryu) asks メベト (Mebeth) why ニーナ (Nina) was attacked.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-ryu-why"
+  },
+  {
+    "id": "bof5-journey-ryu-why",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "Ryu asks why",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/146-141.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu asks Mebeth why they are hurting Nina.",
+    "caption": "Ryu asks Mebeth why they are hurting Nina.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-ryu-why"
+  },
+  {
+    "id": "bof5-journey-lin-gun-mebeth-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "リン turns on メベト",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWSEX0jYmUmNhxYUDf2cUFhqx8jYJBvd7ILKQNvmb4cJXJxuX-BKacDoyj2JpKOaNI0tqrpUkEiDGrA_yWA30AWuqAoSB6tQG6CNF7HPy3SJxM1BrWhqUki5uyJCVOErlp0U-GbzzhOZ5N/s512/BoF5-56.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) asks メベト (Mebeth) if he gave the order.",
+    "caption": "リン (Lin) asks メベト (Mebeth) if he gave the order.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-gun-mebeth"
+  },
+  {
+    "id": "bof5-journey-lin-gun-mebeth",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "Lin turns on Mebeth",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/150-145.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin points her gun at Mebeth and asks if he ordered this.",
+    "caption": "Lin points her gun at Mebeth and asks if he ordered this.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-gun-mebeth"
+  },
+  {
+    "id": "bof5-journey-mebeth-key-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "The key of メベト",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUNbmXKG-pwS3BJJcwmahyphenhyphenzaVfwwprWgWZiloVPO6y9KrL0UqazIp5jLSF_lr3nWTi3TRUX3MtpZrkRh9B_YBurG-x-913HLBINBxdx8cZRewpXbsyTtQNq3wwEofY7iQZbWaxBqHTmDRH/s512/BoF5-57.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
+    "width": 512,
+    "height": 448,
+    "alt": "メベト (Mebeth) gives リュウ (Ryu) a key and says that three more like it are needed.",
+    "caption": "メベト (Mebeth) gives リュウ (Ryu) a key and says that three more like it are needed.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Key"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-mebeth-key"
+  },
+  {
+    "id": "bof5-journey-mebeth-key",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52439",
+    "title": "The key of Mebeth",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/161-156.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2018/",
+    "width": 696,
+    "height": 524,
+    "alt": "The key that Mebeth gives Ryu. He will need three more like it.",
+    "caption": "The key that Mebeth gives Ryu. He will need three more like it.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "M-Key"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-mebeth-key"
+  },
+  {
+    "id": "bof5-journey-bosch-partner-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "ボッシュ waits",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HzZ69bouOy9fp66B6rkTHrromL1c0dVieTT7SnUlXUpByMXV8wq9xQPGZ_z03TN1Ba4S5ekvgT25kJ4ZixofQDW6Y5RCNsuQbeB72ATteOjTq-VxtFUxA-9url0MNOqyWidIuefOgplG/s512/BoF5-58.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-12.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) waits at the end of ライフライン (Lifeline) and calls リュウ (Ryu) his partner.",
+    "caption": "ボッシュ (Bosch) waits at the end of ライフライン (Lifeline) and calls リュウ (Ryu) his partner.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ライフライン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-partner"
+  },
+  {
+    "id": "bof5-journey-bosch-partner",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "Bosch waits",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/82-081.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch waits at the end of Lifeline and greets Ryu as his partner.",
+    "caption": "Bosch waits at the end of Lifeline and greets Ryu as his partner.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Lifeline"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-partner"
+  },
+  {
+    "id": "bof5-journey-bosch-rebuilt-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "ボッシュ has been changed",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTm2k6SfdspreDyTFDucKyCsgq21Gupn0yqtZ2_1-ptEZtYWvgcTZRs62yd8KyEdbLaJZYYkj8qlOSxUgZXs5l5fhQD_TGJU3ybjoHvkyfKqlyOiJInXiVzNi5xMP219pVEPXM6Jfxw_KG/s512/BoF5-59.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-12.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) says that he has had himself made stronger. Half of his face is changed.",
+    "caption": "ボッシュ (Bosch) says that he has had himself made stronger. Half of his face is changed.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ライフライン"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-rebuilt"
+  },
+  {
+    "id": "bof5-journey-bosch-rebuilt",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "Bosch has been rebuilt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/86-085.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch shows what has been done to half of his face and body.",
+    "caption": "Bosch shows what has been done to half of his face and body.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Lifeline"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-rebuilt"
+  },
+  {
+    "id": "bof5-journey-bosch-falls-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "ボッシュ falls",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWyDCo_RPB54jHRRj2cnpdbx8E9tmStQpTYWDsQJBZLOvFf03TFohmsR1HLaLRZndNTXC5l2QvGrAOBxAQAsFE4hMqeHTAOSpFg0PAtve0OfwR0vLT69QTsDT5-kqL0rm7dAJgQCpXrz_j/s512/BoF5-60.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-12.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リュウ (Ryu) looks over the rail while ボッシュ (Bosch) falls.",
+    "caption": "リュウ (Ryu) looks over the rail while ボッシュ (Bosch) falls.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-falls"
+  },
+  {
+    "id": "bof5-journey-bosch-falls",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "Bosch falls",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/130-128.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/",
+    "width": 696,
+    "height": 524,
+    "alt": "Ryu looks over the rail while Bosch falls into the dark.",
+    "caption": "Ryu looks over the rail while Bosch falls into the dark.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-falls"
+  },
+  {
+    "id": "bof5-journey-bosch-below-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "ボッシュ after the fall",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpFn5npwx5A622noZX_7c8x4elgHHdR5eBqpTi2weR-awK67HC0DQAXrJVXVYTr3Tdt679hwOD0g1r8qXmrSsnd4aawka18OJJcuuj3KBYJoTABz9DqankXTIyp40_HHoG4pIOzcZLO3O5/s512/BoF5-61.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-12.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) lies on the ground after the fall, before a voice speaks to him.",
+    "caption": "ボッシュ (Bosch) lies on the ground after the fall, before a voice speaks to him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 12).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-below"
+  },
+  {
+    "id": "bof5-journey-bosch-below",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52440",
+    "title": "Bosch after the fall",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2020/5-005.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2020/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch lies on the ground after the fall, while a heartbeat sounds.",
+    "caption": "Bosch lies on the ground after the fall, while a heartbeat sounds.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-below"
+  },
+  {
+    "id": "bof5-journey-transport-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52441",
+    "title": "The gate to 中央省庁区",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgclll248QIBLCETqQGDZkg5hSkx_UI_gSSRTna_tCoQzZ7NXTMot0qp-3XpTnJ_PzVnsSjHko-u-GvxjVPs25AwRRFtLT9FOAnQRQQ_zE2ng0I1ndnXxLznG-op7CJhD_wm31uWlsNzCiU/s512/BoF5-62.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The roof of 電力供給ビル (PowerOne) holds the only gate to 中央省庁区 (Centre).",
+    "caption": "The roof of 電力供給ビル (PowerOne) holds the only gate to 中央省庁区 (Centre).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "電力供給ビル",
+      "中央省庁区"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-transport"
+  },
+  {
+    "id": "bof5-journey-transport",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52441",
+    "title": "The transport to Centre",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/47-048.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/",
+    "width": 696,
+    "height": 524,
+    "alt": "The transport on the roof of PowerOne is the only way to Centre.",
+    "caption": "The transport on the roof of PowerOne is the only way to Centre.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "PowerOne",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-transport"
+  },
+  {
+    "id": "bof5-journey-lin-stays-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52441",
+    "title": "リン stays with them",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnxg5Ah-DrKIsH9F7qwJP97pyE0wF5nshCF8ilB9T_0JNIGJvtjR9UvRqkZjkw8HY9lEyQySs7BHMV4fsbSfBvhflXKBm3H8DMgGV84Dgw2HBbmuCrOoTqz0mcD-l9oM2L_2KuwdTI19V9/s512/BoF5-63.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "リン (Lin) plays it down after she has said that she will come along to the end.",
+    "caption": "リン (Lin) plays it down after she has said that she will come along to the end.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-lin-stays"
+  },
+  {
+    "id": "bof5-journey-lin-stays",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52441",
+    "title": "Lin stays with them",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/57-056.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/",
+    "width": 696,
+    "height": 524,
+    "alt": "Lin tells Ryu not to take it the wrong way that she comes along.",
+    "caption": "Lin tells Ryu not to take it the wrong way that she comes along.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Ryu",
+      "Nina",
+      "PowerOne"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-lin-stays"
+  },
+  {
+    "id": "bof5-journey-deamoned-meets-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52441",
+    "title": "デモネド",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).",
+    "caption": "デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "デモネド"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-deamoned-meets"
+  },
+  {
+    "id": "bof5-journey-deamoned-meets",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52441",
+    "title": "Deamoned",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/67-065.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/",
+    "width": 696,
+    "height": 524,
+    "alt": "The Regent Deamoned on the roof of PowerOne, before the fight with him.",
+    "caption": "The Regent Deamoned on the roof of PowerOne, before the fight with him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Deamoned",
+      "PowerOne"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-deamoned-meets"
+  },
+  {
+    "id": "bof5-journey-cupid-name-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52442",
+    "title": "クピト gives a name",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMzx8xiF2S-kCKZfrHviSqk_jdBnXYxLo0PoXAj7jblRjYRHLL_KrPdUUT5qzk9YoevXu6-zGSyGjoxrFoMT9NPOOUXG06pKV4aTIMt_0-anERAPzRdChipYpf3Mu4YpS3zM40mXU_8Oir/s512/BoF5-65.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "クピト (Cupid) says who stands before the party in 中央省庁区 (Centre).",
+    "caption": "クピト (Cupid) says who stands before the party in 中央省庁区 (Centre).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クピト",
+      "中央省庁区"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-cupid-name"
+  },
+  {
+    "id": "bof5-journey-cupid-name",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52442",
+    "title": "Cupid",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/116-114.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/",
+    "width": 696,
+    "height": 524,
+    "alt": "Cupid answers the question of Ryu in Centre.",
+    "caption": "Cupid answers the question of Ryu in Centre.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cupid",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-cupid-name"
+  },
+  {
+    "id": "bof5-journey-cupid-turn-back-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52442",
+    "title": "クピト warns リュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsf0RxKbk2iPugV86PzKqzj1tIsHWwDGEZuYmhNRq7kDxeLUI6LjfZPcxIHkzbA-W5rKs4B1yhZ3Yn_9sn1fAVGrbxDJ8NI-hD-CGRjaiS7ym3_n-uWaiTg1qLV1xlS_oqt8-3diEWp_Z4/s512/BoF5-66.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "クピト (Cupid) tells リュウ (Ryu) to turn back.",
+    "caption": "クピト (Cupid) tells リュウ (Ryu) to turn back.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クピト",
+      "中央省庁区"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-cupid-turn-back"
+  },
+  {
+    "id": "bof5-journey-cupid-turn-back",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52442",
+    "title": "Cupid warns Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/119-117.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/",
+    "width": 696,
+    "height": 524,
+    "alt": "Cupid tells Ryu to turn back before it is too late.",
+    "caption": "Cupid tells Ryu to turn back before it is too late.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cupid",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-cupid-turn-back"
+  },
+  {
+    "id": "bof5-journey-cupid-wings-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52442",
+    "title": "The last words of クピト",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6u9adC8A4dLjvcMBUdolH66-n9IHnQJ3qtlfSfoNEASQCcmEQGhL3E0f9zm7dXxLioOV5bE2UwvVRaXEIKCOHq3M4pZV3Lmam7a0-8epaIquLLxPV_nMNLCFCug9rQ124I2wLBfeVESJb/s512/BoF5-67.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-13.html",
+    "width": 512,
+    "height": 448,
+    "alt": "クピト (Cupid) is beaten and asks if this white light is wings.",
+    "caption": "クピト (Cupid) is beaten and asks if this white light is wings.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "クピト",
+      "中央省庁区"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-cupid-wings"
+  },
+  {
+    "id": "bof5-journey-cupid-wings",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52442",
+    "title": "The last words of Cupid",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/140-138.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/",
+    "width": 696,
+    "height": 524,
+    "alt": "Cupid is beaten and speaks of a white light.",
+    "caption": "Cupid is beaten and speaks of a white light.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Cupid",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-cupid-wings"
+  },
+  {
+    "id": "bof5-journey-jezuit-name-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52443",
+    "title": "ジェズイット gives his name",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKXjRcX8lQKT4NT4n3usziNRuNsKwvxfS6GqJuItNOPcSAZrCDa3yQmQt4ZiCWgCO-aUhlvtUHCkk7vT29spSzn5rYyw-E1zUDt7gEHWqIiAVsRx_TbU_feawtaH4iRc24fBM4faJS5jxz/s512/BoF5-68.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-14.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ジェズイット (Jezuit) tells the party his name beside a pool table in 中央省庁区 (Centre).",
+    "caption": "ジェズイット (Jezuit) tells the party his name beside a pool table in 中央省庁区 (Centre).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジェズイット",
+      "中央省庁区"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-jezuit-name"
+  },
+  {
+    "id": "bof5-journey-jezuit-name",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52443",
+    "title": "Jezuit gives his name",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/42-040.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jezuit gives his name beside a pool table in Centre. The text here spells it Yeziut.",
+    "caption": "Jezuit gives his name beside a pool table in Centre. The text here spells it Yeziut.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Jezuit",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-jezuit-name"
+  },
+  {
+    "id": "bof5-journey-jezuit-challenge-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52443",
+    "title": "ジェズイット wants to see strength",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSdSy3TNPx2EgxMe07SfUl0RyQW7VDMbwKY-N3p6SEZh-w3IHItRy5dnalKTYuahID8rHoXj9w_llYEqRjF1M0Wo7REZXL1Q-S6069MV8HhrGpKHf3nBcRVAuAy-XiqgQ2sAggS0K4U4Ez/s512/BoF5-69.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-14.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ジェズイット (Jezuit) asks リュウ (Ryu) to show him how strong he is. リン (Lin) is on the left and ニーナ (Nina) stands beside リュウ (Ryu).",
+    "caption": "ジェズイット (Jezuit) asks リュウ (Ryu) to show him how strong he is. リン (Lin) is on the left and ニーナ (Nina) stands beside リュウ (Ryu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リン",
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-jezuit-challenge"
+  },
+  {
+    "id": "bof5-journey-jezuit-challenge",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52443",
+    "title": "Jezuit wants to be shown",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/53-050.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jezuit tells Ryu to forget the D-Ratios and just show him.",
+    "caption": "Jezuit tells Ryu to forget the D-Ratios and just show him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Lin",
+      "Nina",
+      "Ryu",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-jezuit-challenge"
+  },
+  {
+    "id": "bof5-journey-jezuit-bet-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52443",
+    "title": "The bet with オルテンシア",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhB5tsNAkOrz-J6D61XPNqenrg9IYGSEAqm5Iaclr2KtcRJP0qXmBzgat7dfib7dLxHQYPXmHq3zhEHKDRlvGDGJ6ogIlm0bUuV75hm1EMfdazZdiTi1bUAKGbEe8ixIQ0GGZT3VdyX3u1/s512/BoF5-70.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-14.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ジェズイット (Jezuit) is beaten and says that he has won the bet with オルテンシア (Hortensia).",
+    "caption": "ジェズイット (Jezuit) is beaten and says that he has won the bet with オルテンシア (Hortensia).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジェズイット"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-jezuit-bet"
+  },
+  {
+    "id": "bof5-journey-jezuit-bet",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/journey-2.md",
+    "section": "52443",
+    "title": "The bet with Hortensia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/84-081.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2023/",
+    "width": 696,
+    "height": 524,
+    "alt": "Jezuit is beaten and says that he wins his bet with Hortensia.",
+    "caption": "Jezuit is beaten and says that he wins his bet with Hortensia.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Jezuit",
+      "Centre"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-jezuit-bet"
+  },
+  {
     "id": "bof6-test-costume-equipment",
     "gameId": "bof6",
     "file": "games/bof6/docs/combat/equipment-and-rewards.md",

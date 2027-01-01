@@ -54,6 +54,8 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Editors and translations | [Tools and modifications](tools/index.md) |
 | Evidence and missing work | [Research](research/index.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
+| The lift train, Nina, Lin, the first fight with Bosch, LowSector and BioCorp | [The journey, part 1](story/journey.md) |
+| Zeno, the Dark Rangers, the Regents, Trinity, Lifeline, PowerOne and Centre | [The journey, part 2](story/journey-2.md) |
 
 ## [50002] Scope
 

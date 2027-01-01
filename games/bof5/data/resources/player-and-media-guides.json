@@ -1479,5 +1479,37 @@
     "evidence": [
       "https://www.rpgfan.com/review/breath-of-fire-dragon-quarter-2/"
     ]
+  },
+  {
+    "id": "bof5-solrappy-diary",
+    "name": "ブレスオブファイア5 ドラゴンクォーター 1 (play diary, part 1 of 14)",
+    "author": "そるらっぴー; そるらっぴーのゲームとRTAブログ",
+    "originalUrl": "https://sol-rappy.blogspot.com/2015/08/5-1.html",
+    "canonicalUrl": "https://sol-rappy.blogspot.com/2015/08/5-1.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A Japanese play diary of V in 14 parts with screenshots, and a closing post with the opinion of the author. It tells which scenes appeared only after starting again with SOL and how the bosses were beaten.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://sol-rappy.blogspot.com/2015/08/5-1.html",
+    "limitations": [
+      "The address places part 1 in August 2015. The exact day was not read.",
+      "The pictures stop in Centre, before the last fights."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://sol-rappy.blogspot.com/2015/08/5-1.html",
+      "https://sol-rappy.blogspot.com/2015/09/5.html"
+    ]
   }
 ]

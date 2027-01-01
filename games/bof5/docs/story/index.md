@@ -2,6 +2,8 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 8 of them for Breath of Fire V: Dragon Quarter in story order, with the title that Capcom gave each scene. The text follows the published reports. This page has story spoilers.
 
+For more scenes in both languages, see the journey: [part 1](journey.md) | [part 2](journey-2.md)
+
 ## [52401] ゼノ隊長への報告
 
 Capcom gives this scene only its title, which means the report to Captain ゼノ (Zeno). [Report](https://dengekionline.com/elem/000/001/130/1130105/).

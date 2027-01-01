@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.87 - 2027-01-01
+
+- V now has a journey in two parts, with 69 scenes in Japanese and English from the title screen to the Regents in Centre.
+- Added a Japanese play diary of V in 14 parts.
+
 ## 0.3.86 - 2027-01-01
 
 - Added 38 scenes of IV in Japanese and English, from the Carronade in chapter 3 to both endings, and the first fishing spot.
