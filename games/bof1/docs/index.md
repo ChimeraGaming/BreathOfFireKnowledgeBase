@@ -123,6 +123,6 @@ The first survey inspected project source, build files, save-layout tables and p
 | [The journey, part 10](story/journey-10.md) | The fruit for Cerl, Nina lost in time and the Great Bird |
 | [The journey, part 11](story/journey-11.md) | The last dragon gear, Rudra, Agni, Scande and Zog |
 | [The journey, part 12](story/journey-12.md) | Sara, Pagoda, Obelisk, Jade, Tyr and the ending |
-| [Official artwork](assets/artwork.md) | Drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys |
+| [Official artwork](assets/artwork.md) | Drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys, and the early art from 1991 |
 
 [Search](search.md) | [Master index](master-index.md)

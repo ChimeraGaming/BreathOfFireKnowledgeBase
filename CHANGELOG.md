@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.165 - 2027-01-01
+
+- Breath of Fire I: early concept art from 1991, some of it printed in Famitsu, and three more large official pictures.
+
 ## 0.3.164 - 2027-01-01
 
 - Breath of Fire IV: a page on how the game was made, from the staff interview in the official art book, with a sketch of リュウ (Ryu) by Tatsuya Yoshikawa.
