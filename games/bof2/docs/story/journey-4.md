@@ -296,6 +296,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2070/).
 <!-- /illustration:bof2-journey-sickking -->
 
+<!-- illustration:bof2-pu2014-32983-03-japanese -->
+![ヒーナ tells her daughter ニーナ (Nina) in the castle of ウインディア (Windia) that she could never have taken her life.](https://stat.ameba.jp/user_images/20141005/23/pu2014/c0/bc/p/o0360024013088884651.png)
+
+*ヒーナ tells her daughter ニーナ (Nina) in the castle of ウインディア (Windia) that she could never have taken her life.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
+<!-- /illustration:bof2-pu2014-32983-03-japanese -->
+
 An old prophecy says that a child of the royal house with black wings brings ruin. Her parents were to kill her. They told the people that she had died of an illness and sent her away to the magic school in secret. [diary entry of 2024-10-27](https://kiroe.hatenablog.com/entry/2024/10/27/164503), [playthrough part 70](https://lparchive.org/Breath-of-Fire-II/Update%2070/).
 
 ## [22455] The test under the castle
@@ -333,6 +341,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2071/).
 <!-- /illustration:bof2-journey-firstnina -->
+
+<!-- illustration:bof2-pu2014-32983-04-japanese -->
+![The ニーナ of the first game says that she weakened the power of her people when she joined with a man of another tribe.](https://stat.ameba.jp/user_images/20141005/23/pu2014/a7/28/p/o0360024013088885627.png)
+
+*The ニーナ of the first game says that she weakened the power of her people when she joined with a man of another tribe.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
+<!-- /illustration:bof2-pu2014-32983-04-japanese -->
 
 The statues warn her that she will never be human again. Then she fights the guardian. He turns out to be her ancestor, the ニーナ of the first game, who tells why the people of ウインディア lost the power to become great birds. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2024-10-27](https://kiroe.hatenablog.com/entry/2024/10/27/164503), [playthrough part 71](https://lparchive.org/Breath-of-Fire-II/Update%2071/).
 
@@ -419,6 +435,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2073/).
 <!-- /illustration:bof2-journey-bowmina -->
+
+<!-- illustration:bof2-pu2014-32983-05-japanese -->
+![ミイナ (Mina) in the light as she turns into the great bird.](https://stat.ameba.jp/user_images/20141005/23/pu2014/4b/46/p/o0360024013088885629.png)
+
+*ミイナ (Mina) in the light as she turns into the great bird.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
+<!-- /illustration:bof2-pu2014-32983-05-japanese -->
+
+<!-- illustration:bof2-pu2014-32983-06-japanese -->
+![ニーナ (Nina) stands before her sister ミイナ (Mina), now the great bird, and says that she will not cry until all is over.](https://stat.ameba.jp/user_images/20141005/23/pu2014/cb/c9/p/o0360024013088885628.png)
+
+*ニーナ (Nina) stands before her sister ミイナ (Mina), now the great bird, and says that she will not cry until all is over.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
+<!-- /illustration:bof2-pu2014-32983-06-japanese -->
 
 She locks herself in and becomes the great bird in the place of ニーナ (Nina). From then on she carries the party over the whole world. In 共同体 (TownShip) every member of the party has something to say about it. [diary entry of 2024-10-27](https://kiroe.hatenablog.com/entry/2024/10/27/164503), [playthrough part 72](https://lparchive.org/Breath-of-Fire-II/Update%2072/), [playthrough part 73](https://lparchive.org/Breath-of-Fire-II/Update%2073/).
 

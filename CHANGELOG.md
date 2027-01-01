@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.134 - 2027-01-01
+
+- Added 41 Japanese pictures to Breath of Fire II: the bosses in action, scenes of the story and the last counts in TownShip.
+- Added the music game in Namanda that teaches Boombada.
+
 ## 0.3.133 - 2027-01-01
 
 - Added 24 Japanese pictures to Breath of Fire III: the hide-and-seek masters, weapons, armor, healing items, McNeil Manor, the training of Beyd and the parts of the ship.

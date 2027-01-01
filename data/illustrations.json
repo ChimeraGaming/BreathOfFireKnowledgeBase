@@ -47738,6 +47738,32 @@
     "scene": "bof2-boss-harpy"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-29324-03-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22321",
+    "title": "The ハーピー (Harpy) sisters appear",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/b5/77/p/o0360024013075612448.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "Three ハーピー (Harpy) sisters fly up at フタビ山 (Mt. Fubi) before the fight. Their names are パーロー, ピジョー and プッティ.",
+    "caption": "Three ハーピー (Harpy) sisters fly up at フタビ山 (Mt. Fubi) before the fight. Their names are パーロー, ピジョー and プッティ.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "ハーピー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-roach",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -47924,6 +47950,34 @@
     "scene": "bof2-boss-katt"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-29324-10-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22321",
+    "title": "A critical hit of リンプー (Katt)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/34/9e/p/o0360024013075613162.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リンプー (Katt) strikes a つうこん (critical hit) at リュウ (Ryu) on the stage in コルセア (Coursair).",
+    "caption": "リンプー (Katt) strikes a つうこん (critical hit) at リュウ (Ryu) on the stage in コルセア (Coursair).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "リンプー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-augus",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -48054,6 +48108,34 @@
     "scene": "bof2-boss-joker"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-21219-04-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22321",
+    "title": "ジョーカー (Joker) in his true form",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/16/pu2014/cb/ab/p/o0360024013075774934.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929121219.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The battle calls him ジョーカーさま, \"Lord Joker\". リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) fight him in his hideout.",
+    "caption": "The battle calls him ジョーカーさま, \"Lord Joker\". リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) fight him in his hideout.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記03_ウインディアまで).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ジョーカー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-terapin",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -48120,6 +48202,34 @@
     ],
     "language": "japanese",
     "scene": "bof2-boss-terapin"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-87544-00-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22322",
+    "title": "The fire breath of ゴンチャロヴ (Terapin)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/16/pu2014/00/c0/p/o0360024013075776261.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929787544.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ゴンチャロヴ (Terapin) uses ほのおのいき (fire breath) in the well of カペタン村 (Capitan) on リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina).",
+    "caption": "ゴンチャロヴ (Terapin) uses ほのおのいき (fire breath) in the well of カペタン村 (Capitan) on リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記04_西の大陸へ).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ゴンチャロヴ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-boss-chiroru",
@@ -48324,6 +48434,34 @@
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-71062-04-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22322",
+    "title": "The knife of ヤマネコ (Wildcat)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140926/21/pu2014/59/42/p/o0360024013079144481.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930671062.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ヤマネコ (Wildcat) swings his knife at リュウ (Ryu), ランド (Rand), ステン (Sten) and タペタ (Jean).",
+    "caption": "ヤマネコ (Wildcat) swings his knife at リュウ (Ryu), ランド (Rand), ステン (Sten) and タペタ (Jean).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記06_寄り道).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ヤマネコ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
     "id": "bof2-erio-12-18-japanese",
     "file": "games/bof2/docs/playing/bosses.md",
     "section": "22322",
@@ -48446,6 +48584,34 @@
     "scene": "bof2-boss-jworm"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-05-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22322",
+    "title": "大ミミズ (J-Worm) has put the party to sleep",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/71/d5/p/o0360024013079520232.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "大ミミズ (J-Worm) has put ランド (Rand) to sleep and beaten ステン (Sten) under スイマー城 (SimaFort). リュウ (Ryu) uses a やくそう (Herb).",
+    "caption": "大ミミズ (J-Worm) has put ランド (Rand) to sleep and beaten ステン (Sten) under スイマー城 (SimaFort). リュウ (Ryu) uses a やくそう (Herb).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "大ミミズ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-groach",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -48509,6 +48675,34 @@
     ],
     "language": "japanese",
     "scene": "bof2-boss-groach"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-07-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22322",
+    "title": "Fire against the G-Roach",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/0c/3c/p/o0360024013079520231.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "A hit with a fire weapon takes 224 HP from the G-Roach under スイマー城 (SimaFort). リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) fight it.",
+    "caption": "A hit with a fire weapon takes 224 HP from the G-Roach under スイマー城 (SimaFort). リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) fight it.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "おおごきぶり"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-boss-goldfly",
@@ -48639,6 +48833,34 @@
     ],
     "language": "japanese",
     "scene": "bof2-boss-kuwadora"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-12-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22322",
+    "title": "The breath of クワドラ (Kuwadora)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/64/e0/p/o0360024013079522391.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "クワドラ (Kuwadora) breathes at リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) under スイマー城 (SimaFort).",
+    "caption": "クワドラ (Kuwadora) breathes at リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) under スイマー城 (SimaFort).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "クワドラ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-boss-trout",
@@ -49246,6 +49468,34 @@
     "scene": "bof2-boss-aruhamel"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-26924-03-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22324",
+    "title": "アルハメル (Aruhamel) makes the party forget magic",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/6c/a0/p/o0360024013088603264.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アルハメル (Aruhamel) tells the party to forget its magic. リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) fight him.",
+    "caption": "アルハメル (Aruhamel) tells the party to forget its magic. リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) fight him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "アルハメル"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-stone",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -49561,6 +49811,62 @@
     "scene": "bof2-boss-ray"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-02-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22325",
+    "title": "カイザードラゴン (G.Drgn) against レイ (Ray)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/86/e3/p/o0360024013094223298.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) has turned into カイザードラゴン (G.Drgn) and ends the fight against レイ (Ray). He has 0 AP.",
+    "caption": "リュウ (Ryu) has turned into カイザードラゴン (G.Drgn) and ends the fight against レイ (Ray). He has 0 AP.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "bosses",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-01-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22325",
+    "title": "The breath of レイ (Ray)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/7c/c5/p/o0360024013094223299.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "レイ (Ray) as a dragon breathes at リュウ (Ryu), ニーナ (Nina), ランド (Rand) and アスパー (Spar) in エブライ (Evrai).",
+    "caption": "レイ (Ray) as a dragon breathes at リュウ (Ryu), ニーナ (Nina), ランド (Rand) and アスパー (Spar) in エブライ (Evrai).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-guardeye",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -49756,6 +50062,34 @@
     "scene": "bof2-boss-barubary"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-04-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22326",
+    "title": "The thunder of バルバロイ (Barubary)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/15/pu2014/2e/71/p/o0360024013094409683.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "Thunder hits ボッシュ (Bow) in the fight against バルバロイ (Barubary). リュウ (Ryu), アスパー (Spar) and ニーナ (Nina) fight beside him.",
+    "caption": "Thunder hits ボッシュ (Bow) in the fight against バルバロイ (Barubary). リュウ (Ryu), アスパー (Spar) and ニーナ (Nina) fight beside him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "バルバロイ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-boss-deathevn",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/bosses.md",
@@ -49817,6 +50151,33 @@
     ],
     "language": "japanese",
     "scene": "bof2-boss-deathevn"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-09-japanese",
+    "file": "games/bof2/docs/playing/bosses.md",
+    "section": "22326",
+    "title": "999 damage to デスエバン (Deathevn)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/2d/6a/p/o0360024013099229006.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アスパー (Spar) does 999 damage to デスエバン (Deathevn) with the skill はな, a critical hit and the spell ギガート (Atk Up).",
+    "caption": "アスパー (Spar) does 999 damage to デスエバン (Deathevn) with the skill はな, a critical hit and the spell ギガート (Atk Up).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "デスエバン"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-side-houses",
@@ -54673,6 +55034,34 @@
     "scene": "bof2-journey-brother"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-13-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22434",
+    "title": "パティ (Patty) gives up",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/f2/4b/p/o0360024013079522390.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "パティ (Patty), caught in スイマー城 (SimaFort), asks リュウ (Ryu) to take her to トラウト (Trout) or anywhere, as long as there are no cockroaches.",
+    "caption": "パティ (Patty), caught in スイマー城 (SimaFort), asks リュウ (Ryu) to take her to トラウト (Trout) or anywhere, as long as there are no cockroaches.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "パティ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-kilgore-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -56053,6 +56442,33 @@
     "scene": "bof2-journey-whalebell"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-92182-02-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22437",
+    "title": "The place of the hideout of ディース (Bleu)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "caption": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ディース"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-deisout-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-2.md",
@@ -56109,6 +56525,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-deisout"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-92182-04-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22437",
+    "title": "ディース (Bleu) in the magic school",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/fa/e3/p/o0360024013087348971.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.",
+    "caption": "ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ディース"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-deisjoins-japanese",
@@ -61180,6 +61624,33 @@
     ],
     "language": "english",
     "scene": "bof2-journey-believers"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-03-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22465",
+    "title": "ランド (Rand) before the walls close",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/b2/f8/p/o0360024013094223297.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ランド (Rand) stands alone in the 大教会 shortly before デイジイ comes for him.",
+    "caption": "ランド (Rand) stands alone in the 大教会 shortly before デイジイ comes for him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ランド"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-randwall-japanese",
@@ -144927,6 +145398,661 @@
     ],
     "subjects": [
       "パーツ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-32983-02-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22368",
+    "title": "The music game in ナマンダ寺院 (Namanda)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/23/pu2014/ca/ea/p/o0360024013088884650.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.",
+    "caption": "The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
+    "topics": [
+      "minigames",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナマンダ寺院"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-12931-02-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22334",
+    "title": "The fishing spot near 山猫亭",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140924/23/pu2014/87/c6/p/o0360024013077373317.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929812931.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).",
+    "caption": "The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記05_魔女の呪いを解いた).",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "マニーロ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-13-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "The number of bought herbs in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/2e/46/p/o0360024013099238379.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "A visitor in 共同体 (TownShip) says how many やくそう (Herb) リュウ (Ryu) and his friends have bought. Here it is none.",
+    "caption": "A visitor in 共同体 (TownShip) says how many やくそう (Herb) リュウ (Ryu) and his friends have bought. Here it is none.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-14-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22331",
+    "title": "The number of defeats in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/2f/b6/p/o0360024013099238378.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "A man in 共同体 (TownShip) says that he has never before seen people who were wiped out once. That is how often リュウ (Ryu) was beaten.",
+    "caption": "A man in 共同体 (TownShip) says that he has never before seen people who were wiped out once. That is how often リュウ (Ryu) was beaten.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "共同体"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-29324-01-japanese",
+    "file": "games/bof2/docs/playing/monsters-events.md",
+    "section": "22356",
+    "title": "バルバロイ (Barubary) at the start of the game",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/11/f3/p/o0360024013075612451.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "バルバロイ (Barubary) hits リュウ (Ryu), still a child, for 274 in the cave near ゲイト村 (Gate). Nobody can win this fight.",
+    "caption": "バルバロイ (Barubary) hits リュウ (Ryu), still a child, for 274 in the cave near ゲイト村 (Gate). Nobody can win this fight.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "バルバロイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-87544-02-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22425",
+    "title": "リンプー (Katt) or ニーナ (Nina)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/16/pu2014/82/fc/p/o0360024013075776266.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929787544.html",
+    "width": 360,
+    "height": 240,
+    "alt": "In 共同体 (TownShip), ステン (Sten) asks リュウ (Ryu) which of the two it is, リンプー (Katt) or ニーナ (Nina). The player can choose.",
+    "caption": "In 共同体 (TownShip), ステン (Sten) asks リュウ (Ryu) which of the two it is, リンプー (Katt) or ニーナ (Nina). The player can choose.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記04_西の大陸へ).",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-87544-01-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22425",
+    "title": "Thanks in カペタン村 (Capitan)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/16/pu2014/24/c8/p/o0360024013075776260.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929787544.html",
+    "width": 360,
+    "height": 240,
+    "alt": "A villager of カペタン村 (Capitan) thanks リュウ (Ryu) and the others for doing their best, although not everybody was saved.",
+    "caption": "A villager of カペタン村 (Capitan) thanks リュウ (Ryu) and the others for doing their best, although not everybody was saved.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記04_西の大陸へ).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "カペタン村"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-21219-05-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22424",
+    "title": "ステン (Sten) joins",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/16/pu2014/b7/2f/p/o0360024013075776259.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11929121219.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) says in ウインディア (Windia) that he puts his life in the hands of リンプー (Katt), whom he calls あねさん. リュウ (Ryu) and ニーナ (Nina) listen.",
+    "caption": "ステン (Sten) says in ウインディア (Windia) that he puts his life in the hands of リンプー (Katt), whom he calls あねさん. リュウ (Ryu) and ニーナ (Nina) listen.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記03_ウインディアまで).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-09-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "The table of the cooking contest",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/56/5e/p/o0360024013079522138.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) is told at the table in スイマー城 (SimaFort) that the lives of the party depend on the contest too.",
+    "caption": "リュウ (Ryu) is told at the table in スイマー城 (SimaFort) that the lives of the party depend on the contest too.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "スイマー城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-89422-01-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "After the meal",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/14/pu2014/10/00/p/o0360024013079794831.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
+    "width": 360,
+    "height": 240,
+    "alt": "Back in 共同体 (TownShip), one of the friends tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina), リンプー (Katt) and タペタ (Jean) are there.",
+    "caption": "Back in 共同体 (TownShip), one of the friends tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina), リンプー (Katt) and タペタ (Jean) are there.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-89422-02-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22434",
+    "title": "パティ (Patty) and ボッシュ (Bow) in 共同体 (TownShip)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/14/pu2014/f4/7b/p/o0360024013079794830.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
+    "width": 360,
+    "height": 240,
+    "alt": "パティ (Patty) tells リュウ (Ryu) and ボッシュ (Bow) in 共同体 (TownShip) that she did not steal: she only took things away from bad people.",
+    "caption": "パティ (Patty) tells リュウ (Ryu) and ボッシュ (Bow) in 共同体 (TownShip) that she did not steal: she only took things away from bad people.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "パティ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-89422-05-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22436",
+    "title": "グランパ at the beach of くじら岬",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/14/pu2014/12/ff/p/o0360024013079795384.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The whale グランパ at the beach near くじら岬. With the くじらベル of マイヨール the party can cross the sea on him.",
+    "caption": "The whale グランパ at the beach near くじら岬. With the くじらベル of マイヨール the party can cross the sea on him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "グランパ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-26924-02-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "The mushroom of マオリ山 (Mt. Maori)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/80/cf/p/o0360024013088603262.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.",
+    "caption": "ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "きのこ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-32983-03-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22454",
+    "title": "ヒーナ cannot hurt her daughter",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/23/pu2014/c0/bc/p/o0360024013088884651.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ヒーナ tells her daughter ニーナ (Nina) in the castle of ウインディア (Windia) that she could never have taken her life.",
+    "caption": "ヒーナ tells her daughter ニーナ (Nina) in the castle of ウインディア (Windia) that she could never have taken her life.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ヒーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-32983-04-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22455",
+    "title": "What the first ニーナ did",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/23/pu2014/a7/28/p/o0360024013088885627.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The ニーナ of the first game says that she weakened the power of her people when she joined with a man of another tribe.",
+    "caption": "The ニーナ of the first game says that she weakened the power of her people when she joined with a man of another tribe.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-32983-05-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22456",
+    "title": "ミイナ (Mina) gives herself",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/23/pu2014/4b/46/p/o0360024013088885629.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ミイナ (Mina) in the light as she turns into the great bird.",
+    "caption": "ミイナ (Mina) in the light as she turns into the great bird.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ミイナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-32983-06-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22456",
+    "title": "ニーナ (Nina) and the great bird",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/23/pu2014/cb/c9/p/o0360024013088885628.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ニーナ (Nina) stands before her sister ミイナ (Mina), now the great bird, and says that she will not cry until all is over.",
+    "caption": "ニーナ (Nina) stands before her sister ミイナ (Mina), now the great bird, and says that she will not cry until all is over.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-04-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22465",
+    "title": "The floor of arrows",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/4f/02/p/o0360024013094223890.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) at the moving floor in the 大教会. pu2014 steps first on up, left, left.",
+    "caption": "リュウ (Ryu) at the moving floor in the 大教会. pu2014 steps first on up, left, left.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "大教会"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-06-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22466",
+    "title": "The past of ゲイト村 (Gate)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/53/cf/p/o0360024013094223891.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "In the past of ゲイト村 (Gate), アルハメル (Aruhamel) says that he has wiped out the memory of the villagers and that the village now belongs to his side.",
+    "caption": "In the past of ゲイト村 (Gate), アルハメル (Aruhamel) says that he has wiped out the memory of the villagers and that the village now belongs to his side.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "アルハメル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-02-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22473",
+    "title": "バレリー sets out",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/14/pu2014/e4/f0/p/o0360024013094407702.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "In the story of バレリー she tells how she set out for the world above.",
+    "caption": "In the story of バレリー she tells how she set out for the world above.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バレリー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-05-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "アンフィニ (Anfini)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/14/pu2014/25/41/p/o0360024013094407701.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him.",
+    "caption": "リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "アンフィニ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-00-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "バルバロイ (Barubary) beaten alone",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/84/11/p/o0360028813099221468.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 288,
+    "alt": "バルバロイ (Barubary) praises the courage of リュウ (Ryu), who beat him alone, and tells him to go to the right and take the treasure.",
+    "caption": "バルバロイ (Barubary) praises the courage of リュウ (Ryu), who beat him alone, and tells him to go to the right and take the treasure.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "リュウ",
+      "バルバロイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-06-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "Through the explosions",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/15/pu2014/40/10/p/o0360024013094409682.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) runs through the explosions toward the old man at the end of the last hall.",
+    "caption": "リュウ (Ryu) runs through the explosions toward the old man at the end of the last hall.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-49200-08-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22475",
+    "title": "The thought of his friends",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/15/pu2014/33/2d/p/o0360024013094411266.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The text says that リュウ (Ryu) thinks of his friends.",
+    "caption": "The text says that リュウ (Ryu) thinks of his friends.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
     ],
     "language": "japanese"
   }

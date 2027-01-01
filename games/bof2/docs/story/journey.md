@@ -405,6 +405,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2014/).
 <!-- /illustration:bof2-journey-sten -->
 
+<!-- illustration:bof2-pu2014-21219-05-japanese -->
+![ステン (Sten) says in ウインディア (Windia) that he puts his life in the hands of リンプー (Katt), whom he calls あねさん. リュウ (Ryu) and ニーナ (Nina) listen.](https://stat.ameba.jp/user_images/20140923/16/pu2014/b7/2f/p/o0360024013075776259.png)
+
+*ステン (Sten) says in ウインディア (Windia) that he puts his life in the hands of リンプー (Katt), whom he calls あねさん. リュウ (Ryu) and ニーナ (Nina) listen.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記03\_ウインディアまで). [Source](https://ameblo.jp/pu2014/entry-11929121219.html).
+<!-- /illustration:bof2-pu2014-21219-05-japanese -->
+
 ニーナ (Nina) was exiled by her parents because of her black wings, and ミイナ has never been told. Outside the castle ステン shows a magic trick with a box. リュウ (Ryu) volunteers and ends up under the ground. ステン joins to make up for it. [diary entry of 2024-07-21](https://kiroe.hatenablog.com/entry/2024/07/21/165010), [playthrough part 14](https://lparchive.org/Breath-of-Fire-II/Update%2014/), [playthrough part 15](https://lparchive.org/Breath-of-Fire-II/Update%2015/).
 
 ## [22425] カペタン村 (Capitan), the new home and the first fusion
@@ -522,6 +530,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2020/).
 <!-- /illustration:bof2-journey-oldbiddy -->
+
+<!-- illustration:bof2-pu2014-87544-02-japanese -->
+![In 共同体 (TownShip), ステン (Sten) asks リュウ (Ryu) which of the two it is, リンプー (Katt) or ニーナ (Nina). The player can choose.](https://stat.ameba.jp/user_images/20140923/16/pu2014/82/fc/p/o0360024013075776266.png)
+
+*In 共同体 (TownShip), ステン (Sten) asks リュウ (Ryu) which of the two it is, リンプー (Katt) or ニーナ (Nina). The player can choose.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記04\_西の大陸へ). [Source](https://ameblo.jp/pu2014/entry-11929787544.html).
+<!-- /illustration:bof2-pu2014-87544-02-japanese -->
+
+<!-- illustration:bof2-pu2014-87544-01-japanese -->
+![A villager of カペタン村 (Capitan) thanks リュウ (Ryu) and the others for doing their best, although not everybody was saved.](https://stat.ameba.jp/user_images/20140923/16/pu2014/24/c8/p/o0360024013075776260.png)
+
+*A villager of カペタン村 (Capitan) thanks リュウ (Ryu) and the others for doing their best, although not everybody was saved.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記04\_西の大陸へ). [Source](https://ameblo.jp/pu2014/entry-11929787544.html).
+<!-- /illustration:bof2-pu2014-87544-01-japanese -->
 
 As thanks レイ teaches a spell to one of the party. In the playthrough it is Raise Dead if every villager was saved, and a healing spell if not. Later サナモ waits beside the inn. Her fusion with リュウ (Ryu) burns down the house of her grandmother オババ, so both move in with ボッシュ (Bow). Three carpenters live in カペタン村. The one that the party picks adds to the hideout, which grows into a town (共同体, TownShip). [diary entry of 2024-07-28](https://kiroe.hatenablog.com/entry/2024/07/28/174732), [playthrough part 17](https://lparchive.org/Breath-of-Fire-II/Update%2017/), [playthrough part 18](https://lparchive.org/Breath-of-Fire-II/Update%2018/), [playthrough part 20](https://lparchive.org/Breath-of-Fire-II/Update%2020/), [playthrough part 21](https://lparchive.org/Breath-of-Fire-II/Update%2021/).
 

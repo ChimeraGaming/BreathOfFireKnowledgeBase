@@ -306,11 +306,35 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 <!-- /illustration:bof2-journey-brother -->
 
+<!-- illustration:bof2-pu2014-48489-09-japanese -->
+![リュウ (Ryu) is told at the table in スイマー城 (SimaFort) that the lives of the party depend on the contest too.](https://stat.ameba.jp/user_images/20140927/08/pu2014/56/5e/p/o0360024013079522138.png)
+
+*リュウ (Ryu) is told at the table in スイマー城 (SimaFort) that the lives of the party depend on the contest too.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記07\_真犯人確保). [Source](https://ameblo.jp/pu2014/entry-11930848489.html).
+<!-- /illustration:bof2-pu2014-48489-09-japanese -->
+
+<!-- illustration:bof2-pu2014-89422-01-japanese -->
+![Back in 共同体 (TownShip), one of the friends tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina), リンプー (Katt) and タペタ (Jean) are there.](https://stat.ameba.jp/user_images/20140927/14/pu2014/10/00/p/o0360024013079794831.png)
+
+*Back in 共同体 (TownShip), one of the friends tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina), リンプー (Katt) and タペタ (Jean) are there.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
+<!-- /illustration:bof2-pu2014-89422-01-japanese -->
+
 The party fetches the ingredients from under the castle: a giant cockroach, a worm and the 金バエ (GoldFly). The head cook has been won over by the false prince, and in the end the party has to fight him. His real form is クワドラ (Kuwadora). He tries to blow up the castle, but タペタ explains that the self-destruct device was a lie to keep thieves away. Behind it stands the ソルブレイド (SoleSD). Then タペタ (Jean) joins again. For the contest itself see [料理勝負](index.md), and for the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [diary entry of 2024-08-15](https://kiroe.hatenablog.com/entry/2024/08/15/164633), [playthrough part 30](https://lparchive.org/Breath-of-Fire-II/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/), [playthrough part 33](https://lparchive.org/Breath-of-Fire-II/Update%2033/), [playthrough part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 
 ## [22434] The house of トラウト (Trout)
 
 The party brings パティ (Patty) to トラウト, and the name of ボッシュ (Bow) is cleared.
+
+<!-- illustration:bof2-pu2014-48489-13-japanese -->
+![パティ (Patty), caught in スイマー城 (SimaFort), asks リュウ (Ryu) to take her to トラウト (Trout) or anywhere, as long as there are no cockroaches.](https://stat.ameba.jp/user_images/20140927/08/pu2014/f2/4b/p/o0360024013079522390.png)
+
+*パティ (Patty), caught in スイマー城 (SimaFort), asks リュウ (Ryu) to take her to トラウト (Trout) or anywhere, as long as there are no cockroaches.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記07\_真犯人確保). [Source](https://ameblo.jp/pu2014/entry-11930848489.html).
+<!-- /illustration:bof2-pu2014-48489-13-japanese -->
 
 <!-- illustration:bof2-journey-kilgore-japanese -->
 ![キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164829.jpg)
@@ -423,6 +447,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 <!-- /illustration:bof2-journey-stirs -->
+
+<!-- illustration:bof2-pu2014-89422-02-japanese -->
+![パティ (Patty) tells リュウ (Ryu) and ボッシュ (Bow) in 共同体 (TownShip) that she did not steal: she only took things away from bad people.](https://stat.ameba.jp/user_images/20140927/14/pu2014/f4/7b/p/o0360024013079794830.png)
+
+*パティ (Patty) tells リュウ (Ryu) and ボッシュ (Bow) in 共同体 (TownShip) that she did not steal: she only took things away from bad people.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
+<!-- /illustration:bof2-pu2014-89422-02-japanese -->
 
 キルゴア had sent ボッシュ into that house in the first place. He asks him to go in once more, because something is wrong with トラウト. リュウ (Ryu) and ボッシュ go alone, find a hidden cellar behind a mirror and free パティ. ボッシュ gets the ききみみずきん (M.Hood) back, and キルゴア lets the party keep it. Far away, the forest around ゲイト村 (Gate) withers. [diary entry of 2024-08-18](https://kiroe.hatenablog.com/entry/2024/08/18/171118), [playthrough part 37](https://lparchive.org/Breath-of-Fire-II/Update%2037/), [playthrough part 38](https://lparchive.org/Breath-of-Fire-II/Update%2038/).
 
@@ -700,11 +732,27 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 <!-- /illustration:bof2-journey-whalebell -->
 
+<!-- illustration:bof2-pu2014-89422-05-japanese -->
+![The whale グランパ at the beach near くじら岬. With the くじらベル of マイヨール the party can cross the sea on him.](https://stat.ameba.jp/user_images/20140927/14/pu2014/12/ff/p/o0360024013079795384.png)
+
+*The whale グランパ at the beach near くじら岬. With the くじらベル of マイヨール the party can cross the sea on him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
+<!-- /illustration:bof2-pu2014-89422-05-japanese -->
+
 He has slept ever since he swallowed a stone doll. After the fight with ムマ (Munmar) リンプー (Katt) hits his uvula, and グランパ wakes up. The cape was the whale himself. With the bell of マイヨール the party can call him on any beach and ride across the sea. [diary entry of 2024-08-25](https://kiroe.hatenablog.com/entry/2024/08/25/164822), [playthrough part 41](https://lparchive.org/Breath-of-Fire-II/Update%2041/), [playthrough part 42](https://lparchive.org/Breath-of-Fire-II/Update%2042/), [playthrough part 43](https://lparchive.org/Breath-of-Fire-II/Update%2043/), [playthrough part 44](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 
 ## [22437] ディース (Bleu)
 
 With the whale the party can look for ディース from the first game, who is not needed for the story.
+
+<!-- illustration:bof2-pu2014-92182-02-japanese -->
+![The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png)
+
+*The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
+<!-- /illustration:bof2-pu2014-92182-02-japanese -->
 
 <!-- illustration:bof2-journey-deisout-japanese -->
 ![In the cave of ディース (Bleu), リュウ (Ryu) hears that she has gone out.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163419.jpg)
@@ -721,6 +769,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 <!-- /illustration:bof2-journey-deisout -->
+
+<!-- illustration:bof2-pu2014-92182-04-japanese -->
+![ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.](https://stat.ameba.jp/user_images/20141004/18/pu2014/fa/e3/p/o0360024013087348971.png)
+
+*ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
+<!-- /illustration:bof2-pu2014-92182-04-japanese -->
 
 <!-- illustration:bof2-journey-deisjoins-japanese -->
 ![The message says that ディース (Bleu) has forced her way into the party.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163412.jpg)

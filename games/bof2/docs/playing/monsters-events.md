@@ -249,6 +249,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 The source marks these with OP. They have other values than the enemies of the same name later on.
 
+<!-- illustration:bof2-pu2014-29324-01-japanese -->
+![バルバロイ (Barubary) hits リュウ (Ryu), still a child, for 274 in the cave near ゲイト村 (Gate). Nobody can win this fight.](https://stat.ameba.jp/user_images/20140923/13/pu2014/11/f3/p/o0360024013075612451.png)
+
+*バルバロイ (Barubary) hits リュウ (Ryu), still a child, for 274 in the cave near ゲイト村 (Gate). Nobody can win this fight.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-pu2014-29324-01-japanese -->
+
 | Japanese | English | Lv | HP / AP | Atk / Def / Agi / Mag | EXP | Zenny | Type | Drops |
 | --- | --- | ---: | --- | --- | ---: | ---: | --- | --- |
 | ハーピー | Harpy | 9 | 140 / 0 | 48 / 0 / 0 / 7 | 64 | 80 | Air | やくそう (Herb) 1/256 |

@@ -554,6 +554,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2060/).
 <!-- /illustration:bof2-journey-queencured -->
 
+<!-- illustration:bof2-pu2014-26924-02-japanese -->
+![ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.](https://stat.ameba.jp/user_images/20141005/20/pu2014/80/cf/p/o0360024013088603262.png)
+
+*ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
+<!-- /illustration:bof2-pu2014-26924-02-japanese -->
+
 Only the exiled doctor ゲド can help. If リンプー (Katt) speaks to him she beats him with her staff, and if ニーナ (Nina) does the scene is a different one. He needs a mushroom from the top of his island. It makes the party small, and they go into the body of the queen to beat every monster there. The number of monsters in each room is fixed. As thanks they get the セラピの枕. [diary entry of 2024-09-15](https://kiroe.hatenablog.com/entry/2024/09/15/165841), [playthrough part 57](https://lparchive.org/Breath-of-Fire-II/Update%2057/), [playthrough part 59](https://lparchive.org/Breath-of-Fire-II/Update%2059/), [playthrough part 60](https://lparchive.org/Breath-of-Fire-II/Update%2060/).
 
 ## [22448] The memory of 大賢樹

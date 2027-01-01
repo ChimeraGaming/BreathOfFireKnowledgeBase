@@ -353,4 +353,22 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 The lone island can be reached with the flying town. In the Game Boy Advance version the whale can land there too, pu2014 writes. ([diary part 17](https://ameblo.jp/pu2014/entry-11937791589.html), [diary part 18](https://ameblo.jp/pu2014/entry-11939573743.html))
 
+## [22368] The music game in ナマンダ寺院 (Namanda)
+
+After デイジイ has been taken away, the party can play a music game in ナマンダ寺院 (Namanda), and the prize is the spell ド・ブンバ・ラ (Boombada).
+
+<!-- illustration:bof2-pu2014-32983-02-japanese -->
+![The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.](https://stat.ameba.jp/user_images/20141005/23/pu2014/ca/ea/p/o0360024013088884650.png)
+
+*The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
+<!-- /illustration:bof2-pu2014-32983-02-japanese -->
+
+The other side plays a part, and the player answers with A and B on the Game Boy Advance. pu2014 wrote down this order, in which * is the other side:
+
+`*-*-*-*-*A*B**-A*B*A**-B***B**AB****A--A`
+
+The writer is sure only of the last part, `***B**AB****A--A`, and needed about an hour. The game does not say whether a note was right. We have not tried it. The spell went to ニーナ (Nina) the first time, but pu2014 would rather give it to ステン (Sten), because he acts early. ([diary part 12](https://ameblo.jp/pu2014/entry-11935032983.html))
+
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

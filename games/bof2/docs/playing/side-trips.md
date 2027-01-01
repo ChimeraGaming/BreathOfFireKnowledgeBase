@@ -62,6 +62,22 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
 <!-- /illustration:bof2-pu2014-73743-16-japanese -->
 
+<!-- illustration:bof2-pu2014-73743-13-japanese -->
+![A visitor in 共同体 (TownShip) says how many やくそう (Herb) リュウ (Ryu) and his friends have bought. Here it is none.](https://stat.ameba.jp/user_images/20141015/22/pu2014/2e/46/p/o0360024013099238379.png)
+
+*A visitor in 共同体 (TownShip) says how many やくそう (Herb) リュウ (Ryu) and his friends have bought. Here it is none.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-13-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-14-japanese -->
+![A man in 共同体 (TownShip) says that he has never before seen people who were wiped out once. That is how often リュウ (Ryu) was beaten.](https://stat.ameba.jp/user_images/20141015/22/pu2014/2f/b6/p/o0360024013099238378.png)
+
+*A man in 共同体 (TownShip) says that he has never before seen people who were wiped out once. That is how often リュウ (Ryu) was beaten.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-14-japanese -->
+
 | Style | What it gives, by pu2014 |
 | --- | --- |
 | Normal houses | Cooking |
@@ -205,6 +221,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
 <!-- /illustration:bof2-side-maniro -->
+
+<!-- illustration:bof2-pu2014-12931-02-japanese -->
+![The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).](https://stat.ameba.jp/user_images/20140924/23/pu2014/87/c6/p/o0360024013077373317.png)
+
+*The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記05\_魔女の呪いを解いた). [Source](https://ameblo.jp/pu2014/entry-11929812931.html).
+<!-- /illustration:bof2-pu2014-12931-02-japanese -->
 
 Once on land he sells strong things. pu2014 found him southwest of ファマ村 (FarmTown) and bought several マルスの盾 there, which double the attack of one hero when used in a fight. [diary of pu2014, part 13](https://ameblo.jp/pu2014/entry-11936362053.html), [playthrough part 74](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
 

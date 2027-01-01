@@ -130,6 +130,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2090/).
 <!-- /illustration:bof2-journey-monstersgate -->
 
+<!-- illustration:bof2-pu2014-49200-02-japanese -->
+![In the story of バレリー she tells how she set out for the world above.](https://stat.ameba.jp/user_images/20141011/14/pu2014/e4/f0/p/o0360024013094407702.png)
+
+*In the story of バレリー she tells how she set out for the world above.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-02-japanese -->
+
 Her father gives her the ドラゴンズティア (Dragon's Tear) and sends her up into the world to look for the evil god. In ゲイト村 (Gate) she marries the priest ガナー (Ganer), and リュウ and ユア are born. When monsters break through the gate she turns into a dragon and closes it with her body. [diary entry of 2025-09-07](https://kiroe.hatenablog.com/entry/2025/09/07/155859), [playthrough part 89](https://lparchive.org/Breath-of-Fire-II/Update%2089/), [playthrough part 90](https://lparchive.org/Breath-of-Fire-II/Update%2090/).
 
 ## [22474] バルバロイ (Barubary)
@@ -167,6 +175,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
 <!-- /illustration:bof2-journey-barubaryback -->
+
+<!-- illustration:bof2-pu2014-49200-05-japanese -->
+![リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him.](https://stat.ameba.jp/user_images/20141011/14/pu2014/25/41/p/o0360024013094407701.png)
+
+*リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-05-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-00-japanese -->
+![バルバロイ (Barubary) praises the courage of リュウ (Ryu), who beat him alone, and tells him to go to the right and take the treasure.](https://stat.ameba.jp/user_images/20141015/22/pu2014/84/11/p/o0360028813099221468.png)
+
+*バルバロイ (Barubary) praises the courage of リュウ (Ryu), who beat him alone, and tells him to go to the right and take the treasure.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-00-japanese -->
 
 It is a test. In the playthrough he refuses every time, and the power is his. At the end of the way waits バルバロイ, the demon from the cave in which リュウ cowered as a child. He can be fought by the whole party or by リュウ alone. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 92](https://lparchive.org/Breath-of-Fire-II/Update%2092/), [playthrough part 93](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
 
@@ -221,6 +245,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
 <!-- /illustration:bof2-journey-whywhy -->
+
+<!-- illustration:bof2-pu2014-49200-06-japanese -->
+![リュウ (Ryu) runs through the explosions toward the old man at the end of the last hall.](https://stat.ameba.jp/user_images/20141011/15/pu2014/40/10/p/o0360024013094409682.png)
+
+*リュウ (Ryu) runs through the explosions toward the old man at the end of the last hall.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-06-japanese -->
+
+<!-- illustration:bof2-pu2014-49200-08-japanese -->
+![The text says that リュウ (Ryu) thinks of his friends.](https://stat.ameba.jp/user_images/20141011/15/pu2014/33/2d/p/o0360024013094411266.png)
+
+*The text says that リュウ (Ryu) thinks of his friends.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+<!-- /illustration:bof2-pu2014-49200-08-japanese -->
 
 He locks the friends of リュウ (Ryu) in crystal and breaks them one by one. リュウ runs at him alone through the explosions, and the old man turns into his true form. The power that リュウ won in the test brings his friends back. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 94](https://lparchive.org/Breath-of-Fire-II/Update%2094/).
 

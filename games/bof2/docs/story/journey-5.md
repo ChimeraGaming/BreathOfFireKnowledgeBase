@@ -206,6 +206,14 @@ He reads her thoughts aloud to draw out the resistance. ティガ (Tiga) goes to
 
 Two walls close on ランド while the party is chasing ハバルク (Habaruku).
 
+<!-- illustration:bof2-pu2014-70404-03-japanese -->
+![ランド (Rand) stands alone in the 大教会 shortly before デイジイ comes for him.](https://stat.ameba.jp/user_images/20141011/10/pu2014/b2/f8/p/o0360024013094223297.png)
+
+*ランド (Rand) stands alone in the 大教会 shortly before デイジイ comes for him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
+<!-- /illustration:bof2-pu2014-70404-03-japanese -->
+
 <!-- illustration:bof2-journey-randwall-japanese -->
 ![ランド (Rand) holds the walls of the trap apart in the 大教会 and thinks that this is the end for him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172618.jpg)
 
@@ -237,6 +245,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2082/).
 <!-- /illustration:bof2-journey-thatsmyboy -->
+
+<!-- illustration:bof2-pu2014-70404-04-japanese -->
+![リュウ (Ryu) at the moving floor in the 大教会. pu2014 steps first on up, left, left.](https://stat.ameba.jp/user_images/20141011/10/pu2014/4f/02/p/o0360024013094223890.png)
+
+*リュウ (Ryu) at the moving floor in the 大教会. pu2014 steps first on up, left, left.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
+<!-- /illustration:bof2-pu2014-70404-04-japanese -->
 
 He holds them apart and sends the others on. デイジイ comes back for him, pushes him out and dies between the walls. [diary entry of 2025-02-11](https://kiroe.hatenablog.com/entry/2025/02/11/190153), [playthrough part 82](https://lparchive.org/Breath-of-Fire-II/Update%2082/).
 
@@ -291,6 +307,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
 <!-- /illustration:bof2-journey-sollo -->
+
+<!-- illustration:bof2-pu2014-70404-06-japanese -->
+![In the past of ゲイト村 (Gate), アルハメル (Aruhamel) says that he has wiped out the memory of the villagers and that the village now belongs to his side.](https://stat.ameba.jp/user_images/20141011/10/pu2014/53/cf/p/o0360024013094223891.png)
+
+*In the past of ゲイト村 (Gate), アルハメル (Aruhamel) says that he has wiped out the memory of the villagers and that the village now belongs to his side.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
+<!-- /illustration:bof2-pu2014-70404-06-japanese -->
 
 Only the three eyes should be hit in this fight, because the old man can be saved. He is ガナー (Ganer), the father of リュウ, who vanished ten years ago. His magic takes everyone to 共同体 (TownShip) before the building falls. In the field of デイジイ now stands the earth shaman ソロ. The playthrough says that she only comes after at least twenty gifts of money in the ナマンダ寺院 before the 大教会. [diary entry of 2025-02-11](https://kiroe.hatenablog.com/entry/2025/02/11/190153), [playthrough part 83](https://lparchive.org/Breath-of-Fire-II/Update%2083/), [playthrough part 84](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
 
