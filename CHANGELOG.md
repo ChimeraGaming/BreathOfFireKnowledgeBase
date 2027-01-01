@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.40 - 2027-01-01
+
+- Added a page on the bosses of III in story order with places, HP, rewards, Japanese names and tactics, and 38 pictures.
+- Added 22 pages of a Japanese walkthrough of III as resources.
+
 ## 0.3.39 - 2027-01-01
 
 - Added a page on playing IV with the twelve masters and what they teach, fish and treasure trades, faerie village jobs, where the dragons are, the smith and special combos, with 24 pictures.

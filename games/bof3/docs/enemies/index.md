@@ -192,7 +192,7 @@ The loader copies drops, stats and resistances, initializes current stats from b
 
 ## [31410] Boss-specific state
 
-Ordinary attack application skips direct HP changes when enemy HP equals `65535`. This sentinel alone establishes neither effective boss HP nor whether a scripted fight can be won. The relevant boss handler and ending conditions need separate examination. [Source: `Battle_ApplyDamage`][apply-damage].
+Ordinary attack application skips direct HP changes when enemy HP equals `65535`. This sentinel alone establishes neither effective boss HP nor whether a scripted fight can be won. The relevant boss handler and ending conditions need separate examination. [Source: `Battle_ApplyDamage`][apply-damage]. The [Bosses](bosses.md) page lists the fights in story order with places, HP and items.
 
 <!-- illustration:bof3-gameplay-01027 -->
 ![Myria faces the party on a raised platform near the end of the story.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4V_wBeELLGqkpHc-lEoPzH0ahDMBaPPQ50C6YodvCewI-Da2UQzJ_ssMORRvWgBb46IG-LG4F6Yyp2McJBESHbWZr8zv3DSn97OWayb2RWd4O5QCSUakkKJoGuL3hRS_QVYnIKqD5ABrpy-E-kdievFlS9ZGIDSgPFEiNQfTcctRfuFw3_izD-0uT/s1440/ULES00193_01027.jpg)

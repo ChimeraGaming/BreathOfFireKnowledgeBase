@@ -2371,5 +2371,687 @@
     "evidence": [
       "https://game.daihouko.com/bof/3/bof3.turi.htm"
     ]
+  },
+  {
+    "id": "bof3-daihouko-characters",
+    "name": "ブレスオブファイア3 主要キャラクター紹介 (main characters)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.kyarakuta.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.kyarakuta.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Short Japanese introductions of the party.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.kyarakuta.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.kyarakuta.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-side-characters",
+    "name": "ブレスオブファイア3 サブキャラクター紹介 (side characters)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.sabukyara.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.sabukyara.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of side characters with the place and a short note on each.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.sabukyara.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.sabukyara.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-differences",
+    "name": "ブレスオブファイア3 前作との違い (changes from the earlier game)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.zensakutonotigai.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.zensakutonotigai.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese notes on what is new in III: skills, masters, genes, camp, formations, the faerie village and fishing.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.zensakutonotigai.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.zensakutonotigai.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-childhood",
+    "name": "ブレスオブファイア3 攻略チャート～幼年期～ (childhood walkthrough)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.cya-to1.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.cya-to1.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese step by step route from ダウナ鉱山 to 天使の塔.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.cya-to1.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.cya-to1.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-adulthood",
+    "name": "ブレスオブファイア3 攻略チャート～青年期～ (adulthood walkthrough)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.cya-to2.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.cya-to2.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese step by step route from ダウナ鉱山 to the last dungeon, which it leaves mostly to the player.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.cya-to2.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.cya-to2.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-play-notes",
+    "name": "ブレスオブファイア3 プレイメモ (play notes)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.playmemo.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.playmemo.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese diary from 2005 of testing levels, fishing and item drops for the site.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.playmemo.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.playmemo.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-weapons",
+    "name": "ブレスオブファイア3 武器データ (weapon data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.bukidata.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.bukidata.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of weapons and where to get them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.bukidata.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.bukidata.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-bosses",
+    "name": "ブレスオブファイア3 ボスデータ (boss data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.boss.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.boss.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese boss data with weak points, EXP, zenny, attacks, tactics and items. The last dungeon is left out.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.boss.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.boss.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-strong-enemies",
+    "name": "ブレスオブファイア3 強い雑魚敵の倒し方 (beating strong enemies)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.kyouteki.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.kyouteki.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tactics for strong enemies late in the game, from グミオウ to バーサーカー.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.kyouteki.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.kyouteki.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-armor",
+    "name": "ブレスオブファイア3 防具データ (armor data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.bougu.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.bougu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of armor with defense, weight, who can wear it, effects and where to get it.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.bougu.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.bougu.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-accessories",
+    "name": "ブレスオブファイア3 アクセサリーデータ (accessory data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.akuse.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.akuse.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of accessories with effects and places.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.akuse.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.akuse.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-items",
+    "name": "ブレスオブファイア3 アイテムデータ (item data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.aitemu.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.aitemu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of items with effects and places.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.aitemu.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.aitemu.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-item-locations",
+    "name": "ブレスオブファイア3 入手アイテムリスト (items by place)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.nyuusyuaitemu.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.nyuusyuaitemu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of the items in each place and where exactly they are.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.nyuusyuaitemu.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.nyuusyuaitemu.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-shops",
+    "name": "ブレスオブファイア3 店リスト (shop list)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.mise.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.mise.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese lists of what each shop sells and the prices.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.mise.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.mise.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-enemy-locations",
+    "name": "ブレスオブファイア3 モンスターデータ (enemy data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.syutugenmonsu.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.syutugenmonsu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of enemies with EXP, zenny, weak points, items, skills and where they appear.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.syutugenmonsu.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.syutugenmonsu.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-dragons",
+    "name": "ブレスオブファイア3 竜変身データ (dragon data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.doragon.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.doragon.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of dragon forms with the genes that make them.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.doragon.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.doragon.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-genes",
+    "name": "ブレスオブファイア3 ジーンデータ (gene data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.zi-n.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.zi-n.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese list of genes with AP cost, effect and where each is found.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.zi-n.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.zi-n.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-magic",
+    "name": "ブレスオブファイア3 魔法データ (magic data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.mahou.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.mahou.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of spells with AP, who learns them and at what level.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.mahou.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.mahou.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-skills",
+    "name": "ブレスオブファイア3 スキルデータ (skill data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.sukiru.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.sukiru.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of skills with AP, effect and the enemies they are learned from.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.sukiru.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.sukiru.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-masters",
+    "name": "ブレスオブファイア3 師匠データ (master data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.sisyou.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.sisyou.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese table of masters with stat changes, skills, places and conditions.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.sisyou.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.sisyou.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-faerie-village",
+    "name": "ブレスオブファイア3 共同体データ (faerie village data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.kyoudoutai.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.kyoudoutai.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A Japanese guide to how the faerie village grows and what the faeries do.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.kyoudoutai.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.kyoudoutai.htm"
+    ]
+  },
+  {
+    "id": "bof3-daihouko-useful",
+    "name": "ブレスオブファイア3 役に立つデータ？ (useful data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/3/bof3.yakude-.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/3/bof3.yakude-.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese notes on training ベイト, タイドパレス, the effect of おまじない and item drop rates.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/3/bof3.yakude-.htm",
+    "limitations": [
+      "The steps and figures were not tested in the game.",
+      "No author is named on the page."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "https://game.daihouko.com/bof/3/bof3.yakude-.htm"
+    ]
   }
 ]

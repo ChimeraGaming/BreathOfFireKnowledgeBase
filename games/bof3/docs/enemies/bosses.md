@@ -1,0 +1,481 @@
+# [31420] Bosses
+
+This page lists the bosses of Breath of Fire III in story order, with the place of each fight. English names, places, items and skills follow SLTE's [illustrated walkthrough](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-1.html) at ArrPeeGeeZ. HP, EXP and zenny are from [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/bosses/), which says its data came mostly from mining the game's files. Japanese names and tactics are from GAME大宝庫, its [boss data](https://game.daihouko.com/bof/3/bof3.boss.htm) and its walkthrough for [childhood](https://game.daihouko.com/bof/3/bof3.cya-to1.htm) and [adulthood](https://game.daihouko.com/bof/3/bof3.cya-to2.htm). They were matched by the place of each fight. Nothing was tested in the game.
+
+An empty cell means that the sources give nothing. A skill in the Learn column can be learned with Examine.
+
+## [31421] Mt. Glaus and McNeil Manor
+
+<!-- illustration:bof3-boss-nue-cabin -->
+![Nue attacks Ryu, Teepo and Rei outside the cabin on Mt. Glaus.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfIzOu3BKQFqzprE-_KUloseuY5clVKPazTo8FR6Eu72emFM0ZN6Tl6BVjEovXzC8Q_4KrDcNrROPoXm187H1ywwPt3oL5UGn3vn1mi3nxOPGMol_xvLlvfHohE_Co0sMcS2fwA8H3L01JLKaJJSJnhc5xvxyxZ3w5QqlglRgtyPbkHOgsOxmA0NJX/s1440/ULES00193_00079.jpg)
+
+*Nue attacks Ryu, Teepo and Rei outside the cabin on Mt. Glaus.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html).
+<!-- /illustration:bof3-boss-nue-cabin -->
+
+<!-- illustration:bof3-boss-nue-cave -->
+![Nue, wounded and bleeding, fights Ryu, Teepo and Rei in its cave at Mt. Glaus.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhChyi7AjNo6mA5mYJjHQhNXoxktR2jWAA7_eXDIqN5FIWAa1ODBUjNbSTMDAiiuKVBcMiWj83zABlUyEQoehiPW_3QxCH00yAx2PsRkaQPi5DDBdy4o4tAfhnPKRfEX7A8xukLS-KO81VUGUjfN9HnlrOr95XQ9FtKXfzVLIFfYFOW8qGhofdgx6r1/s1440/ULES00193_00089.jpg)
+
+*Nue, wounded and bleeding, fights Ryu, Teepo and Rei in its cave at Mt. Glaus.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html).
+<!-- /illustration:bof3-boss-nue-cave -->
+
+<!-- illustration:bof3-boss-pooch -->
+![Pooch, the guard dog, blocks the way of Rei, Teepo and Ryu in the grounds of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfmNufpKE8b8TAdOVIyoVK3WrWqF7HzLBiQqZvVcXrDuPVCeMWlXYW6Lgf1_XGEt6e_-u7WlfX-6aAhl5VMzZ-pbpTzOTGNmwOY7Lrcu1dUSb4gPLw5cUjW2qiHeqbZjZJgd4HyjLJqT6AcpqcVLlPjz4-pxTBajPsnyZbJ57PorWOXb80ZaDul0g_/s1440/ULES00193_00128.jpg)
+
+*Pooch, the guard dog, blocks the way of Rei, Teepo and Ryu in the grounds of McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-6.html).
+<!-- /illustration:bof3-boss-pooch -->
+
+<!-- illustration:bof3-boss-rocky -->
+![Rocky, a giant chicken, fights Ryu, Teepo and Rei in the chicken coop of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd12lmWSQJoU0FN2vwDve7sqGmw2WpFo7JMuAqPLLce-Ffcdd-vgyrobDBfuW_wcBiXTfdoZHwnabMAjuvekHbve0dj_HqngsOWDZ71IYZNfAMt9J2MGIc0wMxxbIG4iJvhxEM3aoJagWKYAhy8_B9EBnyTufYWnFZgMys34kSTL6SXO1t78KvOdMM/s1440/ULES00193_00132.jpg)
+
+*Rocky, a giant chicken, fights Ryu, Teepo and Rei in the chicken coop of McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-6.html).
+<!-- /illustration:bof3-boss-rocky -->
+
+<!-- illustration:bof3-boss-torast -->
+![Torast, a ghost of the McNeil family, fights Teepo and Ryu in McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijXYnLaoWVxyoQ5XOI2klyTkdfCq9wep2Lfn3UkMQFTZ3C2C9JkwS__RwzA4xjcZz_L_F7EG5IVf4BNva784zrf068KSW55_Tk3Al10S6gEjyN6oVpqnVGHfrPFUyY3NALWRUxorGcc0rz0WpSGKTpejx2hC0j6bhuSQjXEvsRJkgQEuo8t2J9D9Wv/s1440/ULES00193_00139.jpg)
+
+*Torast, a ghost of the McNeil family, fights Teepo and Ryu in McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
+<!-- /illustration:bof3-boss-torast -->
+
+<!-- illustration:bof3-boss-kassen -->
+![Kassen, a ghost of the McNeil family, fights Teepo and Ryu on the balcony of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1TLXnUXLWiZFgfQ4hniY2cYA7yk3QnFathI5XVpj4kESME6gN9w816Eb3UEOGjIeTkhd6GIZ8Z1izHM3-P47U1qubrA1lbcKGH0YFSKUpD_4uG9XBnnaLZ_Po0-jgPJm66eCZ1CEwqmduu0ZdLH4t2oQoyRu-kWaH3CIipFk7HYqrXvev0Jt-PMQF/s1440/ULES00193_00143.jpg)
+
+*Kassen, a ghost of the McNeil family, fights Teepo and Ryu on the balcony of McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
+<!-- /illustration:bof3-boss-kassen -->
+
+<!-- illustration:bof3-boss-galtel -->
+![Galtel, a ghost of the McNeil family, stops Ryu and Teepo near the stairs in McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWK8S5jKVLbwxq-YWoDrXy6QMNyn25NbXlHRu1kzOGPANKO_kuefGAckmdEbzbPcEU44vvZbedZia53ByQlzn2aRGWAYjwyJYva2KfK5AJu1Lv_uD_-hyjQdAx1lYvzjw1_36WXEQFPXCsW1XaQbBzWQnCc4eDAnDvR_gphdwYozOb4SC3hfqURcwZ/s1440/ULES00193_00145.jpg)
+
+*Galtel, a ghost of the McNeil family, stops Ryu and Teepo near the stairs in McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
+<!-- /illustration:bof3-boss-galtel -->
+
+<!-- illustration:bof3-boss-doksen -->
+![Doksen, a ghost of the McNeil family, fights Ryu and Teepo in a hallway of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ5h1M_JuNOsgpSIHfmquhx_bs-SGtCYCovEcRqc2Kz3h7N9Pcg7xCq_1ddX2TBJ2_wyEWH-4415OpC8lGt1wsJqLb16aa0tAhuEGvwzmhir9Hs7aQQ0QluXQOZMFZzoiQgpbzEjU9Gf-oO19PTWYajqE8Jne_YHkcLOLzjxTDT9jVb4esCEsrK_s0/s1440/ULES00193_00149.jpg)
+
+*Doksen, a ghost of the McNeil family, fights Ryu and Teepo in a hallway of McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
+<!-- /illustration:bof3-boss-doksen -->
+
+<!-- illustration:bof3-boss-amalgam -->
+![Amalgam, five McNeil ghosts in one body, fights Ryu, Teepo and Rei in McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_6_7Ngzf0fazlSQTQJ2ak96MbBOJRvflXtx3aKeGrIt-IfoVMiYEuBAXKBNluCbGSWQcF2hGygSEr2OY4O96InOHKga4RGyqj3tnKLtfLpb6mJP6-sEC0fFzytiH0SWjBrM70e2k3DB8-sLXkoG6wbLRIlF6vBcYSox58NVkI8yuGJoOoKtNmNCnF/s1440/ULES00193_00164.jpg)
+
+*Amalgam, five McNeil ghosts in one body, fights Ryu, Teepo and Rei in McNeil Manor.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
+<!-- /illustration:bof3-boss-amalgam -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nue (ぬえ) | Cabin on Mt. Glaus | 140 | 95 | 20 | Power Food |  |  | [part 4](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html) |
+| Nue (ぬえ) | Cave at Mt. Glaus | 280 | 95 | 50 | Power Food |  |  | [part 4](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html) |
+| Pooch (ポイチ) | Grounds of McNeil Manor | 250 | 55 | 10 | Vitamin |  | Snap | [part 6](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-6.html) |
+| Rocky (ヒヨちゃん) | Chicken coop of McNeil Manor | 270 | 85 | 0 | Life Shard |  | Jump | [part 6](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-6.html) |
+| Torast (トラスト) | McNeil Manor | 120 | 32 | 8 | Magic Shard |  |  | [part 7](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html) |
+| Kassen | McNeil Manor | 55 | 37 | 20 | Magic Shard |  |  | [part 7](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html) |
+| Galtel | McNeil Manor | 150 | 35 | 4 | Magic Shard |  |  | [part 7](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html) |
+| Doksen | McNeil Manor | 140 | 46 | 24 | Magic Shard |  |  | [part 7](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html) |
+| Amalgam (コンガーマリト) | McNeil Manor | 550 | 210 | 200 | Magic Shard |  |  | [part 7](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html) |
+
+SLTE writes that the Magic Shards of Torast, Kassen, Galtel and Doksen cannot be stolen.
+
+## [31422] Cedar Woods to the Contest of Champions
+
+<!-- illustration:bof3-boss-balio-sunder-woods -->
+![Balio and Sunder, the horse brothers, face Rei, Teepo and Ryu in Cedar Woods.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikR6mmxm3sJpJfjHokwP1brch_ZuRymYtdt81N79njVNhJ8Df7DcShJnIM3CRWrg2jAfNe-NX8gQJmuzrVDdZ9IaDwIVkbcKPd5IkRzY92og8dN4HGGqRL1AwezZJJhBgsNYpnbgUXSR3Rrycue3wsHUkvTe4eZjPN9262ldZ-9F7Ck9KB1imbddEI/s1440/ULES00193_00182.jpg)
+
+*Balio and Sunder, the horse brothers, face Rei, Teepo and Ryu in Cedar Woods.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-8.html).
+<!-- /illustration:bof3-boss-balio-sunder-woods -->
+
+<!-- illustration:bof3-boss-balio-sunder-wyndia -->
+![Ryu fights Balio and Sunder alone in the dungeon of Wyndia Castle. Nina lies unconscious behind them.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWCrujsslWK9v7Er_Ps3jQvxVQrl93pEca-pw2tp6DLH5N7PUgFK_9slXEAvL4NkX43O_ls5_KQ496lGSYlUhXm9auGnuGdDdeqUle2WZewcgDugmD4Q7SGv6XPFDlZ6AebTaNl1o5XPDg_85QNpEVdhYxMR5PitVjnKqp7dRXQJrDVdbSQc1ulmm8/s1440/ULES00193_00210.jpg)
+
+*Ryu fights Balio and Sunder alone in the dungeon of Wyndia Castle. Nina lies unconscious behind them.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-10.html).
+<!-- /illustration:bof3-boss-balio-sunder-wyndia -->
+
+<!-- illustration:bof3-boss-mutant -->
+![Mutant, a plant creature, fights Ryu as a dragon, Nina and Momo in the Dump.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbsAsiSYLpCeSujbD1Y6a29kRjHHmNKDaoSRUyypA7O5LcnPydGRfEOZaXie_jIBfaDZyagbBiV_q0XXaSzMZKoiLnIKOtu0j84H8qYN6OMFtkuj4KqGnsksFxks__UCFNeyuRNWIdOHpw81wu5JcyoCyugVMFVmQCDqmoZOvyugiyuOqvyAUhxlnH/s1440/ULES00193_00329.jpg)
+
+*Mutant, a plant creature, fights Ryu as a dragon, Nina and Momo in the Dump.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-15.html).
+<!-- /illustration:bof3-boss-mutant -->
+
+<!-- illustration:bof3-boss-claw -->
+![Claw of Team Patrio faces Nina over the lava in the Hall of Fire in Genmel. Each fighter stands on a platform held up by a Dodai.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dwomYs62jwnrI0hyIVym06ddcSZnj4Bzfabr9WWMaAVqNkpDunf2zjpheWDN2DpjocHo7IBIESMVpL-7_BR_pG7Im1nI_-LAQsil6Y0-Bg_XEFzDYP8cVh7VUhOKnCv4fGNTQTZNRcSJV34VZyh2qqkO2qp6539R2YdPiDtHPgY3sHhv0giPypgu/s1440/ULES00193_00352.jpg)
+
+*Claw of Team Patrio faces Nina over the lava in the Hall of Fire in Genmel. Each fighter stands on a platform held up by a Dodai.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
+<!-- /illustration:bof3-boss-claw -->
+
+<!-- illustration:bof3-boss-cawer -->
+![Cawer of Team Patrio faces Nina over the lava in the Hall of Fire in Genmel.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWAGh0uyTphniT2Ym-8gha5jFAEhJtlLZBbFbb3b9mHJHEHDcSRVEvg-mLQuZxx_ahYeEnqVJfCRuYkvNzTzwVgWcQy2LCZaeY5KwuJLOcg31t3TOhN3qMC-HDNO0WPdD4UqnAf-bwle0AeYBSDP-bpthl_MT0RuDk1efhzdKmCXbL9Zu6UAe0z5W-/s1440/ULES00193_00353.jpg)
+
+*Cawer of Team Patrio faces Nina over the lava in the Hall of Fire in Genmel.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
+<!-- /illustration:bof3-boss-cawer -->
+
+<!-- illustration:bof3-boss-patrio -->
+![Patrio, the leader of his team, faces Nina over the lava in the Hall of Fire in Genmel.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqSA7jf6DpaqAzMdTNczHd-Kn2qZSY0sTIxTExhMWAzALIxBRm3xpURM6nB9F7xg0Sdol1dFAI4mDHIV6BeQt3Z0fRs1Oc7D6JMZQwjSfcuhnG9eEyQ840foR6Vg3pvt6c-WPfCFj1gz6oj9yVh6HKsZfQrUJvx1OQioGtd12qWvaK3F_e94x_B2zU/s1440/ULES00193_00354.jpg)
+
+*Patrio, the leader of his team, faces Nina over the lava in the Hall of Fire in Genmel.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
+<!-- /illustration:bof3-boss-patrio -->
+
+<!-- illustration:bof3-boss-emitai -->
+![Emitai stands behind his two Golems in the Null Magic Hall in Genmel, across from Nina, Momo and Ryu.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrvAPJmIUR94MTWWwJN3JJ72Huc1gQLx955ezFYkQaI4gNr7sjGRRbZzYQJKwHya624q5GaElZdw-WsKdZ5dnl2-6soI3QfRGGue-Cf7I5clyOBP8avlH7EH4l5GmThqI-stKAlNexnn3U9oXdMXhsVzpCKWzZOqyIJoK4i0RILR2x4wTtd-cnaSlZ/s1440/ULES00193_00362.jpg)
+
+*Emitai stands behind his two Golems in the Null Magic Hall in Genmel, across from Nina, Momo and Ryu.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
+<!-- /illustration:bof3-boss-emitai -->
+
+<!-- illustration:bof3-boss-garr-arena -->
+![Garr fights Ryu, who has turned into a dragon, in the last match of the Contest of Champions in Genmel.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDLMbKDPvVusc7oIX3_LblC5FO2N95hW_7WivvzZtaaWIN_CAzS4dZwp-_ETZBNVtR-q4YTDX79j2EJmAJ-sRxFMnLEz65bfMODeCVrQFiuH377qYcg62PF6qzCvc4HCUnpJWPZYgPxBlKSqANPOZPoum07Fd4gcMEt3x2-DKYpH-MhSr_wMz-6EHF/s1440/ULES00193_00369.jpg)
+
+*Garr fights Ryu, who has turned into a dragon, in the last match of the Contest of Champions in Genmel.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
+<!-- /illustration:bof3-boss-garr-arena -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Balio and Sunder (バリオ, サント) | Cedar Woods |  |  |  | Protein, Life Shard |  |  | [part 8](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-8.html) |
+| Balio and Sunder (バリオ, サント) | Dungeon of Wyndia Castle |  |  |  |  |  |  | [part 10](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-10.html) |
+| Mutant (ミュートプラント) | Dump | 550 | 600 | 300 |  |  |  | [part 15](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-15.html) |
+| Claw (クロー) | Hall of Fire, Genmel | 250 | 150 | 200 | Silver Knife | Speed Boots | Blind, Double Blow | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Cawer (カウワー) | Hall of Fire, Genmel | 250 | 165 | 70 | Dream Ring |  |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Patrio (パトリオ) | Hall of Fire, Genmel | 300 |  |  | Scale Mail | Claymore |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Dodai (ドダイ) | Hall of Fire, Genmel | 2,100 | 3,000 |  |  |  |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Emitai (エミタイ) | Null Magic Hall, Genmel | 600 | 400 | 300 | Mage's Robes | Magician Rod |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Two Golems (マッスルゴーレム) | Null Magic Hall, Genmel | 750 |  |  | Life Shard |  |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Garr (ガーランド) | Last match, Genmel |  |  |  |  |  |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+
+- The first fight with Balio and Sunder cannot be won. In the second, Nina lies unconscious at first. Once she wakes up and runs away, enough damage makes the brothers flee.
+- In the Hall of Fire the party fights one at a time. Beating a Dodai, the strong man who holds up a platform, ends the whole match at once.
+- No magic works in the Null Magic Hall. Ryu can still turn into a dragon. If Emitai falls first, his Golems lose control and hit each other.
+- Garr in the last match ends the fight with a very strong Lucky Strike. The story goes on after the loss.
+
+## [31423] Maekyss Gorge to Angel Tower
+
+<!-- illustration:bof3-boss-stallion -->
+![Stallion fights Garr, Ryu and Momo at Maekyss Gorge.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdkcGbEvKm_i68d1QPXebw0gDccCOvjfh02jYvrmnVpZ4u56Z1u0vMkqIYYK0sgtlYj7BKO4cJnO9oqSPdqdpwRxAzXe0-xjGVQeuHc1o98Ib_A603Dp_DLJLJHhC1WPShK6eJJSqX7gL2obb4Mh6rj2_PjQQ3eW7hJ1RuDwqz_FjTswULVVfshgUN/s1440/ULES00193_00388.jpg)
+
+*Stallion fights Garr, Ryu and Momo at Maekyss Gorge.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html).
+<!-- /illustration:bof3-boss-stallion -->
+
+<!-- illustration:bof3-boss-zig -->
+![Beyd faces Zig in Rhapala while Shadis watches. Ryu, Momo and Garr can help Beyd when Zig is not looking.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDzwtMh_2LCT7bl4t9QQ-hK2808Punp00j5yQab1wqbTS-Uw_OcxrfGM5aI2lJgwLABgwdqojVYacc6sETeksccoow0immXKn6TOjPRqw79hItvmkTgvt7KQCo_EXb7F17DMhlnsbXDzoEIUmj6idfbU9K1--uH3VAriw5xbGgH7GVYD81_5DoHo4L/s1440/ULES00193_00441.jpg)
+
+*Beyd faces Zig in Rhapala while Shadis watches. Ryu, Momo and Garr can help Beyd when Zig is not looking.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-18.html).
+<!-- /illustration:bof3-boss-zig -->
+
+<!-- illustration:bof3-boss-gazer -->
+![Gazer blocks the way of Ryu, Nina and Momo in the Lighthouse.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDfIbWcQfLtpgVSpmXXvbxGKnLE97BAvLwxnD-8bCRP29EJMc9S8tXnIeUJ_8vvzs_AmFy8oESSg8guFVm6uhYZreo-2fFELLDsJ3QcO_F15oMckmJLhoYcpTN1BTq6wfJFRy8iMnpvGCAu27FfcIQiERaciKqqGB-GF68_RUnkRBu70UfT7jabj-e/s1440/ULES00193_00462.jpg)
+
+*Gazer blocks the way of Ryu, Nina and Momo in the Lighthouse.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html).
+<!-- /illustration:bof3-boss-gazer -->
+
+<!-- illustration:bof3-boss-dolphin -->
+![Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9CDLXERlvBb9vCF_VaETygtphY0rxg8SGzbT2Xonl_eoFCqYK_yEVy2yvJNYQVpvjz7R5um-nEhz17yxqlVaS30oCnAdMCvBIC-WNbMjKL8hYWyJRhacPHWbxJSaYEetr4XOzyO8IlR_kXjm5e_6MnXxlewdzgRk70caeNNb9sHsq3H9CSXNDLI95/s1440/ULES00193_00476.jpg)
+
+*Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html).
+<!-- /illustration:bof3-boss-dolphin -->
+
+<!-- illustration:bof3-boss-gisshan -->
+![Gisshan stands on the path between Charyb and Scylla in the lava of Mt. Zublo, facing Garr, Ryu and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCzXQneoXW0v6lI-1fJl80RlqpWTEINwyiTcedfa_RyapUYYVU5mAbiflZf8B6Sh2b5pBmoYwVXzAdprAH2Z-qAdSFlFtvsoWxfZdxHsM4-vvwObJ1gRG8ffpacaky3YYm-p7dKBfj0yV6rkvyI0OlTT6BgE9J4VAJVtXEw07iNBsRKe-hj5NikSx8/s1440/ULES00193_00493.jpg)
+
+*Gisshan stands on the path between Charyb and Scylla in the lava of Mt. Zublo, facing Garr, Ryu and Momo.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-20.html).
+<!-- /illustration:bof3-boss-gisshan -->
+
+<!-- illustration:bof3-boss-garr-tower -->
+![Garr attacks Ryu, who has turned into a dragon, beside the stone monuments under Angel Tower.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt5PagXVwyBCxIE27RN2KhAS4sXlEsixBJhPcVEISw3OWzjHgia-EASuf4I_ixGbduXLKDw2Rb-gkTeIjH72QK-hp8y8d1jfYREPfWJpV7VOWSw-MVeufWElA7GZ6smm5OZRkplLD_HAaQvfXiWEMxDjLUmE4HdcMX3X0BVqLDzB_NZNZPD5JeJKxj/s1440/ULES00193_00523.jpg)
+
+*Garr attacks Ryu, who has turned into a dragon, beside the stone monuments under Angel Tower.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-22.html).
+<!-- /illustration:bof3-boss-garr-tower -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Stallion (スタリオン) | Maekyss Gorge | 1,500 | 800 | 500 | Life Shard | Holy Mantle |  | [part 16](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html) |
+| Zig (ジグ) | Rhapala |  |  |  |  |  |  | [part 18](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-18.html) |
+| Gazer (ゲイザー) | Lighthouse | 1,200 | 1,500 | 1,000 | Wisdom Fruit |  |  | [part 19](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html) |
+| Dolphin (かんさいイルカ) | Shore of the faerie village | 1,200 | 900 | 200 | Fish-Head |  | Intimidate | [part 19](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html) |
+| Gisshan (ギシャボルゴ) | Mt. Zublo | 800 | 500 | 1,000 | Waistcloth | Magician Rod |  | [part 20](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-20.html) |
+| Charyb and Scylla (アービィ, ルーファス) | Mt. Zublo | 1,000 each |  |  | Power Food | Protein | Snap | [part 20](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-20.html) |
+| Garr (ガーランド) | Under Angel Tower | 300 | 400 | 0 |  |  |  | [part 22](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-22.html) |
+
+- Before Stallion, three Bullies with 200 HP each attack at the bridge in Maekyss Gorge.
+- Zig fights Beyd (ベイト), whom the party has trained. If the party acts while Zig is watching Beyd, the fight ends and has to be done again.
+- Ryu fights Garr alone under Angel Tower, and this fight has to be won. It is the last fight of Ryu's childhood.
+
+## [31424] Dauna Mine to Cliff
+
+<!-- illustration:bof3-boss-dragon-zombie -->
+![Dragon Zombie attacks Ryu and Garr beside the rails in Dauna Mine.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipSHqQ5urBvV-27WWVUdVkTmpcP4F71LpOl9a2FxVuKZgAq9ymryNZEm-K3OG36ElmGKYgWOA1v2qyQVLMbKV_I4zTYmdxvwI35KKMOuwxuY3rDPZgEusexRkUTESr_XSzAhUBsBP6O7BYm_FVq4BTyCl6WyCh5S2XgasfOeiqVIBLCfRLmvFLA97k/s1440/ULES00193_00547.jpg)
+
+*Dragon Zombie attacks Ryu and Garr beside the rails in Dauna Mine.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-23.html).
+<!-- /illustration:bof3-boss-dragon-zombie -->
+
+<!-- illustration:bof3-boss-weretiger -->
+![The Weretiger stands before Ryu and Garr on Ogre Road.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKlaBOOYtjjlClWA57yxraHSk41Bv7iBCoN-HRyDVPRJA8tuqxIHhgxfY1cNm-hMAY9R6fefT397wWQgQJH7NPGZiDKixSSfNxW2BnWYR2NSfEJmbge3xj3C6D0EWWNgsIInpj3mZQtGoqop-ZshIW7HCkuuFt19o-bz9jOyE6Ray1JijhtVjGHZj4/s1440/ULES00193_00572.jpg)
+
+*The Weretiger stands before Ryu and Garr on Ogre Road.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-24.html).
+<!-- /illustration:bof3-boss-weretiger -->
+
+<!-- illustration:bof3-boss-mikba -->
+![Mikba, the boss of Syn City, shows his true form to Nina and Ryu at the Checkpoint. Rei lies beside them.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsROUz6QVEkkKqtVG7c6NQQviH8kRiCKuPL-5-HTAnZpz7O9KtaJTXy44v_VsgpL14ERbS6IbjwpH9AAsVV_7oNCbQrU2ev2s2Bd4XNA3aiyXceCHt99D8e4SuK7mMHsz25cZHHbItqCUslivdGJc-bx8M8_PUZtObjY6W_fs8X6aIEvH1-XHhJz6-/s1440/ULES00193_00600.jpg)
+
+*Mikba, the boss of Syn City, shows his true form to Nina and Ryu at the Checkpoint. Rei lies beside them.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-25.html).
+<!-- /illustration:bof3-boss-mikba -->
+
+<!-- illustration:bof3-boss-huge-slug -->
+![Huge Slug crawls out of the floor in the Plant before Rei, Ryu and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiankYZMWfHvujbExRhYlTiRXXVpUvZoq_KU8_88UB_ArJckPmmgnbEBMdUdgFPMd4-ODezNa-iDlD3BLybBXAtdxNwrku3iPxkH8bmT191WtLvK6mjMJL4igBokT4ig2F3VZ5SLNaV3OYRahSg_WhTZsHtkoVyxdtdsahmbNF72rB_5s_x2EyAVxCk/s1440/ULES00193_00639.jpg)
+
+*Huge Slug crawls out of the floor in the Plant before Rei, Ryu and Momo.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-27.html).
+<!-- /illustration:bof3-boss-huge-slug -->
+
+<!-- illustration:bof3-boss-shroom -->
+![Shroom, with a cap like a brain, fights Rei, Ryu and Momo in the Plant.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrh3n38uvoqGa10r06o0NXL2mWbVAAvutow_aUIQbteqZDBHFlqPQgw3XzDELWU6GOsipAs_LVlx5qXfAZpSwuj8mZKyRhy6skw5De5Jpv0cuYz2-ZtqVVMZ8EHnoHpyr4CkCho0N3-9Y__tWd_A2jxlniG2E0pcC5MX6fQhrSzds3Qn90l3jzHiKe/s1440/ULES00193_00649.jpg)
+
+*Shroom, with a cap like a brain, fights Rei, Ryu and Momo in the Plant.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-27.html).
+<!-- /illustration:bof3-boss-shroom -->
+
+<!-- illustration:bof3-boss-gaist -->
+![Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgILDmvekhOfB_xK4XET4n38kHeMeBHytos0SpiQyvC5wm0qW19gvg6OzYJwzUyOdOOgicvjtODCGdSTqyzKk5gWYPS4aQVoGmuXrx43GvaBWTsZF8cf8pNqukSdadGHyspFbJPJGLJeEoxLhM7amRgmW1HbSCov0RH6GiBhUPJoz6WUOU8O3FTq3VH/s1440/ULES00193_00695.jpg)
+
+*Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html).
+<!-- /illustration:bof3-boss-gaist -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dragon Zombie (ドラゴンゾンビ) | Dauna Mine | 2,500 | 1,000 | 300 | Power Food | Dragon Tear |  | [part 23](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-23.html) |
+| Weretiger (ワータイガー) | Ogre Road | 930 | 0 | 0 |  |  | Snap | [part 24](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-24.html) |
+| Mikba (ミクバ) | Checkpoint | 2,500 | 3,000 | 1,500 | Silver Mail |  | Multistrike | [part 25](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-25.html) |
+| Huge Slug (おばけなめくじ) | Plant | 2,500 | 2,100 | 300 | Vitamins |  |  | [part 27](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-27.html) |
+| Shroom (キノコルゲ) | Plant | 3,000 | 3,900 | 300 | Wisdom Fruit | Wisdom Ring | Lavaburst | [part 27](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-27.html) |
+| Gaist (ガイスト) | Cliff | 2,500 | 1,000 | 500 |  |  |  | [part 29](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html) |
+
+- The Weretiger runs away after enough damage.
+- Rei starts the fight with Mikba unconscious. If he is revived he turns into the Weretiger and hits both sides.
+- Fire takes away the coating of Huge Slug. Until then most physical attacks miss.
+- Ryu fights Gaist alone. Flare from the two torches, with 500 HP each, heals Gaist. The Beast Spear is found by looking at his remains.
+
+## [31425] Steel Beach to the Desert of Death
+
+<!-- illustration:bof3-boss-angler -->
+![Angler, a giant fish, faces Ryu, Garr and Nina on Steel Beach.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkISW2xVJx4BfJ1kC8s6HumQbL-4L6FUBS5uN1YYTgxGaFW7uWevF7FhLoGkp5lAf2GMDMUHoEbuP2cXLdFjGXX38HSuCw4BG3yTWdr0c0ZfLQg1_RgPMu1fWuNf1GEhJjDa7sPfQTPui6OWofE5CmUi3j0vJbj3rgE1WrlZv7iIOY8TPnildwsQk-/s1440/ULES00193_00730.jpg)
+
+*Angler, a giant fish, faces Ryu, Garr and Nina on Steel Beach.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-30.html).
+<!-- /illustration:bof3-boss-angler -->
+
+<!-- illustration:bof3-boss-ammonite -->
+![Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggwcCt3Gc2ooy8dhoCE1Twqi-pLraECXPTQd8wSKsuYlAsDWnaJbTXhgp8RdWzTDQm4VJccBEG_rAonsO1ftPXUPWPMqmXqXmPN96ATEymNfsKVGUkLuWOrypFIiAmvdgU6rIr-IEHmtlnYbFdIbrHVVsUWldTXRC6HLBuK6Gryy7vIuN_sjBitOJC/s1440/ULES00193_00790.jpg)
+
+*Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-32.html).
+<!-- /illustration:bof3-boss-ammonite -->
+
+<!-- illustration:bof3-boss-elder -->
+![The elder of Dragnier has turned into a dragon and tests Ryu, Nina and Momo under the village.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCTq4cQcevrE15SEp5gU_cNxF0vvA7Te86R5BwQH3yVrt_TyuRTOjGxDfh8BHWcQYirhu9ttsIXwkMl9hjS-32i2fpWG7fDX5BNVsBtgn3YbXF2v2ZKMOGOXZoSJAvP249CcE0VZKRk8u06HtPXTKUV9OWcmZ2TLNJ5QzvYiISWLp4Ei9tEYGVxNS_/s1440/ULES00193_00857.jpg)
+
+*The elder of Dragnier has turned into a dragon and tests Ryu, Nina and Momo under the village.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-36.html).
+<!-- /illustration:bof3-boss-elder -->
+
+<!-- illustration:bof3-boss-manmo -->
+![Manmo blocks the way of Ryu, Rei and Nina in the Desert of Death.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibwGTgOagalTd2EznXAu4dJLUux5MoygCHzu_j0SqcsqTXRoD-VvgBpixxwgl5d42az6bVQODII3RsZxoODpTrHS8rM9GVQJ89cpViR2mLoINgcIY5-0LPbaQTwqhGhJ_ISF7BYP8uQH_rRrY1OAMfSw1m7QTXrFbVYm9e4nO8yE4mlVtsIyXqFO0b/s1440/ULES00193_00886.jpg)
+
+*Manmo blocks the way of Ryu, Rei and Nina in the Desert of Death.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html).
+<!-- /illustration:bof3-boss-manmo -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Angler (アングラ) | Steel Beach | 3,000 | 3,000 | 200 | Fish-Head |  | Bone Dart | [part 30](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-30.html) |
+| Two Ammonites (アンモナイカ) | Bow of the Black Ship | 2,500 each | 9,000 | 1,000 | Moon Tears |  |  | [part 32](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-32.html) |
+| Elder (エルダードラゴン) | Under Dragnier | 5,000 | 6,000 | 0 | Dynamite |  | Double Blow | [part 36](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-36.html) |
+| Manmo (マンモ) | Desert of Death | 3,000 | 6,000 | 1,000 | Power Food | Aries Glove |  | [part 38](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html) |
+
+- Ryu cannot turn into a dragon in the fight with the Elder.
+- GAME大宝庫 gives 4,500 EXP and 500 zenny for the Elder, not 6,000 and 0. Its figures for アンモナイカ, 4,500 and 500, match the total above if they count one of the two.
+
+## [31426] Myria Station
+
+<!-- illustration:bof3-boss-chimera -->
+![Chimera fights Rei, Ryu and Nina in Myria Station. The white card on the floor is Card Key B.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCNeTcUnwJ1FC1YUVR_Uched1VJDn-1dxtZt0FmyUIWCtB9aPpv_eZaunvYKEPgdl_qYfvU5UzEoIecKRSA_LwCvMe7yiMlZh_aMth5JW0E7P4widVomnq4IChDHwhGO37tiQjlC32pqMw6bQOPDZIO0wkF4jFDjVbSA8h6M9okdh2vH_Ebt80YJQk/s1440/ULES00193_00931.jpg)
+
+*Chimera fights Rei, Ryu and Nina in Myria Station. The white card on the floor is Card Key B.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html).
+<!-- /illustration:bof3-boss-chimera -->
+
+<!-- illustration:bof3-boss-arwan -->
+![Arwan, a skeleton on a two-headed beast, meets Ryu alone in his dream.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrOiMLWcgTHjeNTQVvwiOzjV5nfTCEIS8WDrjEY-wKAi7oaQwTbzm9AfVRqWZCMsEeb-ImTFmcf8tFCykZSD5KuZmLi57rMMzrkXqvNPYTC1DRHWelXqjeNKMA87wB1YjS-_hiuH1NeNUPGtmA-eJFRAFLxfZ2URok0ADGfb5HfFrsYKRGCbXI-5Cz/s1440/ULES00193_00978.jpg)
+
+*Arwan, a skeleton on a two-headed beast, meets Ryu alone in his dream.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html).
+<!-- /illustration:bof3-boss-arwan -->
+
+<!-- illustration:bof3-boss-dragon-lord -->
+![Teepo has turned into the Dragon Lord in Eden and faces Peco, Ryu and Rei.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZnIEnqX6-xdgE94q9p_XsOogGlgafQ56Mxw4s2vmAYCvyK20lkSUaq7X9bsMdRDfRZ8_zkOj55J628F1p_rsuph6TQzxAXIIhWZFrOai_0AqnqLuaNl7eyEqw80LVOguz6K-_3uhgd0ffTLol0-1qztTDq2ulTlQd85zBqPSX4HQnIdZrOxSkZOsI/s1440/ULES00193_00982.jpg)
+
+*Teepo has turned into the Dragon Lord in Eden and faces Peco, Ryu and Rei.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html).
+<!-- /illustration:bof3-boss-dragon-lord -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Chimera | Myria Station | 7,500 | 9,000 | 2,000 | Firecracker | Icicle |  | [part 40](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html) |
+| Arwan | Ryu's dream | 2,250 | 5,000 | 0 |  |  |  | [part 41](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
+| Dragon Lord | Eden, Myria Station | 13,000 | 15,000 | 3,000 | Dragon Blade | Dragon Armor | Triple Blow | [part 41](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
+| Myria (ミリア) | Myria Station | 20,000 |  |  | Napalm |  |  | [part 42](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html) |
+
+- Chimera leaves Card Key B, and the Dragon Lord leaves Card Key A.
+- Ryu fights Arwan alone. The Dragon Lord is Teepo. SLTE gives it 12,500 HP.
+- Pictures of Myria are in [Boss-specific state](index.md#31410).
+- Myria Station also holds numbered samples. Most are earlier bosses, such as three Nues, two Huge Slugs and two Mikbas. Sample 4, a Dodo, is the only new one.
+
+## [31427] Rare enemies in the Container Yard
+
+<!-- illustration:bof3-boss-berserker -->
+![A Berserker floats beside the rails in the Container Yard, across from Garr, Ryu and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi58k2SlV1puRmc4DuKyan3lqzWqMsvZ3iMJPmH_kDAw4Uiu_mTAcE94cWynlfSt-pN-0L-Zl4cxuahhy2smoMxmZNH8k2zkOTswl-f-OTFHtUgSycIKghXYaAhrcGzfI9nLj-RCoQuFO91BVhaPi4e2rZQN52fMosLCRn7kJOtJxGL40-J0xy0ByLA/s1440/ULES00193_00905.jpg)
+
+*A Berserker floats beside the rails in the Container Yard, across from Garr, Ryu and Momo.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html).
+<!-- /illustration:bof3-boss-berserker -->
+
+<!-- illustration:bof3-boss-archmage -->
+![An ArchMage with a large book meets Momo, Ryu and Garr in the Container Yard.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1KVhLBlrq-bRYCvdtHx0f1wbLWkCYp7V0TL3UG2I2cBSpwokhjxxzyCIPKt-p4inijJG1aeuFBjx5LUoJmBh5tv4o5P_vTfL1oTnKHUGFtZLNNJApzUJ4g62iqIghlN3jxP0oCjvAKNzWzQZ0pIq5fMtfKw4Violzw-4CxjVhu2qsLt1hhRNhnIPZ/s1440/ULES00193_00903.jpg)
+
+*An ArchMage with a large book meets Momo, Ryu and Garr in the Container Yard.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html).
+<!-- /illustration:bof3-boss-archmage -->
+
+| Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Berserker (バーサーカー) | Container Yard | 25,000 | 30,000 | 3,000 | Aries Glove | Rufad's Spear | Berserk | [part 39](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html) |
+| ArchMage (マジックマスター) | Container Yard | 3,000 | 48,000 | 2,000 | Soul Gem | Holy Avenger | Benediction | [part 39](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html) |
+
+- Berserker hits everyone with Fire Whip. ぐれんの指輪 takes away this damage, according to [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.kyouteki.htm). Its spear does not drop every time.
+- ArchMage gets 1,500 HP back each turn, so it has to fall quickly. SLTE writes that it always drops the Holy Avenger.
+
+## [31428] Tactics from the Japanese walkthrough
+
+Names are kept as the site writes them. ジーン are the genes that Ryu combines to turn into a dragon.
+
+| Boss | Weak point | Advice |
+| --- | --- | --- |
+| ぬえ | 炎 (fire) | Use パダム and メガ. At the second fight it has more HP and uses バル once. Only レイ should use normal attacks, because it often strikes back. |
+| コンガーマリト | 聖 (holy) | It has very high HP. アプリフ hurts it. The ブロードソード lies on the roof, in the blind spot at the upper right of the smoking chimney. |
+| ミュートプラント | 炎 (fire) | One fire attack or several normal ones stop it from healing itself. Keep HP over 35 after that. |
+| スタリオン | None | It uses パリア, so magic does almost nothing. Take モモ, not ニーナ. リュウ raises defense with カテクト, ガーランド attacks and モモ helps. |
+| ゲイザー | 炎, 地 (fire, earth) | It hits and confuses everyone. Skip support magic, heal and end it quickly. |
+| かんさいイルカ | 雷 (lightning) | つなみ halves everyone's HP, so heal right after it. It always strikes back. Use ババル and サンダークロー. |
+| アービィ and ルーファス | 氷 (ice) | Raise stats at ラパラ first. Beat one of the two quickly, then the other, and leave ギシャボルゴ for last. ひょうがのかけら from the shop in the arena of 闘都 help a lot. |
+| ガーランド | None | Wear the ぐれんの指輪 from ズブロ火山. It absorbs his fire attacks, so only normal attacks hurt. |
+| ドラゴンゾンビ | 炎, 聖 (fire, holy) | Its attack is very high and its defense very low. ほねおとし confuses, so beat it before it beats you. |
+| ミクバ | None | The site calls this the hardest boss. ストール often works and lowers his attack. Use 気合ため and then スーパーコンボ. |
+| キノコルゲ | None | Turn into ウォリア with パワー and シャープ. モモ and レイ use ハサート on リュウ for an extra turn. When it uses あばれる it has little HP left. |
+| ガイスト | 氷 (ice) | Turn into ウォリア with アイス, フレイム and パワー. Leave the torches and use アイスクロー. |
+| アングラ | None | Turn into ウォリア, use 気合ため twice and then オーラスマッシュ. |
+| アンモナイカ | 雷 (lightning) | Combine サンダー, パワー and シャープ. つなみ cannot kill, but グレイゴル on the next turn can. |
+| エルダードラゴン | None | Protect the party against lightning, because バルハラー is the greatest danger. Take モモ and レイ, who only heals. |
+| マンモ | 氷 (ice) | Turn into ウォリア with アイス, パワー and シャープ, and repeat アイスクロー. |
+
+Source: [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.boss.htm). The site leaves out the bosses of the last dungeon. SLTE advises the opposite order at Mt. Zublo, with Gisshan first because he heals the other two.
+
+## [31429] Strong enemies in 古の都
+
+| Enemy | Weak point | What to know |
+| --- | --- | --- |
+| ガードソウル | | Attacks barely work at first. After one spell of an element it has no defense against that element. |
+| ドゥエルガル | 炎, 聖 | Dangerous in a group of three. Use its weak points, or run away at a low level. |
+| ナイトロード | None | Its stats are high. イーブルアイ paralyzes until it is cured. If everyone is paralyzed the fight is lost. |
+| ミストアーマー | None | A few hits crack its armor. Physical attacks work well after that. |
+| グミオウ (Goo King) | None | It nearly always runs away. If its item is stolen it gets angry, stays and uses strong magic. It rarely drops グミオウの剣. |
+
+Source: [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.kyouteki.htm).
+
+## [31430] Place names in both languages
+
+| English | Japanese |
+| --- | --- |
+| Mt. Glaus | グラウス山 |
+| McNeil Manor | マクニール邸 |
+| Cedar Woods | シーダの森 |
+| Wyndia | ウインディア |
+| Dump | ゴミ捨て場 |
+| Genmel | 闘都 |
+| Maekyss Gorge | メーカース渓谷 |
+| Rhapala | ラパラ |
+| Lighthouse | 灯台 |
+| Faerie village | 妖精の村 |
+| Mt. Zublo | ズブロ火山 |
+| Urkan Tapa | ウルカン・タパ |
+| Angel Tower | 天使の塔 |
+| Dauna Mine | ダウナ鉱山 |
+| Ogre Road | オウガー街道 |
+| Syn City | やみ市 |
+| Checkpoint | 関所 |
+| Plant | プラント |
+| Cliff | クリフ |
+| Steel Beach | 機械浜 |
+| Black Ship | 黒い船 |
+| Dragnier | ドラグニール |
+| Desert of Death | 死せる砂漠 |
+| Container Yard | コンテナヤード |
+
+[Combat](../combat/index.md) | [Enemies and bosses](index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
