@@ -26,6 +26,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Bosses](enemies/bosses.md) | Every boss in story order with place, HP, items and tactics |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 | [The journey, part 1](story/journey.md) | The mine, the boy in the woods, Bunyan, the Nue and the thanks of McNeil |
+| [The journey, part 2](story/journey-2.md) | McNeil Manor, the burning house, Mt. Myrneg, Wyndia and Nina |
 
 Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 

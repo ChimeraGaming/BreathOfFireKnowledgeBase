@@ -59,9 +59,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof3-rpgfan-insector-dragnfly -->
 
 <!-- illustration:bof3-labyrinth-piyochan -->
-![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173553)
+![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ヒヨちゃん is the enemy listed.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173553)
 
-*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.*
+*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ヒヨちゃん is the enemy listed.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-labyrinth-piyochan -->

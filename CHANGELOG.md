@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.69 - 2027-01-01
+
+- Added the second part of the journey of III: the break-in at McNeil Manor, the burning house, the brothers Balio and Sunder, Mt. Myrneg and the meeting with Nina in Wyndia.
+- It has 54 pictures, 27 scenes in Japanese and English each.
+- Added Japanese pictures of Kassen, Galtel and Doksen to the boss page.
+- Corrected the Japanese name of Rocky to ヒヨちゃん, as the battle screen shows it.
+
 ## 0.3.68 - 2027-01-01
 
 - Added the first part of the journey of III: the dragon in Dauna Mine, the boy in Cedar Woods, Bunyan, the Nue on Mt. Glaus and the thanks of McNeil.

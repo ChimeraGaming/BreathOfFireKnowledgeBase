@@ -2,7 +2,7 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 11 of them for Breath of Fire III in story order, with the title that Capcom gave each scene. The text follows the published reports. This page has story spoilers.
 
-For the whole story in pictures, see the journey: [part 1](journey.md)
+For the whole story in pictures, see the journey: [part 1](journey.md) | [part 2](journey-2.md)
 
 ## [32411] 閉じ込められた2人
 

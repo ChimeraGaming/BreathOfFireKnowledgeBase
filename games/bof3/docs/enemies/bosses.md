@@ -94,6 +94,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
 <!-- /illustration:bof3-boss-kassen -->
 
+<!-- illustration:bof3-labyrinth-boss-kassen -->
+![ティーポ (Teepo) and リュウ (Ryu) fight カッセン (Kassen), a ghost of the マクニール (McNeil) family, on the balcony of マクニール邸 (McNeil Manor).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173571)
+
+*ティーポ (Teepo) and リュウ (Ryu) fight カッセン (Kassen), a ghost of the マクニール (McNeil) family, on the balcony of マクニール邸 (McNeil Manor).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-labyrinth-boss-kassen -->
+
 <!-- illustration:bof3-boss-galtel -->
 ![Galtel, a ghost of the McNeil family, stops Ryu and Teepo near the stairs in McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWK8S5jKVLbwxq-YWoDrXy6QMNyn25NbXlHRu1kzOGPANKO_kuefGAckmdEbzbPcEU44vvZbedZia53ByQlzn2aRGWAYjwyJYva2KfK5AJu1Lv_uD_-hyjQdAx1lYvzjw1_36WXEQFPXCsW1XaQbBzWQnCc4eDAnDvR_gphdwYozOb4SC3hfqURcwZ/s1440/ULES00193_00145.jpg)
 
@@ -102,6 +110,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
 <!-- /illustration:bof3-boss-galtel -->
 
+<!-- illustration:bof3-labyrinth-boss-galtel -->
+![カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173575)
+
+*カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-labyrinth-boss-galtel -->
+
 <!-- illustration:bof3-boss-doksen -->
 ![Doksen, a ghost of the McNeil family, fights Ryu and Teepo in a hallway of McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ5h1M_JuNOsgpSIHfmquhx_bs-SGtCYCovEcRqc2Kz3h7N9Pcg7xCq_1ddX2TBJ2_wyEWH-4415OpC8lGt1wsJqLb16aa0tAhuEGvwzmhir9Hs7aQQ0QluXQOZMFZzoiQgpbzEjU9Gf-oO19PTWYajqE8Jne_YHkcLOLzjxTDT9jVb4esCEsrK_s0/s1440/ULES00193_00149.jpg)
 
@@ -109,6 +125,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html).
 <!-- /illustration:bof3-boss-doksen -->
+
+<!-- illustration:bof3-labyrinth-boss-doksen -->
+![リュウ (Ryu) and ティーポ (Teepo) fight ドクセン (Doksen), a ghost of the マクニール (McNeil) family, in マクニール邸 (McNeil Manor).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173582)
+
+*リュウ (Ryu) and ティーポ (Teepo) fight ドクセン (Doksen), a ghost of the マクニール (McNeil) family, in マクニール邸 (McNeil Manor).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-labyrinth-boss-doksen -->
 
 <!-- illustration:bof3-boss-amalgam -->
 ![Amalgam, five McNeil ghosts in one body, fights Ryu, Teepo and Rei in McNeil Manor.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_6_7Ngzf0fazlSQTQJ2ak96MbBOJRvflXtx3aKeGrIt-IfoVMiYEuBAXKBNluCbGSWQcF2hGygSEr2OY4O96InOHKga4RGyqj3tnKLtfLpb6mJP6-sEC0fFzytiH0SWjBrM70e2k3DB8-sLXkoG6wbLRIlF6vBcYSox58NVkI8yuGJoOoKtNmNCnF/s1440/ULES00193_00164.jpg)

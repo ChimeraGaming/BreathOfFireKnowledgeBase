@@ -566,4 +566,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 Now the shops are open to them, and the wizard メイガス (Mygas) in the woods becomes the first master. He asks for all the money that the party has. Then ズルスル (Loki), a man in a green hood, has a request for the heroes. For the masters see [Masters](../masters/index.md). [diary day 2](https://labyrinthwalk.no-mania.com/Entry/747/), [diary day 3](https://labyrinthwalk.no-mania.com/Entry/750/), [diary part 1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [playthrough part 4](https://lparchive.org/Breath-of-Fire-III/Update%2004/), [playthrough part 5](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
 
-[Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

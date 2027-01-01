@@ -57140,8 +57140,8 @@
     "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
     "width": 640,
     "height": 401,
-    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.",
-    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.",
+    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ヒヨちゃん is the enemy listed.",
+    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ヒヨちゃん is the enemy listed.",
     "version": "Japanese PlayStation version; photo of the screen",
     "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -57152,7 +57152,7 @@
       "combat"
     ],
     "subjects": [
-      "ピヨちゃん",
+      "ヒヨちゃん",
       "マクニール",
       "レイ",
       "Rei",
@@ -58965,7 +58965,39 @@
       "Ryu",
       "Teepo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-kassen"
+  },
+  {
+    "id": "bof3-labyrinth-boss-kassen",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "カッセン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173571",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 638,
+    "height": 401,
+    "alt": "ティーポ (Teepo) and リュウ (Ryu) fight カッセン (Kassen), a ghost of the マクニール (McNeil) family, on the balcony of マクニール邸 (McNeil Manor).",
+    "caption": "ティーポ (Teepo) and リュウ (Ryu) fight カッセン (Kassen), a ghost of the マクニール (McNeil) family, on the balcony of マクニール邸 (McNeil Manor).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "カッセン",
+      "リュウ",
+      "ティーポ",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-kassen"
   },
   {
     "id": "bof3-boss-galtel",
@@ -58997,7 +59029,39 @@
       "Ryu",
       "Teepo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-galtel"
+  },
+  {
+    "id": "bof3-labyrinth-boss-galtel",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "カルテル",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173575",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 385,
+    "alt": "カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs.",
+    "caption": "カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "カルテル",
+      "リュウ",
+      "ティーポ",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-galtel"
   },
   {
     "id": "bof3-boss-doksen",
@@ -59029,7 +59093,39 @@
       "Ryu",
       "Teepo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-doksen"
+  },
+  {
+    "id": "bof3-labyrinth-boss-doksen",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "ドクセン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173582",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 389,
+    "alt": "リュウ (Ryu) and ティーポ (Teepo) fight ドクセン (Doksen), a ghost of the マクニール (McNeil) family, in マクニール邸 (McNeil Manor).",
+    "caption": "リュウ (Ryu) and ティーポ (Teepo) fight ドクセン (Doksen), a ghost of the マクニール (McNeil) family, in マクニール邸 (McNeil Manor).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ドクセン",
+      "リュウ",
+      "ティーポ",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-boss-doksen"
   },
   {
     "id": "bof3-boss-amalgam",
@@ -64161,6 +64257,1679 @@
     ],
     "language": "english",
     "scene": "bof3-journey-loki"
+  },
+  {
+    "id": "bof3-journey-hut-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "Night in the hut",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173541",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 638,
+    "height": 439,
+    "alt": "ズルスル (Loki) tells the three that night has come. ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) have waited in the hut.",
+    "caption": "ズルスル (Loki) tells the three that night has come. ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) have waited in the hut.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ズルスル",
+      "ティーポ",
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-hut"
+  },
+  {
+    "id": "bof3-journey-hut",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "Night in the hut",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/16-SLUS_004.22_26122012_145213_0611.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "At night in the hut, Teepo swings his weapon to get ready while Rei and Ryu wait for Loki.",
+    "caption": "At night in the hut, Teepo swings his weapon to get ready while Rei and Ryu wait for Loki.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Teepo",
+      "Rei",
+      "Ryu",
+      "Hut"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-hut"
+  },
+  {
+    "id": "bof3-journey-guard-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "A guard who looks away",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173544",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 412,
+    "alt": "In the garden of マクニール邸 (McNeil Manor), a guard does not mind if the three pass where he cannot see them.",
+    "caption": "In the garden of マクニール邸 (McNeil Manor), a guard does not mind if the three pass where he cannot see them.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Guard",
+      "レイ",
+      "ティーポ",
+      "リュウ",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-guard"
+  },
+  {
+    "id": "bof3-journey-guard",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "A guard in the garden",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/23-SLUS_004.22_26122012_145345_0103.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "In the garden of McNeil Manor, a guard stops Ryu, Teepo and Rei. He asks who goes there.",
+    "caption": "In the garden of McNeil Manor, a guard stops Ryu, Teepo and Rei. He asks who goes there.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Guard",
+      "Ryu",
+      "Teepo",
+      "Rei",
+      "McNeil Manor"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-guard"
+  },
+  {
+    "id": "bof3-journey-light-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "Past the light of the guard",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170817/20170817214452.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/08/17/220940",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) slip past a guard beside the stairs. His lamp lights up the grass.",
+    "caption": "リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) slip past a guard beside the stairs. His lamp lights up the grass.",
+    "version": "Japanese PSP version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ",
+      "ティーポ",
+      "Guard",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-light"
+  },
+  {
+    "id": "bof3-journey-light",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "Past the light of the guard",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/27-SLUS_004.22_26122012_145538_0640.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, Rei and Teepo slip past the guard with the moving light beside the stairs.",
+    "caption": "Ryu, Rei and Teepo slip past the guard with the moving light beside the stairs.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Rei",
+      "Teepo",
+      "Guard",
+      "McNeil Manor"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-light"
+  },
+  {
+    "id": "bof3-journey-lazy-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "The lazy guard by the pool",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173547",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 416,
+    "alt": "The guard who sits by the pool is afraid that he will look lazy if he lets the three pass.",
+    "caption": "The guard who sits by the pool is afraid that he will look lazy if he lets the three pass.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Guard",
+      "レイ",
+      "ティーポ",
+      "リュウ",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-lazy"
+  },
+  {
+    "id": "bof3-journey-lazy",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "The lazy guard by the pool",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/31-SLUS_004.22_29122012_102654_0165.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "The guard who sits by the pool is not sure if he can let the three pass.",
+    "caption": "The guard who sits by the pool is not sure if he can let the three pass.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Guard",
+      "Rei",
+      "Ryu",
+      "Teepo",
+      "McNeil Manor"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-lazy"
+  },
+  {
+    "id": "bof3-journey-pooch-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "ポイチ the watchdog",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173550",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 412,
+    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight ポイチ (Pooch), the watchdog of マクニール邸 (McNeil Manor).",
+    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight ポイチ (Pooch), the watchdog of マクニール邸 (McNeil Manor).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ポイチ",
+      "レイ",
+      "リュウ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-pooch"
+  },
+  {
+    "id": "bof3-journey-pooch",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "Pooch the watchdog",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/33-SLUS_004.22_29122012_102743_0044.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei, Ken (Ryu) and Teepo fight Pooch, the watchdog of McNeil Manor.",
+    "caption": "Rei, Ken (Ryu) and Teepo fight Pooch, the watchdog of McNeil Manor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Pooch",
+      "Rei",
+      "Ryu",
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-pooch"
+  },
+  {
+    "id": "bof3-journey-decoy-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "レイ is the decoy",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173556",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 434,
+    "alt": "In front of the guarded door of the manor, レイ (Rei) offers to be the decoy.",
+    "caption": "In front of the guarded door of the manor, レイ (Rei) offers to be the decoy.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ",
+      "ティーポ",
+      "Guard",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-decoy"
+  },
+  {
+    "id": "bof3-journey-decoy",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32451",
+    "title": "Rei is the decoy",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2005/49-SLUS_004.22_29122012_103349_0583.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2005/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei looks around the corner at the guards by the door of the manor.",
+    "caption": "Rei looks around the corner at the guards by the door of the manor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Teepo",
+      "Guard",
+      "McNeil Manor"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-decoy"
+  },
+  {
+    "id": "bof3-journey-roaches-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "Roaches in the manor",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173559",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 408,
+    "alt": "ティーポ (Teepo) and リュウ (Ryu) fight four roaches in the entrance hall of マクニール邸 (McNeil Manor).",
+    "caption": "ティーポ (Teepo) and リュウ (Ryu) fight four roaches in the entrance hall of マクニール邸 (McNeil Manor).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "ティーポ",
+      "リュウ",
+      "Roaches",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-roaches"
+  },
+  {
+    "id": "bof3-journey-roaches",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "Roaches in the manor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/16-SLUS_004.22_29122012_125949_0799.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Teepo and Ken (Ryu) fight Roaches at the top of the stairs in McNeil Manor.",
+    "caption": "Teepo and Ken (Ryu) fight Roaches at the top of the stairs in McNeil Manor.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "Teepo",
+      "Ryu",
+      "Roach",
+      "McNeil Manor"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-roaches"
+  },
+  {
+    "id": "bof3-journey-vixen-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "マクニール at night",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-2XeU3PvQSMlc7pw6HOtgfjzk.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "マクニール (McNeil) chases a woman around his bedroom and laughs.",
+    "caption": "マクニール (McNeil) chases a woman around his bedroom and laughs.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "マクニール",
+      "Woman",
+      "マクニール邸"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-vixen"
+  },
+  {
+    "id": "bof3-journey-vixen",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "McNeil at night",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/54-SLUS_004.22_29122012_130923_0947.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "McNeil chases a woman around his bedroom and laughs.",
+    "caption": "McNeil chases a woman around his bedroom and laughs.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "McNeil",
+      "Woman",
+      "McNeil Manor"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-vixen"
+  },
+  {
+    "id": "bof3-journey-back-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "マクニール and the thieves",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173586",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 432,
+    "alt": "マクニール (McNeil) sits by his bed in fear. He has heard that リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) want to take the money back.",
+    "caption": "マクニール (McNeil) sits by his bed in fear. He has heard that リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) want to take the money back.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "マクニール",
+      "リュウ",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-back"
+  },
+  {
+    "id": "bof3-journey-back",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "McNeil and the thieves",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/57-SLUS_004.22_29122012_130946_0041.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "McNeil sits by his bed in fear. He has heard that Ryu, Rei and Teepo want to take the money back.",
+    "caption": "McNeil sits by his bed in fear. He has heard that Ryu, Rei and Teepo want to take the money back.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "McNeil",
+      "Ryu",
+      "Rei",
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-back"
+  },
+  {
+    "id": "bof3-journey-flames-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "The flames of the ancestors",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173591",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 403,
+    "alt": "The ghosts appear as flames. The first マクニール (McNeil) wants to fight in place of the man on the floor.",
+    "caption": "The ghosts appear as flames. The first マクニール (McNeil) wants to fight in place of the man on the floor.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "マクニール",
+      "Ghosts",
+      "リュウ",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-flames"
+  },
+  {
+    "id": "bof3-journey-flames",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "The flames of the ancestors",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/58-SLUS_004.22_29122012_130959_0542.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "The ghosts appear as flames and call the man on the floor a disgrace to the McNeils.",
+    "caption": "The ghosts appear as flames and call the man on the floor a disgrace to the McNeils.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "McNeil",
+      "Ghosts",
+      "Ryu",
+      "Rei",
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-flames"
+  },
+  {
+    "id": "bof3-journey-amalgam-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "コンガーマリト",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173599",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 402,
+    "alt": "リュウ (Ryu), ティーポ (Teepo) and レイ (Rei) fight コンガーマリト (Amalgam), which the ghosts have formed together.",
+    "caption": "リュウ (Ryu), ティーポ (Teepo) and レイ (Rei) fight コンガーマリト (Amalgam), which the ghosts have formed together.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "コンガーマリト",
+      "リュウ",
+      "ティーポ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-amalgam"
+  },
+  {
+    "id": "bof3-journey-amalgam",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32452",
+    "title": "Amalgam",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/61-SLUS_004.22_29122012_131027_0583.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei, Ken (Ryu) and Teepo fight Amalgam, which the ghosts have formed together.",
+    "caption": "Rei, Ken (Ryu) and Teepo fight Amalgam, which the ghosts have formed together.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations",
+      "bosses"
+    ],
+    "subjects": [
+      "Amalgam",
+      "Rei",
+      "Ryu",
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-amalgam"
+  },
+  {
+    "id": "bof3-journey-cart-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "ズルスル beside the cart",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173612",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 445,
+    "alt": "The three find ズルスル (Loki) beside a cart and tell him that they gave the money of マクニール (McNeil) to the village, as he said.",
+    "caption": "The three find ズルスル (Loki) beside a cart and tell him that they gave the money of マクニール (McNeil) to the village, as he said.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ズルスル",
+      "リュウ",
+      "ティーポ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-cart"
+  },
+  {
+    "id": "bof3-journey-cart",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "Loki beside the cart",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/73-SLUS_004.22_29122012_145612_0352.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "The three find Loki beside a cart. He wants them to be quiet.",
+    "caption": "The three find Loki beside a cart. He wants them to be quiet.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Loki",
+      "Ryu",
+      "Teepo",
+      "Rei"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-cart"
+  },
+  {
+    "id": "bof3-journey-cow-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "ババデル and the cow",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173616",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 415,
+    "alt": "In the hut, ババデル (Bunyan) says that he only came to look after the cow.",
+    "caption": "In the hut, ババデル (Bunyan) says that he only came to look after the cow.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ババデル",
+      "レイ",
+      "ティーポ",
+      "リュウ",
+      "Cow"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-cow"
+  },
+  {
+    "id": "bof3-journey-cow",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "Bunyan and the cow",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/75-SLUS_004.22_29122012_145631_0233.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "In the hut, Teepo is surprised to see Bunyan, who stands beside a cow.",
+    "caption": "In the hut, Teepo is surprised to see Bunyan, who stands beside a cow.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Rei",
+      "Teepo",
+      "Ryu",
+      "Cow"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-cow"
+  },
+  {
+    "id": "bof3-journey-fire-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "The tree house on fire",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173620",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 635,
+    "height": 391,
+    "alt": "The tree house in シーダの森 (Cedar Woods) burns under a red sky.",
+    "caption": "The tree house in シーダの森 (Cedar Woods) burns under a red sky.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tree house",
+      "シーダの森"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-fire"
+  },
+  {
+    "id": "bof3-journey-fire",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "The tree house on fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/78-SLUS_004.22_29122012_145805_0721.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "The tree house in Cedar Woods burns under a red sky.",
+    "caption": "The tree house in Cedar Woods burns under a red sky.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Tree house",
+      "Cedar Woods"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-fire"
+  },
+  {
+    "id": "bof3-journey-rei-fire-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "レイ before the fire",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-t6C1pEWZ4inlOxU2G8RTP5DI.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "レイ (Rei) stands beside the burning house and asks what has happened.",
+    "caption": "レイ (Rei) stands beside the burning house and asks what has happened.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ",
+      "Tree house"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-rei-fire"
+  },
+  {
+    "id": "bof3-journey-rei-fire",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "Rei before the fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/79-SLUS_004.22_29122012_145810_0746.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei stands beside the burning house and asks what has happened.",
+    "caption": "Rei stands beside the burning house and asks what has happened.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Rei",
+      "Tree house"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-rei-fire"
+  },
+  {
+    "id": "bof3-journey-brothers-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "バリオ and サント",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173623",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 388,
+    "alt": "バリオ (Balio) and サント (Sunder) wait at the bridge. They had wondered what kind of robbers they would meet.",
+    "caption": "バリオ (Balio) and サント (Sunder) wait at the bridge. They had wondered what kind of robbers they would meet.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "レイ",
+      "ティーポ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-brothers"
+  },
+  {
+    "id": "bof3-journey-brothers",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "Balio and Sunder",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/80-SLUS_004.22_29122012_145816_0878.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Balio and Sunder wait at the bridge. They had wondered what the thieves might look like.",
+    "caption": "Balio and Sunder wait at the bridge. They had wondered what the thieves might look like.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Balio",
+      "Sunder",
+      "Rei",
+      "Teepo",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-brothers"
+  },
+  {
+    "id": "bof3-journey-lost-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "The fight at the bridge",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173627",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 414,
+    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. The party loses this fight.",
+    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. The party loses this fight.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "レイ",
+      "リュウ",
+      "ティーポ",
+      "サント",
+      "バリオ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-lost"
+  },
+  {
+    "id": "bof3-journey-lost",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32453",
+    "title": "The fight at the bridge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/81-SLUS_004.22_29122012_145841_0433.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. The party loses this fight.",
+    "caption": "Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. The party loses this fight.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Teepo",
+      "Sunder",
+      "Balio"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-lost"
+  },
+  {
+    "id": "bof3-journey-wake-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "リュウ wakes up alone",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173631",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 409,
+    "alt": "リュウ (Ryu) stands beside the bed in the house of ババデル (Bunyan). He is alone.",
+    "caption": "リュウ (Ryu) stands beside the bed in the house of ババデル (Bunyan). He is alone.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "House of ババデル"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-wake"
+  },
+  {
+    "id": "bof3-journey-wake",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "Ryu wakes up alone",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/83-SLUS_004.22_29122012_145902_0506.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu sits up in bed in the house of Bunyan. He is alone.",
+    "caption": "Ryu sits up in bed in the house of Bunyan. He is alone.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "House of Bunyan"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-wake"
+  },
+  {
+    "id": "bof3-journey-warned-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "The warning of ババデル",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173635",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 640,
+    "height": 390,
+    "alt": "ババデル (Bunyan) tells リュウ (Ryu) that he had warned the three that they would get hurt one day.",
+    "caption": "ババデル (Bunyan) tells リュウ (Ryu) that he had warned the three that they would get hurt one day.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ババデル",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-warned"
+  },
+  {
+    "id": "bof3-journey-warned",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "The warning of Bunyan",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2006/84-SLUS_004.22_29122012_145914_0727.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
+    "width": 512,
+    "height": 384,
+    "alt": "Bunyan tells Ryu in front of his house that he had always warned them.",
+    "caption": "Bunyan tells Ryu in front of his house that he had always warned them.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-warned"
+  },
+  {
+    "id": "bof3-journey-master-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "ババデル as a master",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173642",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 638,
+    "height": 404,
+    "alt": "ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.",
+    "caption": "ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ババデル",
+      "リュウ",
+      "Masters"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-master"
+  },
+  {
+    "id": "bof3-journey-master",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "Bunyan as a master",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/5-SLUS_004.22_04012013_145255_0428.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "As an apprentice of Bunyan, Ken (Ryu) learns Risky Blow.",
+    "caption": "As an apprentice of Bunyan, Ken (Ryu) learns Risky Blow.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Ryu",
+      "Risky Blow",
+      "Masters"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-master"
+  },
+  {
+    "id": "bof3-journey-myrneg-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "モーランジ山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173649",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 640,
+    "height": 382,
+    "alt": "リュウ (Ryu) stands before モーランジ山 (Mt. Myrneg) on the world map.",
+    "caption": "リュウ (Ryu) stands before モーランジ山 (Mt. Myrneg) on the world map.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "モーランジ山",
+      "World map"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-myrneg"
+  },
+  {
+    "id": "bof3-journey-myrneg",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32454",
+    "title": "Mt. Myrneg",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/6-SLUS_004.22_04012013_145731_0988.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu stands before Mt. Myrneg on the world map. The text calls it the road connecting to Wyndia.",
+    "caption": "Ryu stands before Mt. Myrneg on the world map. The text calls it the road connecting to Wyndia.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Mt. Myrneg",
+      "World map"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-myrneg"
+  },
+  {
+    "id": "bof3-journey-ghost-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "Alive after all",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534544-oyH8bnqecW45uDOZfGpm3liR.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "バリオ (Balio) sees the hero on モーランジ山 (Mt. Myrneg) and wonders if they failed to kill him.",
+    "caption": "バリオ (Balio) sees the hero on モーランジ山 (Mt. Myrneg) and wonders if they failed to kill him.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "リュウ",
+      "モーランジ山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-ghost"
+  },
+  {
+    "id": "bof3-journey-ghost",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "Alive after all",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/22-SLUS_004.22_04012013_150150_0102.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "Sunder is afraid because Ryu is alive. He thinks that he is a zombie.",
+    "caption": "Sunder is afraid because Ryu is alive. He thinks that he is a zombie.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Sunder",
+      "Balio",
+      "Ryu",
+      "Mt. Myrneg"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-ghost"
+  },
+  {
+    "id": "bof3-journey-dragon-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "リュウ turns into a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255453",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 640,
+    "height": 396,
+    "alt": "The struck リュウ (Ryu) has turned into a small green dragon, and サント (Sunder) calls for his brother.",
+    "caption": "The struck リュウ (Ryu) has turned into a small green dragon, and サント (Sunder) calls for his brother.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "サント",
+      "バリオ",
+      "Dragon"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-dragon"
+  },
+  {
+    "id": "bof3-journey-dragon",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "Ryu turns into a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/29-SLUS_004.22_04012013_150401_0508.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "The struck Ryu has turned into a small green dragon, and Sunder asks his brother what is happening.",
+    "caption": "The struck Ryu has turned into a small green dragon, and Sunder asks his brother what is happening.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Sunder",
+      "Balio",
+      "Dragon"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-dragon"
+  },
+  {
+    "id": "bof3-journey-castle-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "The castle of ウインディア",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255457",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 626,
+    "height": 364,
+    "alt": "The castle of ウインディア (Wyndia) with windmills in front of it.",
+    "caption": "The castle of ウインディア (Wyndia) with windmills in front of it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ウインディア",
+      "Castle"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-castle"
+  },
+  {
+    "id": "bof3-journey-castle",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "The castle of Wyndia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/31-SLUS_004.22_04012013_150432_0078.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "The castle of Wyndia with windmills in front of it.",
+    "caption": "The castle of Wyndia with windmills in front of it.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Wyndia",
+      "Castle"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-castle"
+  },
+  {
+    "id": "bof3-journey-cage-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "The dragon before the king",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255461",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 635,
+    "height": 375,
+    "alt": "バリオ (Balio) and サント (Sunder) show their cage in the throne room of ウインディア (Wyndia), between the guards.",
+    "caption": "バリオ (Balio) and サント (Sunder) show their cage in the throne room of ウインディア (Wyndia), between the guards.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "ウインディア",
+      "Throne room"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-cage"
+  },
+  {
+    "id": "bof3-journey-cage",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32455",
+    "title": "The dragon before the king",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/34-SLUS_004.22_04012013_150505_0646.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "Balio and Sunder show their cage in the throne room of Wyndia, between the guards.",
+    "caption": "Balio and Sunder show their cage in the throne room of Wyndia, between the guards.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Balio",
+      "Sunder",
+      "Wyndia",
+      "Throne room"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-cage"
+  },
+  {
+    "id": "bof3-journey-nina-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32456",
+    "title": "ニーナ at the cell",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255465",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 640,
+    "height": 430,
+    "alt": "Princess ニーナ (Nina) greets リュウ (Ryu) in the prison of the castle.",
+    "caption": "Princess ニーナ (Nina) greets リュウ (Ryu) in the prison of the castle.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "Prison",
+      "ウインディア"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-nina"
+  },
+  {
+    "id": "bof3-journey-nina",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32456",
+    "title": "Nina at the cell",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/39-SLUS_004.22_04012013_150549_0644.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "Princess Nina greets Ryu in the prison of the castle.",
+    "caption": "Princess Nina greets Ryu in the prison of the castle.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Prison",
+      "Wyndia"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-nina"
+  },
+  {
+    "id": "bof3-journey-join-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32456",
+    "title": "ニーナ joins",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534544-dvHjDL0aCgh7kM942ZWIw5zR.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "After the brothers have gone, ニーナ (Nina) joins the party.",
+    "caption": "After the brothers have gone, ニーナ (Nina) joins the party.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "Prison"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-join"
+  },
+  {
+    "id": "bof3-journey-join",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/story/journey-2.md",
+    "section": "32456",
+    "title": "Nina comes back",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/59-SLUS_004.22_04012013_151112_0285.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "After the brothers have gone, Nina comes back and asks Ryu if he beat them.",
+    "caption": "After the brothers have gone, Nina comes back and asks Ryu if he beat them.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Prison"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-join"
   },
   {
     "id": "bof4-original-kham-battle",
