@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.154 - 2027-01-01
+
+- Breath of Fire II: where the six shamans wait, the way to Bleu, and the dragon powers behind the waterfall, with English pictures.
+- Breath of Fire II: the English names of all 27 residents of TownShip, pictures of 20 of them, and more pictures of the treasure chests in the sea.
+
 ## 0.3.153 - 2027-01-01
 
 - Breath of Fire III: pictures of the world map for ten masters, the Flower Jewel and ten dragon genes.

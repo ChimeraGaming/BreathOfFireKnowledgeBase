@@ -50736,6 +50736,90 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-almar-obtained-lifear",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "Obtained LifeAR",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/Obtained%20LifeAR.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/",
+    "width": 1059,
+    "height": 922,
+    "alt": "Ryu opened the chest from the sea and got the LifeAR.",
+    "caption": "Ryu opened the chest from the sea and got the LifeAR.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "LifeAR"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-reeling-in-treasure-chest",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "Reeling in Treasure Chest",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/Reeling%20in%20Treasure%20Chest.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/empiresd/",
+    "width": 1056,
+    "height": 921,
+    "alt": "Ryu pulls a chest out of the sea. The bars show the CharmRo, which is the CharmRod, and the Tsr.Box.",
+    "caption": "Ryu pulls a chest out of the sea. The bars show the CharmRo, which is the CharmRod, and the Tsr.Box.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "Ryu",
+      "CharmRod",
+      "Tsr.Box"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-empiresd-map-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22333",
+    "title": "EmpireSD Map Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/EmpireSD%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/empiresd/",
+    "width": 1137,
+    "height": 988,
+    "alt": "The light spot on the world map, near TownShip, is the fishing place with the EmpireSD.",
+    "caption": "The light spot on the world map, near TownShip, is the fishing place with the EmpireSD.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "fishing"
+    ],
+    "subjects": [
+      "EmpireSD"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof2-side-swimmer",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -148665,6 +148749,486 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-almar-waterfall-location-with-hidden-dragon-powers",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22345",
+    "title": "Waterfall Location with Hidden Dragon Powers",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Waterfall%20Location%20with%20Hidden%20Dragon%20Powers.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/",
+    "width": 1136,
+    "height": 588,
+    "alt": "The light spot at the upper left of the world map is the place of the waterfall near SimaFort.",
+    "caption": "The light spot at the upper left of the world map is the place of the waterfall near SimaFort.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Waterfall"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-waterfall-secret-cave-with-dragon-powers",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22345",
+    "title": "Waterfall Secret Cave with Dragon Powers",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Waterfall%20Secret%20Cave%20with%20Dragon%20Powers.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/",
+    "width": 1130,
+    "height": 985,
+    "alt": "Jean as a giant frog at the top of the waterfall. The cave is behind the water.",
+    "caption": "Jean as a giant frog at the top of the waterfall. The cave is behind the water.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "Jean",
+      "Waterfall"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-wise-dragon-man-breath-of-fire-2",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22345",
+    "title": "Wise Dragon Man Breath of Fire 2",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Wise%20Dragon%20Man%20Breath%20of%20Fire%202.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/",
+    "width": 1119,
+    "height": 850,
+    "alt": "The old man in the cave behind the waterfall says that he is the wise dragon man. Two chests stand at the right.",
+    "caption": "The old man in the cave behind the waterfall says that he is the wise dragon man. Two chests stand at the right.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "Wise dragon man",
+      "Ryu",
+      "Jean"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-breath-of-fire-2-dragon-power",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22345",
+    "title": "Breath of Fire 2 Dragon Power",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Breath%20of%20Fire%202%20Dragon%20Power.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/",
+    "width": 1133,
+    "height": 665,
+    "alt": "Ryu as a dragon attacks two winged enemies with lightning.",
+    "caption": "Ryu as a dragon attacks two winged enemies with lightning.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Dragon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-bleu-location-on-map",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "Bleu Location on map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Location%20on%20map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/",
+    "width": 1131,
+    "height": 986,
+    "alt": "The light spot at the lower right of the world map is the place of the cave of Bleu.",
+    "caption": "The light spot at the lower right of the world map is the place of the cave of Bleu.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Bleu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-bleu-desert-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "Bleu Desert Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Desert%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/",
+    "width": 1134,
+    "height": 984,
+    "alt": "Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.",
+    "caption": "Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Bleu",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-hometown-magic-school",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "HomeTown Magic School",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/HomeTown%20Magic%20School.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/",
+    "width": 1136,
+    "height": 990,
+    "alt": "The magic school in HomeTown, with Jean at the door.",
+    "caption": "The magic school in HomeTown, with Jean at the door.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "HomeTown",
+      "Jean"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-bleu-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "Bleu Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/",
+    "width": 1156,
+    "height": 991,
+    "alt": "Bleu gives her name in the classroom of the magic school in HomeTown.",
+    "caption": "Bleu gives her name in the classroom of the magic school in HomeTown.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Bleu",
+      "Ryu",
+      "HomeTown"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-bleu-breath-of-fire-2",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "Bleu Breath of Fire 2",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Breath%20of%20Fire%202.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/",
+    "width": 726,
+    "height": 168,
+    "alt": "Bleu joins at level 35, here with 199 HP and 182 AP.",
+    "caption": "Bleu joins at level 35, here with 199 HP and 182 AP.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "Bleu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-seso-the-water-shaman-1",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Seso the Water Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Seso%20the%20Water%20Shaman%201.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1136,
+    "height": 984,
+    "alt": "The lifts on chains in the Witch Tower. The guide takes the one in front of Ryu to the western side, where Seso waits a screen or two further on.",
+    "caption": "The lifts on chains in the Witch Tower. The guide takes the one in front of Ryu to the western side, where Seso waits a screen or two further on.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "Seso",
+      "Ryu",
+      "Witch's Tower"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-spoor-wind-shaman",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Spoor Wind Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Spoor%20Wind%20Shaman.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1119,
+    "height": 987,
+    "alt": "Spoor, the Wind Shaman, is surprised to see the party.",
+    "caption": "Spoor, the Wind Shaman, is surprised to see the party.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Spoor",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-namada-shrine-for-earth-shaman",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Namada Shrine for Earth Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Namada%20Shrine%20for%20Earth%20Shaman.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1136,
+    "height": 984,
+    "alt": "The shrine in Namanda asks for 100 coins. Twenty gifts here bring the Earth Shaman later.",
+    "caption": "The shrine in Namanda asks for 100 coins. Twenty gifts here bring the Earth Shaman later.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Namanda",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-solo-the-earth-shaman",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Solo the earth shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Solo%20the%20earth%20shaman.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1139,
+    "height": 995,
+    "alt": "Solo, the Earth Shaman, stands in the field at FarmTown.",
+    "caption": "Solo, the Earth Shaman, stands in the field at FarmTown.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Solo",
+      "Ryu",
+      "FarmTown"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-in-route-to-holy-shaman",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "In route to Holy Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/In%20route%20to%20Holy%20Shaman.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1129,
+    "height": 987,
+    "alt": "The room with the arrows on the floor below the church of Bando. Seny was behind the door at the right.",
+    "caption": "The room with the arrows on the floor below the church of Bando. Seny was behind the door at the right.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Bando"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-seny-the-holy-shaman",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Seny the Holy Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Seny%20the%20Holy%20Shaman.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/",
+    "width": 1135,
+    "height": 993,
+    "alt": "Seny, the Holy Shaman, gives her name in the small room under Bando.",
+    "caption": "Seny, the Holy Shaman, gives her name in the small room under Bando.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Seny",
+      "Ryu",
+      "Bando"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-shin-the-devil-shaman-bushlnd-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Shin the Devil Shaman BushLnd Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Shin%20the%20Devil%20Shaman%20BushLnd%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1133,
+    "height": 992,
+    "alt": "The western entrance to Infinity, under a large claw. Shin is just inside.",
+    "caption": "The western entrance to Infinity, under a large claw. Shin is just inside.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Shin",
+      "Ryu",
+      "Infinity"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-shin-the-devil-shaman",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "Shin the Devil Shaman",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Shin%20the%20Devil%20Shaman.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
+    "width": 1137,
+    "height": 992,
+    "alt": "Shin, the Devil Shaman, stammers as she gives her name.",
+    "caption": "Shin, the Devil Shaman, stammers as she gives her name.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Shin",
+      "Ryu",
+      "Infinity"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof2",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -150470,6 +151034,634 @@
       "ステン"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-almar-breath-of-fire-2-sprites-in-township",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Breath of Fire 2 Sprites in TownShip",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Sprites%20in%20TownShip.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1137,
+    "height": 992,
+    "alt": "The main house of TownShip. Katt is on the roof, and Jean, Rand, Nina and others stand around the house.",
+    "caption": "The main house of TownShip. Katt is on the roof, and Jean, Rand, Nina and others stand around the house.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "TownShip",
+      "Katt",
+      "Jean",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-hekkeller-breath-of-fire-2-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Hekkeller Breath of Fire 2 Township Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Hekkeller%20Breath%20of%20Fire%202%20Township%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1228,
+    "height": 991,
+    "alt": "House 1: Hekkeller hears of the new town in his house in HomeTown. He sells weapons.",
+    "caption": "House 1: Hekkeller hears of the new town in his house in HomeTown. He sells weapons.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Hekkeller",
+      "Ryu",
+      "HomeTown"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-kay-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Kay TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Kay%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1240,
+    "height": 985,
+    "alt": "House 1: Kay on the upper floor of the church in Coursair hopes that the town grows.",
+    "caption": "House 1: Kay on the upper floor of the church in Coursair hopes that the town grows.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Kay",
+      "Ryu",
+      "Coursair"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-macclean-tenant-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "MacClean Tenant Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/MacClean%20Tenant%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1127,
+    "height": 993,
+    "alt": "House 2: the beach near W. Cape where MacClean can be found.",
+    "caption": "House 2: the beach near W. Cape where MacClean can be found.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "MacClean",
+      "W. Cape"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-win-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Win TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Win%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1136,
+    "height": 989,
+    "alt": "House 2: Win in the cave of Mt. Rocco. He changes the color of the windows.",
+    "caption": "House 2: Win in the cave of Mt. Rocco. He changes the color of the windows.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Win",
+      "Ryu",
+      "Mt. Rocco"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-leminton-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Leminton Township Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Leminton%20Township%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1275,
+    "height": 991,
+    "alt": "House 2: Leminton at the inn of Capitan hears of the new town. He sells weapons and armor.",
+    "caption": "House 2: Leminton at the inn of Capitan hears of the new town. He sells weapons and armor.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Leminton",
+      "Ryu",
+      "Capitan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-azusa-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Azusa TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Azusa%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1138,
+    "height": 985,
+    "alt": "House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.",
+    "caption": "House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Azusa",
+      "Ryu",
+      "Mt. Fubi"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-mt-fubi-township-entrance-for-azusa",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Mt Fubi TownShip Entrance for Azusa",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Mt%20Fubi%20TownShip%20Entrance%20for%20Azusa.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1132,
+    "height": 992,
+    "alt": "The way into Mt. Fubi from the side of TownShip. The cave of Azusa is just north of this entrance.",
+    "caption": "The way into Mt. Fubi from the side of TownShip. The cave of Azusa is just north of this entrance.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Azusa",
+      "Mt. Fubi"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-macotti-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Macotti TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Macotti%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1249,
+    "height": 983,
+    "alt": "House 3: Macotti cries in the toilet of the pub in Coursair.",
+    "caption": "House 3: Macotti cries in the toilet of the pub in Coursair.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Macotti",
+      "Ryu",
+      "Coursair"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-baretta-in-windia",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Baretta in Windia",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Baretta%20in%20Windia.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1228,
+    "height": 991,
+    "alt": "House 3: Baretta in the weapon shop of Windia hears of the town. Her own shop grows with the story.",
+    "caption": "House 3: Baretta in the weapon shop of Windia hears of the town. Her own shop grows with the story.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Baretta",
+      "Ryu",
+      "Windia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-wooppi-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Wooppi TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Wooppi%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1217,
+    "height": 995,
+    "alt": "House 3: Wooppi on the upper floor of the church in HomeTown. She tells fortunes.",
+    "caption": "House 3: Wooppi on the upper floor of the church in HomeTown. She tells fortunes.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Wooppi",
+      "HomeTown"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-akky-township-resident-map-location",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Akky TownShip Resident Map Location",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Akky%20TownShip%20Resident%20Map%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1130,
+    "height": 987,
+    "alt": "House 3: the light spot at the left edge of the map is the house of the cat Akky, west of the sea of trees.",
+    "caption": "House 3: the light spot at the left edge of the map is the house of the cat Akky, west of the sea of trees.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "Akky"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-barose-in-memory",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Barose in Memory",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Barose%20in%20Memory.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1269,
+    "height": 953,
+    "alt": "House 4: Barose in the memory of the Great Wise Tree asks to be taken out of there. He teaches magic.",
+    "caption": "House 4: Barose in the memory of the Great Wise Tree asks to be taken out of there. He teaches magic.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Barose",
+      "Great Wise Tree"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-locker-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Locker TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Locker%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1285,
+    "height": 980,
+    "alt": "House 4: Locker, a painter, in the house beside the inn of Capitan. He paints the houses.",
+    "caption": "House 4: Locker, a painter, in the house beside the inn of Capitan. He paints the houses.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Locker",
+      "Ryu",
+      "Capitan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-hanz-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Hanz TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Hanz%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1280,
+    "height": 995,
+    "alt": "House 5: Hanz in HomeTown has heard of the new town. He sells items.",
+    "caption": "House 5: Hanz in HomeTown has heard of the new town. He sells items.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Hanz",
+      "Ryu",
+      "HomeTown"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-yozo-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Yozo TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Yozo%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1169,
+    "height": 997,
+    "alt": "House 5: Yozo in the castle of Windia. He raises AP.",
+    "caption": "House 5: Yozo in the castle of Windia. He raises AP.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Yozo",
+      "Windia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-el-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "El TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/El%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1214,
+    "height": 994,
+    "alt": "House 5: El guards the treasure room in the castle of Tunlan.",
+    "caption": "House 5: El guards the treasure room in the castle of Tunlan.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "El",
+      "Ryu",
+      "Tunlan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-martin-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Martin TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Martin%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1300,
+    "height": 981,
+    "alt": "House 5: Martin at the inn of Tunlan wants it quiet.",
+    "caption": "House 5: Martin at the inn of Tunlan wants it quiet.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Martin",
+      "Tunlan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-daiye-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Daiye TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Daiye%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1199,
+    "height": 990,
+    "alt": "House 6: Daiye on the upper floor of the inn in Windia. He sells fish.",
+    "caption": "House 6: Daiye on the upper floor of the inn in Windia. He sells fish.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Daiye",
+      "Ryu",
+      "Windia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-salvador-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Salvador TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Salvador%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1214,
+    "height": 996,
+    "alt": "House 6: Salvador in the dungeon of SimaFort says that nobody appreciates creativity. He makes statues.",
+    "caption": "House 6: Salvador in the dungeon of SimaFort says that nobody appreciates creativity. He makes statues.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Salvador",
+      "SimaFort"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-sumner-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Sumner TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Sumner%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1326,
+    "height": 991,
+    "alt": "House 6: Sumner in Tunlan is in a slump and hums to himself. He plays the music of the game.",
+    "caption": "House 6: Sumner in Tunlan is in a slump and hums to himself. He plays the music of the game.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Sumner",
+      "Tunlan"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-almar-surfy-township-resident",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "Surfy TownShip Resident",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Surfy%20TownShip%20Resident.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
+    "width": 1224,
+    "height": 987,
+    "alt": "House 6: Surfy in the house north of Coursair speaks of a store for safekeeping.",
+    "caption": "House 6: Surfy in the house north of Coursair speaks of a store for safekeeping.",
+    "version": "English Super NES version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "Surfy",
+      "Ryu"
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-kiroe-240929-2-japanese",

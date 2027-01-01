@@ -419,4 +419,197 @@ The other side plays a part, and the player answers with A and B on the Game Boy
 
 The writer is sure only of the last part, `***B**AB****A--A`, and needed about an hour. The game does not say whether a note was right. We have not tried it. The spell went to ニーナ (Nina) the first time, but pu2014 would rather give it to ステン (Sten), because he acts early. ([diary part 12](https://ameblo.jp/pu2014/entry-11935032983.html))
 
+## [22369] The residents of TownShip in English
+
+These pictures of Almar's Guides show where the residents wait in the English Super NES version, house by house. What each one does is under [who does what in TownShip](#22364).
+
+<!-- illustration:bof2-almar-breath-of-fire-2-sprites-in-township -->
+![The main house of TownShip. Katt is on the roof, and Jean, Rand, Nina and others stand around the house.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Sprites%20in%20TownShip.png)
+
+*The main house of TownShip. Katt is on the roof, and Jean, Rand, Nina and others stand around the house.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-breath-of-fire-2-sprites-in-township -->
+
+<!-- illustration:bof2-almar-hekkeller-breath-of-fire-2-township-resident -->
+![House 1: Hekkeller hears of the new town in his house in HomeTown. He sells weapons.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Hekkeller%20Breath%20of%20Fire%202%20Township%20Resident.png)
+
+*House 1: Hekkeller hears of the new town in his house in HomeTown. He sells weapons.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-hekkeller-breath-of-fire-2-township-resident -->
+
+<!-- illustration:bof2-almar-kay-township-resident -->
+![House 1: Kay on the upper floor of the church in Coursair hopes that the town grows.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Kay%20TownShip%20Resident.png)
+
+*House 1: Kay on the upper floor of the church in Coursair hopes that the town grows.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-kay-township-resident -->
+
+<!-- illustration:bof2-almar-macclean-tenant-location -->
+![House 2: the beach near W. Cape where MacClean can be found.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/MacClean%20Tenant%20Location.png)
+
+*House 2: the beach near W. Cape where MacClean can be found.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-macclean-tenant-location -->
+
+<!-- illustration:bof2-almar-win-township-resident -->
+![House 2: Win in the cave of Mt. Rocco. He changes the color of the windows.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Win%20TownShip%20Resident.png)
+
+*House 2: Win in the cave of Mt. Rocco. He changes the color of the windows.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-win-township-resident -->
+
+<!-- illustration:bof2-almar-leminton-township-resident -->
+![House 2: Leminton at the inn of Capitan hears of the new town. He sells weapons and armor.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Leminton%20Township%20Resident.png)
+
+*House 2: Leminton at the inn of Capitan hears of the new town. He sells weapons and armor.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-leminton-township-resident -->
+
+<!-- illustration:bof2-almar-azusa-township-resident -->
+![House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Azusa%20TownShip%20Resident.png)
+
+*House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-azusa-township-resident -->
+
+<!-- illustration:bof2-almar-mt-fubi-township-entrance-for-azusa -->
+![The way into Mt. Fubi from the side of TownShip. The cave of Azusa is just north of this entrance.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Mt%20Fubi%20TownShip%20Entrance%20for%20Azusa.png)
+
+*The way into Mt. Fubi from the side of TownShip. The cave of Azusa is just north of this entrance.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-mt-fubi-township-entrance-for-azusa -->
+
+<!-- illustration:bof2-almar-macotti-township-resident -->
+![House 3: Macotti cries in the toilet of the pub in Coursair.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Macotti%20TownShip%20Resident.png)
+
+*House 3: Macotti cries in the toilet of the pub in Coursair.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-macotti-township-resident -->
+
+<!-- illustration:bof2-almar-baretta-in-windia -->
+![House 3: Baretta in the weapon shop of Windia hears of the town. Her own shop grows with the story.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Baretta%20in%20Windia.png)
+
+*House 3: Baretta in the weapon shop of Windia hears of the town. Her own shop grows with the story.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-baretta-in-windia -->
+
+<!-- illustration:bof2-almar-wooppi-township-resident -->
+![House 3: Wooppi on the upper floor of the church in HomeTown. She tells fortunes.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Wooppi%20TownShip%20Resident.png)
+
+*House 3: Wooppi on the upper floor of the church in HomeTown. She tells fortunes.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-wooppi-township-resident -->
+
+<!-- illustration:bof2-almar-akky-township-resident-map-location -->
+![House 3: the light spot at the left edge of the map is the house of the cat Akky, west of the sea of trees.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Akky%20TownShip%20Resident%20Map%20Location.png)
+
+*House 3: the light spot at the left edge of the map is the house of the cat Akky, west of the sea of trees.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-akky-township-resident-map-location -->
+
+<!-- illustration:bof2-almar-barose-in-memory -->
+![House 4: Barose in the memory of the Great Wise Tree asks to be taken out of there. He teaches magic.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Barose%20in%20Memory.png)
+
+*House 4: Barose in the memory of the Great Wise Tree asks to be taken out of there. He teaches magic.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-barose-in-memory -->
+
+<!-- illustration:bof2-almar-locker-township-resident -->
+![House 4: Locker, a painter, in the house beside the inn of Capitan. He paints the houses.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Locker%20TownShip%20Resident.png)
+
+*House 4: Locker, a painter, in the house beside the inn of Capitan. He paints the houses.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-locker-township-resident -->
+
+<!-- illustration:bof2-almar-hanz-township-resident -->
+![House 5: Hanz in HomeTown has heard of the new town. He sells items.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Hanz%20TownShip%20Resident.png)
+
+*House 5: Hanz in HomeTown has heard of the new town. He sells items.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-hanz-township-resident -->
+
+<!-- illustration:bof2-almar-yozo-township-resident -->
+![House 5: Yozo in the castle of Windia. He raises AP.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Yozo%20TownShip%20Resident.png)
+
+*House 5: Yozo in the castle of Windia. He raises AP.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-yozo-township-resident -->
+
+<!-- illustration:bof2-almar-el-township-resident -->
+![House 5: El guards the treasure room in the castle of Tunlan.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/El%20TownShip%20Resident.png)
+
+*House 5: El guards the treasure room in the castle of Tunlan.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-el-township-resident -->
+
+<!-- illustration:bof2-almar-martin-township-resident -->
+![House 5: Martin at the inn of Tunlan wants it quiet.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Martin%20TownShip%20Resident.png)
+
+*House 5: Martin at the inn of Tunlan wants it quiet.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-martin-township-resident -->
+
+<!-- illustration:bof2-almar-daiye-township-resident -->
+![House 6: Daiye on the upper floor of the inn in Windia. He sells fish.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Daiye%20TownShip%20Resident.png)
+
+*House 6: Daiye on the upper floor of the inn in Windia. He sells fish.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-daiye-township-resident -->
+
+<!-- illustration:bof2-almar-salvador-township-resident -->
+![House 6: Salvador in the dungeon of SimaFort says that nobody appreciates creativity. He makes statues.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Salvador%20TownShip%20Resident.png)
+
+*House 6: Salvador in the dungeon of SimaFort says that nobody appreciates creativity. He makes statues.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-salvador-township-resident -->
+
+<!-- illustration:bof2-almar-sumner-township-resident -->
+![House 6: Sumner in Tunlan is in a slump and hums to himself. He plays the music of the game.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Sumner%20TownShip%20Resident.png)
+
+*House 6: Sumner in Tunlan is in a slump and hums to himself. He plays the music of the game.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-sumner-township-resident -->
+
+<!-- illustration:bof2-almar-surfy-township-resident -->
+![House 6: Surfy in the house north of Coursair speaks of a store for safekeeping.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Surfy%20TownShip%20Resident.png)
+
+*House 6: Surfy in the house north of Coursair speaks of a store for safekeeping.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-surfy-township-resident -->
+
+| House | English names, as the guide writes them |
+| --- | --- |
+| 1 | ワッツ Watts, ヘッケラー Hekkeller, ケイ Kay, プー Poo, パック Back |
+| 2 | マクリーン MacClean, ウイン Win, レミントン Leminton, ペチリ Pechiri, ボクデン Bockden |
+| 3 | アズサ Azusa, マコティー Macotti, ベレッタ Baretta, ウーピ Wooppi, アッキー Akky |
+| 4 | カラシニコフ Karashinokofu, バロウズ Barose, ガーバー Garber, ラッカー Locker |
+| 5 | ハンズ Hanz, ヨウゾウ Yozo, エル El, マーチン Martin |
+| 6 | セーフィ Surfy, ダイエ Daiye, サルバドル Salvador, サマナー Sumner |
+
+Some cannot be asked forever. The guide found Watts, Poo, MacClean, Karashinokofu and Garber gone later in the game, and Barose can only be asked while the party is in the memory of the Great Wise Tree. Who comes for a house that is already taken says no, and some of them disappear.
+
+([All the TownShip Residents & how to get them](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/))
+
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

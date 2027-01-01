@@ -192,6 +192,30 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-side-bracelet -->
 
+<!-- illustration:bof2-almar-obtained-lifear -->
+![Ryu opened the chest from the sea and got the LifeAR.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/Obtained%20LifeAR.png)
+
+*Ryu opened the chest from the sea and got the LifeAR.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/).
+<!-- /illustration:bof2-almar-obtained-lifear -->
+
+<!-- illustration:bof2-almar-reeling-in-treasure-chest -->
+![Ryu pulls a chest out of the sea. The bars show the CharmRo, which is the CharmRod, and the Tsr.Box.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/Reeling%20in%20Treasure%20Chest.png)
+
+*Ryu pulls a chest out of the sea. The bars show the CharmRo, which is the CharmRod, and the Tsr.Box.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/empiresd/).
+<!-- /illustration:bof2-almar-reeling-in-treasure-chest -->
+
+<!-- illustration:bof2-almar-empiresd-map-location -->
+![The light spot on the world map, near TownShip, is the fishing place with the EmpireSD.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/EmpireSD/EmpireSD%20Map%20Location.png)
+
+*The light spot on the world map, near TownShip, is the fishing place with the EmpireSD.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/empiresd/).
+<!-- /illustration:bof2-almar-empiresd-map-location -->
+
 Equip the rod and use a coin as bait, because the fish ignore it. The best rod, 匠の竿, lies in a dresser of the 祈りの宿, the small inn south of エブライ (Evrai).
 
 | Fishing spot | Chest |
@@ -311,5 +335,183 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-side-sound -->
 
 He takes the same house as ダイエ and サルバドル. pu2014 therefore kept a second save file only for the music. [diary of pu2014, part 9](https://ameblo.jp/pu2014/entry-11934392182.html).
+
+## [22339] Where the six shamans wait
+
+Almar's Guides shows where each シャーマン is found in the English Super NES version. Two of them cannot be missed.
+
+<!-- illustration:bof2-almar-seso-the-water-shaman-1 -->
+![The lifts on chains in the Witch Tower. The guide takes the one in front of Ryu to the western side, where Seso waits a screen or two further on.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Seso%20the%20Water%20Shaman%201.png)
+
+*The lifts on chains in the Witch Tower. The guide takes the one in front of Ryu to the western side, where Seso waits a screen or two further on.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-seso-the-water-shaman-1 -->
+
+<!-- illustration:bof2-almar-spoor-wind-shaman -->
+![Spoor, the Wind Shaman, is surprised to see the party.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Spoor%20Wind%20Shaman.png)
+
+*Spoor, the Wind Shaman, is surprised to see the party.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-spoor-wind-shaman -->
+
+<!-- illustration:bof2-almar-namada-shrine-for-earth-shaman -->
+![The shrine in Namanda asks for 100 coins. Twenty gifts here bring the Earth Shaman later.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Namada%20Shrine%20for%20Earth%20Shaman.png)
+
+*The shrine in Namanda asks for 100 coins. Twenty gifts here bring the Earth Shaman later.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-namada-shrine-for-earth-shaman -->
+
+<!-- illustration:bof2-almar-solo-the-earth-shaman -->
+![Solo, the Earth Shaman, stands in the field at FarmTown.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Solo%20the%20earth%20shaman.png)
+
+*Solo, the Earth Shaman, stands in the field at FarmTown.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-solo-the-earth-shaman -->
+
+<!-- illustration:bof2-almar-in-route-to-holy-shaman -->
+![The room with the arrows on the floor below the church of Bando. Seny was behind the door at the right.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/In%20route%20to%20Holy%20Shaman.png)
+
+*The room with the arrows on the floor below the church of Bando. Seny was behind the door at the right.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-in-route-to-holy-shaman -->
+
+<!-- illustration:bof2-almar-seny-the-holy-shaman -->
+![Seny, the Holy Shaman, gives her name in the small room under Bando.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Seny%20the%20Holy%20Shaman.png)
+
+*Seny, the Holy Shaman, gives her name in the small room under Bando.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/).
+<!-- /illustration:bof2-almar-seny-the-holy-shaman -->
+
+<!-- illustration:bof2-almar-shin-the-devil-shaman-bushlnd-location -->
+![The western entrance to Infinity, under a large claw. Shin is just inside.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Shin%20the%20Devil%20Shaman%20BushLnd%20Location.png)
+
+*The western entrance to Infinity, under a large claw. Shin is just inside.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-shin-the-devil-shaman-bushlnd-location -->
+
+<!-- illustration:bof2-almar-shin-the-devil-shaman -->
+![Shin, the Devil Shaman, stammers as she gives her name.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Shin%20the%20Devil%20Shaman.png)
+
+*Shin, the Devil Shaman, stammers as she gives her name.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-shin-the-devil-shaman -->
+
+| Shaman | English name | Where and when |
+| --- | --- | --- |
+| Fire | Sana | Comes in the story, when joining is explained |
+| Water (セソ) | Seso | Go back to 魔女の塔 (the Witch's Tower) after its boss and take the lift to the western side |
+| Wind (スプーナ) | Spoor | Comes in the story, after the fog on the way to ファマ村 (FarmTown) is gone |
+| Earth (ソロ) | Solo | Give 100 coins twenty times at ナマンダ寺院 (Namanda). After エバ大教会 (St. Eva Church) is beaten, she stands in the field at ファマ村 (FarmTown) |
+| Holy (セイニィ) | Seny | In a room under バンドオ教会 (Bando), after the fight with レイ (Ray) and the end of エブライ (Evrai) |
+| Devil | Shin | Just inside the western entrance of Infinity, reached through the grass outside |
+
+The game says nothing after the twentieth gift at Namanda, so count them. The guide found Seny in the first room on the right without touching the arrows, and advises to look into every room if she is not there. Who can join with whom is under [shaman union](../combat/shaman-union.md#21241).
+
+([Shamans and How to Locate Them](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/))
+
+## [22344] The way to ディース (Bleu)
+
+Bleu can be asked any time after the whale carries the party.
+
+<!-- illustration:bof2-almar-bleu-location-on-map -->
+![The light spot at the lower right of the world map is the place of the cave of Bleu.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Location%20on%20map.png)
+
+*The light spot at the lower right of the world map is the place of the cave of Bleu.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
+<!-- /illustration:bof2-almar-bleu-location-on-map -->
+
+<!-- illustration:bof2-almar-bleu-desert-location -->
+![Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Desert%20Location.png)
+
+*Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
+<!-- /illustration:bof2-almar-bleu-desert-location -->
+
+<!-- illustration:bof2-almar-hometown-magic-school -->
+![The magic school in HomeTown, with Jean at the door.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/HomeTown%20Magic%20School.png)
+
+*The magic school in HomeTown, with Jean at the door.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
+<!-- /illustration:bof2-almar-hometown-magic-school -->
+
+<!-- illustration:bof2-almar-bleu-location -->
+![Bleu gives her name in the classroom of the magic school in HomeTown.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Location.png)
+
+*Bleu gives her name in the classroom of the magic school in HomeTown.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
+<!-- /illustration:bof2-almar-bleu-location -->
+
+<!-- illustration:bof2-almar-bleu-breath-of-fire-2 -->
+![Bleu joins at level 35, here with 199 HP and 182 AP.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Breath%20of%20Fire%202.png)
+
+*Bleu joins at level 35, here with 199 HP and 182 AP.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/).
+<!-- /illustration:bof2-almar-bleu-breath-of-fire-2 -->
+
+1. Go to the land south of モトの町 (HomeTown) and 共同体 (TownShip), the one with 盗人の墓 (Thieves' Tomb) and ハイランド城 (Highfort).
+2. Step on the mark in the desert, on the other side of the mountains from the tomb.
+3. Speak to all three spirits inside, and search the dressers in the back room.
+4. In the magic school of HomeTown, speak to the students at the back of the western room on the second floor.
+
+She joins at level 35 with equipment that fits. The scenes are under [ディース (Bleu)](../story/journey-2.md#22437).
+
+([Finding Bleu & Getting Her to Join](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/))
+
+## [22345] The dragon powers behind the waterfall
+
+After タペタ (Jean) has joined, リュウ (Ryu) can learn dragon powers in a cave near スイマー城 (SimaFort).
+
+<!-- illustration:bof2-almar-waterfall-location-with-hidden-dragon-powers -->
+![The light spot at the upper left of the world map is the place of the waterfall near SimaFort.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Waterfall%20Location%20with%20Hidden%20Dragon%20Powers.png)
+
+*The light spot at the upper left of the world map is the place of the waterfall near SimaFort.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/).
+<!-- /illustration:bof2-almar-waterfall-location-with-hidden-dragon-powers -->
+
+<!-- illustration:bof2-almar-waterfall-secret-cave-with-dragon-powers -->
+![Jean as a giant frog at the top of the waterfall. The cave is behind the water.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Waterfall%20Secret%20Cave%20with%20Dragon%20Powers.png)
+
+*Jean as a giant frog at the top of the waterfall. The cave is behind the water.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/).
+<!-- /illustration:bof2-almar-waterfall-secret-cave-with-dragon-powers -->
+
+<!-- illustration:bof2-almar-wise-dragon-man-breath-of-fire-2 -->
+![The old man in the cave behind the waterfall says that he is the wise dragon man. Two chests stand at the right.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Wise%20Dragon%20Man%20Breath%20of%20Fire%202.png)
+
+*The old man in the cave behind the waterfall says that he is the wise dragon man. Two chests stand at the right.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/).
+<!-- /illustration:bof2-almar-wise-dragon-man-breath-of-fire-2 -->
+
+<!-- illustration:bof2-almar-breath-of-fire-2-dragon-power -->
+![Ryu as a dragon attacks two winged enemies with lightning.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Breath%20of%20Fire%202%20Dragon%20Power.png)
+
+*Ryu as a dragon attacks two winged enemies with lightning.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire2/).
+<!-- /illustration:bof2-almar-breath-of-fire-2-dragon-power -->
+
+1. Put Jean in the party and go to the river by the lake of SimaFort.
+2. Change Jean into the giant frog on the world map and swim into the waterfall.
+3. Speak to the old man in the cave. He gives ファイアドラゴン (FireDrgn), アイスドラゴン (IceDrgn) and サンダードラゴン (T.Drgn).
+
+These powers use all AP of Ryu, so the guide keeps them for bosses. Their damage is in the [list of spells](../combat/spells.md).
+
+([Finding Ryu's Dragon Powers in Breath of Fire 2](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/))
 
 [Playing](index.md) | [Bosses](bosses.md) | [Equipment and Items](../items/index.md) | [The Journey](../story/journey.md) | [Master index](../master-index.md)
