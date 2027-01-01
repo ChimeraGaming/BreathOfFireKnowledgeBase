@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.46 - 2027-01-01
+
+- Added a page on the bosses of V with places, HP, Absolute Defense, Japanese names and advice, from the Cyclops to the hidden boss Dover.
+- Added 42 pictures to it. All are English, because no Japanese pictures of these fights were found.
+
 ## 0.3.45 - 2027-01-01
 
 - Added a page on the bosses of II with HP, experience, coins, Japanese names and advice, and with the names that the fan translation uses.

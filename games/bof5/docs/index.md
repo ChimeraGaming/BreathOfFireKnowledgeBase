@@ -48,6 +48,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Area transitions and story words | [Events and runtime state](scripting/index.md) |
 | Colony entrance and evidence | [Ant Colony](fairy-colony/index.md) |
 | D-Counter, combat and SOL | [Game systems](combat/index.md) |
+| Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire V](combat/bosses.md) |
 | Raw save offsets | [Save data](save-data/index.md) |
 | Editors and translations | [Tools and modifications](tools/index.md) |
 | Evidence and missing work | [Research](research/index.md) |
