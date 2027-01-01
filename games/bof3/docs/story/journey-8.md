@@ -362,4 +362,4 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 A Guardian whose task is done may meet his god here and then turns to stone. ガーランド (Garr) wants to take リュウ (Ryu) along to ask why the 竜族 (Brood) had to die. The god does not come. Instead he hears ディース (Deis), the woman behind the wall of light, and only the Guardian ガイスト (Gaist) can free her. [diary day 14](https://labyrinthwalk.no-mania.com/Entry/789/), [playthrough part 16](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 9](journey-9.md) | [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

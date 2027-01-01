@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.76 - 2027-01-01
+
+- Added the ninth part of the journey of III: the Tidal Caves, Gaist, Deis, Junk Town, Steel Beach and the ship.
+- It has 46 pictures, 23 scenes in Japanese and English each.
+
 ## 0.3.75 - 2027-01-01
 
 - Added the eighth part of the journey of III: the lab under the Plant, Nina and Rei in Wyndia Castle and the return to Angel Tower.
