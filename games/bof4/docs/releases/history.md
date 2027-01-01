@@ -36,6 +36,8 @@ These Japanese-market dates come from [Capcom's history published by Famitsu](ht
 
 [GOG's listing](https://www.gog.com/en/game/breath_of_fire_iv) also displays the historical May 30, 2003 date. Its dated edition changelog distinguishes the modern release. [Steam's listing](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) supplies its separate release date; the [official metadata API](https://store.steampowered.com/api/appdetails?appids=4249150) confirms Windows, Capcom/GOG credits and English/Japanese language support.
 
+Japanese news reported the Steam release on April 2, 2026, Japan time. [Dengeki Online](https://dengekionline.com/article/202604/70730) says that it is the same version that came to GOG in April 2025, with Japanese and English text and full Japanese voices. The price was 1,000 yen, with a launch price of 500 yen. Before the GOG release, [Game*Spark](https://www.gamespark.jp/article/2025/02/14/149446.html) reported in February 2025 that the series, and IV above all, was getting many votes on the GOG Dreamlist. Pictures from the Steam page are in [Story Scenes](../story/index.md#42411).
+
 ## [40323] Regional and storefront differences
 
 Both modern listings include English and Japanese localizations. The [version index](index.md#40303) records GOG's offline/DRM-free distribution and Steam's listed DRM separately. Matching filenames or titles do not establish interchangeable executables, patches or saves.

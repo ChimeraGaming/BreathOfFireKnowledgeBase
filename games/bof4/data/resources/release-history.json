@@ -31,5 +31,185 @@
     "evidence": [
       "https://www.famitsu.com/news/201508/13085819.html"
     ]
+  },
+  {
+    "id": "bof4-dengeki-steam-2026",
+    "name": "名作RPG『ブレス オブ ファイアIV うつろわざるもの』がSteamで配信開始。今なら50％オフの500円で購入可能",
+    "author": "Dengeki Online",
+    "originalUrl": "https://dengekionline.com/article/202604/70730",
+    "canonicalUrl": "https://dengekionline.com/article/202604/70730",
+    "category": "Official release history",
+    "versions": [
+      "Official Windows versions"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Japanese report on the Steam release, its languages, price and relation to the GOG version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://dengekionline.com/article/202604/70730",
+    "limitations": [
+      "News report. The price and sale are from the day it was published."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://dengekionline.com/article/202604/70730"
+    ]
+  },
+  {
+    "id": "bof4-denfami-steam-2026",
+    "name": "名作RPG『ブレス オブ ファイアIV うつろわざるもの』Steam版がいきなり配信開始！50％オフの500円で購入可能",
+    "author": "TsushimaHiro; Denfaminicogamer",
+    "originalUrl": "https://news.denfaminicogamer.jp/news/260402m",
+    "canonicalUrl": "https://news.denfaminicogamer.jp/news/260402m",
+    "category": "Official release history",
+    "versions": [
+      "Official Windows versions"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Japanese report on the Steam release with a short look at the story.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://news.denfaminicogamer.jp/news/260402m",
+    "limitations": [
+      "News report. The price and sale are from the day it was published."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://news.denfaminicogamer.jp/news/260402m"
+    ]
+  },
+  {
+    "id": "bof4-ascii-steam-2026",
+    "name": "【500円】「ブレス オブ ファイアIV うつろわざるもの」Steamで突如配信開始",
+    "author": "Weekly ASCII",
+    "originalUrl": "https://weekly.ascii.jp/elem/000/004/386/4386905/",
+    "canonicalUrl": "https://weekly.ascii.jp/elem/000/004/386/4386905/",
+    "category": "Official release history",
+    "versions": [
+      "Official Windows versions"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Japanese report on the Steam release with reactions from players.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://weekly.ascii.jp/elem/000/004/386/4386905/",
+    "limitations": [
+      "News report. The price and sale are from the day it was published."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://weekly.ascii.jp/elem/000/004/386/4386905/"
+    ]
+  },
+  {
+    "id": "bof4-gamespark-steam-2026",
+    "name": "【今なら1本500円】原作準拠『バイオ』三部作や『ブレス オブ ファイアIV』がSteamに！もちろん日本語入り",
+    "author": "みお; Game*Spark",
+    "originalUrl": "https://www.gamespark.jp/article/2026/04/02/164664.html",
+    "canonicalUrl": "https://www.gamespark.jp/article/2026/04/02/164664.html",
+    "category": "Official release history",
+    "versions": [
+      "Official Windows versions"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Japanese report on several Capcom re-releases on Steam, including IV.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamespark.jp/article/2026/04/02/164664.html",
+    "limitations": [
+      "News report. The price and sale are from the day it was published."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamespark.jp/article/2026/04/02/164664.html"
+    ]
+  },
+  {
+    "id": "bof4-gamespark-dreamlist-2025",
+    "name": "『ブレス オブ ファイアIV』PC向け配信要望が急増―希望ゲームに投票する「GOG Dreamlist」総700万票以上集まる中ピックアップ",
+    "author": "ケシノ; Game*Spark",
+    "originalUrl": "https://www.gamespark.jp/article/2025/02/14/149446.html",
+    "canonicalUrl": "https://www.gamespark.jp/article/2025/02/14/149446.html",
+    "category": "Official release history",
+    "versions": [
+      "Official Windows versions"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Japanese report on the votes for IV on the GOG Dreamlist before its release there.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.gamespark.jp/article/2025/02/14/149446.html",
+    "limitations": [
+      "News report. The price and sale are from the day it was published."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.gamespark.jp/article/2025/02/14/149446.html"
+    ]
+  },
+  {
+    "id": "bof4-notebookcheck-steam-2026",
+    "name": "Steam launch: Capcom's new RPG port arrives with 50% launch discount and \"Very Positive\" reviews",
+    "author": "Anubhav Sharma; Notebookcheck",
+    "originalUrl": "https://www.notebookcheck.net/Steam-launch-Capcom-s-new-RPG-port-arrives-with-50-launch-discount-and-Very-Positive-reviews.1264704.0.html",
+    "canonicalUrl": "https://www.notebookcheck.net/Steam-launch-Capcom-s-new-RPG-port-arrives-with-50-launch-discount-and-Very-Positive-reviews.1264704.0.html",
+    "category": "Official release history",
+    "versions": [
+      "Official Windows versions"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "English report on the Steam release and its first user reviews.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.notebookcheck.net/Steam-launch-Capcom-s-new-RPG-port-arrives-with-50-launch-discount-and-Very-Positive-reviews.1264704.0.html",
+    "limitations": [
+      "News report. The price and sale are from the day it was published."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://www.notebookcheck.net/Steam-launch-Capcom-s-new-RPG-port-arrives-with-50-launch-discount-and-Very-Positive-reviews.1264704.0.html"
+    ]
   }
 ]

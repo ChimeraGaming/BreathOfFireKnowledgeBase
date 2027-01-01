@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.36 - 2027-01-01
+
+- Added 11 official PC pictures of IV with the place, enemies and characters in each, and a table of what happens there.
+- Added the Japanese news on the 2026 Steam release of IV and six reports as resources.
+
 ## 0.3.35 - 2027-01-01
 
 - Added a page on playing I, based on Nintendo's Japanese manual, with tables of commands, ailments, field skills, magic and characters.

@@ -194,4 +194,106 @@ Japanese picture from たびのきろく on the series site, published October 2
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2025/).
 <!-- /illustration:bof4-memory-seal-english -->
 
+## [42411] Places and events in the official PC pictures
+
+The [Steam page](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) shows pictures of the official Windows version. This list follows the order of the story and was matched with a [full playthrough](https://lparchive.org/Breath-of-Fire-IV/).
+
+<!-- illustration:bof4-steam-sarai -->
+![Ryu and Nina stand between a market stall and a pack bird in the desert town of Sarai.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/11779a3d2ef4125a80d140151250eece34f5838c/ss_11779a3d2ef4125a80d140151250eece34f5838c.1920x1080.jpg)
+
+*Ryu and Nina stand between a market stall and a pack bird in the desert town of Sarai.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-sarai -->
+
+<!-- illustration:bof4-steam-sarai-tavern -->
+![Ryu and Nina stand at the bar of the tavern in Sarai, where they ask about sandflier parts.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/865c0f6120f3a6437b2ee50de1442ca8f9824cda/ss_865c0f6120f3a6437b2ee50de1442ca8f9824cda.1920x1080.jpg)
+
+*Ryu and Nina stand at the bar of the tavern in Sarai, where they ask about sandflier parts.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-sarai-tavern -->
+
+<!-- illustration:bof4-steam-fungoid -->
+![Ryu, Nina and Cray fight two Fungoids and a Flue Goo in the woods near Kyria.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/e1193e7b9a97c1d92eee2b3cc49e409d98f9eb27/ss_e1193e7b9a97c1d92eee2b3cc49e409d98f9eb27.1920x1080.jpg)
+
+*Ryu, Nina and Cray fight two Fungoids and a Flue Goo in the woods near Kyria.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-fungoid -->
+
+<!-- illustration:bof4-steam-apple-tree -->
+![Cray, Nina and Ryu stand beside an apple tree in the woods near Kyria. Ershin can knock apples out of it.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/990ff1b96e9427df956b92c72152482f5a8f0659/ss_990ff1b96e9427df956b92c72152482f5a8f0659.1920x1080.jpg)
+
+*Cray, Nina and Ryu stand beside an apple tree in the woods near Kyria. Ershin can knock apples out of it.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-apple-tree -->
+
+<!-- illustration:bof4-steam-apple-bait -->
+![Ryu and Nina hide behind a tree in the woods near Kyria while an animal comes for the apple on the stump.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/4057e3d0c4e90f84a75d7d7c02f63f46c714f60c/ss_4057e3d0c4e90f84a75d7d7c02f63f46c714f60c.1920x1080.jpg)
+
+*Ryu and Nina hide behind a tree in the woods near Kyria while an animal comes for the apple on the stump.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-apple-bait -->
+
+<!-- illustration:bof4-steam-kyoin-dock -->
+![Ryu, Nina and Cray stand on the dock at Kyoin above a sandflier.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/cceb8219b02a2c9510e36d42545f05bba6238512/ss_cceb8219b02a2c9510e36d42545f05bba6238512.1920x1080.jpg)
+
+*Ryu, Nina and Cray stand on the dock at Kyoin above a sandflier.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-kyoin-dock -->
+
+<!-- illustration:bof4-steam-ymechaf -->
+![Ryu in a white-haired dragon form, Cray and Ershin fight the boss Ymechaf at the top of the tower in Kyoin.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/d3187d18d486c159d904f794fea3c7a33ea6ce96/ss_d3187d18d486c159d904f794fea3c7a33ea6ce96.1920x1080.jpg)
+
+*Ryu in a white-haired dragon form, Cray and Ershin fight the boss Ymechaf at the top of the tower in Kyoin.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-ymechaf -->
+
+<!-- illustration:bof4-steam-foulu-hex -->
+![Fou-Lu lies on the ground after the Carronade hit him with a hex, and speaks of the folly of the mortals.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/1210225cf056ce8aec5638471df66a48a6069f05/ss_1210225cf056ce8aec5638471df66a48a6069f05.1920x1080.jpg)
+
+*Fou-Lu lies on the ground after the Carronade hit him with a hex, and speaks of the folly of the mortals.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-foulu-hex -->
+
+<!-- illustration:bof4-steam-raft -->
+![Ryu, Nina and Cray ride a raft down the river. The counter shows 40 points, and two money bags are shown in the corner.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/e005643916f1d9c54481950cd94d5fcccd838c8a/ss_e005643916f1d9c54481950cd94d5fcccd838c8a.1920x1080.jpg)
+
+*Ryu, Nina and Cray ride a raft down the river. The counter shows 40 points, and two money bags are shown in the corner.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-raft -->
+
+<!-- illustration:bof4-steam-sandflier -->
+![A sandflier races past a pool in the desert. The map shows the route, and the clock shows the time.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/c3e9afb537305adc7fe1360e37a48b1e766a72ab/ss_c3e9afb537305adc7fe1360e37a48b1e766a72ab.1920x1080.jpg)
+
+*A sandflier races past a pool in the desert. The map shows the route, and the clock shows the time.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-sandflier -->
+
+<!-- illustration:bof4-steam-titan -->
+![Ryu, Nina and Cray fight a Titan and a Shade on the lower floors of the castle near the end of the game.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/0cc2c1d9b92057f5cb08b0f2f3890d562c9aa25f/ss_0cc2c1d9b92057f5cb08b0f2f3890d562c9aa25f.1920x1080.jpg)
+
+*Ryu, Nina and Cray fight a Titan and a Shade on the lower floors of the castle near the end of the game.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-titan -->
+
+| Place or event | What happens there |
+| --- | --- |
+| Sarai | Ryu and Nina look for parts to repair the sandflier. The tavern is the way to the black market. |
+| Woods near Kyria | The mayor of Kyria is lost among his own traps. An apple on a stump lures out the animal whose tracks lead to him. An apple tree near the entrance gives more apples. |
+| Kyoin | Marlok's sandflier brings the party here. At the top of the tower the party fights Ymechaf. |
+| Carronade | The weapon fires a hex at Fou-Lu. |
+| Raft | Move left and right to catch money bags and keep away from the banks. More bags and more of the raft left at the end give more points. |
+| Sandflier | Each route between towns is a time trial with its own map. Turning in the air after a dune gives bonus points, unless the sandflier crashes. After one run the route can be crossed on the world map. |
+| Titan | Can attack with Lightning while a Shade is present. |
+
 [Introduction](../index.md) | [Resource directory](../resources/index.md) | [Master index](../master-index.md)
