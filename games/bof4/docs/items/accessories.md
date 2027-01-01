@@ -111,7 +111,15 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 <!-- /illustration:bof4-gear-dragon-tear -->
 
-Pictures from playthrough parts [7](https://lparchive.org/Breath-of-Fire-IV/Update%2007/), [19](https://lparchive.org/Breath-of-Fire-IV/Update%2019/), [47](https://lparchive.org/Breath-of-Fire-IV/Update%2047/) and [53](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
+<!-- illustration:bof4-magic-ring-of-fire -->
+![リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) find 炎のゆびわ (Ring of Fire) in a chest on a wooden walkway on 火の山島 (Island of Fire).](https://lparchive.org/Breath-of-Fire-IV/Update%2037/14-Breath_of_Fire_IV_01950.jpg)
+
+*リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) find 炎のゆびわ (Ring of Fire) in a chest on a wooden walkway on 火の山島 (Island of Fire).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+<!-- /illustration:bof4-magic-ring-of-fire -->
+
+Pictures from playthrough parts [7](https://lparchive.org/Breath-of-Fire-IV/Update%2007/), [19](https://lparchive.org/Breath-of-Fire-IV/Update%2019/), [37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/), [47](https://lparchive.org/Breath-of-Fire-IV/Update%2047/) and [53](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 
 | Japanese | English | Effect | Where to get it |
 | --- | --- | --- | --- |

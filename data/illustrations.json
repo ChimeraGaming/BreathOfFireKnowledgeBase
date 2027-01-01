@@ -113323,5 +113323,305 @@
       "Tower of the wind"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-magic-nina-menu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/magic.md",
+    "section": "41226",
+    "title": "First magic of Nina",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2002/44-Breath_of_Fire_IV_00120.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2002/",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) has シーザ (Sever), リリフ (Heal) and ヤクリ (Purify) from the start. The number on the right is the AP cost.",
+    "caption": "ニーナ (Nina) has シーザ (Sever), リリフ (Heal) and ヤクリ (Purify) from the start. The number on the right is the AP cost.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Nina",
+      "Magic menu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-ershin-menu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/magic.md",
+    "section": "41228",
+    "title": "Abilities of Ershin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/27-Breath_of_Fire_IV_01667.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/",
+    "width": 640,
+    "height": 480,
+    "alt": "マスター (Ershin) has ねらいすぎ (Risky Shot), りきみすぎ (Wild Shot), 目立ちすぎ (Stand Out) and ワース (Death).",
+    "caption": "マスター (Ershin) has ねらいすぎ (Risky Shot), りきみすぎ (Wild Shot), 目立ちすぎ (Stand Out) and ワース (Death).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Ershin",
+      "Magic menu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-stand-out",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/magic.md",
+    "section": "41228",
+    "title": "Stand Out",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/28-Breath_of_Fire_IV_01668.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/",
+    "width": 640,
+    "height": 480,
+    "alt": "マスター (Ershin) uses 目立ちすぎ (Stand Out) in front of three ヤエン (Yaen) to draw their attacks.",
+    "caption": "マスター (Ershin) uses 目立ちすぎ (Stand Out) in front of three ヤエン (Yaen) to draw their attacks.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Ershin",
+      "Stand Out",
+      "Yaen"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-gigaflare",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/magic.md",
+    "section": "41229",
+    "title": "Gigaflare",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/38-Breath_of_Fire_IV_02572.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "ドギガ (Gigaflare), the third rank of fire and wind together, against シャドウ (Shadow) and バンデット (Bandit).",
+    "caption": "ドギガ (Gigaflare), the third rank of fire and wind together, against シャドウ (Shadow) and バンデット (Bandit).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "Gigaflare",
+      "Shadow",
+      "Bandit"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-nina-31",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41239",
+    "title": "Nina reaches level 31",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/48-Breath_of_Fire_IV_02635.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) reaches level 31 and learns キリエ (Kyrie) for 9 AP.",
+    "caption": "ニーナ (Nina) reaches level 31 and learns キリエ (Kyrie) for 9 AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Kyrie"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-cray-30",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41239",
+    "title": "Cray reaches level 30",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/37-Breath_of_Fire_IV_02624.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "クレイ (Cray) reaches level 30 and learns ガダブレダ (Quake) for 12 AP.",
+    "caption": "クレイ (Cray) reaches level 30 and learns ガダブレダ (Quake) for 12 AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Cray",
+      "Quake"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-ershin-28",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41239",
+    "title": "Ershin reaches level 28",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/42-Breath_of_Fire_IV_02576.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "マスター (Ershin) reaches level 28 and learns パドラーム (Inferno) for 10 AP.",
+    "caption": "マスター (Ershin) reaches level 28 and learns パドラーム (Inferno) for 10 AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ershin",
+      "Inferno"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-ursula-31",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41239",
+    "title": "Ursula reaches level 31",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/38-Breath_of_Fire_IV_02625.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2049/",
+    "width": 640,
+    "height": 480,
+    "alt": "アースラ (Ursula) reaches level 31 and learns パドラーム (Inferno) for 10 AP.",
+    "caption": "アースラ (Ursula) reaches level 31 and learns パドラーム (Inferno) for 10 AP.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ursula",
+      "Inferno"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-faerie-attack",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41209",
+    "title": "FaerieAttack",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/36-Breath_of_Fire_IV_02570.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "The faeries drop bombs on シャドウ (Shadow) and バンデット (Bandit). This is ばくげき (FaerieAttack).",
+    "caption": "The faeries drop bombs on シャドウ (Shadow) and バンデット (Bandit). This is ばくげき (FaerieAttack).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "FaerieAttack",
+      "Faeries",
+      "Shadow"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-faerie-breath",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41209",
+    "title": "FaerieBreath",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/37-Breath_of_Fire_IV_02571.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "Faeries heal the party with みんなげんき (FaerieBreath).",
+    "caption": "Faeries heal the party with みんなげんき (FaerieBreath).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "FaerieBreath",
+      "Faeries"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-magic-ring-of-fire",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/accessories.md",
+    "section": "41444",
+    "title": "Chest with the Ring of Fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/14-Breath_of_Fire_IV_01950.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) find 炎のゆびわ (Ring of Fire) in a chest on a wooden walkway on 火の山島 (Island of Fire).",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) find 炎のゆびわ (Ring of Fire) in a chest on a wooden walkway on 火の山島 (Island of Fire).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ring of Fire",
+      "Island of Fire"
+    ],
+    "language": "english"
   }
 ]

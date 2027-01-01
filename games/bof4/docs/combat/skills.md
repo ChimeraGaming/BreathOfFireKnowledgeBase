@@ -133,6 +133,24 @@ Pictures from playthrough part [44](https://lparchive.org/Breath-of-Fire-IV/Upda
 
 The skills of ンジョモ (Njomo) depend on the soldiers in the faerie village.
 
+<!-- illustration:bof4-magic-faerie-attack -->
+![The faeries drop bombs on シャドウ (Shadow) and バンデット (Bandit). This is ばくげき (FaerieAttack).](https://lparchive.org/Breath-of-Fire-IV/Update%2048/36-Breath_of_Fire_IV_02570.jpg)
+
+*The faeries drop bombs on シャドウ (Shadow) and バンデット (Bandit). This is ばくげき (FaerieAttack).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+<!-- /illustration:bof4-magic-faerie-attack -->
+
+<!-- illustration:bof4-magic-faerie-breath -->
+![Faeries heal the party with みんなげんき (FaerieBreath).](https://lparchive.org/Breath-of-Fire-IV/Update%2048/37-Breath_of_Fire_IV_02571.jpg)
+
+*Faeries heal the party with みんなげんき (FaerieBreath).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+<!-- /illustration:bof4-magic-faerie-breath -->
+
+Pictures from playthrough part [48](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+
 | Japanese | English | AP | Element | Target | What it does | Learned from |
 | --- | --- | --- | --- | --- | --- | --- |
 | からにこもる | Egghead | 0 |  | the user | The user becomes an egg | Master モモ (Momo) |
@@ -141,8 +159,8 @@ The skills of ンジョモ (Njomo) depend on the soldiers in the faerie village.
 | 自爆 | Sacrifice | 13 | death | all enemies | Leaves all enemies with 1 HP. The user falls | ポチキャスバル (ProtoBot): アルカイ temple; めだまタンク (Istalk): Island of Fire, エン・ジュ |
 | みんなげんき | FaerieBreath | 20 | holy | the party | Depends on the number and level of the faerie soldiers | Master 妖精ンジョモ (Njomo) |
 | バトルソング | War Shout | 20 |  | own front row | Raises the attack of the front row. Depends on the faerie soldiers | Master 妖精ンジョモ (Njomo) |
-| ばくげき |  | 20 | fire | all enemies | As many random hits as there are faerie soldiers, sometimes one big attack on all | Master 妖精ンジョモ (Njomo) |
-| ダンスマカブル |  | 20 |  | all enemies | As many random hits as there are faerie soldiers | Master 妖精ンジョモ (Njomo) |
+| ばくげき | FaerieAttack | 20 | fire | all enemies | As many random hits as there are faerie soldiers, sometimes one big attack on all | Master 妖精ンジョモ (Njomo) |
+| ダンスマカブル | FaerieCharge | 20 |  | all enemies | As many random hits as there are faerie soldiers | Master 妖精ンジョモ (Njomo) |
 | 黒の炎 | Ebonfire | 9 |  | one enemy | Attack magic without an element | バク: dream of Ershin, Island of Fire; グミブラック (BlackGoo): Mt. Yogy |
 | ルーレット | Roulette | 0 |  | random | The result decides what happens. Does not work on strong enemies | Master マーロック (Marlok) |
 | のうけずり | Mind Flay | 2 | mind | one enemy | Much weaker hit that lowers wisdom by 20% | ヘッドクラッカー (Cracker): Ahm Fen; ボルトアーチャー (BoltArch): canal |

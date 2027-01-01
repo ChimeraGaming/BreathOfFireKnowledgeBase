@@ -3785,5 +3785,346 @@
     "evidence": [
       "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-2/"
     ]
+  },
+  {
+    "id": "bof4-daihouko-attack-magic",
+    "name": "攻撃魔法リスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.mahou.kougeki.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.mahou.kougeki.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the attack magic with element, AP, target and effect.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.mahou.kougeki.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.mahou.kougeki.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-healing-magic",
+    "name": "回復魔法リスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.mahou.kaifuku.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.mahou.kaifuku.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the healing magic with AP, target and effect.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.mahou.kaifuku.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.mahou.kaifuku.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-healing-items",
+    "name": "回復アイテムリスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.aitemu.kaifuku.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.aitemu.kaifuku.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the healing items with effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.aitemu.kaifuku.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.aitemu.kaifuku.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-attack-items",
+    "name": "攻撃アイテムリスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.aitemu.kougeki.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.aitemu.kougeki.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the attack and status items with effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.aitemu.kougeki.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.aitemu.kougeki.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-other-items",
+    "name": "その他のアイテムリスト",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.aitemu.sonota.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.aitemu.sonota.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of other items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.aitemu.sonota.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.aitemu.sonota.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-ryu",
+    "name": "ブレスオブファイア4 リュウ",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.ryu.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.ryu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese page on リュウ with starting values, dragons and best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.kyara.ryu.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.kyara.ryu.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-nina",
+    "name": "ブレスオブファイア4 ニーナ",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.ni-na.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.ni-na.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese page on ニーナ with starting values, magic and best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.kyara.ni-na.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.kyara.ni-na.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-cray",
+    "name": "ブレスオブファイア4 クレイ",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.kurei.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.kurei.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese page on クレイ with starting values, magic and best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.kyara.kurei.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.kyara.kurei.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-ershin",
+    "name": "ブレスオブファイア4 マスター",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.masuta-.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.masuta-.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese page on マスター with starting values, magic and best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.kyara.masuta-.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.kyara.masuta-.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-scias",
+    "name": "ブレスオブファイア4 サイアス",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bo4.kyara.saiasu.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bo4.kyara.saiasu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese page on サイアス with magic and best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bo4.kyara.saiasu.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bo4.kyara.saiasu.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-ursula",
+    "name": "ブレスオブファイア4 アースラ",
+    "author": "GAME大宝庫",
+    "originalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.a-sura.htm",
+    "canonicalUrl": "http://game.daihouko.com/bof/4/bof4.kyara.a-sura.htm",
+    "category": "Player guides",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese page on アースラ with magic and best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://game.daihouko.com/bof/4/bof4.kyara.a-sura.htm",
+    "limitations": [
+      "The writer warns that there may be mistakes.",
+      "HP are not listed."
+    ],
+    "related": [],
+    "verifiedOn": "2026-12-31",
+    "evidence": [
+      "http://game.daihouko.com/bof/4/bof4.kyara.a-sura.htm"
+    ]
   }
 ]

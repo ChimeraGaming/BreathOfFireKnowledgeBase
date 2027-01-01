@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.94 - 2027-01-01
+
+- IV now has pages with all 45 spells and who learns them at what level, with profiles and starting values of the members, and with the healing, attack and other items, in Japanese and English, with 11 pictures.
+
 ## 0.3.93 - 2027-01-01
 
 - IV now has pages with all 87 weapons, with helmets, shields, boots and accessories, and with the goods and prices of 19 towns in Japanese and English, with 13 pictures.
