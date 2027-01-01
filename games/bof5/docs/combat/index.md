@@ -156,6 +156,14 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
 <!-- /illustration:bof5-lp-fresh-meat -->
 
+<!-- illustration:bof5-kuroto-24-1-japanese -->
+![Two screens. Left: ニーナ (Nina) has laid two 爆弾 (Bombs) in front of a large enemy. Right: an explosion hits a whole crowd of enemies in an icy cave before the fight begins.](https://image.space.rakuten.co.jp/lg01/35/0000870235/96/imge50ca268zik3zj.jpeg)
+
+*Two screens. Left: ニーナ (Nina) has laid two 爆弾 (Bombs) in front of a large enemy. Right: an explosion hits a whole crowd of enemies in an icy cave before the fight begins.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-1-japanese -->
+
 ## [51206] Genics shown before release
 
 ディク (デザインド=クリーチャー) are living machines made for work in the underground world. The English game calls them genics. Some go feral and attack people, and the Rangers fight them. GAME Watch described these in August 2002, before the Japanese release.
@@ -335,6 +343,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2004/).
 <!-- /illustration:bof5-gif-cyclops-kick -->
+
+<!-- illustration:bof5-kuroto-24-0-japanese -->
+![Two screens. Left: fire burns around the fighters while the list of LV1 to LV3 attacks is open. Right: the combination 剛剣技 十字剣 of リュウ (Ryu) hits several enemies, with a combo bonus of 10%.](https://image.space.rakuten.co.jp/lg01/35/0000870235/97/img2890544bzik8zj.jpeg)
+
+*Two screens. Left: fire burns around the fighters while the list of LV1 to LV3 attacks is open. Right: the combination 剛剣技 十字剣 of リュウ (Ryu) hits several enemies, with a combo bonus of 10%.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-0-japanese -->
+
+<!-- illustration:bof5-kuroto-24-4-japanese -->
+![Two screens. Left: タルナーダ (Twister) hits for 1286 damage. Right: a combo with ワイルドスイング (Wild Swing) against a large bald enemy.](https://image.space.rakuten.co.jp/lg01/35/0000870235/95/imged12b3fdzik5zj.jpeg)
+
+*Two screens. Left: タルナーダ (Twister) hits for 1286 damage. Right: a combo with ワイルドスイング (Wild Swing) against a large bald enemy.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-4-japanese -->
 
 | Skill | Used by | What it does |
 | --- | --- | --- |

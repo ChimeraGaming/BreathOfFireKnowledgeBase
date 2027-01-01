@@ -86,6 +86,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
 <!-- /illustration:bof5-play-05-2 -->
 
+<!-- illustration:bof5-kuroto-23-2-japanese -->
+![Two screens. Left: リン (Lin) has an enemy in view before the fight. Right: ニーナ (Nina) has laid two 爆弾 (Bombs) in a passage while a large enemy waits at its end.](https://image.space.rakuten.co.jp/lg01/35/0000870235/62/img73d3439czik6zj.jpeg)
+
+*Two screens. Left: リン (Lin) has an enemy in view before the fight. Right: ニーナ (Nina) has laid two 爆弾 (Bombs) in a passage while a large enemy waits at its end.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（探索編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103230000/).
+<!-- /illustration:bof5-kuroto-23-2-japanese -->
+
 - Bait such as Fresh Meat draws enemies away. Attack while they eat, and pick the bait up again after the fight. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - Dynamite and bombs hurt enemies on the field. Whatever lies on the ground stays there in the fight. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - The doors of a danger room stay locked until all enemies are beaten. The music changes there. ([part 3](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/))
@@ -151,6 +159,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2003/).
 <!-- /illustration:bof5-play-03-27 -->
+
+<!-- illustration:bof5-kuroto-24-2-japanese -->
+![Two screens. Left: パダーマ (Fireblast) burns a group of enemies around ニーナ (Nina). Right: the game warns that the body of ブレイクハート froze and became hard.](https://image.space.rakuten.co.jp/lg01/35/0000870235/92/imgb0a02d47zikdzj.jpeg)
+
+*Two screens. Left: パダーマ (Fireblast) burns a group of enemies around ニーナ (Nina). Right: the game warns that the body of ブレイクハート froze and became hard.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-2-japanese -->
 
 - Attacks have three levels and cost 10, 20 or 30 AP. Chain them into a combo for a growing damage bonus. Some chains make special combos, such as Snakebite and Lion Smash, which become Twin Wake. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))
 - Using an item costs no AP. ([part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/))

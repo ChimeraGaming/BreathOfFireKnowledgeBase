@@ -40,6 +40,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2044/).
 <!-- /illustration:bof5-gear-shop-colony -->
 
+<!-- illustration:bof5-kuroto-24-3-japanese -->
+![Two screens. Left: the profile of a ブレイクハート. It takes 25% of the damage from fire. Right: the three weapons of ニーナ (Nina): パイロマニア (Pyromania), マジカルワンド (Magic Wand) and グレイシャル (Glacier).](https://image.space.rakuten.co.jp/lg01/35/0000870235/90/img2fb0f402zik4zj.jpeg)
+
+*Two screens. Left: the profile of a ブレイクハート. It takes 25% of the damage from fire. Right: the three weapons of ニーナ (Nina): パイロマニア (Pyromania), マジカルワンド (Magic Wand) and グレイシャル (Glacier).*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-3-japanese -->
+
 [銀の意思](https://www.silver-intention.com/Game/BOF5/Weapon.php), [playthrough part 7](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/), [playthrough part 10](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/), [playthrough part 12](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/), [playthrough part 13](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2013/), [playthrough part 15](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2015/), [playthrough part 26](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/), [playthrough part 44](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2044/), [playthrough part 48](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
 
 ### Swords of リュウ (Ryu)
@@ -108,6 +116,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2013/).
 <!-- /illustration:bof5-gear-bindproof -->
+
+<!-- illustration:bof5-kuroto-24-3-in-51296-japanese -->
+![Right half: ニーナ (Nina) carries the suits スレイブクロス (SlaveClothes), スリープチェック (Sleep Check) and エンジェルコート (Angel Coat). The left half is the profile of a ブレイクハート.](https://image.space.rakuten.co.jp/lg01/35/0000870235/90/img2fb0f402zik4zj.jpeg)
+
+*Right half: ニーナ (Nina) carries the suits スレイブクロス (SlaveClothes), スリープチェック (Sleep Check) and エンジェルコート (Angel Coat). The left half is the profile of a ブレイクハート.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-3-in-51296-japanese -->
 
 [銀の意思](https://www.silver-intention.com/Game/BOF5/Suit.php), [playthrough part 10](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2010/), [playthrough part 12](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/), [playthrough part 13](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2013/), [playthrough part 17](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2017/), [playthrough part 26](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/), [playthrough part 48](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
 
@@ -208,6 +224,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
 <!-- /illustration:bof5-gear-nina-best-gear -->
+
+<!-- illustration:bof5-kuroto-24-3-in-51297-japanese -->
+![Right half: ニーナ (Nina) carries the shields ソリッドリング (Solid Ring), アストラルリング (Astral Ring) and シルバーアーク (Silver Arc). The left half is the profile of a ブレイクハート.](https://image.space.rakuten.co.jp/lg01/35/0000870235/90/img2fb0f402zik4zj.jpeg)
+
+*Right half: ニーナ (Nina) carries the shields ソリッドリング (Solid Ring), アストラルリング (Astral Ring) and シルバーアーク (Silver Arc). The left half is the profile of a ブレイクハート.*
+
+Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
+<!-- /illustration:bof5-kuroto-24-3-in-51297-japanese -->
 
 [銀の意思](https://www.silver-intention.com/Game/BOF5/Shield.php), [playthrough part 7](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2007/), [playthrough part 12](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2012/), [playthrough part 26](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/), [playthrough part 48](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
 

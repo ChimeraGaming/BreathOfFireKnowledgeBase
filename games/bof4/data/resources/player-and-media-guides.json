@@ -4337,5 +4337,96 @@
     "evidence": [
       "http://unzari.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0/%E3%83%96%E3%83%AC%E3%82%B9%20%E3%82%AA%E3%83%96%20%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%EF%BC%94%20%E3%81%86%E3%81%A4%E3%82%8D%E3%82%8F%E3%81%96%E3%82%8B%E3%82%82%E3%81%AE%E3%80%80%E3%82%92%E3%82%AF%E3%83%AA%E3%82%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81"
     ]
+  },
+  {
+    "id": "bof4-kuroto-clear",
+    "name": "ブレスオブファイア４　うつろわざるもの　クリア！",
+    "author": "クロートー; とりとめのない記録 (Rakuten Blog)",
+    "originalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201201090000/",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "A review after about 40 hours. It compares walking, masters and magic with III and asks what the title うつろわざるもの means.",
+    "lastUpdate": "2012-01-09",
+    "canonicalUrl": "https://plaza.rakuten.co.jp/guendren/diary/201201090000/",
+    "category": "Player retrospective",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://plaza.rakuten.co.jp/guendren/diary/201201090000/",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://plaza.rakuten.co.jp/guendren/diary/201201090000/"
+    ]
+  },
+  {
+    "id": "bof4-ryointothesky-clear",
+    "name": "ブレスオブファイア4 うつろわざるもの（PSGA）クリア",
+    "author": "ryointothesky; RとSのゲームアニメレビュー (Ameba Blog)",
+    "originalUrl": "https://ameblo.jp/ryointothesky/entry-12822137671.html",
+    "versions": [
+      "Japanese PlayStation version from the Game Archives"
+    ],
+    "platforms": [
+      "PlayStation Vita",
+      "PlayStation 3"
+    ],
+    "description": "A report after 35 hours and 49 minutes without fishing. It notes that ギョシル (Gyosil) has to become a master before ババデル (Bunyan) does.",
+    "lastUpdate": "2023-09-27",
+    "canonicalUrl": "https://ameblo.jp/ryointothesky/entry-12822137671.html",
+    "category": "Player retrospective",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/ryointothesky/entry-12822137671.html",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/ryointothesky/entry-12822137671.html"
+    ]
+  },
+  {
+    "id": "bof4-dejukio-recommendation",
+    "name": "ブレスオブファイアIVうつろわざるもの【げーむのすすめ】",
+    "author": "でじゅきお (note)",
+    "originalUrl": "https://note.com/keen_plover5652/n/n70060cece59b",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "A recommendation from memory. The player liked the masters most, next to combos, fishing and the 妖精村.",
+    "lastUpdate": null,
+    "canonicalUrl": "https://note.com/keen_plover5652/n/n70060cece59b",
+    "category": "Player retrospective",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/keen_plover5652/n/n70060cece59b",
+    "limitations": [
+      "In Japanese. The opinion of one player."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://note.com/keen_plover5652/n/n70060cece59b"
+    ]
   }
 ]

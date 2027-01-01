@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.139 - 2027-01-01
+
+- Added Japanese pictures of fights, equipment and the 共同体 (Fairy Colony) to Breath of Fire V, ten in all.
+- Added a player's order for building the rooms of the 共同体 in Breath of Fire V.
+- Added four Japanese reviews of Breath of Fire III and IV.
+
 ## 0.3.138 - 2027-01-01
 
 - Added the spots of FISHING MODE and the pictures of GALLERY MODE in the PSP version of Breath of Fire III.
