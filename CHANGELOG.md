@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.79 - 2027-01-01
+
+- Added the twelfth part of the journey of III: Horis, the Factory, the way through the Desert of Death, the Oasis and Caer Xhan.
+- It has 44 pictures, 22 scenes in Japanese and English each.
+
 ## 0.3.78 - 2027-01-01
 
 - Added the eleventh part of the journey of III: the Steel Grave, the Colony, the portals, Dragnier, Jono and the Infinity Gene.

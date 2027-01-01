@@ -9,5 +9,6 @@ The parts of the journey of Breath of Fire III in which リュウ (Ryu) is grown
 | [Part 9](journey-9.md) | ガイスト (Gaist), ジャンク村 (Junk Town), 機械浜 (Steel Beach) and the ship |
 | [Part 10](journey-10.md) | The outer sea, パーチ (Parch), ククルス (Kukuys) and the 黒い船 (Black Ship) |
 | [Part 11](journey-11.md) | コロニー (Colony), the portals and ドラグニール (Dragnier) |
+| [Part 12](journey-12.md) | ファクトリー (Factory), 死せる砂漠 (Desert of Death), オアシス (Oasis) and 古の都 (Caer Xhan) |
 
 [Story scenes](index.md) | [Bosses](../enemies/bosses.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)
