@@ -82,6 +82,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
 <!-- /illustration:bof1-poppo-boss-mortea -->
 
+<!-- illustration:bof1-planet0-z6-5-japanese -->
+![The だいちのかぎ (E.Key) does 30 damage to てしたムゾー (Mortea) in カーマの塔 (Karma). One of the soldiers with ニーナ (Nina) is down.](https://planet0.website/wp-content/uploads/2026/02/bof1-06-battle-muzo2.webp)
+
+*The だいちのかぎ (E.Key) does 30 damage to てしたムゾー (Mortea) in カーマの塔 (Karma). One of the soldiers with ニーナ (Nina) is down.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/).
+<!-- /illustration:bof1-planet0-z6-5-japanese -->
+
 <!-- illustration:bof1-boss-wizard -->
 ![The Wizard fights Ryu, who has come to rescue Nina from Karma.](https://lparchive.org/Breath-of-Fire/Update%2006/30-025.png)
 
@@ -97,6 +105,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
 <!-- /illustration:bof1-poppo-boss-wizard -->
+
+<!-- illustration:bof1-planet0-z8-23-japanese -->
+![まほうつかい (Wizard) smiles boldly in カーマの塔 (Karma). His bar is empty, but he keeps fighting リュウ (Ryu).](https://planet0.website/wp-content/uploads/2026/05/bof1-08-battle-magician2.webp)
+
+*まほうつかい (Wizard) smiles boldly in カーマの塔 (Karma). His bar is empty, but he keeps fighting リュウ (Ryu).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】). [Source](https://planet0.website/game-diary/breath-of-fire-play8/).
+<!-- /illustration:bof1-planet0-z8-23-japanese -->
 
 <!-- illustration:bof1-boss-pog -->
 ![The two-headed Pog fights Ryu and Nina in the Forest of Despair.](https://lparchive.org/Breath-of-Fire/Update%2008/17-013.png)

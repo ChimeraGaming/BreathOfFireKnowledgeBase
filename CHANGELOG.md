@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.126 - 2027-01-01
+
+- Added 15 Japanese pictures to Breath of Fire, most of them from Karma and the rescue of Nina, and told how her fight against the Wizard ends.
+- Added pictures of Goo King and Vampire to the rare item tips of Breath of Fire III.
+
 ## 0.3.125 - 2027-01-01
 
 - Added 35 Japanese pictures of story scenes that had none to the prologue and the first two parts of the journey in Breath of Fire II, with four facts for the text.

@@ -358,6 +358,22 @@ Sources: [プレイ日記13](https://ameblo.jp/pu2014/entry-11924420426.html), [
 
 YU, who found every item and reached 9,999 fishing points, wrote down what worked in [ブレスオブファイア3　やりこみ記録](https://rgp.yurecord.com/console-game/190/). We have not tested it.
 
+<!-- illustration:bof3-sfc2020-r11-3-japanese -->
+![グミオウ (Goo King) fights リュウ (Ryu), レイ (Rei) and ニーナ (Nina) between boxes below ミリア (Station Myria).](https://stat.ameba.jp/user_images/20201010/08/sfc-2020/c6/70/j/o1080060814832521575.jpg)
+
+*グミオウ (Goo King) fights リュウ (Ryu), レイ (Rei) and ニーナ (Nina) between boxes below ミリア (Station Myria).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半). [Source](https://ameblo.jp/sfc-2020/entry-12630542591.html).
+<!-- /illustration:bof3-sfc2020-r11-3-japanese -->
+
+<!-- illustration:bof3-sfc2020-r11-7-japanese -->
+![ナイトロード (Vampire) fights リュウ (Ryu), ニーナ (Nina) and レイ (Rei) below ミリア (Station Myria), together with his ナイトバット (NightBat).](https://stat.ameba.jp/user_images/20201010/16/sfc-2020/4c/96/j/o1080060814832712087.jpg)
+
+*ナイトロード (Vampire) fights リュウ (Ryu), ニーナ (Nina) and レイ (Rei) below ミリア (Station Myria), together with his ナイトバット (NightBat).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半). [Source](https://ameblo.jp/sfc-2020/entry-12630542591.html).
+<!-- /illustration:bof3-sfc2020-r11-7-japanese -->
+
 These four items can be missed for good. YU adds that there may be more.
 
 | Item | Where |

@@ -82,6 +82,14 @@ Source: [リュウ](https://way78.com/sfc/1993/bof1/chara01.html).
 
 She heals and strengthens the others, and the guide wants her in every boss fight.
 
+<!-- illustration:bof1-planet0-z6-6-japanese -->
+![The menu on the way through カーマの塔 (Karma): ニーナ (Nina) with level 7, and her two soldiers with level 8 and no AP.](https://planet0.website/wp-content/uploads/2026/02/bof1-06-soldier-reborn.webp)
+
+*The menu on the way through カーマの塔 (Karma): ニーナ (Nina) with level 7, and her two soldiers with level 8 and no AP.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/).
+<!-- /illustration:bof1-planet0-z6-6-japanese -->
+
 <!-- illustration:bof1-hero-04-048 -->
 ![Nina in the treasury of Winlan, where she takes equipment for the way to Karma.](https://lparchive.org/Breath-of-Fire/Update%2004/30-027.png)
 

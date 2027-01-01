@@ -420,6 +420,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
 <!-- /illustration:bof1-journey-romero -->
 
+<!-- illustration:bof1-planet0-z6-1-japanese -->
+![ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.](https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu2.webp)
+
+*ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/).
+<!-- /illustration:bof1-planet0-z6-1-japanese -->
+
+<!-- illustration:bof1-planet0-z6-2-japanese -->
+![In ウインディア (Winlan) somebody warns ニーナ (Nina) to beware of ドロミのくさ, the herb that is poison to her people.](https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu3.webp)
+
+*In ウインディア (Winlan) somebody warns ニーナ (Nina) to beware of ドロミのくさ, the herb that is poison to her people.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/).
+<!-- /illustration:bof1-planet0-z6-2-japanese -->
+
 <!-- illustration:bof1-journey-karma-japanese -->
 ![カーマの塔 (Karma) stands in a lake in the forest.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cf9ebcf956c2bc985454a863c856eac7.png)
 
@@ -468,6 +484,38 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
 <!-- /illustration:bof1-journey-wizard -->
 
+<!-- illustration:bof1-planet0-z7-11-japanese -->
+![A soldier in カーマの塔 (Karma) says that the smoke comes from burning ドロミのくさ.](https://planet0.website/wp-content/uploads/2026/03/bof1-07-talk-soldier3.webp)
+
+*A soldier in カーマの塔 (Karma) says that the smoke comes from burning ドロミのくさ.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
+<!-- /illustration:bof1-planet0-z7-11-japanese -->
+
+<!-- illustration:bof1-planet0-z7-12-japanese -->
+![ニーナ (Nina) has 1 HP left when she and her two soldiers fight the まほうつかい (Wizard) in the smoke of カーマの塔 (Karma).](https://planet0.website/wp-content/uploads/2026/03/bof1-07-battle-inferiority.webp)
+
+*ニーナ (Nina) has 1 HP left when she and her two soldiers fight the まほうつかい (Wizard) in the smoke of カーマの塔 (Karma).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
+<!-- /illustration:bof1-planet0-z7-12-japanese -->
+
+<!-- illustration:bof1-planet0-z7-15-japanese -->
+![A soldier in カーマの塔 (Karma) tells the other one to go for help. He will protect ニーナ (Nina) himself.](https://planet0.website/wp-content/uploads/2026/03/bof1-07-talk-soldier5.webp)
+
+*A soldier in カーマの塔 (Karma) tells the other one to go for help. He will protect ニーナ (Nina) himself.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
+<!-- /illustration:bof1-planet0-z7-15-japanese -->
+
+<!-- illustration:bof1-planet0-z7-16-japanese -->
+![The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same.](https://planet0.website/wp-content/uploads/2026/03/bof1-07-battle-lose.webp)
+
+*The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
+<!-- /illustration:bof1-planet0-z7-16-japanese -->
+
 <!-- illustration:bof1-journey-chase-japanese -->
 ![Three dragons chase the soldier who escaped as a bird.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/6ae581d212f54743a896a8f243ad0a9a.png)
 
@@ -484,7 +532,15 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
 <!-- /illustration:bof1-journey-chase -->
 
-The way leads west through the forest to カーマの塔. Two guards block the stairs, see [Bosses](../combat/bosses.md). ニーナ frees the girls, but the wizard lets out a gas that takes the strength of the Wing Clan. She is caught, and only one soldier gets away. [diary part 4](https://studiopoppo.jp/poppoblog/game-play/53241/), [playthrough part 5](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- illustration:bof1-planet0-z7-17-japanese -->
+![One soldier gets away from the roof of カーマの塔 (Karma) in the shape of a bird. The まほうつかい (Wizard) watches him.](https://planet0.website/wp-content/uploads/2026/03/bof1-07-soldier.webp)
+
+*One soldier gets away from the roof of カーマの塔 (Karma) in the shape of a bird. The まほうつかい (Wizard) watches him.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
+<!-- /illustration:bof1-planet0-z7-17-japanese -->
+
+The way leads west through the forest to カーマの塔. Two guards block the stairs, see [Bosses](../combat/bosses.md). ニーナ frees the girls, but the wizard lets out a gas that takes the strength of the Wing Clan. It is the smoke of ドロミのくさ, a herb that the people of ウインディア had warned her about. In the fight that follows everybody has 1 HP, and the party loses. She is caught, and only one soldier gets away. [diary part 4](https://studiopoppo.jp/poppoblog/game-play/53241/), [playthrough part 5](https://lparchive.org/Breath-of-Fire/Update%2005/), [第0惑星 part 6](https://planet0.website/game-diary/breath-of-fire-play6/) and [part 7](https://planet0.website/game-diary/breath-of-fire-play7/).
 
 ## [12417] Ryu saves ニーナ
 
@@ -505,6 +561,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
 <!-- /illustration:bof1-journey-news -->
+
+<!-- illustration:bof1-planet0-z7-19-japanese -->
+![A soldier of ウインディア (Winlan) asks リュウ (Ryu) for help in the room with the beds, because they cannot beat the まほうつかい (Wizard) alone.](https://planet0.website/wp-content/uploads/2026/03/bof1-07-choice-yes.webp)
+
+*A soldier of ウインディア (Winlan) asks リュウ (Ryu) for help in the room with the beds, because they cannot beat the まほうつかい (Wizard) alone.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
+<!-- /illustration:bof1-planet0-z7-19-japanese -->
 
 <!-- illustration:bof1-journey-ride-japanese -->
 ![A soldier of ウインディア (Winlan) offers to carry Ryu on his back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/6876a2681d38f4ca746fe29f07e7b3c0.png)
@@ -538,6 +602,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
 <!-- /illustration:bof1-journey-air -->
 
+<!-- illustration:bof1-planet0-z8-21-japanese -->
+![The soldier leaves the party at the top of カーマの塔 (Karma), and リュウ (Ryu) goes on alone.](https://planet0.website/wp-content/uploads/2026/05/bof1-08-talk-soldier.webp)
+
+*The soldier leaves the party at the top of カーマの塔 (Karma), and リュウ (Ryu) goes on alone.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】). [Source](https://planet0.website/game-diary/breath-of-fire-play8/).
+<!-- /illustration:bof1-planet0-z8-21-japanese -->
+
 <!-- illustration:bof1-journey-gas-japanese -->
 ![まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cedd36c2f1430b9f67fc238872c0daa0.png)
 
@@ -554,6 +626,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
 <!-- /illustration:bof1-journey-gas -->
 
+<!-- illustration:bof1-planet0-z8-24-japanese -->
+![The まほうつかい (Wizard) bursts in front of リュウ (Ryu) in カーマの塔 (Karma). ニーナ (Nina) stands beside him.](https://planet0.website/wp-content/uploads/2026/05/bof1-08-win.webp)
+
+*The まほうつかい (Wizard) bursts in front of リュウ (Ryu) in カーマの塔 (Karma). ニーナ (Nina) stands beside him.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】). [Source](https://planet0.website/game-diary/breath-of-fire-play8/).
+<!-- /illustration:bof1-planet0-z8-24-japanese -->
+
 <!-- illustration:bof1-journey-saved-japanese -->
 ![ニーナ thanks Ryu in カーマの塔 (Karma).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/c724b00d305db9625026be32b06d6adc.png)
 
@@ -569,6 +649,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2006/).
 <!-- /illustration:bof1-journey-saved -->
+
+<!-- illustration:bof1-planet0-z8-25-japanese -->
+![ニーナ (Nina) tells リュウ (Ryu), called あきら here, that she has given her father the medicine, but that he has not woken up yet.](https://planet0.website/wp-content/uploads/2026/05/bof1-08-talk-nina.webp)
+
+*ニーナ (Nina) tells リュウ (Ryu), called あきら here, that she has given her father the medicine, but that he has not woken up yet.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】). [Source](https://planet0.website/game-diary/breath-of-fire-play8/).
+<!-- /illustration:bof1-planet0-z8-25-japanese -->
 
 <!-- illustration:bof1-journey-jump-japanese -->
 ![The king of ウインディア (Winlan) jumps for joy behind his bed.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/7a364d7d1b3349d175304c485f70f940.png)

@@ -57,6 +57,14 @@ Source: [ステータスと戦闘について](https://way78.com/sfc/1993/bof1/b
 
 ## [12324] Useful tricks
 
+<!-- illustration:bof1-planet0-z8-22-japanese -->
+![リュウ (Ryu) uses the だいちのかぎ (E.Key) against the まほうつかい (Wizard) in カーマの塔 (Karma). It does 30 damage.](https://planet0.website/wp-content/uploads/2026/05/bof1-08-battle-magician1.webp)
+
+*リュウ (Ryu) uses the だいちのかぎ (E.Key) against the まほうつかい (Wizard) in カーマの塔 (Karma). It does 30 damage.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】). [Source](https://planet0.website/game-diary/breath-of-fire-play8/).
+<!-- /illustration:bof1-planet0-z8-22-japanese -->
+
 <!-- illustration:bof1-secret-19-057 -->
 ![A shop in Prima asks 6500 GP for a HornHT and 26000 GP for a GoldHT.](https://lparchive.org/Breath-of-Fire/Update%2019/28-022.png)
 

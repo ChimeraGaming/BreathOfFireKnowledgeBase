@@ -2388,6 +2388,33 @@
     "scene": "bof1-boss-mortea"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z6-5-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11211",
+    "title": "だいちのかぎ (E.Key) against てしたムゾー (Mortea)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-06-battle-muzo2.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play6/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The だいちのかぎ (E.Key) does 30 damage to てしたムゾー (Mortea) in カーマの塔 (Karma). One of the soldiers with ニーナ (Nina) is down.",
+    "caption": "The だいちのかぎ (E.Key) does 30 damage to てしたムゾー (Mortea) in カーマの塔 (Karma). One of the soldiers with ニーナ (Nina) is down.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】).",
+    "topics": [
+      "bosses",
+      "items"
+    ],
+    "subjects": [
+      "てしたムゾー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-boss-wizard",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/bosses.md",
@@ -2447,6 +2474,34 @@
     ],
     "language": "japanese",
     "scene": "bof1-boss-wizard"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z8-23-japanese",
+    "file": "games/bof1/docs/combat/bosses.md",
+    "section": "11211",
+    "title": "まほうつかい (Wizard) smiles boldly",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/05/bof1-08-battle-magician2.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play8/",
+    "width": 1280,
+    "height": 720,
+    "alt": "まほうつかい (Wizard) smiles boldly in カーマの塔 (Karma). His bar is empty, but he keeps fighting リュウ (Ryu).",
+    "caption": "まほうつかい (Wizard) smiles boldly in カーマの塔 (Karma). His bar is empty, but he keeps fighting リュウ (Ryu).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "まほうつかい"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-boss-pog",
@@ -6047,6 +6102,60 @@
     "scene": "bof1-journey-romero"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z6-1-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "The statue for the hero in カンタベル (Camlon)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu2.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play6/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.",
+    "caption": "ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カンタベル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z6-2-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "The warning about ドロミのくさ",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu3.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play6/",
+    "width": 1280,
+    "height": 720,
+    "alt": "In ウインディア (Winlan) somebody warns ニーナ (Nina) to beware of ドロミのくさ, the herb that is poison to her people.",
+    "caption": "In ウインディア (Winlan) somebody warns ニーナ (Nina) to beware of ドロミのくさ, the herb that is poison to her people.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-karma-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6224,6 +6333,114 @@
     "scene": "bof1-journey-wizard"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z7-11-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "Smoke of ドロミのくさ in カーマの塔 (Karma)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/03/bof1-07-talk-soldier3.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play7/",
+    "width": 1280,
+    "height": 720,
+    "alt": "A soldier in カーマの塔 (Karma) says that the smoke comes from burning ドロミのくさ.",
+    "caption": "A soldier in カーマの塔 (Karma) says that the smoke comes from burning ドロミのくさ.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ドロミのくさ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z7-12-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "ニーナ (Nina) with 1 HP against the まほうつかい (Wizard)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/03/bof1-07-battle-inferiority.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play7/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina) has 1 HP left when she and her two soldiers fight the まほうつかい (Wizard) in the smoke of カーマの塔 (Karma).",
+    "caption": "ニーナ (Nina) has 1 HP left when she and her two soldiers fight the まほうつかい (Wizard) in the smoke of カーマの塔 (Karma).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "まほうつかい"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z7-15-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "A soldier protects ニーナ (Nina)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/03/bof1-07-talk-soldier5.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play7/",
+    "width": 1280,
+    "height": 720,
+    "alt": "A soldier in カーマの塔 (Karma) tells the other one to go for help. He will protect ニーナ (Nina) himself.",
+    "caption": "A soldier in カーマの塔 (Karma) tells the other one to go for help. He will protect ニーナ (Nina) himself.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z7-16-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "The party loses against the まほうつかい (Wizard)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/03/bof1-07-battle-lose.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play7/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same.",
+    "caption": "The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "まほうつかい"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-chase-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6278,6 +6495,33 @@
     ],
     "language": "english",
     "scene": "bof1-journey-chase"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z7-17-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "The soldier flies away from カーマの塔 (Karma)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/03/bof1-07-soldier.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play7/",
+    "width": 1280,
+    "height": 720,
+    "alt": "One soldier gets away from the roof of カーマの塔 (Karma) in the shape of a bird. The まほうつかい (Wizard) watches him.",
+    "caption": "One soldier gets away from the roof of カーマの塔 (Karma) in the shape of a bird. The まほうつかい (Wizard) watches him.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カーマの塔"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-news-japanese",
@@ -6336,6 +6580,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-news"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z7-19-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12417",
+    "title": "The soldiers ask リュウ (Ryu) for help",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/03/bof1-07-choice-yes.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play7/",
+    "width": 1280,
+    "height": 720,
+    "alt": "A soldier of ウインディア (Winlan) asks リュウ (Ryu) for help in the room with the beds, because they cannot beat the まほうつかい (Wizard) alone.",
+    "caption": "A soldier of ウインディア (Winlan) asks リュウ (Ryu) for help in the room with the beds, because they cannot beat the まほうつかい (Wizard) alone.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ウインディア"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-ride-japanese",
@@ -6457,6 +6729,34 @@
     "scene": "bof1-journey-air"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z8-21-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12417",
+    "title": "The soldier leaves リュウ (Ryu) in カーマの塔 (Karma)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/05/bof1-08-talk-soldier.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play8/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The soldier leaves the party at the top of カーマの塔 (Karma), and リュウ (Ryu) goes on alone.",
+    "caption": "The soldier leaves the party at the top of カーマの塔 (Karma), and リュウ (Ryu) goes on alone.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "カーマの塔"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-gas-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6514,6 +6814,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-gas"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z8-24-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12417",
+    "title": "The まほうつかい (Wizard) is beaten",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/05/bof1-08-win.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play8/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The まほうつかい (Wizard) bursts in front of リュウ (Ryu) in カーマの塔 (Karma). ニーナ (Nina) stands beside him.",
+    "caption": "The まほうつかい (Wizard) bursts in front of リュウ (Ryu) in カーマの塔 (Karma). ニーナ (Nina) stands beside him.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "リュウ",
+      "まほうつかい"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-saved-japanese",
@@ -6574,6 +6902,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-saved"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z8-25-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12417",
+    "title": "ニーナ (Nina) at the bed of her father",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/05/bof1-08-talk-nina.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play8/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina) tells リュウ (Ryu), called あきら here, that she has given her father the medicine, but that he has not woken up yet.",
+    "caption": "ニーナ (Nina) tells リュウ (Ryu), called あきら here, that she has given her father the medicine, but that he has not woken up yet.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ウインディア"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-jump-japanese",
@@ -42672,6 +43028,33 @@
     "language": "english"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z6-6-japanese",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12312",
+    "title": "ニーナ (Nina) and her two soldiers in the menu",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-06-soldier-reborn.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play6/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The menu on the way through カーマの塔 (Karma): ニーナ (Nina) with level 7, and her two soldiers with level 8 and no AP.",
+    "caption": "The menu on the way through カーマの塔 (Karma): ニーナ (Nina) with level 7, and her two soldiers with level 8 and no AP.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】).",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-hero-04-048",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/heroes.md",
@@ -43375,6 +43758,34 @@
     ],
     "subjects": [
       "Room below a dragon mark"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z8-22-japanese",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12324",
+    "title": "だいちのかぎ (E.Key) against まほうつかい (Wizard)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/05/bof1-08-battle-magician1.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play8/",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) uses the だいちのかぎ (E.Key) against the まほうつかい (Wizard) in カーマの塔 (Karma). It does 30 damage.",
+    "caption": "リュウ (Ryu) uses the だいちのかぎ (E.Key) against the まほうつかい (Wizard) in カーマの塔 (Karma). It does 30 damage.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】).",
+    "topics": [
+      "items",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "だいちのかぎ"
     ],
     "language": "japanese"
   },
@@ -141106,6 +141517,62 @@
     "subjects": [
       "リュウ",
       "オババ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-sfc2020-r11-3-japanese",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32556",
+    "title": "グミオウ (Goo King)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201010/08/sfc-2020/c6/70/j/o1080060814832521575.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630542591.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "グミオウ (Goo King) fights リュウ (Ryu), レイ (Rei) and ニーナ (Nina) between boxes below ミリア (Station Myria).",
+    "caption": "グミオウ (Goo King) fights リュウ (Ryu), レイ (Rei) and ニーナ (Nina) between boxes below ミリア (Station Myria).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "グミオウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-sfc2020-r11-7-japanese",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32556",
+    "title": "ナイトロード (Vampire) and his bats",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201010/16/sfc-2020/4c/96/j/o1080060814832712087.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630542591.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "ナイトロード (Vampire) fights リュウ (Ryu), ニーナ (Nina) and レイ (Rei) below ミリア (Station Myria), together with his ナイトバット (NightBat).",
+    "caption": "ナイトロード (Vampire) fights リュウ (Ryu), ニーナ (Nina) and レイ (Rei) below ミリア (Station Myria), together with his ナイトバット (NightBat).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナイトロード"
     ],
     "language": "japanese"
   }
