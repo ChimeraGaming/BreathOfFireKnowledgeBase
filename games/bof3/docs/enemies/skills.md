@@ -2,6 +2,14 @@
 
 All 80 skills of Breath of Fire III in Japanese and English, with AP, effect, and the enemies and masters who teach them.
 
+<!-- illustration:bof3-skill-05-66-japanese -->
+![ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.](https://assets.st-note.com/img/1770534543-e6Z7cWRJrmuvyq81CMK2aNBU.png?width=1200)
+
+*ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-skill-05-66-japanese -->
+
 <!-- illustration:bof3-skill-05-66 -->
 !["You can't learn this ability..." Rei, Ryu and Teepo examine Rocky in the chicken coop of McNeil Manor, but this attack cannot be learned. Rei has been turned into an egg.](https://lparchive.org/Breath-of-Fire-III/Update%2005/41-SLUS_004.22_29122012_103009_0127.jpg)
 
@@ -30,6 +38,14 @@ These hit enemies without an element or work on their HP. つなみ (Tsunami) on
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
 <!-- /illustration:bof3-skill-05-67 -->
 
+<!-- illustration:bof3-skill-10-82-japanese -->
+![エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.](https://assets.st-note.com/img/1770534545-FT6zSnXKd1O0G5qD2Cvh8LPm.png?width=1200)
+
+*エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-skill-10-82-japanese -->
+
 <!-- illustration:bof3-skill-10-82 -->
 ![A Golem uses Spirit Blast. Emitai fights Ryu, Momo and Nina with his two Golems in the Contest of Champions.](https://lparchive.org/Breath-of-Fire-III/Update%2010/67-SLUS_004.22_11012013_125506_0872.png)
 
@@ -54,6 +70,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2012/).
 <!-- /illustration:bof3-skill-12-145 -->
 
+<!-- illustration:bof3-skill-19-102-japanese -->
+![Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).](https://assets.st-note.com/img/1771827551-IeDL9U1EYcgM8T67qXs0NJZV.png?width=1200)
+
+*Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-skill-19-102-japanese -->
+
 <!-- illustration:bof3-skill-19-102 -->
 ![The two Ammonites flood Rei, Ryu and Momo with Tsunami on the deck of the Black Ship.](https://lparchive.org/Breath-of-Fire-III/Update%2019/84-SLUS_004.22_03022013_101748_0458.png)
 
@@ -77,6 +101,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2015/).
 <!-- /illustration:bof3-skill-15-146 -->
+
+<!-- illustration:bof3-skill-20-92-japanese -->
+![エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.](https://assets.st-note.com/img/1771827552-ICe7FDuBUQazcOHwxPSoyhT9.png?width=1200)
+
+*エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-skill-20-92-japanese -->
 
 <!-- illustration:bof3-skill-20-92 -->
 ![Momo hits Elder for 1,081 with Shadowwalk under Dragnier. Nina and Ryu are knocked out.](https://lparchive.org/Breath-of-Fire-III/Update%2020/77-SLUS_004.22_03022013_151624_0062.png)
@@ -136,6 +168,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_�
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-skill-13-35 -->
+
+<!-- illustration:bof3-skill-13-58-japanese -->
+![The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.](https://assets.st-note.com/img/1771827549-ISQFspBUJkR6yXOM3P4K7qbf.png?width=1200)
+
+*The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-skill-13-58-japanese -->
 
 <!-- illustration:bof3-skill-13-58 -->
 ![Wall of Fire burns Momo on Mt. Zublo, in the fight against Gisshan, Charyb and Scylla. Ryu stands on the left.](https://lparchive.org/Breath-of-Fire-III/Update%2013/58-SLUS_004.22_21012013_184124_0911.png)
@@ -243,6 +283,14 @@ Three of these do nothing at all.
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 <!-- /illustration:bof3-skill-14-182 -->
 
+<!-- illustration:bof3-skill-13-88-japanese -->
+![ペコロス (Peco) took all the experience with そうどり (Monopolize) and is now at level 48.](https://stat.ameba.jp/user_images/20140915/19/pu2014/67/ad/j/o0480027213067656518.jpg)
+
+*ペコロス (Peco) took all the experience with そうどり (Monopolize) and is now at level 48.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-skill-13-88-japanese -->
+
 <!-- illustration:bof3-skill-13-88 -->
 ![Garr uses Monopolize against a Cerebus. He will get all the experience of the fight.](https://lparchive.org/Breath-of-Fire-III/Update%2013/85-SLUS_004.22_21012013_185739_0988.png)
 
@@ -280,6 +328,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
 <!-- /illustration:bof3-skill-06-129 -->
+
+<!-- illustration:bof3-skill-10-165-japanese -->
+![デュランダール (Durandal) greets Ryu and ニーナ (Nina) in his hut near ウインディア (Wyndia). The hole in the floor leads down.](https://assets.st-note.com/img/1770534544-DNtq6Hda9ecuFfhyPXR5oOCQ.png?width=1200)
+
+*デュランダール (Durandal) greets Ryu and ニーナ (Nina) in his hut near ウインディア (Wyndia). The hole in the floor leads down.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-skill-10-165-japanese -->
 
 <!-- illustration:bof3-skill-10-165 -->
 ![Ryu learns Backhand in the hut of Durandal near Wyndia. Garr and Nina are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2010/126-SLUS_004.22_11012013_141532_0124.png)
@@ -320,6 +376,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
 <!-- /illustration:bof3-skill-18-145 -->
+
+<!-- illustration:bof3-skill-18-144-japanese -->
+![ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).](https://stat.ameba.jp/user_images/20140915/14/pu2014/90/00/j/o0478027013067339036.jpg)
+
+*ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html).
+<!-- /illustration:bof3-skill-18-144-japanese -->
 
 <!-- illustration:bof3-skill-18-144 -->
 ![Rei learns Shadowwalk from Meryleep at the faerie spring. Ryu and Peco are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2018/125-SLUS_004.22_30012013_141645_0659.png)

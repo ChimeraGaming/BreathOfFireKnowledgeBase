@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.117 - 2027-01-01
+
+- Added 41 Japanese pictures to pages of Breath of Fire I, II, III and IV that showed only English ones, such as the dragon genes, skills and equipment of III.
+
 ## 0.3.116 - 2027-01-01
 
 - Added 14 Japanese pictures to the bosses of Breath of Fire V.

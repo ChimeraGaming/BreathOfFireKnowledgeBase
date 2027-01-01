@@ -60,6 +60,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
 <!-- /illustration:bof4-monster-fungoid -->
 
+<!-- illustration:bof4-monster-army-bat-japanese -->
+![The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.](https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg)
+
+*The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_03\_第一章). [Source](https://ameblo.jp/pu2014/entry-12233170170.html).
+<!-- /illustration:bof4-monster-army-bat-japanese -->
+
 <!-- illustration:bof4-monster-army-bat -->
 ![A swarm of ぐんたいコウモリ (Army Bat) in the tunnel to セネスタ (Synesta).](https://lparchive.org/Breath-of-Fire-IV/Update%2013/9-Breath_of_Fire_IV_00673.jpg)
 

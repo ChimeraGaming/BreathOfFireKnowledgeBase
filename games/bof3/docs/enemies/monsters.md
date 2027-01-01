@@ -30,6 +30,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
 <!-- /illustration:bof3-monster-08-128 -->
 
+<!-- illustration:bof3-monster-06-104-japanese -->
+![ティーポ (Teepo) learns the skill 目つぶし (Blind) from めつつき (Ripper), a green bird.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908650)
+
+*ティーポ (Teepo) learns the skill 目つぶし (Blind) from めつつき (Ripper), a green bird.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-monster-06-104-japanese -->
+
 <!-- illustration:bof3-monster-06-104 -->
 ![Rei, Ryu and Teepo fight the green bird Ripper and a blue Eye Goo at a bridge.](https://lparchive.org/Breath-of-Fire-III/Update%2006/70-SLUS_004.22_29122012_145405_0297.png)
 

@@ -46,6 +46,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-14.html).
 <!-- /illustration:bof3-play-dlonzo -->
 
+<!-- illustration:bof3-play-fahl-japanese -->
+![バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
+
+*バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
+<!-- /illustration:bof3-play-fahl-japanese -->
+
 <!-- illustration:bof3-play-fahl -->
 ![Fahl sits behind the table of his pub in Genmel, across from Ryu, Nina and Momo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1MG2hH4T0EBHAaqnG8p3Xq3x6GYZCKpKeUCw3C4eq_SrhvvdYQN0exPSeSVS4Iv6cBRdwUl_3MNxj4e40JAf0f_42O5h1UmDNowW8_oOz7_0aqd5Oa2A2Vb0bnKa0vjIxRLE2MClgFPFOvFE9seERwLy9pscdL5XzV1GKudkj5_8Gy6QTv-u0oXjj/s1440/ULES00193_00377.jpg)
 
@@ -242,6 +250,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-eldritch -->
 
+<!-- illustration:bof3-play-miracle-japanese -->
+![リュウ (Ryu) finds the ワンダー (Miracle) gene in ズブロ火山 (Mt. Zublo).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803524)
+
+*リュウ (Ryu) finds the ワンダー (Miracle) gene in ズブロ火山 (Mt. Zublo).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
+<!-- /illustration:bof3-play-miracle-japanese -->
+
 <!-- illustration:bof3-play-miracle -->
 ![Ryu, Garr and Momo find the Miracle Gene in the magma field of Mt. Zublo.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUo5ZXNv5fsxq3Dca6mXlyZLD3OUNkbl_19zISsVk0ov9IYGEtn26nUq9xiJSSP-IS4V7JDk2eupWK0hA3XBbnoq__uK13fiw1H0iAUGbIjiatN_st6SAFmsVIM8RdnvxX1c8GX4yCDCxpBn4CpeHvn2p-XD1z1QqHMA0iiCoCCg9etnkeaR_9XtDG/s1440/ULES00193_00489.jpg)
 
@@ -291,6 +307,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-fusion -->
 
+<!-- illustration:bof3-play-force-japanese -->
+![モモ (Momo) and リュウ (Ryu) find the パワー (Force) gene on a pipe in the lab.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312048)
+
+*モモ (Momo) and リュウ (Ryu) find the パワー (Force) gene on a pipe in the lab.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-play-force-japanese -->
+
 <!-- illustration:bof3-play-force -->
 ![Ryu, Momo and Rei find the Force Gene on top of a ventilation duct under the Plant.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEklJ56tbuXN5Duyi-4jbbINSj6Vx3TKnXUSWemcjAJJWjKIWytpi6h1K0K4N1dVfK2nBpffH7xeOO_7jRZ7kZiwU3UJ5FCkE7MLDck8GAnHeIl6wJGCzMZQz57qVT_5a1TLM6yfptKumYuLx475PGvGYJyneZkGirmJTv9VaRpFAkbzU9aQETfrdg/s1440/ULES00193_00643.jpg)
 
@@ -298,6 +322,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-force -->
+
+<!-- illustration:bof3-play-gross-japanese -->
+![リュウ (Ryu), モモ (Momo) and ガーランド (Garr) find the グロース (Gross) gene in タイドパレス (Tidal Caves).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694813)
+
+*リュウ (Ryu), モモ (Momo) and ガーランド (Garr) find the グロース (Gross) gene in タイドパレス (Tidal Caves).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
+<!-- /illustration:bof3-play-gross-japanese -->
 
 <!-- illustration:bof3-play-gross -->
 ![Ryu, Nina and Garr find the Gross Gene at the far end of the Tidal Caves.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7i9KfoQw6Bs5Y8QX6AA6hjVYXMdO3Oba_lLr_2hM6Rs-QnGwFvcXMXlDEB7ZFekXnBmWadTpqvKgJ8ADLsJ0KP9by7KutHK2DMs2epvm77C5PP4RU-MXWgMQbAVdzbNBxvQ48wsge43Jgehp2WBVXE-WN9T2U13BdjYLA0APEh3nLmwllXy5IEwsx/s1440/ULES00193_00690.jpg)
@@ -315,6 +347,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-unknown -->
 
+<!-- illustration:bof3-play-mutant-japanese -->
+![リュウ (Ryu) and ガーランド (Garr) find the ミューテーション (Mutant) gene at the edge of 機械浜 (Steel Beach).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524594)
+
+*リュウ (Ryu) and ガーランド (Garr) find the ミューテーション (Mutant) gene at the edge of 機械浜 (Steel Beach).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/).
+<!-- /illustration:bof3-play-mutant-japanese -->
+
 <!-- illustration:bof3-play-mutant -->
 ![Ryu, Peco and Nina find the Mutant Gene by the water on Steel Beach.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoMzqneB5f4OBsXjItevjnbrweiQvTMf0lxJWYjZTJ8ViYr7_6Ix_R8Sw-kQwwuNcX4eklQu5dkQQbvCH9YUHJigIh02PJ3b_ceROaFHgHO3mJcnrQILF3J2gQ1ZtSvwZVb1yE0d1aMBg2w-8FlGV34nG4zIj-6YcCKRJTYf5DJAMZCHHSaX93IWL_/s1440/ULES00193_00733.jpg)
 
@@ -322,6 +362,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-mutant -->
+
+<!-- illustration:bof3-play-trance-japanese -->
+![リュウ (Ryu) finds the トランス (Trance) gene behind the great tree near コンビナート (Kombinat). ガーランド (Garr) and ペコロス (Peco) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457420)
+
+*リュウ (Ryu) finds the トランス (Trance) gene behind the great tree near コンビナート (Kombinat). ガーランド (Garr) and ペコロス (Peco) are with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
+<!-- /illustration:bof3-play-trance-japanese -->
 
 <!-- illustration:bof3-play-trance -->
 ![Ryu finds the Trance Gene at the foot of the Yggdrasil northwest of Kombinat. Peco and Rei are with him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnR2avCYZBm7-yqCDLD2q3QpQHn1msSmMqpY_rYAc7-nb98pxBEpz1AC2PFZPQyEpFXcNyQ0k-w-ZsoZoGMOhGtCZiCuLH0bi_AMMlgvhaFZqk_VdHD6JuqWupqWHVnmQEwc2iKYwVrF-TOZ7oEC1xaAfPR1HB8ArY4-2bTsebtPDTTWXwNoVnvElU/s1440/ULES00193_00800.jpg)
@@ -331,6 +379,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-trance -->
 
+<!-- illustration:bof3-play-failure-japanese -->
+![リュウ (Ryu), ニーナ (Nina) and モモ (Momo) find the エラー (Failure) gene between the scrap of コロニー (Colony).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895402)
+
+*リュウ (Ryu), ニーナ (Nina) and モモ (Momo) find the エラー (Failure) gene between the scrap of コロニー (Colony).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-play-failure-japanese -->
+
 <!-- illustration:bof3-play-failure -->
 ![Ryu, Momo and Rei find the Failure Gene among the scrap of Colony.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheaDqgKyOvIHIjvRombh_sV-dHqzXOoa-Gzb_BSY_tEn9YjJZuMCsefbdCGPbsajffeuoDG849UOl-u3XXJbdpVvAFJ6wPieAl6BWa4xyiY3sv6ySljqlMij_ahzMc-qx9YzDHiXFCbLeQsV8I41VmfikjfJo3ciqvoBjgx7oftkyFAULoWntLsN9N/s1440/ULES00193_00807.jpg)
 
@@ -339,6 +395,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-failure -->
 
+<!-- illustration:bof3-play-radiance-japanese -->
+![モモ (Momo), リュウ (Ryu) and ニーナ (Nina) find the ライト (Radiance) gene at コンテナヤード (Container Yard).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504766)
+
+*モモ (Momo), リュウ (Ryu) and ニーナ (Nina) find the ライト (Radiance) gene at コンテナヤード (Container Yard).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-play-radiance-japanese -->
+
 <!-- illustration:bof3-play-radiance -->
 ![Ryu finds the Radiance Gene behind the boxes in the Container Yard. Garr and Peco are with him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC11ssWD5OTPu_C_6nNA5t3TFZyGa94wpZVzKB_MVFyfzse6Ea40U563JrFxR1A6JagkBPEHNH6At5-HBu9pu5C-DdSFt6ZWByiroWKzBnoOjfIMVwUfUzwUSmFoFw2P-EHduW4suvkWt5XLpC_jo7GrZyxHlJ4TvjEUwYttj3x5ypC3BA-8FZcw74/s1440/ULES00193_00831.jpg)
 
@@ -346,6 +410,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-radiance -->
+
+<!-- illustration:bof3-play-infinity-japanese -->
+![リュウ (Ryu) receives the アンフィニ (Infinity) gene. モモ (Momo) and ニーナ (Nina) stand behind him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895483)
+
+*リュウ (Ryu) receives the アンフィニ (Infinity) gene. モモ (Momo) and ニーナ (Nina) stand behind him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-play-infinity-japanese -->
 
 <!-- illustration:bof3-play-infinity -->
 ![The Infinity Gene floats before Ryu, Nina and Momo under the well of Dragnier.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXd1RTVAy6WNRWepLK5SVKRNJW-CFaUDAzwpavDg7fj1SENo3vRzQFtgc0PUenhHYeTvoV40Vcyzje4GamkTgyTGG6HXvKigvrUOVhh01G4Aw8A804LlhUIbyIlAgd96lFvwE7hm25T28Li8anSDhVyAyy5qpjgkzsd3nCHxIhN1LDJhVR8N1exBHH/s1440/ULES00193_00863.jpg)

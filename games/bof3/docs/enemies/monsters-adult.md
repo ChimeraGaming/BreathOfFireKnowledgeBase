@@ -287,6 +287,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 <!-- /illustration:bof3-monster-20-114 -->
 
+<!-- illustration:bof3-monster-20-111-japanese -->
+![A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.](https://assets.st-note.com/img/1771827552-TCMPsL4nR097EzFlZY8wtBug.png?width=1200)
+
+*A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-monster-20-111-japanese -->
+
 <!-- illustration:bof3-monster-20-111 -->
 ![A PipeBomb floats behind an Egg Gang outside the Factory. Ryu, Nina and Momo fight them.](https://lparchive.org/Breath-of-Fire-III/Update%2020/95-SLUS_004.22_03022013_152608_0542.png)
 
@@ -302,6 +310,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/).
 <!-- /illustration:bof3-monster-21-12 -->
+
+<!-- illustration:bof3-monster-21-8-japanese -->
+![ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.](https://stat.ameba.jp/user_images/20140913/19/pu2014/00/00/j/o0480027213065420017.jpg)
+
+*ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-monster-21-8-japanese -->
 
 <!-- illustration:bof3-monster-21-8 -->
 ![A hit for 132 on the Magmaite in the Desert of Death. Peco, Nina and Ryu are there.](https://lparchive.org/Breath-of-Fire-III/Update%2021/8-SLUS_004.22_03022013_155246_0793.png)
@@ -393,6 +409,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31447] Station Myria, Laboratory and Eden
 
 GAME大宝庫 calls this place O-BARD. By RRPG some of these appear in the ラボラトリー (Laboratory) and before エデン (Eden).
+
+<!-- illustration:bof3-monster-22-10-japanese -->
+![闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.](https://stat.ameba.jp/user_images/20140913/19/pu2014/26/5e/j/o0480027213065420670.jpg)
+
+*闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-monster-22-10-japanese -->
 
 <!-- illustration:bof3-monster-22-10 -->
 ![A DeathBot and a Nitemare face Ryu, Rei and Momo in Station Myria.](https://lparchive.org/Breath-of-Fire-III/Update%2022/10-SLUS_004.22_03022013_193147_0423.png)

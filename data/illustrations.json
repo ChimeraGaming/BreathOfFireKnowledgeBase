@@ -1819,6 +1819,37 @@
     "language": "english"
   },
   {
+    "id": "bof1-nintendo-gremlin-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "マッスル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/db6ca9f488ec8e2a1891df944b84006c.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53582/",
+    "width": 256,
+    "height": 224,
+    "alt": "しょうぐん (General) has turned into マッスル (Gremlin) and fights Ryu, ニーナ (Nina) and ギリアム (Bo) in 巨人 (Stone Robot).",
+    "caption": "しょうぐん (General) has turned into マッスル (Gremlin) and fights Ryu, ニーナ (Nina) and ギリアム (Bo) in 巨人 (Stone Robot).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "マッスル",
+      "しょうぐん",
+      "ニーナ",
+      "ギリアム",
+      "巨人"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-nintendo-gremlin",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/index.md",
@@ -39786,6 +39817,37 @@
     "language": "english"
   },
   {
+    "id": "bof1-monster-bowmanx-and-lancerx-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11238",
+    "title": "マスターランサー",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/454d50f61dd9bef4b9b5b17f09665145.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54291/",
+    "width": 256,
+    "height": 224,
+    "alt": "A guard, マスターランサー (LancerX), fights ビルダー (Ox), Ryu, ニーナ and the fused ダンク (Karn).",
+    "caption": "A guard, マスターランサー (LancerX), fights ビルダー (Ox), Ryu, ニーナ and the fused ダンク (Karn).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "マスターランサー",
+      "ビルダー",
+      "リュウ",
+      "ニーナ",
+      "ダンク"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-monster-bowmanx-and-lancerx",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/monsters.md",
@@ -40381,6 +40443,34 @@
       "Chest on the waterside"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-find-12-033-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/treasure.md",
+    "section": "11385",
+    "title": "マックスメロン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/3ab00509b565c94de8d9dde73167715d.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53582/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).",
+    "caption": "リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "マックスメロン",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-find-12-033",
@@ -41517,6 +41607,35 @@
     "language": "japanese"
   },
   {
+    "id": "bof1-form-27-043-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "デボを教わる",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/07ef373c94b154871ef1478ca8a17588.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54412/",
+    "width": 256,
+    "height": 224,
+    "alt": "A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).",
+    "caption": "A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ダンク",
+      "デボ",
+      "風の村"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-form-27-043",
     "gameId": "bof1",
     "file": "games/bof1/docs/combat/dragons-and-fusions.md",
@@ -41623,6 +41742,33 @@
       "Puka"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-form-33-082-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11299",
+    "title": "よるのうでわ",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b5a104c2543f7483e48bfb154fe9f1b2.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "よるのうでわ (DarkBR) in the room behind the dragon door north of ひかりのまち (Auria). ぷかぎゅる (Puka) opens it.",
+    "caption": "よるのうでわ (DarkBR) in the room behind the dragon door north of ひかりのまち (Auria). ぷかぎゅる (Puka) opens it.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "よるのうでわ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-form-33-082",
@@ -42057,6 +42203,35 @@
     "language": "english"
   },
   {
+    "id": "bof1-hero-25-066-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12315",
+    "title": "Big Fish on the sea floor",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5a816488f82c2ce7744503b47fc0f89b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54412/",
+    "width": 256,
+    "height": 224,
+    "alt": "マニーロ (Gobi) travels along the sea floor in the Big Fish form.",
+    "caption": "マニーロ (Gobi) travels along the sea floor in the Big Fish form.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "マニーロ",
+      "Gobi",
+      "Big Fish"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-hero-25-066",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/heroes.md",
@@ -42163,6 +42338,35 @@
       "Ox at level 16"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-hero-20-076-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12316",
+    "title": "ふるいブーメラン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).",
+    "caption": "With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "abilities"
+    ],
+    "subjects": [
+      "ふるいブーメラン",
+      "ビルダー",
+      "盗人の墓"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-hero-20-076",
@@ -61668,6 +61872,34 @@
     "language": "english"
   },
   {
+    "id": "bof2-monster-03-002-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "リュウ あぶない",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/e6/c7/p/o0360024013075612449.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.",
+    "caption": "ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ガンヘッド",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-monster-03-002",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/monsters.md",
@@ -61855,6 +62087,33 @@
       "Eaterman"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-monster-08-030-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22341",
+    "title": "リリフ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/e7/c9/p/o0360024013075612818.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.",
+    "caption": "ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リリフ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-monster-08-030",
@@ -72348,6 +72607,37 @@
     "language": "english"
   },
   {
+    "id": "bof3-play-fahl-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32431",
+    "title": "ファール keeps watch",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 639,
+    "height": 403,
+    "alt": "バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.",
+    "caption": "バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "locations"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "ファール",
+      "ガーランド",
+      "闘都"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-play-fahl",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -72897,6 +73187,38 @@
     "language": "english"
   },
   {
+    "id": "bof3-play-miracle-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32434",
+    "title": "ワンダーのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803524",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
+    "width": 632,
+    "height": 439,
+    "alt": "リュウ (Ryu) finds the ワンダー (Miracle) gene in ズブロ火山 (Mt. Zublo).",
+    "caption": "リュウ (Ryu) finds the ワンダー (Miracle) gene in ズブロ火山 (Mt. Zublo).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "ワンダー",
+      "リュウ",
+      "ニーナ",
+      "ペコロス",
+      "ズブロ火山"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-miracle"
+  },
+  {
     "id": "bof3-play-miracle",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -72925,7 +73247,8 @@
       "Momo",
       "Mt. Zublo"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-miracle"
   },
   {
     "id": "bof3-play-shadow",
@@ -72988,6 +73311,37 @@
     "language": "english"
   },
   {
+    "id": "bof3-play-force-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "パワーのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312048",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 639,
+    "height": 404,
+    "alt": "モモ (Momo) and リュウ (Ryu) find the パワー (Force) gene on a pipe in the lab.",
+    "caption": "モモ (Momo) and リュウ (Ryu) find the パワー (Force) gene on a pipe in the lab.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "パワー",
+      "モモ",
+      "リュウ",
+      "プラント"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-force"
+  },
+  {
     "id": "bof3-play-force",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -73016,7 +73370,40 @@
       "Rei",
       "Plant"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-force"
+  },
+  {
+    "id": "bof3-play-gross-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "グロースのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694813",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/800/",
+    "width": 640,
+    "height": 425,
+    "alt": "リュウ (Ryu), モモ (Momo) and ガーランド (Garr) find the グロース (Gross) gene in タイドパレス (Tidal Caves).",
+    "caption": "リュウ (Ryu), モモ (Momo) and ガーランド (Garr) find the グロース (Gross) gene in タイドパレス (Tidal Caves).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "グロース",
+      "リュウ",
+      "モモ",
+      "ガーランド",
+      "タイドパレス"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-gross"
   },
   {
     "id": "bof3-play-gross",
@@ -73047,7 +73434,8 @@
       "Garr",
       "Tidal Caves"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-gross"
   },
   {
     "id": "bof3-play-unknown",
@@ -73081,6 +73469,37 @@
     "language": "english"
   },
   {
+    "id": "bof3-play-mutant-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "ミューテーションのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524594",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/809/",
+    "width": 640,
+    "height": 435,
+    "alt": "リュウ (Ryu) and ガーランド (Garr) find the ミューテーション (Mutant) gene at the edge of 機械浜 (Steel Beach).",
+    "caption": "リュウ (Ryu) and ガーランド (Garr) find the ミューテーション (Mutant) gene at the edge of 機械浜 (Steel Beach).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "ミューテーション",
+      "リュウ",
+      "ガーランド",
+      "機械浜"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-mutant"
+  },
+  {
     "id": "bof3-play-mutant",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -73109,7 +73528,40 @@
       "Nina",
       "Steel Beach"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-mutant"
+  },
+  {
+    "id": "bof3-play-trance-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "トランスのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457420",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds the トランス (Trance) gene behind the great tree near コンビナート (Kombinat). ガーランド (Garr) and ペコロス (Peco) are with him.",
+    "caption": "リュウ (Ryu) finds the トランス (Trance) gene behind the great tree near コンビナート (Kombinat). ガーランド (Garr) and ペコロス (Peco) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "トランス",
+      "リュウ",
+      "ガーランド",
+      "ペコロス",
+      "コンビナート"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-trance"
   },
   {
     "id": "bof3-play-trance",
@@ -73141,7 +73593,40 @@
       "Yggdrasil",
       "Kombinat"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-trance"
+  },
+  {
+    "id": "bof3-play-failure-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "エラーのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895402",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and モモ (Momo) find the エラー (Failure) gene between the scrap of コロニー (Colony).",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and モモ (Momo) find the エラー (Failure) gene between the scrap of コロニー (Colony).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "エラー",
+      "リュウ",
+      "ニーナ",
+      "モモ",
+      "コロニー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-failure"
   },
   {
     "id": "bof3-play-failure",
@@ -73172,7 +73657,39 @@
       "Rei",
       "Colony"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-failure"
+  },
+  {
+    "id": "bof3-play-radiance-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "ライトのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504766",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "モモ (Momo), リュウ (Ryu) and ニーナ (Nina) find the ライト (Radiance) gene at コンテナヤード (Container Yard).",
+    "caption": "モモ (Momo), リュウ (Ryu) and ニーナ (Nina) find the ライト (Radiance) gene at コンテナヤード (Container Yard).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "ライト",
+      "モモ",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-radiance"
   },
   {
     "id": "bof3-play-radiance",
@@ -73203,7 +73720,40 @@
       "Peco",
       "Container Yard"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-radiance"
+  },
+  {
+    "id": "bof3-play-infinity-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32435",
+    "title": "アンフィニのジーン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895483",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) receives the アンフィニ (Infinity) gene. モモ (Momo) and ニーナ (Nina) stand behind him.",
+    "caption": "リュウ (Ryu) receives the アンフィニ (Infinity) gene. モモ (Momo) and ニーナ (Nina) stand behind him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "アンフィニ",
+      "リュウ",
+      "モモ",
+      "ニーナ",
+      "ドラグニール"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-infinity"
   },
   {
     "id": "bof3-play-infinity",
@@ -73234,7 +73784,8 @@
       "Momo",
       "Dragnier"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-infinity"
   },
   {
     "id": "bof3-play-whelp",
@@ -94715,6 +95266,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-gear-claymore-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31351",
+    "title": "Gideon's Garb",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/3d/ef/j/o0480027213065420827.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).",
+    "caption": "ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Gideon's Garb"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-claymore",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/weapons.md",
@@ -95122,6 +95701,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-gear-dragon-spear-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/weapons.md",
+    "section": "31355",
+    "title": "Garr strikes the Dragon Lord",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/14/pu2014/90/00/j/o0478027013067339036.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924917095.html",
+    "width": 478,
+    "height": 270,
+    "alt": "ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).",
+    "caption": "ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記14_カードキーA頂きました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Garr strikes the Dragon Lord"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-dragon-spear",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/weapons.md",
@@ -95365,6 +95971,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-gear-burglar-garb-steal-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Burglar Garb",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/26/5e/j/o0480027213065420670.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.",
+    "caption": "闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Burglar Garb"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-burglar-garb-steal",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/armor.md",
@@ -95392,6 +96025,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-gear-diana-dress-menu-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31361",
+    "title": "Diana's Dress",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/19/pu2014/bb/55/j/o0480027213067660005.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11925427894.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.",
+    "caption": "ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記15_エンディング).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Diana's Dress"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-diana-dress-menu",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/armor.md",
@@ -95417,6 +96077,33 @@
       "Diana'sDress in the equipment menu"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-gear-flame-shield-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31362",
+    "title": "Flame Shield",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140906/23/pu2014/d7/65/j/o0480027213058682679.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921092937.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).",
+    "caption": "The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記11_青年期彼の地と開通).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "Flame Shield"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-gear-flame-shield",
@@ -96656,6 +97343,36 @@
       "Mage Goo"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-monster-06-104-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31432",
+    "title": "ティーポ learns 目つぶし",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908650",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 640,
+    "height": 400,
+    "alt": "ティーポ (Teepo) learns the skill 目つぶし (Blind) from めつつき (Ripper), a green bird.",
+    "caption": "ティーポ (Teepo) learns the skill 目つぶし (Blind) from めつつき (Ripper), a green bird.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ティーポ",
+      "リュウ",
+      "目つぶし",
+      "めつつき"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-monster-06-104",
@@ -98089,6 +98806,37 @@
     "language": "english"
   },
   {
+    "id": "bof3-monster-20-111-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31445",
+    "title": "エッグカンパニー uses マジックボール",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-TCMPsL4nR097EzFlZY8wtBug.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.",
+    "caption": "A large group of エッグカンパニー (Egg Gang) uses マジックボール (Magic Ball). ニーナ and モモ are down. The hero is named オボカタ here.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "エッグカンパニー",
+      "Egg Gang",
+      "マジックボール",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-monster-20-111",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/monsters-adult.md",
@@ -98141,6 +98889,33 @@
       "Drak"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-monster-21-8-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31445",
+    "title": "Magmaite in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/00/00/j/o0480027213065420017.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.",
+    "caption": "ペコロス (Peco), モモ (Momo) and リュウ (Ryu) hit an イワオカイン (Magmaite) in the desert for 543.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Magmaite in the desert"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-monster-21-8",
@@ -98334,6 +99109,33 @@
     ],
     "language": "english",
     "scene": "bof3-monster-archmage"
+  },
+  {
+    "id": "bof3-monster-22-10-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31447",
+    "title": "Burglar Garb",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140913/19/pu2014/26/5e/j/o0480027213065420670.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924420426.html",
+    "width": 480,
+    "height": 272,
+    "alt": "闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.",
+    "caption": "闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記13_青年期ラスダンへ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Burglar Garb"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-monster-22-10",
@@ -98662,6 +99464,35 @@
     "scene": "bof3-monster-gooking"
   },
   {
+    "id": "bof3-skill-05-66-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31450",
+    "title": "ヒヨちゃん",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-e6Z7cWRJrmuvyq81CMK2aNBU.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.",
+    "caption": "ヒヨちゃん (Rocky), a giant chicken, stands over Ryu, レイ (Rei) and ティーポ (Teepo) in the chicken coop of マクニール邸 (McNeil Manor). ティーポ asks if they should put the egg back.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "ヒヨちゃん",
+      "レイ",
+      "ティーポ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-skill-05-66",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/skills.md",
@@ -98714,6 +99545,37 @@
       "Teepo learns Jump"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-skill-10-82-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "エミタイ and his マッスルゴーレム",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-FT6zSnXKd1O0G5qD2Cvh8LPm.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.",
+    "caption": "エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "エミタイ",
+      "マッスルゴーレム",
+      "ニーナ",
+      "モモ",
+      "くうきうち"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-skill-10-82",
@@ -98797,6 +99659,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-skill-19-102-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "Two アンモナイカ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-IeDL9U1EYcgM8T67qXs0NJZV.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).",
+    "caption": "Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "アンモナイカ",
+      "ニーナ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-skill-19-102",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/skills.md",
@@ -98878,6 +99769,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-skill-20-92-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31451",
+    "title": "エルダードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-ICe7FDuBUQazcOHwxPSoyhT9.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.",
+    "caption": "エルダードラゴン (Elder) fights Ryu, ニーナ (Nina) and モモ (Momo) under ドラグニール (Dragnier). A dragon is carved on the wall.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "エルダードラゴン",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-skill-20-92",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/skills.md",
@@ -98957,6 +99877,37 @@
       "Lavaburst"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-skill-13-58-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31452",
+    "title": "ギシャボルゴ, アービィ and ルーファス",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-ISQFspBUJkR6yXOM3P4K7qbf.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.",
+    "caption": "The old man ギシャボルゴ (Gisshan) shouts at ニーナ (Nina), Ryu and ガーランド (Garr) on ズブロ火山 (Mt. Zublo). アービィ and ルーファス (Charyb and Scylla) rise from the lava.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "ギシャボルゴ",
+      "アービィ",
+      "ルーファス",
+      "ガーランド",
+      "ニーナ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-skill-13-58",
@@ -99094,6 +100045,33 @@
     "language": "english"
   },
   {
+    "id": "bof3-skill-13-88-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31455",
+    "title": "Peco at level 48",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/19/pu2014/67/ad/j/o0480027213067656518.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11925427894.html",
+    "width": 480,
+    "height": 272,
+    "alt": "ペコロス (Peco) took all the experience with そうどり (Monopolize) and is now at level 48.",
+    "caption": "ペコロス (Peco) took all the experience with そうどり (Monopolize) and is now at level 48.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記15_エンディング).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Peco at level 48"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-skill-13-88",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/skills.md",
@@ -99173,6 +100151,35 @@
       "Typhoon from Mygas"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-skill-10-165-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "デュランダール in his hut",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534544-DNtq6Hda9ecuFfhyPXR5oOCQ.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "デュランダール (Durandal) greets Ryu and ニーナ (Nina) in his hut near ウインディア (Wyndia). The hole in the floor leads down.",
+    "caption": "デュランダール (Durandal) greets Ryu and ニーナ (Nina) in his hut near ウインディア (Wyndia). The hole in the floor leads down.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "デュランダール",
+      "ニーナ",
+      "ウインディア"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-skill-10-165",
@@ -99308,6 +100315,33 @@
       "Mind Sword from Emitai"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-skill-18-144-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/skills.md",
+    "section": "31456",
+    "title": "Garr strikes the Dragon Lord",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140915/14/pu2014/90/00/j/o0478027013067339036.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11924917095.html",
+    "width": 478,
+    "height": 270,
+    "alt": "ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).",
+    "caption": "ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記14_カードキーA頂きました).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Garr strikes the Dragon Lord"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-skill-18-144",
@@ -104682,6 +105716,38 @@
     "language": "none"
   },
   {
+    "id": "bof4-steam-ymechaf-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42411",
+    "title": "イメカフ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKEzN-KkxRrC4ZYa8M_ioCeBdQn-whJXnufbH2BVVVSCo00wjDYil1Q8jWaoW9WjFm5CKIjSP2DQ5GpuW6jvSYQEJNoBcBHt4BgaZmGsr3fSSDLOH_l9zZ7sNZ8WKuuangRo1982QRLFQg/s800/BoF4-046.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-9.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).",
+    "caption": "ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "bosses"
+    ],
+    "subjects": [
+      "イメカフ",
+      "ラッソ",
+      "リュウ",
+      "ニーナ",
+      "クレイ",
+      "大帝橋"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-steam-ymechaf",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/index.md",
@@ -104710,6 +105776,35 @@
       "イメカフ"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-steam-foulu-hex-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/index.md",
+    "section": "42411",
+    "title": "ソマの森 after the hit",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgefKCfbOQEkQlcmGPn0eNiK8hDKywTmgjxv8rc82mV-Zqb0zF_XjRnfoO9EfdSSDV4j6XOECltM_mqJ7wOuL5h00F0NkllnxUF5qGZKoTLV3ldR5e76veJOl_tm_q_KMJi5goKP2duYygy/s800/BoF4-096.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-17.html",
+    "width": 800,
+    "height": 600,
+    "alt": "フォウル (Fou-Lu) stands in ソマの森, which the hex of 呪砲 (the Carronade) has turned purple.",
+    "caption": "フォウル (Fou-Lu) stands in ソマの森, which the hex of 呪砲 (the Carronade) has turned purple.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル",
+      "ソマの森",
+      "呪砲"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-steam-foulu-hex",
@@ -105339,6 +106434,34 @@
     ],
     "language": "english",
     "scene": "bof4-boss-yohm-castle"
+  },
+  {
+    "id": "bof4-play-rwolf-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "Rwolf sets a combo goal",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 145,
+    "height": 105,
+    "alt": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
+    "caption": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Combo",
+      "Rwolf"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-play-rwolf",
@@ -105975,6 +107098,37 @@
     "language": "english"
   },
   {
+    "id": "bof4-play-hae-ryong-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42305",
+    "title": "アビト in 水竜のほこら",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRG_Kccy6Ojqt-LyrybWa26wgWnTLAfZ6WkInin84DZ86VWRfXj6qDP7EHGDeCtTRH3WQU-Nf0OoFiTYW1FT3pOuRI18t_rHHIJfzeXopQA2Igb_TGQY09sK1_xRSuG-9cuNuFnF6Lg5s/s800/BoF4-101.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-18.html",
+    "width": 800,
+    "height": 600,
+    "alt": "アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).",
+    "caption": "アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "アビト",
+      "ニーナ",
+      "リュウ",
+      "クレイ",
+      "水竜のほこら"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-play-hae-ryong",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/index.md",
@@ -106034,6 +107188,38 @@
       "Cray"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-play-smith-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42306",
+    "title": "The smith in グーの火山",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilskKwysT87XB2L-ozr6DmK9YQGDBMzYuDwjbqysl09hmhjnVHf692LJq1Z2QIumUv296_osI8mDYPG8Xa82jqjnHkaxgkA2mwJuEv6FkXakJqPF0m_Rte2Rd9lnxOYDnUZI7qvzd0vzmx/s800/BoF4-059.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-11.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The smith in グーの火山 (Mt. Glom) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) who they are.",
+    "caption": "The smith in グーの火山 (Mt. Glom) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) who they are.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops",
+      "menus"
+    ],
+    "subjects": [
+      "グーの火山",
+      "リュウ",
+      "ニーナ",
+      "マスター",
+      "鍛冶屋"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-play-smith",
@@ -132687,6 +133873,34 @@
       "Fungoid"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-monster-army-bat-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "シャドウウォーク from ぐんたいコウモリ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.",
+    "caption": "The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_03_第一章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "シャドウウォーク",
+      "ぐんたいコウモリ",
+      "Army Bat"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-monster-army-bat",

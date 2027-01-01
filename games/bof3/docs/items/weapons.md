@@ -52,6 +52,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記19\_レアアイテム). [Source](https://ameblo.jp/pu2014/entry-11953705270.html).
 <!-- /illustration:bof3-gear-goo-king-sword -->
 
+<!-- illustration:bof3-gear-claymore-japanese -->
+![ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).](https://stat.ameba.jp/user_images/20140913/19/pu2014/3d/ef/j/o0480027213065420827.jpg)
+
+*ニーナ (Nina) and リュウ (Ryu) get ギデオンスーツ (Gideon's Garb) and a クレイモア (Claymore) from a リビングアーマー (Armor).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-gear-claymore-japanese -->
+
 <!-- illustration:bof3-gear-claymore -->
 ![The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.](https://lparchive.org/Breath-of-Fire-III/Update%2008/30-SLUS_004.22_07012013_111251_0961.png)
 
@@ -265,6 +273,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 <!-- /illustration:bof3-gear-aries-spear -->
+
+<!-- illustration:bof3-gear-dragon-spear-japanese -->
+![ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).](https://stat.ameba.jp/user_images/20140915/14/pu2014/90/00/j/o0478027013067339036.jpg)
+
+*ガーランド (Garr) hits the ドラゴンロード (Dragon Lord) for 3,200 with シャドウウォーク (Shadowwalk) and the ドラゴンのやり (Dragon Spear).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記14\_カードキーA頂きました). [Source](https://ameblo.jp/pu2014/entry-11924917095.html).
+<!-- /illustration:bof3-gear-dragon-spear-japanese -->
 
 <!-- illustration:bof3-gear-dragon-spear -->
 ![Rei finds the Dragon Spear in a storeroom on the way to Eden. Ryu and Peco are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2022/84-SLUS_004.22_03022013_223457_0435.png)

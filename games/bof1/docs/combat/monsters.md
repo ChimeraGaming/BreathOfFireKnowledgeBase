@@ -546,6 +546,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2041/).
 <!-- /illustration:bof1-monster-soldier -->
 
+<!-- illustration:bof1-monster-bowmanx-and-lancerx-japanese -->
+![A guard, マスターランサー (LancerX), fights ビルダー (Ox), Ryu, ニーナ and the fused ダンク (Karn).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/454d50f61dd9bef4b9b5b17f09665145.png)
+
+*A guard, マスターランサー (LancerX), fights ビルダー (Ox), Ryu, ニーナ and the fused ダンク (Karn).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
+<!-- /illustration:bof1-monster-bowmanx-and-lancerx-japanese -->
+
 <!-- illustration:bof1-monster-bowmanx-and-lancerx -->
 ![Two BowManX and a LancerX in Scande.](https://lparchive.org/Breath-of-Fire/Update%2041/13-011.png)
 

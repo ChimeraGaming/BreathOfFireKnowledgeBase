@@ -248,6 +248,14 @@ Official Windows version on Steam. Capcom (game imagery); Steam (store page and 
 Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
 <!-- /illustration:bof4-steam-kyoin-dock -->
 
+<!-- illustration:bof4-steam-ymechaf-japanese -->
+![ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKEzN-KkxRrC4ZYa8M_ioCeBdQn-whJXnufbH2BVVVSCo00wjDYil1Q8jWaoW9WjFm5CKIjSP2DQ5GpuW6jvSYQEJNoBcBHt4BgaZmGsr3fSSDLOH_l9zZ7sNZ8WKuuangRo1982QRLFQg/s800/BoF4-046.jpg)
+
+*ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9). [Source](https://sol-rappy.blogspot.com/2016/06/4-9.html).
+<!-- /illustration:bof4-steam-ymechaf-japanese -->
+
 <!-- illustration:bof4-steam-ymechaf -->
 ![Ryu in a white-haired dragon form, Cray and Ershin fight the boss Ymechaf at the top of the tower in Kyoin.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/d3187d18d486c159d904f794fea3c7a33ea6ce96/ss_d3187d18d486c159d904f794fea3c7a33ea6ce96.1920x1080.jpg)
 
@@ -255,6 +263,14 @@ Official Windows version on Steam. Capcom (game imagery); Steam (store page and 
 
 Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
 <!-- /illustration:bof4-steam-ymechaf -->
+
+<!-- illustration:bof4-steam-foulu-hex-japanese -->
+![フォウル (Fou-Lu) stands in ソマの森, which the hex of 呪砲 (the Carronade) has turned purple.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgefKCfbOQEkQlcmGPn0eNiK8hDKywTmgjxv8rc82mV-Zqb0zF_XjRnfoO9EfdSSDV4j6XOECltM_mqJ7wOuL5h00F0NkllnxUF5qGZKoTLV3ldR5e76veJOl_tm_q_KMJi5goKP2duYygy/s800/BoF4-096.jpg)
+
+*フォウル (Fou-Lu) stands in ソマの森, which the hex of 呪砲 (the Carronade) has turned purple.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
+<!-- /illustration:bof4-steam-foulu-hex-japanese -->
 
 <!-- illustration:bof4-steam-foulu-hex -->
 ![Fou-Lu lies on the ground after the Carronade hit him with a hex, and speaks of the folly of the mortals.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/1210225cf056ce8aec5638471df66a48a6069f05/ss_1210225cf056ce8aec5638471df66a48a6069f05.1920x1080.jpg)

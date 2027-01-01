@@ -234,6 +234,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2011/).
 <!-- /illustration:bof1-find-11-023 -->
 
+<!-- illustration:bof1-find-12-033-japanese -->
+![リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/3ab00509b565c94de8d9dde73167715d.png)
+
+*リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
+<!-- /illustration:bof1-find-12-033-japanese -->
+
 <!-- illustration:bof1-find-12-033 -->
 ![Ryu in the Dragon Shrine south of Tantar, with a healing fountain and the chest with the Melon.](https://lparchive.org/Breath-of-Fire/Update%2012/14-009.png)
 

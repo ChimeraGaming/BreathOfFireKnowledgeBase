@@ -6,6 +6,14 @@ These tables follow the Japanese player site bof4.kouryaku.red. Item, skill and 
 
 A master changes what a pupil gains at each level up, gives a Will and teaches skills when a condition is met.
 
+<!-- illustration:bof4-play-rwolf-japanese -->
+![Rwolf, a master, tells the party to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
+
+*Rwolf, a master, tells the party to aim for a combo of five hits or more next.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-play-rwolf-japanese -->
+
 <!-- illustration:bof4-play-rwolf -->
 ![Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg)
 
@@ -386,6 +394,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
 <!-- /illustration:bof4-play-su-ryong -->
 
+<!-- illustration:bof4-play-hae-ryong-japanese -->
+![アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRG_Kccy6Ojqt-LyrybWa26wgWnTLAfZ6WkInin84DZ86VWRfXj6qDP7EHGDeCtTRH3WQU-Nf0OoFiTYW1FT3pOuRI18t_rHHIJfzeXopQA2Igb_TGQY09sK1_xRSuG-9cuNuFnF6Lg5s/s800/BoF4-101.jpg)
+
+*アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-play-hae-ryong-japanese -->
+
 <!-- illustration:bof4-play-hae-ryong -->
 ![Hae Ryong, the Sea Dragon, speaks to Ryu, Nina and Cray on a small island.](https://lparchive.org/Breath-of-Fire-IV/Update%2037/62-Breath_of_Fire_IV_01988.jpg)
 
@@ -445,6 +461,14 @@ Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry15.html).
 ## [42306] The smith and special combos
 
 After the King's Sword the smith makes armor for Ershin from three materials. Three of the same give these. The [full table](https://bof4.kouryaku.red/entry24.html) has every mix.
+
+<!-- illustration:bof4-play-smith-japanese -->
+![The smith in グーの火山 (Mt. Glom) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) who they are.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilskKwysT87XB2L-ozr6DmK9YQGDBMzYuDwjbqysl09hmhjnVHf692LJq1Z2QIumUv296_osI8mDYPG8Xa82jqjnHkaxgkA2mwJuEv6FkXakJqPF0m_Rte2Rd9lnxOYDnUZI7qvzd0vzmx/s800/BoF4-059.jpg)
+
+*The smith in グーの火山 (Mt. Glom) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) who they are.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11). [Source](https://sol-rappy.blogspot.com/2016/06/4-11.html).
+<!-- /illustration:bof4-play-smith-japanese -->
 
 <!-- illustration:bof4-play-smith -->
 ![The smith in Mt. Glom asks for three materials to make armor for Ershin.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/36-Breath_of_Fire_IV_01787.jpg)

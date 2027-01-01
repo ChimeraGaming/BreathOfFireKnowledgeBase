@@ -27,6 +27,14 @@ The party wins when all enemies are beaten and gets experience, zenny and someti
 European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire--938491.html).
 <!-- /illustration:bof1-nintendo-knight -->
 
+<!-- illustration:bof1-nintendo-gremlin-japanese -->
+![しょうぐん (General) has turned into マッスル (Gremlin) and fights Ryu, ニーナ (Nina) and ギリアム (Bo) in 巨人 (Stone Robot).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/db6ca9f488ec8e2a1891df944b84006c.png)
+
+*しょうぐん (General) has turned into マッスル (Gremlin) and fights Ryu, ニーナ (Nina) and ギリアム (Bo) in 巨人 (Stone Robot).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
+<!-- /illustration:bof1-nintendo-gremlin-japanese -->
+
 <!-- illustration:bof1-nintendo-gremlin -->
 ![T.Bolt strikes a Gremlin. Ryu, Bo and Nina are in the battle.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffire/WiiUVC_BreathOfFire_04.jpg)
 

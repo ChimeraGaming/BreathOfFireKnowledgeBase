@@ -40,6 +40,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
 <!-- /illustration:bof2-monster-03-052 -->
 
+<!-- illustration:bof2-monster-03-002-japanese -->
+![ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.](https://stat.ameba.jp/user_images/20140923/13/pu2014/e6/c7/p/o0360024013075612449.png)
+
+*ガンヘッド (Gonghead) fights the child リュウ (Ryu) in the field behind ゲイト村 (Gate), until ガナー (Ganer) warns him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-monster-03-002-japanese -->
+
 <!-- illustration:bof2-monster-03-002 -->
 ![A Gonghead near HomeTown, the first enemy that Ryu and Bow meet.](https://lparchive.org/Breath-of-Fire-II/Update%2003/2-Breath_of_Fire_II_%28USA%29001.png)
 
@@ -95,6 +103,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2007/).
 <!-- /illustration:bof2-monster-07-060 -->
+
+<!-- illustration:bof2-monster-08-030-japanese -->
+![ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.](https://stat.ameba.jp/user_images/20140923/13/pu2014/e7/c9/p/o0360024013075612818.png)
+
+*ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-monster-08-030-japanese -->
 
 <!-- illustration:bof2-monster-08-030 -->
 ![A Harpy in the woods where Baba lives. She can heal herself.](https://lparchive.org/Breath-of-Fire-II/Update%2008/20-Breath_of_Fire_II_%28USA%29017.png)

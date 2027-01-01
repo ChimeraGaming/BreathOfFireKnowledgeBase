@@ -76,6 +76,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/).
 <!-- /illustration:bof3-gear-holy-robe -->
 
+<!-- illustration:bof3-gear-burglar-garb-steal-japanese -->
+![闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.](https://stat.ameba.jp/user_images/20140913/19/pu2014/26/5e/j/o0480027213065420670.jpg)
+
+*闇しょうぞく (Burglar Garb) from a ナイトメア (Nitemare) in O-BARD (Station Myria). ペコロス (Peco), ニーナ (Nina) and リュウ (Ryu) won the fight.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_青年期ラスダンへ). [Source](https://ameblo.jp/pu2014/entry-11924420426.html).
+<!-- /illustration:bof3-gear-burglar-garb-steal-japanese -->
+
 <!-- illustration:bof3-gear-burglar-garb-steal -->
 ![Rei steals the Burglar Garb from the Vampire below Station Myria. Ryu and Garr stand behind him, and a NightBat helps the Vampire.](https://lparchive.org/Breath-of-Fire-III/Update%2025/5-SLUS_004.22_04022013_174256_0066.png)
 
@@ -83,6 +91,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-gear-burglar-garb-steal -->
+
+<!-- illustration:bof3-gear-diana-dress-menu-japanese -->
+![ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.](https://stat.ameba.jp/user_images/20140915/19/pu2014/bb/55/j/o0480027213067660005.jpg)
+
+*ディアナのドレス (Diana'sDress) at the first try from a ドゥエルガル (Revenant). ニーナ (Nina), モモ (Momo) and リュウ (Ryu) won the fight.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記15\_エンディング). [Source](https://ameblo.jp/pu2014/entry-11925427894.html).
+<!-- /illustration:bof3-gear-diana-dress-menu-japanese -->
 
 <!-- illustration:bof3-gear-diana-dress-menu -->
 ![Nina can change from the Robe of Wind to Diana'sDress, defense 72 and weight 4, with the note Blessed Armor. Her defense would rise from 175 to 206.](https://lparchive.org/Breath-of-Fire-III/Update%2025/6-SLUS_004.22_04022013_174634_0254.png)
@@ -131,6 +147,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31362] Shields and gloves
 
 Gloves are light and fit everybody. Shields are for the fighters.
+
+<!-- illustration:bof3-gear-flame-shield-japanese -->
+![The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).](https://stat.ameba.jp/user_images/20140906/23/pu2014/d7/65/j/o0480027213058682679.jpg)
+
+*The フレイムシールド (Flame Shield) on ズブロ火山 (Mt. Zublo), for レイ (Rei), ガーランド (Garr) and リュウ (Ryu).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-gear-flame-shield-japanese -->
 
 <!-- illustration:bof3-gear-flame-shield -->
 ![Garr can change from the MithrlShield to the Flame Shield, defense 25 and weight 3, with the note Resists flame. His defense would rise from 102 to 110.](https://lparchive.org/Breath-of-Fire-III/Update%2013/88-SLUS_004.22_21012013_185835_0031.png)

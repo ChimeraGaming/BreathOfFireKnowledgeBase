@@ -238,6 +238,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃18). [Source](https://studiopoppo.jp/poppoblog/game-play/54349/).
 <!-- /illustration:bof1-form-54349-07 -->
 
+<!-- illustration:bof1-form-27-043-japanese -->
+![A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/07ef373c94b154871ef1478ca8a17588.png)
+
+*A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-form-27-043-japanese -->
+
 <!-- illustration:bof1-form-27-043 -->
 ![The fusion Debo, in blue, fights two fish under water with Ryu, Nina and Bleu.](https://lparchive.org/Breath-of-Fire/Update%2027/34-025.png)
 
@@ -269,6 +277,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-form-33-081 -->
+
+<!-- illustration:bof1-form-33-082-japanese -->
+![よるのうでわ (DarkBR) in the room behind the dragon door north of ひかりのまち (Auria). ぷかぎゅる (Puka) opens it.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b5a104c2543f7483e48bfb154fe9f1b2.png)
+
+*よるのうでわ (DarkBR) in the room behind the dragon door north of ひかりのまち (Auria). ぷかぎゅる (Puka) opens it.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/).
+<!-- /illustration:bof1-form-33-082-japanese -->
 
 <!-- illustration:bof1-form-33-082 -->
 ![Puka leads the party to the dragon plate north of Auria.](https://lparchive.org/Breath-of-Fire/Update%2033/60-047.png)

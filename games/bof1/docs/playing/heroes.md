@@ -226,6 +226,14 @@ Source: [ダンク](https://way78.com/sfc/1993/bof1/chara04.html).
 
 The guide says not to use him in battle and to keep him for the fusions.
 
+<!-- illustration:bof1-hero-25-066-japanese -->
+![マニーロ (Gobi) travels along the sea floor in the Big Fish form.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5a816488f82c2ce7744503b47fc0f89b.png)
+
+*マニーロ (Gobi) travels along the sea floor in the Big Fish form.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-hero-25-066-japanese -->
+
 <!-- illustration:bof1-hero-25-066 -->
 ![Gobi as the Big Fish over the sea floor.](https://lparchive.org/Breath-of-Fire/Update%2025/36-023.png)
 
@@ -277,6 +285,14 @@ He is strong and made for direct attacks.
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
 <!-- /illustration:bof1-hero-20-075 -->
+
+<!-- illustration:bof1-hero-20-076-japanese -->
+![With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png)
+
+*With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
+<!-- /illustration:bof1-hero-20-076-japanese -->
 
 <!-- illustration:bof1-hero-20-076 -->
 ![Ox has smashed the rock in Krypt, and the B.Rang comes free.](https://lparchive.org/Breath-of-Fire/Update%2020/43-035.png)
