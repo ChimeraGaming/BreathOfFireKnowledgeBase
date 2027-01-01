@@ -160867,5 +160867,169 @@
       "D-Dive"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-staff-slime-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10336",
+    "title": "The staff roll",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-Ryuu-no-Senshi-SFC-True-Ending-Staff-Roll-3-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "width": 1170,
+    "height": 896,
+    "alt": "ゴールドスライム (G.Slime) floats beside the nickname インフルかわの・ぼつのり, which stands for Yoshinori Kawano, in the staff roll.",
+    "caption": "ゴールドスライム (G.Slime) floats beside the nickname インフルかわの・ぼつのり, which stands for Yoshinori Kawano, in the staff roll.",
+    "version": "Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "ゴールドスライム",
+      "G.Slime"
+    ],
+    "language": "japanese",
+    "scene": "bof1-staff-slime"
+  },
+  {
+    "id": "bof1-staff-slime",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10336",
+    "title": "The staff roll",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-SNES-True-Ending-Staff-Roll-3-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "width": 1170,
+    "height": 896,
+    "alt": "G.Slime floats beside the word DIRECTOR in the staff roll. The English game names its own team here.",
+    "caption": "G.Slime floats beside the word DIRECTOR in the staff roll. The English game names its own team here.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "ゴールドスライム",
+      "G.Slime"
+    ],
+    "language": "english",
+    "scene": "bof1-staff-slime"
+  },
+  {
+    "id": "bof1-staff-end-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10336",
+    "title": "The last screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-Ryuu-no-Senshi-SFC-True-Ending-Staff-Roll-29-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The last screen after the true ending on the Super Famicom: the logo with 竜の戦士 above it, and END.",
+    "caption": "The last screen after the true ending on the Super Famicom: the logo with 竜の戦士 above it, and END.",
+    "version": "Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "竜の戦士"
+    ],
+    "language": "japanese",
+    "scene": "bof1-staff-end"
+  },
+  {
+    "id": "bof1-staff-end",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10336",
+    "title": "The last screen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-SNES-True-Ending-Staff-Roll-29-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The last screen after the true ending on the SNES: the logo and END.",
+    "caption": "The last screen after the true ending on the SNES: the logo and END.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "Breath of Fire logo"
+    ],
+    "language": "english",
+    "scene": "bof1-staff-end"
+  },
+  {
+    "id": "bof1-staff-gba-end-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10336",
+    "title": "The last screen on Game Boy Advance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-Ryuu-no-Senshi-GBA-True-Ending-Staff-Roll-30-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "width": 960,
+    "height": 640,
+    "alt": "A hero with blue hair stands in front of flames on the last screen of the Japanese Game Boy Advance version. The text is 伝説は受け継がれる・・・ (the legend is passed on).",
+    "caption": "A hero with blue hair stands in front of flames on the last screen of the Japanese Game Boy Advance version. The text is 伝説は受け継がれる・・・ (the legend is passed on).",
+    "version": "Japanese Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "伝説は受け継がれる"
+    ],
+    "language": "japanese",
+    "scene": "bof1-staff-gba-end"
+  },
+  {
+    "id": "bof1-staff-gba-end",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10336",
+    "title": "The last screen on Game Boy Advance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-GBA-True-Ending-Staff-Roll-30-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/",
+    "width": 960,
+    "height": 640,
+    "alt": "A hero with blue hair stands in front of flames on the last screen of the American Game Boy Advance version. The text is To be continued...",
+    "caption": "A hero with blue hair stands in front of flames on the last screen of the American Game Boy Advance version. The text is To be continued...",
+    "version": "American Game Boy Advance version with corrected colors, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "To be continued"
+    ],
+    "language": "english",
+    "scene": "bof1-staff-gba-end"
   }
 ]

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.178 - 2027-01-01
+
+- Breath of Fire I: the people behind the nicknames in the staff roll, with pictures of it in Japanese and English.
+
 ## 0.3.177 - 2027-01-01
 
 - Breath of Fire IV: how to have 80 kinds of items for Stoll on the first visit, and which ones can be missed.

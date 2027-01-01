@@ -5623,6 +5623,12 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: Day and night | Super Famicom or SNES version; the gallery does not say which | Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/) |
 | Breath of Fire V: Dragon Quarter: D-Dash | PlayStation 2 version; region not stated | Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/) |
 | Breath of Fire V: Dragon Quarter: D-Dive | PlayStation 2 version; region not stated | Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/) |
+| Breath of Fire I: The staff roll | Super Famicom version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) |
+| Breath of Fire I: The staff roll | SNES version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) |
+| Breath of Fire I: The last screen | Super Famicom version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) |
+| Breath of Fire I: The last screen | SNES version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) |
+| Breath of Fire I: The last screen on Game Boy Advance | Japanese Game Boy Advance version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) |
+| Breath of Fire I: The last screen on Game Boy Advance | American Game Boy Advance version with corrected colors, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) |
 <!-- illustrations:end -->
 
 ## Record details

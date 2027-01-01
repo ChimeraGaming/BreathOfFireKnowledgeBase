@@ -2,7 +2,7 @@
 
 This page tells how the first Breath of Fire came about and how it reached America. The facts come from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire/), which names its sources one by one.
 
-Contents: [the plan](#10331), [the heroes](#10332), [the music](#10333), [outside Japan](#10334), [the American box](#10335).
+Contents: [the plan](#10331), [the heroes](#10332), [the music](#10333), [outside Japan](#10334), [the American box](#10335), [the people in the staff roll](#10336).
 
 ## [10331] The plan
 
@@ -105,5 +105,96 @@ Photograph of the painting and the American Super NES box. Dev Madan (painting a
 - A designer told Madan that Nintendo gave special permission for Ryu's hand to reach over the edge of the picture.
 - Square thought that the picture helped the game to sell, and asked Madan to work on Final Fantasy III too.
 - Madan had no part in the box of the second game, and still owns the painting of the first.
+
+
+## [10336] The people in the staff roll
+
+Capcom hid the names of its people behind nicknames in those years. [Dragnier](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/) found most of the real ones.
+
+<!-- illustration:bof1-staff-slime-japanese -->
+![ゴールドスライム (G.Slime) floats beside the nickname インフルかわの・ぼつのり, which stands for Yoshinori Kawano, in the staff roll.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-Ryuu-no-Senshi-SFC-True-Ending-Staff-Roll-3-4X-DAR-BIL.png)
+
+*ゴールドスライム (G.Slime) floats beside the nickname インフルかわの・ぼつのり, which stands for Yoshinori Kawano, in the staff roll.*
+
+Super Famicom version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/).
+<!-- /illustration:bof1-staff-slime-japanese -->
+
+<!-- illustration:bof1-staff-slime -->
+![G.Slime floats beside the word DIRECTOR in the staff roll. The English game names its own team here.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-SNES-True-Ending-Staff-Roll-3-4X-DAR-BIL.png)
+
+*G.Slime floats beside the word DIRECTOR in the staff roll. The English game names its own team here.*
+
+SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/).
+<!-- /illustration:bof1-staff-slime -->
+
+<!-- illustration:bof1-staff-end-japanese -->
+![The last screen after the true ending on the Super Famicom: the logo with 竜の戦士 above it, and END.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-Ryuu-no-Senshi-SFC-True-Ending-Staff-Roll-29-4X-DAR-BIL.png)
+
+*The last screen after the true ending on the Super Famicom: the logo with 竜の戦士 above it, and END.*
+
+Super Famicom version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/).
+<!-- /illustration:bof1-staff-end-japanese -->
+
+<!-- illustration:bof1-staff-end -->
+![The last screen after the true ending on the SNES: the logo and END.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-SNES-True-Ending-Staff-Roll-29-4X-DAR-BIL.png)
+
+*The last screen after the true ending on the SNES: the logo and END.*
+
+SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/).
+<!-- /illustration:bof1-staff-end -->
+
+<!-- illustration:bof1-staff-gba-end-japanese -->
+![A hero with blue hair stands in front of flames on the last screen of the Japanese Game Boy Advance version. The text is 伝説は受け継がれる・・・ (the legend is passed on).](https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-Ryuu-no-Senshi-GBA-True-Ending-Staff-Roll-30-4X.png)
+
+*A hero with blue hair stands in front of flames on the last screen of the Japanese Game Boy Advance version. The text is 伝説は受け継がれる・・・ (the legend is passed on).*
+
+Japanese Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/).
+<!-- /illustration:bof1-staff-gba-end-japanese -->
+
+<!-- illustration:bof1-staff-gba-end -->
+![A hero with blue hair stands in front of flames on the last screen of the American Game Boy Advance version. The text is To be continued...](https://www.dragnier.net/wp-content/uploads/BreathofFire/Credits/Breath-of-Fire-GBA-True-Ending-Staff-Roll-30-Color-Correction-4X.png)
+
+*A hero with blue hair stands in front of flames on the last screen of the American Game Boy Advance version. The text is To be continued...*
+
+American Game Boy Advance version with corrected colors, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-credits/).
+<!-- /illustration:bof1-staff-gba-end -->
+
+| Work | Name in the staff roll | On Game Boy Advance in English | Person |
+| --- | --- | --- | --- |
+| Planner | ばんぶう | Bamboo | Yoshinori Takenaka |
+| Planner | インフルかわの・ぼつのり | Botunori | Yoshinori Kawano |
+| Planner | ぷくち | Pukchi | Fukuda |
+| Planner | ヤスミクレまこ | Makoto | Makoto Ikehara |
+| Scroll staff | どん | Don | Miki Kijima |
+| Scroll staff | ばんでい | Banndy | Eriko Bando |
+| Scroll staff | スクロールだましい | Scr. Spirit | Ayatomo Tanimoto |
+| Scroll staff | ゆうきん | U-King | not known |
+| Scroll staff | たっけまん | Tuck-K | Naomi Takemoto |
+| Object staff | いなふきん | Inuffkin | Keiji Inafune |
+| Object staff | フィッシュマン | Fishman | Hironori Matsumura |
+| Object staff | シミズーン | Simiz | Kazunori Shimizu, in charge of the character sprites |
+| Object staff | ズラズラ | Zura-Zura | not known |
+| Object staff | まつばら | Mats | Matsubara |
+| Music | ぶんぶん | Bun-Bun | Yasuaki Fujita |
+| Music | まり | Mari | Mari Yamaguchi |
+| Music | おじゃりん | O-Jaring | Minae Fujii |
+| Music | ぴぃ♬ | Pii♪ | Yoko Shimomura |
+| Sound effects | あにい | Any | Tatsuya Nishimura |
+| Sound effects | エルフ | Elf | Tadashi Joukagi |
+| Sound programmer | おやぶん | Oyabun | Yoshihiro Sakaguchi |
+| Sound programmer | いけぼん | Ikebon | Yasushi Ikeda |
+| Game programmer | かねこん | Kanecon | Kiyomi Kaneko |
+| Game programmer | マダムのりこ | Noriko | Noriko Kojima |
+| Game programmer | さんちゃん | Sun Chan | Tadashi Sanzen |
+| Game programmer | すりいぱあ・ヒガシ | Sleeper | Higashiyama |
+| Game programmer | しゅう | Shu | not known |
+| Special thanks | はっしーこっせつ | Bone | Hashimoto |
+| Special thanks | たつや | Tatuya | Tatsuya Yoshikawa, the artist of the heroes, who is not named as artist |
+
+- QUETZAL, かずき (Kazuki) and はなぢー19ゴウ (No. 19) are thanked too. Who they are is not known.
+- Tokuro Fujiwara, the producer, does not appear in it.
+- The true ending closes with a thank you to "あなた♪" (you). The bad ending only thanks the people of Capcom for their hard work.
+- On the SNES the staff roll names only the people behind the English version, with Ted Woolsey as director.
+- The Game Boy Advance version repeats the old names. Who moved the game to it is mostly not known, but Kazuya Nuri drew its new portraits and scenes.
 
 [Game versions](index.md) | [Differences between the versions](differences.md) | [Release history](history.md) | [Official artwork](../assets/artwork.md) | [Master index](../master-index.md)
