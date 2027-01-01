@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.75 - 2027-01-01
+
+- Added the eighth part of the journey of III: the lab under the Plant, Nina and Rei in Wyndia Castle and the return to Angel Tower.
+- It has 40 pictures, 20 scenes in Japanese and English each.
+
 ## 0.3.74 - 2027-01-01
 
 - Added the seventh part of the journey of III, the first of the second half: Dauna Mine, Ogre Road, the reunion with Rei and Nina and the fight with Mikba.

@@ -32,6 +32,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [The journey, part 5](story/journey-5.md) | The Checkpoint, Rhapala, the training of Beyd, the Lighthouse and the Dolphin |
 | [The journey, part 6](story/journey-6.md) | Mt. Zublo, Urkan Tapa, Angel Tower and the end of the childhood of Ryu |
 | [The journey, part 7](story/journey-7.md) | Ryu grown up, Dauna Mine, Ogre Road, Rei, Nina and Mikba |
+| [The journey, part 8](story/journey-8.md) | The lab under the Plant, Nina and Rei in Wyndia, Angel Tower and Deis |
 
 Use the search field to find a section number such as `31800`, a file such as `fairy.h`, or a project name. Press `/` to focus navigation search. Each chapter includes its own contents and stable section anchors. The plain-text guide in the top bar combines the published documentation and structured records.
 
