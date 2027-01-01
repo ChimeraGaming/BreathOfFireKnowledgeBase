@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.172 - 2027-01-01
+
+- Breath of Fire I: a page on the differences between the versions, with Japanese and English pictures side by side.
+- Breath of Fire I: how the American box was painted.
+
 ## 0.3.171 - 2027-01-01
 
 - Breath of Fire I and III: guests from other Capcom games, with the places where they can be seen.

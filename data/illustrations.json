@@ -159425,5 +159425,644 @@
       "FoulWeed"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-diff-menu-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10341",
+    "title": "The menu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-Ryuu-no-Senshi-SFC-Menu-2-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The Japanese menu. Its buttons carry characters: 道 (items), 装 (equipment), 能, St, 隊, 替, Op and END.",
+    "caption": "The Japanese menu. Its buttons carry characters: 道 (items), 装 (equipment), 能, St, 隊, 替, Op and END.",
+    "version": "Japanese Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-menu"
+  },
+  {
+    "id": "bof1-diff-menu-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10341",
+    "title": "The menu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-SNES-Menu-2-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The American menu. A bag, a helmet, a hand and arrows stand in for the Japanese characters.",
+    "caption": "The American menu. A bag, a helmet, a hand and arrows stand in for the Japanese characters.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-menu"
+  },
+  {
+    "id": "bof1-diff-shop-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10341",
+    "title": "The weapon shop",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-Ryuu-no-Senshi-SFC-Weapon-Shop-Menu-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "A weapon shop in the Japanese version. The prices have a Z, from たんけん for 50 to シルクのふく for 2800.",
+    "caption": "A weapon shop in the Japanese version. The prices have a Z, from たんけん for 50 to シルクのふく for 2800.",
+    "version": "Japanese Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "たんけん",
+      "Dirk",
+      "シルクのふく",
+      "SilkGN"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-shop"
+  },
+  {
+    "id": "bof1-diff-shop-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10341",
+    "title": "The weapon shop",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-SNES-Weapon-Shop-Menu-1-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The same weapon shop in the American version. The prices have a G, from Dirk for 50 to SilkGN for 2800.",
+    "caption": "The same weapon shop in the American version. The prices have a G, from Dirk for 50 to SilkGN for 2800.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "Ryu",
+      "たんけん",
+      "Dirk",
+      "シルクのふく",
+      "SilkGN"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-shop"
+  },
+  {
+    "id": "bof1-diff-battle-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10341",
+    "title": "The battle menu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-Ryuu-no-Senshi-SFC-Battle-Menu-1-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Ryu faces three スライム (Slime) on a meadow. The Japanese buttons read 戦 (fight), 総, 逃 (run), St, 隊 and 替.",
+    "caption": "Ryu faces three スライム (Slime) on a meadow. The Japanese buttons read 戦 (fight), 総, 逃 (run), St, 隊 and 替.",
+    "version": "Japanese Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-battle"
+  },
+  {
+    "id": "bof1-diff-battle-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10341",
+    "title": "The battle menu",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-SNES-Battle-Menu-1A-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Ryu faces three Slimes on a meadow. The American buttons show a sword, AB, RUN, ST and arrows.",
+    "caption": "Ryu faces three Slimes on a meadow. The American buttons show a sword, AB, RUN, ST and arrows.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-battle"
+  },
+  {
+    "id": "bof1-diff-shrine-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10342",
+    "title": "The sign above the door",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-SFC-Dragnier-Dragon-Shrine-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Ryu stands before the domed building where the game is saved, in the ruins of ドラグニール (Drogen). The sign above the door looks like a cross.",
+    "caption": "Ryu stands before the domed building where the game is saved, in the ruins of ドラグニール (Drogen). The sign above the door looks like a cross.",
+    "version": "Japanese Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "Drogen",
+      "Ryu"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-shrine"
+  },
+  {
+    "id": "bof1-diff-shrine-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10342",
+    "title": "The sign above the door",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-SNES-Drogen-Dragon-Shrine-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The same building in the ruins of Drogen in the American version. The sign above the door is a dragon's head.",
+    "caption": "The same building in the ruins of Drogen in the American version. The sign above the door is a dragon's head.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "Drogen",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-shrine"
+  },
+  {
+    "id": "bof1-diff-pbug-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10342",
+    "title": "The attack of P.Bug",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-Ryuu-no-Senshi-SFC-Graniddo-P.-Bug-Attack-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "A グラニッド (P.Bug) rolls into Ryu in the Japanese version. Ryu is hit but not poisoned.",
+    "caption": "A グラニッド (P.Bug) rolls into Ryu in the Japanese version. Ryu is hit but not poisoned.",
+    "version": "Japanese Super Famicom version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "グラニッド",
+      "P.Bug",
+      "Ryu"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-pbug"
+  },
+  {
+    "id": "bof1-diff-pbug-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10342",
+    "title": "The attack of P.Bug",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-SNES-P.-Bug-Poison-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 1170,
+    "height": 896,
+    "alt": "A P.Bug rolls into Ryu in the American version. Ryu turns purple and the word Poison appears.",
+    "caption": "A P.Bug rolls into Ryu in the American version. Ryu turns purple and the word Poison appears.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "グラニッド",
+      "P.Bug",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-pbug"
+  },
+  {
+    "id": "bof1-diff-gba-title-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10343",
+    "title": "The title on the Game Boy Advance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-Ryuu-no-Senshi-GBA-Title-Screen-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The Japanese title on the Game Boy Advance, with the dragon, 竜の戦士 and PRESS START BUTTON.",
+    "caption": "The Japanese title on the Game Boy Advance, with the dragon, 竜の戦士 and PRESS START BUTTON.",
+    "version": "Japanese Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-gba-title"
+  },
+  {
+    "id": "bof1-diff-gba-title-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10343",
+    "title": "The title on the Game Boy Advance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-Title-Screen-USA-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The American title on the Game Boy Advance uses the letters known from III and IV, with PRESS START.",
+    "caption": "The American title on the Game Boy Advance uses the letters known from III and IV, with PRESS START.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Title screen"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-gba-title"
+  },
+  {
+    "id": "bof1-diff-gba-auria-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10344",
+    "title": "Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-GBA-Auria-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The party walks through 光の町 (Auria) in the Japanese colors. The wall is greenish gray.",
+    "caption": "The party walks through 光の町 (Auria) in the Japanese colors. The wall is greenish gray.",
+    "version": "Japanese Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "光の町",
+      "Auria"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-gba-auria"
+  },
+  {
+    "id": "bof1-diff-gba-auria-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10344",
+    "title": "Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-GBA-Auria-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The party walks through Auria in the American colors. The wall is lilac gray.",
+    "caption": "The party walks through Auria in the American colors. The wall is lilac gray.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "光の町",
+      "Auria"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-gba-auria"
+  },
+  {
+    "id": "bof1-diff-gba-bleak-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10344",
+    "title": "Bleak",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-GBA-Bleak-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The party stands before the stairs and waterfalls of 闇の町 (Bleak) in the Japanese colors. The water is greenish.",
+    "caption": "The party stands before the stairs and waterfalls of 闇の町 (Bleak) in the Japanese colors. The water is greenish.",
+    "version": "Japanese Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "闇の町",
+      "Bleak"
+    ],
+    "language": "japanese",
+    "scene": "bof1-diff-gba-bleak"
+  },
+  {
+    "id": "bof1-diff-gba-bleak-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10344",
+    "title": "Bleak",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-GBA-Bleak-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The party stands before the stairs and waterfalls of Bleak in the American colors. The water is bluer.",
+    "caption": "The party stands before the stairs and waterfalls of Bleak in the American colors. The water is bluer.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "闇の町",
+      "Bleak"
+    ],
+    "language": "english",
+    "scene": "bof1-diff-gba-bleak"
+  },
+  {
+    "id": "bof1-diff-gba-battle",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10343",
+    "title": "The battle menu on the Game Boy Advance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-Battle-Menu-1-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "Ryu fights two ビルブル (Bulla). On the Game Boy Advance the menu uses words: AUTO, ATTK, CHNG, SPEL, ITEM and RUN. The portrait and level of Ryu are at the top.",
+    "caption": "Ryu fights two ビルブル (Bulla). On the Game Boy Advance the menu uses words: AUTO, ATTK, CHNG, SPEL, ITEM and RUN. The portrait and level of Ryu are at the top.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "ビルブル",
+      "Bulla"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-diff-gba-shop",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10343",
+    "title": "The weapon shop on the Game Boy Advance",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-Weapon-Shop-Menu-2-Drogen-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The weapon shop of ドラグニール (Drogen) on the Game Boy Advance. Sabre is chosen: its strength and weight are at the top, and a red arrow shows that it is better.",
+    "caption": "The weapon shop of ドラグニール (Drogen) on the Game Boy Advance. Sabre is chosen: its strength and weight are at the top, and a red arrow shows that it is better.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "Drogen",
+      "Sabre"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-diff-gba-language",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10343",
+    "title": "The choice of language",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-Europe-EnFrDe-Language-Selection-2-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The European edition asks for English, Français or Deutsch.",
+    "caption": "The European edition asks for English, Français or Deutsch.",
+    "version": "European Game Boy Advance version with three languages, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Language"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-diff-gba-portraits",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10345",
+    "title": "The new portraits",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-Ryuu-no-Senshi-GBA-8-Characters-Menu-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "The new portraits in the Japanese menu: リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) on the left, マニーロ (Gobi), ビルダー (Ox), ディース (Bleu) and モグ (Mogu) on the right.",
+    "caption": "The new portraits in the Japanese menu: リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) on the left, マニーロ (Gobi), ビルダー (Ox), ディース (Bleu) and モグ (Mogu) on the right.",
+    "version": "Japanese Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "ギリアム",
+      "ダンク",
+      "マニーロ",
+      "ビルダー",
+      "ディース",
+      "モグ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-diff-gba-robot",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/differences.md",
+    "section": "10345",
+    "title": "The Stone Robot",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/VersionDifferences/Breath-of-Fire-GBA-Stone-Robot-Cutscene-6-Color-Correction-4X.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/",
+    "width": 960,
+    "height": 640,
+    "alt": "巨人 (the Stone Robot) fires its beam in front of the mountains that the Game Boy Advance version added.",
+    "caption": "巨人 (the Stone Robot) fires its beam in front of the mountains that the Game Boy Advance version added.",
+    "version": "American Game Boy Advance version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "巨人",
+      "Stone Robot"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-making-framed-box",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/making-of.md",
+    "section": "10335",
+    "title": "The painting of the American box",
+    "kind": "photograph",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/Features/Interviews/DevMadan/Breath-of-Fire-SNES-Original-Framed-Artwork-Dev-Madan-975x1024.png",
+    "sourcePage": "https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/",
+    "width": 975,
+    "height": 1024,
+    "alt": "The framed painting by Dev Madan above the finished American box: Ryu reaches forward, with Ox, Gobi, Bleu and Nina behind.",
+    "caption": "The framed painting by Dev Madan above the finished American box: Ryu reaches forward, with Ox, Gobi, Bleu and Nina behind.",
+    "version": "Photograph of the painting and the American Super NES box",
+    "credit": "Dev Madan (painting and photograph); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Ox",
+      "Gobi",
+      "Bleu",
+      "Nina"
+    ],
+    "language": "none"
   }
 ]

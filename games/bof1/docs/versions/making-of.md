@@ -2,7 +2,7 @@
 
 This page tells how the first Breath of Fire came about and how it reached America. The facts come from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire/), which names its sources one by one.
 
-Contents: [the plan](#10331), [the heroes](#10332), [the music](#10333), [outside Japan](#10334).
+Contents: [the plan](#10331), [the heroes](#10332), [the music](#10333), [outside Japan](#10334), [the American box](#10335).
 
 ## [10331] The plan
 
@@ -79,9 +79,31 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 - Capcom in Japan asked Square, which translated and published the game in America on August 10, 1994.
 - Ted Woolsey, K. Brandjord, R. Yamaji and Y. Orimo made the translation. Apart from the data and papers of the game, there was hardly any contact with the team.
 - The subtitle 竜の戦士 was left out. It means dragon warrior, and Dragon Warrior was already the American name of ドラゴンクエスト (Dragon Quest).
-- Dev Madan painted the American box in the manner of a comic.
+- Dev Madan painted [the American box](#10335) in the manner of a comic.
 - Europe got no Super NES version. The Game Boy Advance version, published there by Ubisoft, was the first official one.
 
 Chris Kramer of Capcom USA also helped to check the English text. It came as hundreds of pages without pictures or a game to try, as Kramer tells in an [interview](https://www.dragnier.net/the-localization-of-breath-of-fire-ii-an-interview-with-former-capcom-usa-employees-chris-kramer-and-justin-berenbaum/).
 
-[Game versions](index.md) | [Release history](history.md) | [Official artwork](../assets/artwork.md) | [Master index](../master-index.md)
+
+## [10335] The American box
+
+Dev Madan told Dragnier in an [interview](https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/) how the box of the Super NES version was made.
+
+<!-- illustration:bof1-making-framed-box -->
+![The framed painting by Dev Madan above the finished American box: Ryu reaches forward, with Ox, Gobi, Bleu and Nina behind.](https://www.dragnier.net/wp-content/uploads/Features/Interviews/DevMadan/Breath-of-Fire-SNES-Original-Framed-Artwork-Dev-Madan-975x1024.png)
+
+*The framed painting by Dev Madan above the finished American box: Ryu reaches forward, with Ox, Gobi, Bleu and Nina behind.*
+
+Photograph of the painting and the American Super NES box. Dev Madan (painting and photograph); Dragnier (publication and host). [Source](https://www.dragnier.net/a-dragnier-interview-with-breath-of-fire-box-artist-dev-madan/).
+<!-- /illustration:bof1-making-framed-box -->
+
+- It was one of Madan's first jobs as a freelance artist. An agency picked Madan from several artists on behalf of Square. Madan never spoke with Capcom.
+- Square saw the readers of American comics as the people to reach, so the heroes were to look Western.
+- Madan worked from color copies of the Japanese drawings of the heroes and a few pictures of the game. There was no text about who they are.
+- First came small sketches, then a pencil drawing, then the painting. It all took three to four weeks.
+- The sky was a bright blue at first. On the last day it became a sunset, painted with a borrowed airbrush at Madan's old art school.
+- A designer told Madan that Nintendo gave special permission for Ryu's hand to reach over the edge of the picture.
+- Square thought that the picture helped the game to sell, and asked Madan to work on Final Fantasy III too.
+- Madan had no part in the box of the second game, and still owns the painting of the first.
+
+[Game versions](index.md) | [Differences between the versions](differences.md) | [Release history](history.md) | [Official artwork](../assets/artwork.md) | [Master index](../master-index.md)

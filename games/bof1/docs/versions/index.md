@@ -4,6 +4,8 @@
 
 These are targets identified by inspected community projects. They are not a complete retail release catalogue. Dates and serials without checked release evidence remain unknown in the structured records.
 
+[Differences between the versions](differences.md) compares Japan, America and the Game Boy Advance.
+
 [Input identities](#10301) | [Headers and revisions](#10302) | [Release records](#10303)
 
 ## [10301] Identified input images
