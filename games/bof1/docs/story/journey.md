@@ -636,4 +636,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 He beats the まほうつかい (Wizard) and brings ニーナ and the medicine home. The king gets well and opens the secret passage, and ニーナ joins Ryu. [diary part 5](https://studiopoppo.jp/poppoblog/game-play/53375/), [playthrough part 6](https://lparchive.org/Breath-of-Fire/Update%2006/), [playthrough part 7](https://lparchive.org/Breath-of-Fire/Update%2007/).
 
-[Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Maps and world data](../maps/index.md) | [Master index](../master-index.md)
+[The journey, part 2](journey-2.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Maps and world data](../maps/index.md) | [Master index](../master-index.md)

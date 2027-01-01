@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.49 - 2027-01-01
+
+- Added the second part of the journey of I: Tantar, the Forest of Despair, Romero, Agua, the Stone Robot, the first dragon shrine and Auria.
+- Added 94 pictures to it, 47 scenes in Japanese and English each.
+
 ## 0.3.48 - 2027-01-01
 
 - Added the first part of the journey of I: the burning village, Camlon, Nanai, Winlan, Romero and Karma.

@@ -103,5 +103,6 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Playing the game](playing/index.md) | Menus, battle, ailments, field skills and characters |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |
 | [The journey, part 1](story/journey.md) | The first places of the game in order, from the burning village to Winlan |
+| [The journey, part 2](story/journey-2.md) | Tantar, the Forest of Despair, Agua, the Stone Robot and Auria |
 
 [Search](search.md) | [Master index](master-index.md)
