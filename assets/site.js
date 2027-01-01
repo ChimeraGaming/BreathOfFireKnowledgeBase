@@ -1,15 +1,22 @@
 const script = document.querySelector('script[data-base]');
 const base = script.dataset.base;
+let failedImages=[];
 function illustrationFailed(img){
-  const link=img.closest('.guide-image');
-  if(!link)return;
-  const note=document.createElement('p');
-  note.className='figure-unavailable';
-  note.textContent='Image unavailable. Open the source below.';
+  // Failures often arrive together, so replace them in one pass and measure the page once.
+  if(failedImages.push(img)===1)setTimeout(replaceFailedImages,20);
+}
+function replaceFailedImages(){
+  const links=failedImages.map(img=>img.closest('.guide-image')).filter(Boolean);
+  failedImages=[];
   let target;
   try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{ /* An invalid fragment has no reading position to preserve. */ }
   const before=target?.getBoundingClientRect();
-  link.replaceWith(note);
+  for(const link of links){
+    const note=document.createElement('p');
+    note.className='figure-unavailable';
+    note.textContent='Image unavailable. Open the source below.';
+    link.replaceWith(note);
+  }
   if(before&&before.bottom>0&&before.top<innerHeight){
     const shift=target.getBoundingClientRect().top-before.top;
     if(shift)scrollBy(0,shift);

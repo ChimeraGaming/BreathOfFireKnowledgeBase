@@ -2,6 +2,13 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.57 - 2027-01-01
+
+- Added the last three parts of the journey of I: the fruit for Cerl and the lost Nina, Agni and Zog, and the way to Tyr and the ending.
+- Added 266 pictures to them, 133 scenes in Japanese and English each.
+- Added the chapter Story Scenes to the Ending to the guide of I.
+- Made long pages faster when many pictures cannot load at once.
+
 ## 0.3.56 - 2027-01-01
 
 - Added the ninth part of the journey of I: the last fusions, Carmen, Tock and Cerl.

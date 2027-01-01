@@ -13,7 +13,7 @@ export const CHAPTER_GROUPS = [
 ];
 
 export function groupChapters(chapters) {
-  return CHAPTER_GROUPS.map(group=>({...group,chapters:chapters.filter(chapter=>localSectionNumber(chapter.id)>=group.first&&localSectionNumber(chapter.id)<=group.last)})).filter(group=>group.chapters.length);
+  return CHAPTER_GROUPS.map(group=>({...group,chapters:chapters.filter(chapter=>chapter.group?chapter.group===group.id:localSectionNumber(chapter.id)>=group.first&&localSectionNumber(chapter.id)<=group.last)})).filter(group=>group.chapters.length);
 }
 
 const chapterSpans = (chapter, navigation=false) => `<span class="${navigation?'nav-number ':''}section-id">[${e(chapter.id)}]</span><span class="${navigation?'nav-title ':''}chapter-title">${e(chapter.title)}</span>`;

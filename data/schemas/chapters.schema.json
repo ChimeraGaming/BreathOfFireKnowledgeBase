@@ -19,6 +19,9 @@
           "reserved"
         ]
       },
+      "group": {
+        "enum": ["start", "technical", "systems", "saves", "tools", "reference"]
+      },
       "path": {
         "type": "string",
         "minLength": 1,

@@ -111,5 +111,8 @@ The first survey inspected project source, build files, save-layout tables and p
 | [The journey, part 7](story/journey-7.md) | The bridge, Gramor, the princess of Tunlan and the dream of Mogu |
 | [The journey, part 8](story/journey-8.md) | Spring, Spyre and the nightmare of Mote |
 | [The journey, part 9](story/journey-9.md) | The last fusions, Carmen, Tock and Cerl |
+| [The journey, part 10](story/journey-10.md) | The fruit for Cerl, Nina lost in time and the Great Bird |
+| [The journey, part 11](story/journey-11.md) | The last dragon gear, Rudra, Agni, Scande and Zog |
+| [The journey, part 12](story/journey-12.md) | Sara, Pagoda, Obelisk, Jade, Tyr and the ending |
 
 [Search](search.md) | [Master index](master-index.md)

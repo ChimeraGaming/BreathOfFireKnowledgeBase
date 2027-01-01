@@ -640,4 +640,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 カーラ changes her shape for the fight, see [Bosses](../combat/bosses.md). Afterwards she uses the people of チャム村 (Carmen) as hostages, and マニーロ (Gobi) wants to withdraw. Her castle stays shut for as long as her heart does. [diary part 28](https://studiopoppo.jp/poppoblog/game-play/55083/), [playthrough part 37](https://lparchive.org/Breath-of-Fire/Update%2037/).
 
-[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
+[Part 1](journey.md) | [Part 2](journey-2.md) | [Part 3](journey-3.md) | [Part 4](journey-4.md) | [Part 5](journey-5.md) | [Part 6](journey-6.md) | [Part 7](journey-7.md) | [Part 8](journey-8.md) | [Part 10](journey-10.md) | [Story scenes](index.md) | [Bosses](../combat/bosses.md) | [Playing](../playing/index.md) | [Master index](../master-index.md)
