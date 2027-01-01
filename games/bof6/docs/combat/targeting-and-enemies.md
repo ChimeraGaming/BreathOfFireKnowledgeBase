@@ -62,4 +62,16 @@ Japanese service image published March 3, 2016; capture platform not stated. Cap
 
 Using another skill while the count is showing raises it. Past a certain count, the player earns more DP, which is needed to transform into a dragon. The number blinks and turns red just before the chain ends. The guide suggests spacing skills out instead of using them all at once. It does not give the exact time limit. [Dengeki Online guide](https://dengekionline.com/elem/000/001/228/1228366/).
 
+## [61244] ウォー・メイガ
+
+ウォー・メイガ appears in the mission 「古より吹き荒れる絶命の吹雪」, offered from July 26 to August 9, 2016. It is a water-element machine monster with high defense and heavy attacks. Capcom suggests the earth-element フェロー ポー, and skills that cause status effects or ignore defense. [Announcement](https://www.4gamer.net/games/227/G022777/20160726046/).
+
+<!-- illustration:bof6-enemy-war-meiga -->
+![ウォー・メイガ, a machine monster of an ancient civilization.](https://www.4gamer.net/games/227/G022777/20160726046/SS/005.jpg)
+
+*ウォー・メイガ, a machine monster of an ancient civilization.*
+
+Japanese promotional image published July 26, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160726046/).
+<!-- /illustration:bof6-enemy-war-meiga -->
+
 [Combat and missions](index.md) | [Skills and transformation](skills-and-transformation.md) | [Research](../research/index.md) | [Master index](../master-index.md)

@@ -8,6 +8,8 @@ Breath of Fire VI uses section numbers 60000-69999. Choose a chapter below or re
 
 [61220 Equipment and mission rewards](combat/equipment-and-rewards.md) keeps February test observations separate from July costume changes.
 
+[61250 Event costumes and weapons](combat/events.md) lists the 2016 events, from ゼロの使い魔 to ストリートファイター.
+
 [61820 Fellow growth and exchange](village/growth-and-exchange.md) distinguishes growth operations, durability and the June release/exchange system.
 
 [60640 Development evidence](technical/development-credits.md) separates a management interview and early design targets from final service behavior.

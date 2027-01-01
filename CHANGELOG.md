@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.30 - 2027-01-01
+
+- Added a page on the 2016 events of 6, with dates, costumes, weapons and the guest Fellow アルゴー.
+- Added sections on the 黒翼シリーズ weapons and the enemy ウォー・メイガ.
+- Added 53 pictures for 6.
+
 ## 0.3.29 - 2027-01-01
 
 - Added 19 pictures for 6, including Fellows, skills, a fishing spot, the web comic and web novel covers and the ゼロの使い魔 event.

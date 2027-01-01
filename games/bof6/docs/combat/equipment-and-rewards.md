@@ -166,9 +166,55 @@ Japanese promotional image published March 29, 2016. Capcom (game imagery and an
 
 Costume parameters were random.
 
+[Event costumes and weapons](events.md) lists the other events of 2016.
+
+## [61226] 黒翼シリーズ weapons
+
+These four weapons arrived with chapter 8, リーゼン山脈, on October 18, 2016. Clearing the chapter unlocks the 虚無 weapons at the smithy. The 黒翼シリーズ weapons are made by evolving them, using 飛翼族の黒羽根 from mission 5 onward. [Announcement][wing].
+
+<!-- illustration:bof6-black-wing-highguard -->
+![黒き飛翼の剣装, the 黒翼シリーズ weapon for ハイガード.](https://www.4gamer.net/games/227/G022777/20161018071/SS/002.jpg)
+
+*黒き飛翼の剣装, the 黒翼シリーズ weapon for ハイガード.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-black-wing-highguard -->
+
+<!-- illustration:bof6-black-wing-rogue -->
+![黒き飛翼の刃, the 黒翼シリーズ weapon for ローグ.](https://www.4gamer.net/games/227/G022777/20161018071/SS/001.jpg)
+
+*黒き飛翼の刃, the 黒翼シリーズ weapon for ローグ.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-black-wing-rogue -->
+
+<!-- illustration:bof6-black-wing-slayer -->
+![黒き飛翼の大剣, the 黒翼シリーズ weapon for スレイヤー.](https://www.4gamer.net/games/227/G022777/20161018071/SS/003.jpg)
+
+*黒き飛翼の大剣, the 黒翼シリーズ weapon for スレイヤー.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-black-wing-slayer -->
+
+<!-- illustration:bof6-black-wing-wizard -->
+![黒き飛翼の杖, the 黒翼シリーズ weapon for ウィザード.](https://www.4gamer.net/games/227/G022777/20161018071/SS/004.jpg)
+
+*黒き飛翼の杖, the 黒翼シリーズ weapon for ウィザード.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-black-wing-wizard -->
+
+| Weapon | Class | Evolves from | Weapon skill |
+| --- | --- | --- | --- |
+| 黒き飛翼の剣装 | ハイガード | 虚無の剣盾X | ドレインライズIII |
+| 黒き飛翼の刃 | ローグ | 虚無の刃X | フェイタルスタイルIII |
+| 黒き飛翼の大剣 | スレイヤー | 虚無の大剣X | ラピッドライズIII |
+| 黒き飛翼の杖 | ウィザード | 虚無の杖X | クイックライズIII |
+
 [Combat and missions](index.md) | [Selected updates](../versions/updates.md) | [Village](../village/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 
 [play]: https://www.4gamer.net/games/227/G022777/20160224048/
 [july]: https://games.app-liv.jp/archives/153084/
 [creation]: https://www.character-making.com/article/bof6/
 [zero]: https://www.4gamer.net/games/227/G022777/20160329037/
+[wing]: https://www.4gamer.net/games/227/G022777/20161018071/

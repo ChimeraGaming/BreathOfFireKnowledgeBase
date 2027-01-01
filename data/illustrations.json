@@ -9009,6 +9009,62 @@
     "language": "japanese"
   },
   {
+    "id": "bof6-story-riesen-wilhelm",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60102",
+    "title": "リーゼン山脈",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 1600,
+    "height": 900,
+    "alt": "ヴィルヘルム speaks about 『竜の遺産』 in the snow of リーゼン山脈, chapter 8.",
+    "caption": "ヴィルヘルム speaks about 『竜の遺産』 in the snow of リーゼン山脈, chapter 8.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "リーゼン山脈",
+      "ヴィルヘルム"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-story-riesen-elena",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60102",
+    "title": "エレナ in リーゼン山脈",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/012.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 1600,
+    "height": 900,
+    "alt": "エレナ asks the listener not to forget 「もうひとつの約束」 in リーゼン山脈, chapter 8.",
+    "caption": "エレナ asks the listener not to forget 「もうひとつの約束」 in リーゼン山脈, chapter 8.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "characters"
+    ],
+    "subjects": [
+      "リーゼン山脈",
+      "エレナ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof6-art-masamune",
     "gameId": "bof6",
     "file": "games/bof6/docs/information/index.md",
@@ -9672,6 +9728,115 @@
     "language": "none"
   },
   {
+    "id": "bof6-art-steinberg",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "シュタインバーグ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/009.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 800,
+    "height": 800,
+    "alt": "シュタインバーグ is the emperor of インシディア帝国.",
+    "caption": "シュタインバーグ is the emperor of インシディア帝国.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "シュタインバーグ",
+      "インシディア帝国"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-art-unknown-being",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "？？？",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 800,
+    "height": 679,
+    "alt": "Capcom names this figure only as ？？？, a mysterious being that エレナ summons.",
+    "caption": "Capcom names this figure only as ？？？, a mysterious being that エレナ summons.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "？？？",
+      "エレナ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-art-shibel",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "シベル",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160927041/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "width": 500,
+    "height": 500,
+    "alt": "シベル, a レジェンドフェロー from the mission 「封竜拳シベルの挑戦状」.",
+    "caption": "シベル, a レジェンドフェロー from the mission 「封竜拳シベルの挑戦状」.",
+    "version": "Japanese promotional image published September 27, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "シベル",
+      "レジェンドフェロー"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-art-po",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/information/index.md",
+    "section": "60101",
+    "title": "★5 フェロー「ポー」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160726046/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160726046/",
+    "width": 356,
+    "height": 393,
+    "alt": "ポー is a ★5 フェロー, shown here as a 大魔法使い. The active skill シールドオブキャット makes the party invincible for five seconds.",
+    "caption": "ポー is a ★5 フェロー, shown here as a 大魔法使い. The active skill シールドオブキャット makes the party invincible for five seconds.",
+    "version": "Japanese promotional image published July 26, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ポー",
+      "大魔法使い",
+      "シールドオブキャット"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof6-webcomic-cover",
     "gameId": "bof6",
     "file": "games/bof6/docs/information/index.md",
@@ -10044,6 +10209,1273 @@
     "subjects": [
       "始祖の祈祷書",
       "使い魔の大暴走！"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-enemy-war-meiga",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/targeting-and-enemies.md",
+    "section": "61244",
+    "title": "ウォー・メイガ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160726046/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160726046/",
+    "width": 512,
+    "height": 512,
+    "alt": "ウォー・メイガ, a machine monster of an ancient civilization.",
+    "caption": "ウォー・メイガ, a machine monster of an ancient civilization.",
+    "version": "Japanese promotional image published July 26, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "ウォー・メイガ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-black-wing-highguard",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61226",
+    "title": "黒き飛翼の剣装",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 602,
+    "height": 800,
+    "alt": "黒き飛翼の剣装, the 黒翼シリーズ weapon for ハイガード.",
+    "caption": "黒き飛翼の剣装, the 黒翼シリーズ weapon for ハイガード.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "黒き飛翼の剣装",
+      "ハイガード",
+      "黒翼シリーズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-black-wing-rogue",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61226",
+    "title": "黒き飛翼の刃",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/001.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 583,
+    "height": 800,
+    "alt": "黒き飛翼の刃, the 黒翼シリーズ weapon for ローグ.",
+    "caption": "黒き飛翼の刃, the 黒翼シリーズ weapon for ローグ.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "黒き飛翼の刃",
+      "ローグ",
+      "黒翼シリーズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-black-wing-slayer",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61226",
+    "title": "黒き飛翼の大剣",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 634,
+    "height": 800,
+    "alt": "黒き飛翼の大剣, the 黒翼シリーズ weapon for スレイヤー.",
+    "caption": "黒き飛翼の大剣, the 黒翼シリーズ weapon for スレイヤー.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "黒き飛翼の大剣",
+      "スレイヤー",
+      "黒翼シリーズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-black-wing-wizard",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/equipment-and-rewards.md",
+    "section": "61226",
+    "title": "黒き飛翼の杖",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161018071/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161018071/",
+    "width": 401,
+    "height": 800,
+    "alt": "黒き飛翼の杖, the 黒翼シリーズ weapon for ウィザード.",
+    "caption": "黒き飛翼の杖, the 黒翼シリーズ weapon for ウィザード.",
+    "version": "Japanese promotional image published October 18, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "黒き飛翼の杖",
+      "ウィザード",
+      "黒翼シリーズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-rockman",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ロックマン costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160830036/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "width": 500,
+    "height": 700,
+    "alt": "ロックマン costume from ロックマン, for male characters.",
+    "caption": "ロックマン costume from ロックマン, for male characters.",
+    "version": "Japanese promotional image published August 30, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ロックマン"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-roll",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ロール costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160830036/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "width": 500,
+    "height": 700,
+    "alt": "ロール costume from ロックマン, for female characters.",
+    "caption": "ロール costume from ロックマン, for female characters.",
+    "version": "Japanese promotional image published August 30, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ロール",
+      "ロックマン"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-volnutt",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ロック・ヴォルナット costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160830036/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "width": 500,
+    "height": 700,
+    "alt": "ロック・ヴォルナット costume from ロックマン, for male characters.",
+    "caption": "ロック・ヴォルナット costume from ロックマン, for male characters.",
+    "version": "Japanese promotional image published August 30, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ロック・ヴォルナット",
+      "ロックマン"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-tron",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "トロン・ボーン costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160830036/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160830036/",
+    "width": 500,
+    "height": 700,
+    "alt": "トロン・ボーン costume from ロックマン, for female characters.",
+    "caption": "トロン・ボーン costume from ロックマン, for female characters.",
+    "version": "Japanese promotional image published August 30, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "トロン・ボーン",
+      "ロックマン"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-chris",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "クリス costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160906047/TN/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "width": 254,
+    "height": 620,
+    "alt": "クリス costume from バイオハザード, for male characters.",
+    "caption": "クリス costume from バイオハザード, for male characters.",
+    "version": "Japanese promotional image published September 6, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "クリス",
+      "バイオハザード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-jill",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ジル costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160906047/TN/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "width": 254,
+    "height": 620,
+    "alt": "ジル costume from バイオハザード, for female characters.",
+    "caption": "ジル costume from バイオハザード, for female characters.",
+    "version": "Japanese promotional image published September 6, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ジル",
+      "バイオハザード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-hunk",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ハンク costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160906047/TN/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "width": 254,
+    "height": 620,
+    "alt": "ハンク costume from バイオハザード, for male characters.",
+    "caption": "ハンク costume from バイオハザード, for male characters.",
+    "version": "Japanese promotional image published September 6, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ハンク",
+      "バイオハザード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-claire",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "クレア costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160906047/TN/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160906047/",
+    "width": 254,
+    "height": 620,
+    "alt": "クレア costume from バイオハザード, for female characters.",
+    "caption": "クレア costume from バイオハザード, for female characters.",
+    "version": "Japanese promotional image published September 6, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "クレア",
+      "バイオハザード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-dante",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ダンテ costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160913064/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "width": 450,
+    "height": 1100,
+    "alt": "ダンテ costume from デビル メイ クライ 4, for male characters.",
+    "caption": "ダンテ costume from デビル メイ クライ 4, for male characters.",
+    "version": "Japanese promotional image published September 13, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ダンテ",
+      "デビル メイ クライ 4"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-vergil",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "バージル costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160913064/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "width": 450,
+    "height": 1100,
+    "alt": "バージル costume from デビル メイ クライ 4, for male characters.",
+    "caption": "バージル costume from デビル メイ クライ 4, for male characters.",
+    "version": "Japanese promotional image published September 13, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "バージル",
+      "デビル メイ クライ 4"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-trish",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "トリッシュ costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160913064/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "width": 450,
+    "height": 1100,
+    "alt": "トリッシュ costume from デビル メイ クライ 4, for female characters.",
+    "caption": "トリッシュ costume from デビル メイ クライ 4, for female characters.",
+    "version": "Japanese promotional image published September 13, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "トリッシュ",
+      "デビル メイ クライ 4"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-lady",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "レディ costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160913064/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "width": 450,
+    "height": 1100,
+    "alt": "レディ costume from デビル メイ クライ 4, for female characters.",
+    "caption": "レディ costume from デビル メイ クライ 4, for female characters.",
+    "version": "Japanese promotional image published September 13, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "レディ",
+      "デビル メイ クライ 4"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-demitri",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "デミトリ costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160927041/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "width": 419,
+    "height": 1101,
+    "alt": "デミトリ costume from VAMPIRE RESURRECTION, for male characters.",
+    "caption": "デミトリ costume from VAMPIRE RESURRECTION, for male characters.",
+    "version": "Japanese promotional image published September 27, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "デミトリ",
+      "VAMPIRE RESURRECTION"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-donovan",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ドノヴァン costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160927041/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "width": 407,
+    "height": 1019,
+    "alt": "ドノヴァン costume from VAMPIRE RESURRECTION, for male characters.",
+    "caption": "ドノヴァン costume from VAMPIRE RESURRECTION, for male characters.",
+    "version": "Japanese promotional image published September 27, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ドノヴァン",
+      "VAMPIRE RESURRECTION"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-morrigan",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "モリガン costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160927041/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "width": 541,
+    "height": 1101,
+    "alt": "モリガン costume from VAMPIRE RESURRECTION, for female characters.",
+    "caption": "モリガン costume from VAMPIRE RESURRECTION, for female characters.",
+    "version": "Japanese promotional image published September 27, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "モリガン",
+      "VAMPIRE RESURRECTION"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-felicia",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "フェリシア costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160927041/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160927041/",
+    "width": 633,
+    "height": 1119,
+    "alt": "フェリシア costume from VAMPIRE RESURRECTION, for female characters.",
+    "caption": "フェリシア costume from VAMPIRE RESURRECTION, for female characters.",
+    "version": "Japanese promotional image published September 27, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "フェリシア",
+      "VAMPIRE RESURRECTION"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-sf-ryu",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "リュウ costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161004039/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "width": 460,
+    "height": 1000,
+    "alt": "リュウ costume from ストリートファイター, for male characters.",
+    "caption": "リュウ costume from ストリートファイター, for male characters.",
+    "version": "Japanese promotional image published October 4, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "リュウ",
+      "ストリートファイター"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-chun-li",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "チュンリー costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161004039/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "width": 460,
+    "height": 1000,
+    "alt": "チュンリー costume from ストリートファイター, for female characters.",
+    "caption": "チュンリー costume from ストリートファイター, for female characters.",
+    "version": "Japanese promotional image published October 4, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "チュンリー",
+      "ストリートファイター"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-guile",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "ガイル costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161004039/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "width": 460,
+    "height": 1000,
+    "alt": "ガイル costume from ストリートファイター, for male characters.",
+    "caption": "ガイル costume from ストリートファイター, for male characters.",
+    "version": "Japanese promotional image published October 4, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ガイル",
+      "ストリートファイター"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-cammy",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61252",
+    "title": "キャミィ costume",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20161004039/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20161004039/",
+    "width": 460,
+    "height": 1000,
+    "alt": "キャミィ costume from ストリートファイター, for female characters.",
+    "caption": "キャミィ costume from ストリートファイター, for female characters.",
+    "version": "Japanese promotional image published October 4, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "キャミィ",
+      "ストリートファイター"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-argo",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "★5 フェロー「アルゴー」",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/006.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 800,
+    "alt": "アルゴー, a ship captain from モンスターハンター エクスプロア, as a ★5 フェロー.",
+    "caption": "アルゴー, a ship captain from モンスターハンター エクスプロア, as a ★5 フェロー.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "アルゴー",
+      "モンスターハンター エクスプロア"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-argo-skill",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "アルゴー様だニャ！",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160419052/SS/013.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160419052/",
+    "width": 515,
+    "height": 289,
+    "alt": "アルゴー uses the skill 「アルゴー様だニャ！」.",
+    "caption": "アルゴー uses the skill 「アルゴー様だニャ！」.",
+    "version": "Japanese promotional image published April 19, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "アルゴー",
+      "アルゴー様だニャ！"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-argo-barrel",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "小タル爆弾",
+    "kind": "screenshot",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160419052/SS/014.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160419052/",
+    "width": 515,
+    "height": 289,
+    "alt": "アルゴー holds up a 小タル爆弾, a small barrel bomb.",
+    "caption": "アルゴー holds up a 小タル爆弾, a small barrel bomb.",
+    "version": "Japanese promotional image published April 19, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "characters"
+    ],
+    "subjects": [
+      "アルゴー",
+      "小タル爆弾"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof6-event-jinou-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "ジンオウシリーズ for male characters",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/005.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 1200,
+    "alt": "ジンオウシリーズ costume for male characters.",
+    "caption": "ジンオウシリーズ costume for male characters.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ジンオウシリーズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-jinou-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "ジンオウシリーズ for female characters",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 1200,
+    "alt": "ジンオウシリーズ costume for female characters.",
+    "caption": "ジンオウシリーズ costume for female characters.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ジンオウシリーズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-red-wing",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "レッドウィング",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/009.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 800,
+    "alt": "レッドウィング, a リオレウス weapon for スレイヤー.",
+    "caption": "レッドウィング, a リオレウス weapon for スレイヤー.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "レッドウィング",
+      "リオレウス",
+      "スレイヤー"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-burn-edge",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "バーンエッジ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/008.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 800,
+    "alt": "バーンエッジ, a リオレウス weapon for ハイガード.",
+    "caption": "バーンエッジ, a リオレウス weapon for ハイガード.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "バーンエッジ",
+      "リオレウス",
+      "ハイガード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-twin-flame",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "ツインフレイム【右】",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/007.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 800,
+    "alt": "ツインフレイム【右】, a リオレウス weapon for ローグ.",
+    "caption": "ツインフレイム【右】, a リオレウス weapon for ローグ.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ツインフレイム【右】",
+      "リオレウス",
+      "ローグ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-red-beat",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61253",
+    "title": "レッドビート【スタッフ】",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160816047/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160816047/",
+    "width": 600,
+    "height": 800,
+    "alt": "レッドビート【スタッフ】, a リオレウス weapon for ウィザード.",
+    "caption": "レッドビート【スタッフ】, a リオレウス weapon for ウィザード.",
+    "version": "Japanese promotional image published August 16, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "レッドビート【スタッフ】",
+      "リオレウス",
+      "ウィザード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-rose-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61254",
+    "title": "ローズ・ル・ヴァリエ costume, female",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160405054/SS/014.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "width": 500,
+    "height": 1100,
+    "alt": "ローズ・ル・ヴァリエ costume for female characters.",
+    "caption": "ローズ・ル・ヴァリエ costume for female characters.",
+    "version": "Japanese promotional image published April 5, 2016",
+    "credit": "Capcom (game imagery and announcement); DMM.com and OVERRIDE (かんぱに☆ガールズ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ローズ・ル・ヴァリエ",
+      "かんぱに☆ガールズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-rose-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61254",
+    "title": "ローズ・ル・ヴァリエ costume, male",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160405054/SS/015.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "width": 500,
+    "height": 1100,
+    "alt": "ローズ・ル・ヴァリエ costume for male characters.",
+    "caption": "ローズ・ル・ヴァリエ costume for male characters.",
+    "version": "Japanese promotional image published April 5, 2016",
+    "credit": "Capcom (game imagery and announcement); DMM.com and OVERRIDE (かんぱに☆ガールズ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "ローズ・ル・ヴァリエ",
+      "かんぱに☆ガールズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-camille-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61254",
+    "title": "カミユ・プラムレイ costume, female",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160405054/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "width": 500,
+    "height": 1100,
+    "alt": "カミユ・プラムレイ costume for female characters.",
+    "caption": "カミユ・プラムレイ costume for female characters.",
+    "version": "Japanese promotional image published April 5, 2016",
+    "credit": "Capcom (game imagery and announcement); DMM.com and OVERRIDE (かんぱに☆ガールズ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "カミユ・プラムレイ",
+      "かんぱに☆ガールズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-camille-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61254",
+    "title": "カミユ・プラムレイ costume, male",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160405054/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "width": 500,
+    "height": 1100,
+    "alt": "カミユ・プラムレイ costume for male characters.",
+    "caption": "カミユ・プラムレイ costume for male characters.",
+    "version": "Japanese promotional image published April 5, 2016",
+    "credit": "Capcom (game imagery and announcement); DMM.com and OVERRIDE (かんぱに☆ガールズ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "カミユ・プラムレイ",
+      "かんぱに☆ガールズ"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-ordine",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61254",
+    "title": "粛聖剣オルディーネ",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160405054/SS/020.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160405054/",
+    "width": 746,
+    "height": 1114,
+    "alt": "粛聖剣オルディーネ, the event weapon for ハイガード.",
+    "caption": "粛聖剣オルディーネ, the event weapon for ハイガード.",
+    "version": "Japanese promotional image published April 5, 2016",
+    "credit": "Capcom (game imagery and announcement); DMM.com and OVERRIDE (かんぱに☆ガールズ rights notice); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "粛聖剣オルディーネ",
+      "ハイガード"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-mother-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "母のコスチューム, male",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160502054/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160502054/",
+    "width": 450,
+    "height": 900,
+    "alt": "母のコスチューム for male characters.",
+    "caption": "母のコスチューム for male characters.",
+    "version": "Japanese promotional image published May 2, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "母のコスチューム"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-mother-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "母のコスチューム, female",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160502054/SS/002.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160502054/",
+    "width": 450,
+    "height": 900,
+    "alt": "母のコスチューム for female characters.",
+    "caption": "母のコスチューム for female characters.",
+    "version": "Japanese promotional image published May 2, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "母のコスチューム"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-rain-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "「梅雨」イベント costume, male",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160607038/SS/003.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160607038/",
+    "width": 400,
+    "height": 1000,
+    "alt": "「梅雨」イベント costume for male characters.",
+    "caption": "「梅雨」イベント costume for male characters.",
+    "version": "Japanese promotional image published June 7, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "「梅雨」イベント"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-rain-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "「梅雨」イベント costume, female",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160607038/SS/004.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160607038/",
+    "width": 400,
+    "height": 950,
+    "alt": "「梅雨」イベント costume for female characters.",
+    "caption": "「梅雨」イベント costume for female characters.",
+    "version": "Japanese promotional image published June 7, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "「梅雨」イベント"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-tanabata-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "「七夕」 costume, male",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160705057/SS/016.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160705057/",
+    "width": 500,
+    "height": 1200,
+    "alt": "「七夕」 costume for male characters.",
+    "caption": "「七夕」 costume for male characters.",
+    "version": "Japanese promotional image published July 5, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "「七夕」"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-tanabata-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "「七夕」 costume, female",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160705057/SS/015.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160705057/",
+    "width": 500,
+    "height": 1200,
+    "alt": "「七夕」 costume for female characters.",
+    "caption": "「七夕」 costume for female characters.",
+    "version": "Japanese promotional image published July 5, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "「七夕」"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-moon-male",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "お月見コスチューム, male",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160913064/SS/011.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "width": 450,
+    "height": 1100,
+    "alt": "お月見コスチューム for male characters.",
+    "caption": "お月見コスチューム for male characters.",
+    "version": "Japanese promotional image published September 13, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "お月見コスチューム"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof6-event-moon-female",
+    "gameId": "bof6",
+    "file": "games/bof6/docs/combat/events.md",
+    "section": "61255",
+    "title": "お月見コスチューム, female",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.4gamer.net/games/227/G022777/20160913064/SS/010.jpg",
+    "sourcePage": "https://www.4gamer.net/games/227/G022777/20160913064/",
+    "width": 450,
+    "height": 1100,
+    "alt": "お月見コスチューム for female characters.",
+    "caption": "お月見コスチューム for female characters.",
+    "version": "Japanese promotional image published September 13, 2016",
+    "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "お月見コスチューム"
     ],
     "language": "none"
   },

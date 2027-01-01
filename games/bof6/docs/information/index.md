@@ -126,6 +126,38 @@ Japanese promotional image published July 29, 2016. Capcom (game imagery and ann
 Japanese promotional image published July 29, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160729060/).
 <!-- /illustration:bof6-art-masamune-fellow -->
 
+<!-- illustration:bof6-art-steinberg -->
+![シュタインバーグ is the emperor of インシディア帝国.](https://www.4gamer.net/games/227/G022777/20161018071/SS/009.jpg)
+
+*シュタインバーグ is the emperor of インシディア帝国.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-art-steinberg -->
+
+<!-- illustration:bof6-art-unknown-being -->
+![Capcom names this figure only as ？？？, a mysterious being that エレナ summons.](https://www.4gamer.net/games/227/G022777/20161018071/SS/010.jpg)
+
+*Capcom names this figure only as ？？？, a mysterious being that エレナ summons.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-art-unknown-being -->
+
+<!-- illustration:bof6-art-shibel -->
+![シベル, a レジェンドフェロー from the mission 「封竜拳シベルの挑戦状」.](https://www.4gamer.net/games/227/G022777/20160927041/SS/010.jpg)
+
+*シベル, a レジェンドフェロー from the mission 「封竜拳シベルの挑戦状」.*
+
+Japanese promotional image published September 27, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160927041/).
+<!-- /illustration:bof6-art-shibel -->
+
+<!-- illustration:bof6-art-po -->
+![ポー is a ★5 フェロー, shown here as a 大魔法使い. The active skill シールドオブキャット makes the party invincible for five seconds.](https://www.4gamer.net/games/227/G022777/20160726046/SS/002.jpg)
+
+*ポー is a ★5 フェロー, shown here as a 大魔法使い. The active skill シールドオブキャット makes the party invincible for five seconds.*
+
+Japanese promotional image published July 26, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20160726046/).
+<!-- /illustration:bof6-art-po -->
+
 | Name | Published role |
 | --- | --- |
 | ニーナ, Nina | Winged-clan girl whose song connects to the dragon story |
@@ -170,6 +202,22 @@ Japanese promotional image published February 24, 2016. Capcom (game imagery and
 
 Japanese promotional image published February 24, 2016. Capcom (game imagery and announcement); ばしょう (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160224059/).
 <!-- /illustration:bof6-story-castle-town -->
+
+<!-- illustration:bof6-story-riesen-wilhelm -->
+![ヴィルヘルム speaks about 『竜の遺産』 in the snow of リーゼン山脈, chapter 8.](https://www.4gamer.net/games/227/G022777/20161018071/SS/011.jpg)
+
+*ヴィルヘルム speaks about 『竜の遺産』 in the snow of リーゼン山脈, chapter 8.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-story-riesen-wilhelm -->
+
+<!-- illustration:bof6-story-riesen-elena -->
+![エレナ asks the listener not to forget 「もうひとつの約束」 in リーゼン山脈, chapter 8.](https://www.4gamer.net/games/227/G022777/20161018071/SS/012.jpg)
+
+*エレナ asks the listener not to forget 「もうひとつの約束」 in リーゼン山脈, chapter 8.*
+
+Japanese promotional image published October 18, 2016. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer or artist not named. [Source](https://www.4gamer.net/games/227/G022777/20161018071/).
+<!-- /illustration:bof6-story-riesen-elena -->
 
 ## [60103] Early descriptions changed
 
