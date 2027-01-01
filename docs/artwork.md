@@ -5566,6 +5566,13 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: Bell Collar | Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed | Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/) |
 | Breath of Fire III: Midas Stone | Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed | Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/) |
 | Breath of Fire III: Coupons | Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed | Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/) |
+| Breath of Fire I: Portrait of Arthur in Drogen | SNES version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/) |
+| Breath of Fire I: Chief of Romero | SNES version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/) |
+| Breath of Fire I: Statues in Auria | SNES version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/) |
+| Breath of Fire III: Chun-Li in the audience | PlayStation version, region not stated; named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-trivia/) |
+| Breath of Fire III: Sakura in the audience | PlayStation version, region not stated; named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-trivia/) |
+| Breath of Fire III: The faerie Jill | Japanese PlayStation version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-trivia/) |
+| Breath of Fire III: The enemy Yawn | Japanese PlayStation version, named by Dragnier | Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-trivia/) |
 <!-- illustrations:end -->
 
 ## Record details

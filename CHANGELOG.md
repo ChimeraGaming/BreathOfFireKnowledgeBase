@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.171 - 2027-01-01
+
+- Breath of Fire I and III: guests from other Capcom games, with the places where they can be seen.
+
 ## 0.3.170 - 2027-01-01
 
 - Breath of Fire III: official drawings of ten weapons and of armor, rings and other items.

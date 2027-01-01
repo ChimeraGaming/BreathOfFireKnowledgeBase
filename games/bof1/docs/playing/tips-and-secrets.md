@@ -4,7 +4,7 @@ What the values of the characters do, the rules of battle, and the small secrets
 
 Most of this comes from two Japanese guides to the Super Famicom version, 攻略大作戦 and [ゲームの里](https://gesato.com/sfc/bof/koneta.html). Other versions may differ. Where the pictures come from the Game Boy Advance version, its names are used.
 
-Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks](#12324), [Chun-Li in Bleak](#12325), [More secrets](#12326), [As early as possible](#12327), [Starting in the middle](#12328).
+Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks](#12324), [Chun-Li in Bleak](#12325), [More secrets](#12326), [Guests from other Capcom games](#12331), [As early as possible](#12327), [Starting in the middle](#12328).
 
 ## [12321] Values
 
@@ -402,5 +402,42 @@ English Game Boy Advance version, as the guide states; revision not stated. Capc
 | こおりのせんす (Icicle) | 闇の町 (Bleak), from the old man in the northernmost house, for one きんののべぼう (G.Bar) | To cross the desert |
 
 ([Chapter 1](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/), [Chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/))
+
+
+## [12331] Guests from other Capcom games
+
+Chun-Li is not the only guest. [Dragnier](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/) lists faces that look like those of other games by Capcom.
+
+<!-- illustration:bof1-guest-arthur -->
+![Ryu sleeps in the burning house in ドラグニール (Drogen). The small portrait on the wall above the two beds shows Arthur.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Trivia/Breath-of-Fire-SNES-Arthur-Portrait-in-Drogen-4X-DAR-BIL.png)
+
+*Ryu sleeps in the burning house in ドラグニール (Drogen). The small portrait on the wall above the two beds shows Arthur.*
+
+SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/).
+<!-- /illustration:bof1-guest-arthur -->
+
+<!-- illustration:bof1-guest-romero-chief -->
+![The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands in the graveyard. ニーナ (Nina) and two soldiers are below him.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Trivia/Breath-of-Fire-SNES-Romero-Chief-4X-DAR-BIL.png)
+
+*The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands in the graveyard. ニーナ (Nina) and two soldiers are below him.*
+
+SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/).
+<!-- /illustration:bof1-guest-romero-chief -->
+
+<!-- illustration:bof1-guest-honda-statues -->
+![Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). The party walks between the fountains.](https://www.dragnier.net/wp-content/uploads/2026/09/Breath-of-Fire-SNES-Auria-Statues-4X-PAR.png)
+
+*Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). The party walks between the fountains.*
+
+SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/).
+<!-- /illustration:bof1-guest-honda-statues -->
+
+| Who | Game | Where |
+| --- | --- | --- |
+| Arthur, as a portrait on the wall | 魔界村 (Ghosts 'n Goblins), a game by Tokuro Fujiwara, who also led the work on this one | Ryu's room in ドラグニール (Drogen). The castle of ウインディア (Winlan), in the basement and the dining hall. The chiefs' houses in ロメロ村 (Romero), タタール村 (Tantar) and トトール村 (Tuntar), upstairs. Four houses in the rebuilt カンタベル (Camlon). Three houses in 闇の町 (Bleak). The inn and the eastern house in Mogu's dream. The house west of the inn in 春の村 (Spring). The inn in 夢の町 (Dream Town) |
+| An old man who looks like Dr. Wily | ロックマン (Mega Man) | The chief of ロメロ村 (Romero). In チャム村 (Carmen), the famous doctor and a man in blue outside the weapon shop. A man in the square of 春の村 (Spring). A man in bed in 夢の町 (Dream Town) |
+| Statues that look like E. Honda | ストリートファイターII (Street Fighter II) | The house of ロズオータ (Ross) in 光の町 (Auria): six outside, five at the entrance and two upstairs |
+
+[Chun-Li](#12325) can no longer be seen once the やみのかぎ (DkKey) is found.
 
 [Playing the game](index.md) | [The eight heroes](heroes.md) | [Items that run out](../items/limited.md) | [Bosses](../combat/bosses.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

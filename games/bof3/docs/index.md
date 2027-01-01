@@ -16,6 +16,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | --- | --- |
 | [Master index](master-index.md) | All chapters and section numbers |
 | [Resource directory](resources/index.md) | Reviewed projects, guides, tools, authors, licenses, and evidence |
+| [Guests From Other Capcom Games](walkthroughs/guests.md) | Chun-Li and Sakura in the audience, and names from Resident Evil |
 | [Official Artwork](assets/artwork.md) | The main picture, Ryu while fishing, the dragons, weapons and items |
 | [How the Game Was Made](releases/making-of.md) | The plan, the dragon genes, the new drawings and all release dates |
 | [Technical reference](technical/index.md) | Platforms, source research, formats, and version boundaries |

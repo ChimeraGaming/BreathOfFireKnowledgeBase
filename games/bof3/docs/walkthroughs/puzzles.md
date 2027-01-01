@@ -337,4 +337,4 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 
 Sources: [chapter 1](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/) and [chapter 3](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/) of the walkthrough, and [How to Unlock Meryleep as a Master](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
 
-[Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Training and rare items](training.md) | [Treasure](../items/treasure.md) | [Bosses](../enemies/bosses.md) | [Master index](../master-index.md)
+[Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Training and rare items](training.md) | [Guests from other Capcom games](guests.md) | [Treasure](../items/treasure.md) | [Bosses](../enemies/bosses.md) | [Master index](../master-index.md)

@@ -159216,5 +159216,214 @@
       "Coupons"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-guest-arthur",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12331",
+    "title": "Portrait of Arthur in Drogen",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Trivia/Breath-of-Fire-SNES-Arthur-Portrait-in-Drogen-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Ryu sleeps in the burning house in ドラグニール (Drogen). The small portrait on the wall above the two beds shows Arthur.",
+    "caption": "Ryu sleeps in the burning house in ドラグニール (Drogen). The small portrait on the wall above the two beds shows Arthur.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Arthur",
+      "ドラグニール",
+      "Drogen"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-guest-romero-chief",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12331",
+    "title": "Chief of Romero",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Trivia/Breath-of-Fire-SNES-Romero-Chief-4X-DAR-BIL.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/",
+    "width": 1170,
+    "height": 896,
+    "alt": "The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands in the graveyard. ニーナ (Nina) and two soldiers are below him.",
+    "caption": "The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands in the graveyard. ニーナ (Nina) and two soldiers are below him.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ロメロ村",
+      "Romero",
+      "ニーナ",
+      "Nina",
+      "Dr. Wily"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-guest-honda-statues",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12331",
+    "title": "Statues in Auria",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/09/Breath-of-Fire-SNES-Auria-Statues-4X-PAR.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). The party walks between the fountains.",
+    "caption": "Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). The party walks between the fountains.",
+    "version": "SNES version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "光の町",
+      "Auria",
+      "ロズオータ",
+      "Ross",
+      "E. Honda"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-guest-chun-li",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/guests.md",
+    "section": "32571",
+    "title": "Chun-Li in the audience",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/03/Breath-of-Fire-III-PS1-Chun-Li-Cameo-640x480-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "width": 640,
+    "height": 480,
+    "alt": "春麗 (Chun-Li), in blue, stands in the cheering crowd right of the ring in the 闘技場 (Arena).",
+    "caption": "春麗 (Chun-Li), in blue, stands in the cheering crowd right of the ring in the 闘技場 (Arena).",
+    "version": "PlayStation version, region not stated; named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "春麗",
+      "Chun-Li",
+      "闘技場",
+      "Arena"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-guest-sakura",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/guests.md",
+    "section": "32571",
+    "title": "Sakura in the audience",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/03/Breath-of-Fire-III-PS1-Sakura-Cameo-640x480-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "width": 640,
+    "height": 480,
+    "alt": "さくら (Sakura), in her blue school uniform, stands in the crowd left of the ring in the 闘技場 (Arena).",
+    "caption": "さくら (Sakura), in her blue school uniform, stands in the crowd left of the ring in the 闘技場 (Arena).",
+    "version": "PlayStation version, region not stated; named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "さくら",
+      "Sakura",
+      "闘技場",
+      "Arena"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-guest-jill",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/guests.md",
+    "section": "32572",
+    "title": "The faerie Jill",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-III-PS1-Japan-Jill-Faerie-1-640x480-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "width": 640,
+    "height": 480,
+    "alt": "The work list of the 妖精の村 (faerie village). The faerie under the cursor is called ジル (Jill). Five others are hunting.",
+    "caption": "The work list of the 妖精の村 (faerie village). The faerie under the cursor is called ジル (Jill). Five others are hunting.",
+    "version": "Japanese PlayStation version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "ジル",
+      "Jill",
+      "妖精",
+      "Faerie"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-guest-yawn",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/guests.md",
+    "section": "32572",
+    "title": "The enemy Yawn",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-III-PS1-Japan-Yawn-640x480-1.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-trivia/",
+    "width": 640,
+    "height": 480,
+    "alt": "ヨーン (FoulWeed) sleeps on the path in the overgrown part of ミリア (Station Myria). モモ (Momo), リュウ (Ryu) and レイ (Rei) fight it.",
+    "caption": "ヨーン (FoulWeed) sleeps on the path in the overgrown part of ミリア (Station Myria). モモ (Momo), リュウ (Ryu) and レイ (Rei) fight it.",
+    "version": "Japanese PlayStation version, named by Dragnier",
+    "credit": "Capcom (game imagery); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "ヨーン",
+      "FoulWeed"
+    ],
+    "language": "japanese"
   }
 ]
