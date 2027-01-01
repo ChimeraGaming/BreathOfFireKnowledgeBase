@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.146 - 2027-01-01
+
+- Fifteen scenes that had a Japanese and an English picture next to each other now show only the one in the chosen language.
+- Removed three more pictures of scenes that already had a better picture, such as the camp of Breath of Fire III.
+
 ## 0.3.145 - 2027-01-01
 
 - Replaced eight pictures from RPG Soluce with pictures of the same subjects from other sources. Its large world map of Breath of Fire IV is now a link.

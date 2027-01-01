@@ -210,14 +210,6 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
 <!-- /illustration:bof4-boss-marl-glebe -->
 
-<!-- illustration:bof4-boss-won-qu -->
-![Won-Qu has grown to giant size before Nina, Ryu and Ursula at the entrance to the tomb of Fou-Lu.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/60-Breath_of_Fire_IV_02325.jpg)
-
-*Won-Qu has grown to giant size before Nina, Ryu and Ursula at the entrance to the tomb of Fou-Lu.*
-
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
-<!-- /illustration:bof4-boss-won-qu -->
-
 <!-- illustration:bof4-boss-i-and-ii -->
 ![The two dice I and II float before Ryu, Nina and Ursula in the tomb of Fou-Lu.](https://lparchive.org/Breath-of-Fire-IV/Update%2044/31-Breath_of_Fire_IV_02358.jpg)
 

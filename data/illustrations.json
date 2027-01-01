@@ -39458,7 +39458,8 @@
       "マニーロ",
       "マッカ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-gear-flea-market"
   },
   {
     "id": "bof1-gear-flea-market",
@@ -39485,7 +39486,8 @@
       "Flea Market",
       "Prima"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-gear-flea-market"
   },
   {
     "id": "bof1-gear-burned-shop",
@@ -44310,7 +44312,8 @@
       "Gobi",
       "Big Fish"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-hero-25-066"
   },
   {
     "id": "bof1-hero-25-066",
@@ -44337,7 +44340,8 @@
     "subjects": [
       "Big Fish"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-hero-25-066"
   },
   {
     "id": "bof1-hero-54412-03",
@@ -44447,7 +44451,8 @@
       "ビルダー",
       "盗人の墓"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof1-hero-20-076"
   },
   {
     "id": "bof1-hero-20-076",
@@ -44474,7 +44479,8 @@
     "subjects": [
       "The rock in Krypt"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-hero-20-076"
   },
   {
     "id": "bof1-hero-20-078",
@@ -66359,7 +66365,8 @@
     "subjects": [
       "リリフ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-monster-08-030"
   },
   {
     "id": "bof2-monster-08-030",
@@ -66386,7 +66393,8 @@
     "subjects": [
       "Harpy"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-monster-08-030"
   },
   {
     "id": "bof2-monster-07-057",
@@ -73696,69 +73704,6 @@
     "scene": "bof3-rpgfan-bigmouth-catch"
   },
   {
-    "id": "bof3-rpgfan-camp",
-    "gameId": "bof3",
-    "file": "games/bof3/docs/characters/field-recovery.md",
-    "section": "31121",
-    "title": "Party at camp",
-    "kind": "screenshot",
-    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-025.jpg",
-    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
-    "width": 320,
-    "height": 240,
-    "alt": "Nina, Rei, Ryu and Momo rest around the campfire beside the tent.",
-    "caption": "Nina, Rei, Ryu and Momo rest around the campfire beside the tent.",
-    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
-    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2026-12-31",
-    "topics": [
-      "characters"
-    ],
-    "subjects": [
-      "Camp",
-      "Nina",
-      "Rei",
-      "Ryu",
-      "Momo"
-    ],
-    "language": "english",
-    "scene": "bof3-rpgfan-camp"
-  },
-  {
-    "id": "bof3-kiroe-camp",
-    "gameId": "bof3",
-    "file": "games/bof3/docs/characters/field-recovery.md",
-    "section": "31121",
-    "title": "Talk at camp",
-    "kind": "screenshot",
-    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171029/20171029184256.jpg",
-    "sourcePage": "https://kiroe.hatenablog.com/entry/2017/10/29/190042",
-    "width": 1024,
-    "height": 768,
-    "alt": "ニーナ (Nina), リュウ (Ryu), レイ (Rei) and モモ (Momo) sit around the campfire. The line says that ティーポ (Teepo) used to want to go there too.",
-    "caption": "ニーナ (Nina), リュウ (Ryu), レイ (Rei) and モモ (Momo) sit around the campfire. The line says that ティーポ (Teepo) used to want to go there too.",
-    "version": "Japanese version; photo of the screen",
-    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "characters"
-    ],
-    "subjects": [
-      "Camp",
-      "ニーナ",
-      "リュウ",
-      "レイ",
-      "モモ",
-      "ティーポ"
-    ],
-    "language": "japanese",
-    "scene": "bof3-rpgfan-camp"
-  },
-  {
     "id": "bof3-kiroe-171112-6-japanese",
     "gameId": "bof3",
     "file": "games/bof3/docs/characters/field-recovery.md",
@@ -77558,7 +77503,8 @@
     "subjects": [
       "ガイスト"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-boss-gaist-in-31428-english"
   },
   {
     "id": "bof3-play-bunyan",
@@ -77742,7 +77688,8 @@
       "ガーランド",
       "闘都"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-play-fahl"
   },
   {
     "id": "bof3-play-fahl",
@@ -77773,7 +77720,8 @@
       "Momo",
       "Genmel"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-play-fahl"
   },
   {
     "id": "bof3-play-giotto-place",
@@ -104699,7 +104647,8 @@
     "subjects": [
       "Magmaite in the desert"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-monster-21-8"
   },
   {
     "id": "bof3-monster-21-8",
@@ -104726,7 +104675,8 @@
     "subjects": [
       "Magmaite"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-monster-21-8"
   },
   {
     "id": "bof3-monster-21-10",
@@ -105274,7 +105224,8 @@
       "レイ",
       "ティーポ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-skill-05-66"
   },
   {
     "id": "bof3-skill-05-66",
@@ -105301,7 +105252,8 @@
     "subjects": [
       "You can't learn this ability"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-skill-05-66"
   },
   {
     "id": "bof3-skill-05-67",
@@ -105359,7 +105311,8 @@
       "モモ",
       "くうきうち"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-skill-10-82"
   },
   {
     "id": "bof3-skill-10-82",
@@ -105386,7 +105339,8 @@
     "subjects": [
       "Spirit Blast"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-skill-10-82"
   },
   {
     "id": "bof3-skill-12-144",
@@ -105579,7 +105533,8 @@
       "ニーナ",
       "モモ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-skill-20-92"
   },
   {
     "id": "bof3-skill-20-92",
@@ -105606,7 +105561,8 @@
     "subjects": [
       "Shadowwalk"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-skill-20-92"
   },
   {
     "id": "bof3-skill-frost-strike",
@@ -105990,7 +105946,8 @@
       "ニーナ",
       "ウインディア"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-skill-10-165"
   },
   {
     "id": "bof3-skill-10-165",
@@ -106017,7 +105974,8 @@
     "subjects": [
       "Backhand from Durandal"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-skill-10-165"
   },
   {
     "id": "bof3-skill-13-5",
@@ -108520,7 +108478,8 @@
     "subjects": [
       "Battle on the Black Ship"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-boss-ammonite-in-32553-english"
   },
   {
     "id": "bof3-training-92937-1",
@@ -112543,38 +112502,6 @@
     "scene": "bof4-boss-marl-glebe"
   },
   {
-    "id": "bof4-boss-won-qu",
-    "gameId": "bof4",
-    "file": "games/bof4/docs/bosses/index.md",
-    "section": "41303",
-    "title": "Won-Qu",
-    "kind": "screenshot",
-    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/60-Breath_of_Fire_IV_02325.jpg",
-    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
-    "width": 640,
-    "height": 480,
-    "alt": "Won-Qu has grown to giant size before Nina, Ryu and Ursula at the entrance to the tomb of Fou-Lu.",
-    "caption": "Won-Qu has grown to giant size before Nina, Ryu and Ursula at the entrance to the tomb of Fou-Lu.",
-    "version": "English screenshot from a playthrough; region and revision not stated",
-    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
-    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
-    "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
-    "topics": [
-      "bosses",
-      "story"
-    ],
-    "subjects": [
-      "Won-Qu",
-      "Tomb of Fou-Lu",
-      "Ryu",
-      "Nina",
-      "Ursula",
-      "オンクー"
-    ],
-    "language": "english"
-  },
-  {
     "id": "bof4-boss-i-and-ii",
     "gameId": "bof4",
     "file": "games/bof4/docs/bosses/index.md",
@@ -112827,7 +112754,8 @@
       "Combo",
       "Rwolf"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-play-rwolf"
   },
   {
     "id": "bof4-play-rwolf",
@@ -112857,7 +112785,8 @@
       "Ryu",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-play-rwolf"
   },
   {
     "id": "bof4-play-stoll",
@@ -143600,7 +143529,8 @@
     "subjects": [
       "A long cast"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof4-rods-47-60"
   },
   {
     "id": "bof4-rods-47-48",
@@ -144008,7 +143938,8 @@
       "リュウ",
       "オババ"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof2-journey-fusiontest-in-21240-english"
   },
   {
     "gameId": "bof3",
@@ -145377,7 +145308,8 @@
       "リュウ",
       "海の釣り場2"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-rods-47-60"
   },
   {
     "gameId": "bof4",
@@ -149780,7 +149712,8 @@
       "Ryu",
       "Fusion"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-journey-fusiontest-in-21240-english"
   },
   {
     "id": "bof2-find-01-026-in-21325-english",
@@ -149865,7 +149798,8 @@
       "Cliff",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-gaist-in-31428-english"
   },
   {
     "id": "bof3-fish-record-in-31702-english",
@@ -149983,7 +149917,8 @@
       "Peco",
       "Garr"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-boss-ammonite-in-32553-english"
   },
   {
     "id": "bof3-monster-24-6-in-32554-english",
