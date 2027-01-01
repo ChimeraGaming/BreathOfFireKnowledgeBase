@@ -88,6 +88,14 @@ Staffs are for ニーナ (Nina) and hit from any distance.
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
 <!-- /illustration:bof4-gear-sages-staff -->
 
+<!-- illustration:bof4-pu2014-16686-00-in-41432-japanese -->
+![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+
+*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
+<!-- /illustration:bof4-pu2014-16686-00-in-41432-japanese -->
+
 Pictures from playthrough part [6](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
 
 | Japanese | English | Attack | Weight | Effect | Where to get it |

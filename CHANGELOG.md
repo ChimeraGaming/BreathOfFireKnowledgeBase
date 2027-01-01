@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.140 - 2027-01-01
+
+- Added 26 Japanese pictures to sections of Breath of Fire II, III and IV that only had English ones.
+- Corrected the samples of Breath of Fire III: 100, 101 and 102 are copies of スタリオン (Stallion), not new enemies.
+- Added four Japanese reviews and overviews.
+
 ## 0.3.139 - 2027-01-01
 
 - Added Japanese pictures of fights, equipment and the 共同体 (Fairy Colony) to Breath of Fire V, ten in all.

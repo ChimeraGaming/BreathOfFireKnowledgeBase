@@ -233,6 +233,30 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
 <!-- /illustration:bof3-gear-trade-chain-cap -->
 
+<!-- illustration:bof3-gear-royal-sword-in-31385-japanese -->
+![リュウ (Ryu) finds こうていの剣 (Royal Sword) stuck in the sand of the 死せる砂漠 (Desert of Death). ニーナ (Nina) and ペコロス (Peco) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674361)
+
+*リュウ (Ryu) finds こうていの剣 (Royal Sword) stuck in the sand of the 死せる砂漠 (Desert of Death). ニーナ (Nina) and ペコロス (Peco) are with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
+<!-- /illustration:bof3-gear-royal-sword-in-31385-japanese -->
+
+<!-- illustration:bof3-gear-speed-boots-in-31385-japanese -->
+![リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504809)
+
+*リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-gear-speed-boots-in-31385-japanese -->
+
+<!-- illustration:bof3-gap-l21-13-in-31385-japanese -->
+![リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504813)
+
+*リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-gap-l21-13-in-31385-japanese -->
+
 | Place | Goods | Price in fish |
 | --- | --- | --- |
 | Yraall Region, southwest of McNeil | ぎんのナイフ (Silver Knife) | 2 RainbowTrout |

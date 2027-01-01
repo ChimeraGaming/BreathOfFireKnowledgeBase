@@ -319,6 +319,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-monster-13-34 -->
 
+<!-- illustration:bof3-pu2014-64467-05-in-31435-japanese -->
+![リュウ (Ryu) and レイ (Rei) get 450 zenny and a マグマのよろい (Magma Armor) from カザンガン (Vulcan) on ズブロ火山 (Mt. Zublo).](https://stat.ameba.jp/user_images/20140831/10/pu2014/2b/cb/j/o0480027213051786610.jpg)
+
+*リュウ (Ryu) and レイ (Rei) get 450 zenny and a マグマのよろい (Magma Armor) from カザンガン (Vulcan) on ズブロ火山 (Mt. Zublo).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-05-in-31435-japanese -->
+
 | Japanese | English | Place | HP | EXP | Zenny | Weak to | Items | Skills |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | プチゴースト | Ghost | 灯台 (lighthouse) | 65 | 90 | 80 | holy | 知力の種 (Wisdom Seed), バックラー (Buckler) |  |

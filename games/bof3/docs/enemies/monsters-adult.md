@@ -117,6 +117,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-monster-16-150 -->
 
+<!-- illustration:bof3-pu2014-64467-04-in-31442-japanese -->
+![レイ (Rei) and モモ (Momo) get 210 zenny and a フレイムスピア (Flame Spear), which インセクター (Fly Man) drops in the プラント (Plant).](https://stat.ameba.jp/user_images/20140831/10/pu2014/35/74/j/o0480027213051786609.jpg)
+
+*レイ (Rei) and モモ (Momo) get 210 zenny and a フレイムスピア (Flame Spear), which インセクター (Fly Man) drops in the プラント (Plant).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
+<!-- /illustration:bof3-pu2014-64467-04-in-31442-japanese -->
+
 | Japanese | English | Place | HP | EXP | Zenny | Weak to | Items | Skills |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | インセクター | Fly Man | バイオプラント (Plant) | 135 | 160 | 140 | ice | スケイルアーマー (Scale Mail), フレイムスピア (Flame Spear) | 火炎撃 (Flame Strike) |
@@ -231,6 +239,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 <!-- /illustration:bof3-monster-19-207 -->
+
+<!-- illustration:bof3-labyrinth-reflector-assassin-in-31444-japanese -->
+![リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895392)
+
+*リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-labyrinth-reflector-assassin-in-31444-japanese -->
 
 | Japanese | English | Place | HP | EXP | Zenny | Weak to | Items | Skills |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |

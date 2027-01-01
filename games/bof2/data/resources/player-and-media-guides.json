@@ -3119,5 +3119,36 @@
     "evidence": [
       "https://poponponpo.hatenablog.com/entry/2020/10/08/073900"
     ]
+  },
+  {
+    "id": "bof2-asobigokoro-guide",
+    "name": "【ブレス オブ ファイアII 使命の子】スーパーファミコン1994年発売｜登場人物・共同体・究極合体・GBA版との違い",
+    "author": "遊びゴコロ",
+    "originalUrl": "https://asobigokoro.work/breath-of-fire-ii-1994/",
+    "versions": [
+      "Not separately identified"
+    ],
+    "platforms": [
+      "Super Famicom",
+      "Game Boy Advance"
+    ],
+    "description": "An overview with the characters, the six シャーマン (shamans) and nine 究極合体, the house styles of 共同体 (TownShip), the endings and what the Game Boy Advance version changed.",
+    "lastUpdate": null,
+    "canonicalUrl": "https://asobigokoro.work/breath-of-fire-ii-1994/",
+    "category": "Player retrospective",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "license": "No reuse license is stated. The writing and game images keep their own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://asobigokoro.work/breath-of-fire-ii-1994/",
+    "limitations": [
+      "In Japanese. The opinions of the writers were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://asobigokoro.work/breath-of-fire-ii-1994/"
+    ]
   }
 ]

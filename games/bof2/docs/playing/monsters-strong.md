@@ -416,6 +416,46 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
 <!-- /illustration:bof2-monster-84-075 -->
 
+<!-- illustration:bof2-pu2014-91589-09-in-22353-japanese -->
+![リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).](https://stat.ameba.jp/user_images/20141012/00/pu2014/a6/c9/p/o0360024013095015870.png)
+
+*リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-09-in-22353-japanese -->
+
+<!-- illustration:bof2-pu2014-91589-05-in-22353-japanese -->
+![リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.](https://stat.ameba.jp/user_images/20141012/00/pu2014/89/89/p/o0360024013095013541.png)
+
+*リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-05-in-22353-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-01-in-22353-japanese -->
+![リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).](https://stat.ameba.jp/user_images/20141015/22/pu2014/cb/51/p/o0360024013099221470.png)
+
+*リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-01-in-22353-japanese -->
+
+<!-- illustration:bof2-pu2014-73743-05-in-22353-japanese -->
+![リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.](https://stat.ameba.jp/user_images/20141015/22/pu2014/7c/d1/p/o0360024013099224718.png)
+
+*リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-05-in-22353-japanese -->
+
+<!-- illustration:bof2-gamespark-kaiser-dragon-in-22353-japanese -->
+![Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).](https://www.gamespark.jp/imgs/zoom/78144.jpg)
+
+*Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).*
+
+Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
+<!-- /illustration:bof2-gamespark-kaiser-dragon-in-22353-japanese -->
+
 | Japanese | English | Lv | HP / AP | Atk / Def / Agi / Mag | EXP | Zenny | Type | Drops |
 | --- | --- | ---: | --- | --- | ---: | ---: | --- | --- |
 | レイスガード | Racegude | 42 | 281 / 50 | 253 / 124 / 113 / 7 | 1,626 | 515 | Spirit | スタミナのもと (Stamina) 3/256, ぶしんのこて (ArmyGL) 1/256 |

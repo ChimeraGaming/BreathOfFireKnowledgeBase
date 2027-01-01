@@ -294,6 +294,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 <!-- /illustration:bof3-find-19-218 -->
 
+<!-- illustration:bof3-pu2014-92937-03-in-31396-japanese -->
+![モモ (Momo), リュウ (Ryu) and ニーナ (Nina) in the room of 機械墓場 (Steel Grave) that holds the たくみのさお (Spanner). Only モモ (Momo) can open the way in.](https://stat.ameba.jp/user_images/20140906/23/pu2014/38/36/j/o0480027213058678996.jpg)
+
+*モモ (Momo), リュウ (Ryu) and ニーナ (Nina) in the room of 機械墓場 (Steel Grave) that holds the たくみのさお (Spanner). Only モモ (Momo) can open the way in.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
+<!-- /illustration:bof3-pu2014-92937-03-in-31396-japanese -->
+
 | Place | Japanese | English | Where |
 | --- | --- | --- | --- |
 | 機械墓場 (Steel Grave) | ノクトゴーグル | UV Glasses | Toolbox at the dead end on the left |

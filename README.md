@@ -719,6 +719,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | えくるあ (note account eklua); note (host) | [Original IV challenge-play counter observations](https://note.com/eklua/n/necc323bc235d) |
 | かんあしぶろぐ | [そらをみにいく](https://kan-ashi.com/diary/bof5/) |
 | そるらっぴー; そるらっぴーのゲームとRTAブログ | [ブレスオブファイア4 うつろわざるもの 1 (play diary, part 1 of 26)](https://sol-rappy.blogspot.com/2016/06/4-1.html), [ブレスオブファイア5 ドラゴンクォーター 1 (play diary, part 1 of 17)](https://sol-rappy.blogspot.com/2015/08/5-1.html) |
+| たきがは | [ブレス・オブ・ファイアシリーズ について語る](http://tanpoko.s500.xrea.com/game/breath.html) |
 | たくよ | [ブレスオブファイア2をクリア](https://takuyo.blog.jp/archives/11545971.html) |
 | たくよ (blog author) | [ブレスオブファイア3をクリア (PSP completion notes)](https://takuyo.blog.jp/archives/21050385.html), [ブレス オブ ファイアIV うつろわざるものをクリア (completion notes)](https://takuyo.blog.jp/archives/32345892.html) |
 | ちゅーやん (writer); ASCII.jp (publication); Capcom official account (reproduced notice) | [DMM test-account notice preserved by ASCII](https://ascii.jp/elem/000/001/098/1098096/) |
@@ -758,6 +759,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 大友の闇鍋 | [ブレスオブファイア４をやってみた](https://plaza.rakuten.co.jp/otomoyami/diary/200511210000/), [ブレスオブファイア４日記（第六回目）](https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/) |
 | 大陸新秩序 (writer); 小野義徳 and 杉浦一徳 (Capcom interviewees); 4Gamer (publisher) | [COG development-organization interview](https://www.4gamer.net/games/289/G028968/20150203066/) |
 | 大陸新秩序 (writer); 杉浦一徳 (Capcom presenter); 4Gamer (publisher) | [2013 conference report and early mode design](https://www.4gamer.net/games/227/G022774/20130802065/) |
+| 室 and readers; ゲームいろいろ情報 | [ブレスオブファイア4 うつろわざるもの](https://www.ge-iroreview.com/ps/5ha/buresuobufaia4.htm) |
 | 必殺技辞典 | [ブレスオブファイアIV うつろわざるもの必殺技](http://hissatuwaza.kill.jp/setume/bof4.0.htm) |
 | 拓 (たく, Taku); ゲームの里 (author's site) | [ゲームの里: Breath of Fire II research notes](https://gesato.com/sfc/bof2/koneta.html) |
 | 拓 (ゲームの里) | [ブレスオブファイア2 使命の子 データ](https://gesato.com/sfc/bof2/data.html) |
@@ -783,9 +785,11 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 納経; 納経のひとりごと (Hatena Blog) | [『ブレスオブファイア3』をやり直しています](https://jap-live.hateblo.jp/entry/2018/09/06/%E3%80%8E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A23%E3%80%8F%E3%82%92%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99) |
 | 腐女子のゲーム記～dauane fau～ | [ブレスオブファイアⅣうつろわざるもの　プレイ日記・１](https://ameblo.jp/burle/entry-10989930981.html) |
 | 船津稔 (reporter); GAME Watch / Impress (publisher); Capcom (game imagery) | [カプコン、PS2「ブレス オブ ファイア V ドラゴンクォーター」テーマ曲は鬼束ちひろに決定](https://game.watch.impress.co.jp/docs/20020909/capcom.htm) |
+| 遊びゴコロ | [【ブレス オブ ファイアII 使命の子】スーパーファミコン1994年発売｜登場人物・共同体・究極合体・GBA版との違い](https://asobigokoro.work/breath-of-fire-ii-1994/) |
 | 銀の意思 | [銀の意思流攻略 ブレスオブファイア５ ドラゴンクォーター](https://www.silver-intention.com/Game/BOF5/) |
 | 階堂 綾野 (byline); Inside / IID (publication); Capcom (game publisher). The game's controls and companion shortcuts are separate from neighboring titles in the article. | [Contemporary mobile release coverage, November 1, 2007](https://www.inside-games.jp/article/2007/11/01/24711.html) |
 | 電撃ゲームアプリ (report); Capcom (announcement); Dengeki Online (publication) | [『ブレス オブ ファイア 6』火属性の星5フェローマサムネ、スンリーが登場 (May 2016 update)](https://dengekionline.com/elem/000/001/274/1274671/) |
+| 魁堵; CAITO GAME INCEPTION | [最高の鬱内容！『ブレス オブ ファイアIV うつろわざるもの』は本当にストーリーが面白い…。](https://www.caito-game-inception.com/bof4/) |
 | 송찬용 (writer); GameMeca | [브레스 오브 파이어 5, 예약판매 시작](https://www.gamemeca.com/view.php?gid=47855), [암울한 세계에 피어나는 한떨기 아름다운 서사시(브레스 오브 파이어 5 드래곤 쿼터)](https://www.gamemeca.com/view.php?gid=120986), [브레스 오브 파이어 Ⅴ, 오늘 출시](https://www.gamemeca.com/view.php?gid=48029), [브레스 오브 파이어 5, 3월 18일 출시](https://www.gamemeca.com/view.php?gid=47804) |
 <!-- credits:end -->
 

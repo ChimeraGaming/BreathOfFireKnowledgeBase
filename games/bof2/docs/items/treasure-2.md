@@ -217,6 +217,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2083/).
 <!-- /illustration:bof2-find-83-040 -->
 
+<!-- illustration:bof2-journey-emptychest-in-21392-japanese -->
+![パティ (Patty) finds the chest in the 盗人の墓 empty and cannot believe it.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215160005.jpg)
+
+*パティ (Patty) finds the chest in the 盗人の墓 empty and cannot believe it.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
+<!-- /illustration:bof2-journey-emptychest-in-21392-japanese -->
+
 | Place | Where | Finds |
 | --- | --- | --- |
 | ウインディア城, Windia castle | Shelf in the kitchen | ビルメダル (Tolen), げんきだま (HelpBL) |
@@ -357,6 +365,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
 <!-- /illustration:bof2-find-93-080 -->
+
+<!-- illustration:bof2-pu2014-73743-02-in-21393-japanese -->
+![アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.](https://stat.ameba.jp/user_images/20141015/22/pu2014/9a/78/p/o0360024013099221471.png)
+
+*アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
+<!-- /illustration:bof2-pu2014-73743-02-in-21393-japanese -->
+
+<!-- illustration:bof2-pu2014-91589-10-in-21393-japanese -->
+![リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.](https://stat.ameba.jp/user_images/20141012/00/pu2014/9d/7c/p/o0360024013095015872.png)
+
+*リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記17\_2周目とレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11937791589.html).
+<!-- /illustration:bof2-pu2014-91589-10-in-21393-japanese -->
 
 | Place | Where | Finds |
 | --- | --- | --- |

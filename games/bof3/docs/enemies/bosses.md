@@ -731,17 +731,17 @@ The サンプル (Samples) wait in the カプセルチャンバー below Station
 | 1 | 3 ぬえ (Nue) | 290 | 95 | 50 | パワーフード (Power Food), 1/64 |  |  |
 | 2 | 2 おばけなめくじ (Huge Slug) | 2,500 | 2,100 | 300 | 連げんきだま (Vitamins), 1/32 |  |  |
 | 3 | 2 ミクバ (Mikba) | 2,400 | 2,000 | 1,500 | シルバーメイル (Silver Mail), 1/32 |  | みだれうち (Multistrike), 大防御 (Resist) |
-| 4 | new | 6,500 | 6,000 | 500 | ぐれんのゆびわ (Ring of Fire), 1/128 | ドラゴンファング (Dragonfang), 1/256 | かみつき (Snap), ダブルヒット (Double Blow), イーブルアイ (Evil Eye) |
+| 4 | none | 6,500 | 6,000 | 500 | ぐれんのゆびわ (Ring of Fire), 1/128 | ドラゴンファング (Dragonfang), 1/256 | かみつき (Snap), ダブルヒット (Double Blow), イーブルアイ (Evil Eye) |
 | 5 | アングラ (Angler) | 3,000 | 3,000 | 200 | さかなのお頭 (Fish-head), 1/2 | 魔法のかけら (Magic Shard), 1/32 | 雷撃 (Thunder Clap), ボーンダート (Bone Dart) |
 | 6 | 2 アンモナイカ (Ammonite) | 2,000 | 4,500 | 500 |  | 魔法のかけら (Magic Shard), 1/32 |  |
 | 7 | マンモ (Manmo) | 3,200 | 6,000 | 1,000 | パワーフード (Power Food), always | ぶしんの小手 (Aries Gloves), 1/256 | すぶり (Feign Swing), 気合ため (Focus) |
 | 8 | 5 ヒヨちゃん (Rocky) | 280 | 85 | 0 | 命のかけら (Life Shard), 1/64 |  | ジャンプ (Jump) |
 | 9 | ガイスト (Gaist) | 2,500 | 1,000 | 500 |  | 魔法のかけら (Magic Shard), 1/32 |  |
-| 100 | new | 2,300 | 5,000 | 800 | 命のかけら (Life Shard), 1/8 | ひょうがのゆびわ (Ring of Ice), 1/64 | 大防御 (Resist) |
-| 101 | new | 2,300 | 5,000 | 800 | 命のかけら (Life Shard), 1/8 | ぐれんのゆびわ (Ring of Fire), 1/64 | 大防御 (Resist) |
-| 102 | new | 5,000 | 5,000 | 800 | 命のかけら (Life Shard), 1/8 | 雷のゆびわ (Thunder Ring), 1/64 | 大防御 (Resist) |
+| 100 | スタリオン (Stallion) | 2,300 | 5,000 | 800 | 命のかけら (Life Shard), 1/8 | ひょうがのゆびわ (Ring of Ice), 1/64 | 大防御 (Resist) |
+| 101 | スタリオン (Stallion) | 2,300 | 5,000 | 800 | 命のかけら (Life Shard), 1/8 | ぐれんのゆびわ (Ring of Fire), 1/64 | 大防御 (Resist) |
+| 102 | スタリオン (Stallion) | 5,000 | 5,000 | 800 | 命のかけら (Life Shard), 1/8 | 雷のゆびわ (Thunder Ring), 1/64 | 大防御 (Resist) |
 
-- The player counts four new ones: 4, 100, 101 and 102. SLTE names only Sample 4, a Dodo, as new.
+- Sample 4 is the only one that was not a boss before. SLTE calls it a Dodo. Samples 100, 101 and 102 are スタリオン (Stallion) in three colors, as a [Japanese picture](../story/journey-14.md#33181) shows.
 - The player has heard that the PSP version changes some figures, and leaves those changes out.
 - The [list of skills](skills.md) names more skills that can be learned from the samples.
 

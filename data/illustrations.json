@@ -148678,5 +148678,736 @@
       "タルナーダ"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-journey-emptychest-in-21392-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21392",
+    "title": "からっぽなのに！？",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215160005.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/12/15/164646",
+    "width": 1024,
+    "height": 768,
+    "alt": "パティ (Patty) finds the chest in the 盗人の墓 empty and cannot believe it.",
+    "caption": "パティ (Patty) finds the chest in the 盗人の墓 empty and cannot believe it.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "パティ",
+      "リュウ",
+      "盗人の墓"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-02-in-21393-japanese",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "ナインテイル (9-TailWP) in the equipment menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/9a/78/p/o0360024013099221471.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.",
+    "caption": "アスパー (Spar) can trade the ベナダンティ (NatureWP) for the ナインテイル (9-TailWP). The attack rises from 199 to 204.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "ナインテイル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-10-in-21393-japanese",
+    "file": "games/bof2/docs/items/treasure-2.md",
+    "section": "21393",
+    "title": "にゃんにゃんぼう (MeowST) in the equipment menu",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/9d/7c/p/o0360024013095015872.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.",
+    "caption": "リンプー (Katt) can trade the あばれんぼう (RiotST) for the にゃんにゃんぼう (MeowST). Her attack rises from 385 to 440.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "にゃんにゃんぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-09-in-22353-japanese",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "にゃんにゃんぼう (MeowST) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/a6/c9/p/o0360024013095015870.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).",
+    "caption": "リュウ (Ryu) gets the にゃんにゃんぼう (MeowST) in the lower part of the 無限の塔 (Infinity), from a カロン (Carm).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "にゃんにゃんぼう"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-91589-05-in-22353-japanese",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "ホーリープレート (SacredSH) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141012/00/pu2014/89/89/p/o0360024013095013541.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937791589.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.",
+    "caption": "リュウ (Ryu) gets a ホーリープレート (SacredSH) after a battle on the island north of ウインディア (Windia), where グミオウ (K.Sludge) lives.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記17_2周目とレアアイテム).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ホーリープレート"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-01-in-22353-japanese",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "ナインテイル (9-TailWP) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/cb/51/p/o0360024013099221470.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).",
+    "caption": "リュウ (Ryu) gets the ナインテイル (9-TailWP) in the 無限の塔 (Infinity), from a ゾディアック (Zodiac).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ナインテイル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-73743-05-in-22353-japanese",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "ノートゥング (NoTwinRP) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141015/22/pu2014/7c/d1/p/o0360024013099224718.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11939573743.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.",
+    "caption": "リュウ (Ryu) gets the ノートゥング (NoTwinRP) on the island with the lone weapon shop, where ラグナライダー (N.Rider) appears.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記18_グッドエンディング).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ノートゥング"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-gamespark-kaiser-dragon-in-22353-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters-strong.md",
+    "section": "22353",
+    "title": "Kaiser Dragon against Ifrit",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gamespark.jp/imgs/zoom/78144.jpg",
+    "sourcePage": "https://www.gamespark.jp/article/2014/10/09/52161.html",
+    "width": 670,
+    "height": 462,
+    "alt": "Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).",
+    "caption": "Ryu, changed into カイザードラゴン (Kaiser Dragon), fights イフリート (Ifrit).",
+    "version": "Japanese Super Famicom version, pictured in a 2014 article",
+    "credit": "Capcom (game imagery); 河合 律子 (article writer); Game*Spark (publication and host). Photographer or capturer not separately named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "transformations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Kaiser Dragon",
+      "Ifrit"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-gear-harpyheal-in-22342-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/monsters.md",
+    "section": "22342",
+    "title": "リリフ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/e7/c9/p/o0360024013075612818.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.",
+    "caption": "ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "enemies"
+    ],
+    "subjects": [
+      "リリフ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gap-l10-14-in-31219-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31219",
+    "title": "The skills of a dragon form",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 640,
+    "height": 450,
+    "alt": "The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.",
+    "caption": "The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "パドラーマ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-ryu-protect-in-31239-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31239",
+    "title": "リュウ (Ryu) learns カテクト (Protect)",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908655",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 640,
+    "height": 399,
+    "alt": "リュウ (Ryu) reaches level 6 and learns カテクト (Protect).",
+    "caption": "リュウ (Ryu) reaches level 6 and learns カテクト (Protect).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ (Ryu) learns カテクト (Protect)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-pu2014-64467-04-in-31442-japanese",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31442",
+    "title": "フレイムスピア (Flame Spear) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140831/10/pu2014/35/74/j/o0480027213051786609.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11917664467.html",
+    "width": 480,
+    "height": 272,
+    "alt": "レイ (Rei) and モモ (Momo) get 210 zenny and a フレイムスピア (Flame Spear), which インセクター (Fly Man) drops in the プラント (Plant).",
+    "caption": "レイ (Rei) and モモ (Momo) get 210 zenny and a フレイムスピア (Flame Spear), which インセクター (Fly Man) drops in the プラント (Plant).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記09_青年期ラパラ地方まで).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "フレイムスピア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-reflector-assassin-in-31444-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31444",
+    "title": "リフレクター and アサシン in 機械墓場",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895392",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.",
+    "caption": "リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "リフレクター",
+      "アサシン",
+      "機械墓場",
+      "リュウ",
+      "Ryu",
+      "ニーナ",
+      "Nina",
+      "ガーランド",
+      "Garr"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-pu2014-64467-05-in-31435-japanese",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31435",
+    "title": "マグマのよろい (Magma Armor) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140831/10/pu2014/2b/cb/j/o0480027213051786610.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11917664467.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu) and レイ (Rei) get 450 zenny and a マグマのよろい (Magma Armor) from カザンガン (Vulcan) on ズブロ火山 (Mt. Zublo).",
+    "caption": "リュウ (Ryu) and レイ (Rei) get 450 zenny and a マグマのよろい (Magma Armor) from カザンガン (Vulcan) on ズブロ火山 (Mt. Zublo).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記09_青年期ラパラ地方まで).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "マグマのよろい"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-pu2014-84063-02-in-31372-japanese",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31372",
+    "title": "必殺の炎 (Firecracker) against ヒヨちゃん (Rocky)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20160502/22/pu2014/a6/60/j/o0620035113635183988.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12156284063.html",
+    "width": 620,
+    "height": 351,
+    "alt": "ヒヨちゃん (Rocky) is hit by 必殺の炎 (Firecracker). Only ティーポ (Teepo) has more than 1 HP left. レイ (Rei) and リュウ (Ryu) are with him.",
+    "caption": "ヒヨちゃん (Rocky) is hit by 必殺の炎 (Firecracker). Only ティーポ (Teepo) has more than 1 HP left. レイ (Rei) and リュウ (Ryu) are with him.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_竜変身禁止02).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ヒヨちゃん"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-journey-tiara-in-31376-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31376",
+    "title": "フェアリーティア",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715305",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/768/",
+    "width": 639,
+    "height": 450,
+    "alt": "The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.",
+    "caption": "The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "フェアリーティア",
+      "リュウ",
+      "ニーナ",
+      "灯台"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-royal-sword-in-31385-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31385",
+    "title": "こうていの剣 (Royal Sword) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674361",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/842/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds こうていの剣 (Royal Sword) stuck in the sand of the 死せる砂漠 (Desert of Death). ニーナ (Nina) and ペコロス (Peco) are with him.",
+    "caption": "リュウ (Ryu) finds こうていの剣 (Royal Sword) stuck in the sand of the 死せる砂漠 (Desert of Death). ニーナ (Nina) and ペコロス (Peco) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "こうていの剣 (Royal Sword) in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-speed-boots-in-31385-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31385",
+    "title": "いだてんのたび (Speed Boots) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504809",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.",
+    "caption": "リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "いだてんのたび (Speed Boots) in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gap-l21-13-in-31385-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31385",
+    "title": "命のよろい (Life Armor) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504813",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).",
+    "caption": "リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "命のよろい"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-pu2014-92937-03-in-31396-japanese",
+    "file": "games/bof3/docs/items/treasure-adult.md",
+    "section": "31396",
+    "title": "The room of the たくみのさお (Spanner)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140906/23/pu2014/38/36/j/o0480027213058678996.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921092937.html",
+    "width": 480,
+    "height": 272,
+    "alt": "モモ (Momo), リュウ (Ryu) and ニーナ (Nina) in the room of 機械墓場 (Steel Grave) that holds the たくみのさお (Spanner). Only モモ (Momo) can open the way in.",
+    "caption": "モモ (Momo), リュウ (Ryu) and ニーナ (Nina) in the room of 機械墓場 (Steel Grave) that holds the たくみのさお (Spanner). Only モモ (Momo) can open the way in.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記11_青年期彼の地と開通).",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "たくみのさお"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-trean-in-41273-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41273",
+    "title": "モクジン",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230708/05/sfc-2020/8e/56/j/o1080081015309524406.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811582599.html",
+    "width": 800,
+    "height": 600,
+    "alt": "Six モクジン (Treans) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).",
+    "caption": "Six モクジン (Treans) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "モクジン",
+      "リュウ",
+      "ニーナ",
+      "クレイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16667-00-in-41276-japanese",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41276",
+    "title": "チョパムプレート (Chopam Plate) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170101/00/pu2014/25/33/j/o0620041313834933431.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233816667.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.",
+    "caption": "The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_06_第三章_2/3).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "チョパムプレート"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16686-00-in-41277-japanese",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "ファントムドレス (PhantomDress) and デスサイズ (Skull Staff) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
+    "width": 620,
+    "height": 413,
+    "alt": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).",
+    "caption": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "ファントムドレス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-journey-battlesuit-in-41277-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "ギデオンアーマー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/d1/34/j/o1080081015310848872.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).",
+    "caption": "リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "ギデオンアーマー",
+      "リュウ",
+      "クレイ",
+      "アースラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-rpgfan-scias-learns-in-41208-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41208",
+    "title": "Scias learns a skill",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0181.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 200,
+    "height": 150,
+    "alt": "The Japanese message says that サイアス (Scias) has learned みだれ撃ち.",
+    "caption": "The Japanese message says that サイアス (Scias) has learned みだれ撃ち.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Scias",
+      "みだれ撃ち"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-16686-00-in-41432-japanese",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41432",
+    "title": "ファントムドレス (PhantomDress) and デスサイズ (Skull Staff) after a battle",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
+    "width": 620,
+    "height": 413,
+    "alt": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).",
+    "caption": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "ファントムドレス"
+    ],
+    "language": "japanese"
   }
 ]

@@ -259,6 +259,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 <!-- /illustration:bof4-monster-yaen -->
 
+<!-- illustration:bof4-journey-trean-in-41273-japanese -->
+![Six モクジン (Treans) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).](https://stat.ameba.jp/user_images/20230708/05/sfc-2020/8e/56/j/o1080081015309524406.jpg?caw=800)
+
+*Six モクジン (Treans) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811582599.html).
+<!-- /illustration:bof4-journey-trean-in-41273-japanese -->
+
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [21](https://lparchive.org/Breath-of-Fire-IV/Update%2021/), [22](https://lparchive.org/Breath-of-Fire-IV/Update%2022/), [23](https://lparchive.org/Breath-of-Fire-IV/Update%2023/), [24](https://lparchive.org/Breath-of-Fire-IV/Update%2024/), [26](https://lparchive.org/Breath-of-Fire-IV/Update%2026/), [30](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
@@ -468,6 +476,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
 <!-- /illustration:bof4-monster-cyclops -->
 
+<!-- illustration:bof4-pu2014-16667-00-in-41276-japanese -->
+![The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.](https://stat.ameba.jp/user_images/20170101/00/pu2014/25/33/j/o0620041313834933431.jpg)
+
+*The チョパムプレート (Chopam) of the emperor's tomb has left the armor of the same name, チョパムプレート (Chopam Plate), and 6,000 zenny.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_06\_第三章\_2/3). [Source](https://ameblo.jp/pu2014/entry-12233816667.html).
+<!-- /illustration:bof4-pu2014-16667-00-in-41276-japanese -->
+
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/), [43](https://lparchive.org/Breath-of-Fire-IV/Update%2043/), [44](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
@@ -506,6 +522,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
 <!-- /illustration:bof4-monster-shadow -->
+
+<!-- illustration:bof4-pu2014-16686-00-in-41277-japanese -->
+![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+
+*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
+<!-- /illustration:bof4-pu2014-16686-00-in-41277-japanese -->
+
+<!-- illustration:bof4-journey-battlesuit-in-41277-japanese -->
+![リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/d1/34/j/o1080081015310848872.jpg?caw=800)
+
+*リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-journey-battlesuit-in-41277-japanese -->
 
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [27](https://lparchive.org/Breath-of-Fire-IV/Update%2027/), [31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
 

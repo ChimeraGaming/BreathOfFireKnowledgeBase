@@ -98,6 +98,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2009/).
 <!-- /illustration:bof3-gear-ivory-dice -->
 
+<!-- illustration:bof3-pu2014-84063-02-in-31372-japanese -->
+![ヒヨちゃん (Rocky) is hit by 必殺の炎 (Firecracker). Only ティーポ (Teepo) has more than 1 HP left. レイ (Rei) and リュウ (Ryu) are with him.](https://stat.ameba.jp/user_images/20160502/22/pu2014/a6/60/j/o0620035113635183988.jpg)
+
+*ヒヨちゃん (Rocky) is hit by 必殺の炎 (Firecracker). Only ティーポ (Teepo) has more than 1 HP left. レイ (Rei) and リュウ (Ryu) are with him.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止02). [Source](https://ameblo.jp/pu2014/entry-12156284063.html).
+<!-- /illustration:bof3-pu2014-84063-02-in-31372-japanese -->
+
 | Japanese | English | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- |
 | 火薬だま | Molotov | 10 | 5 | fire on one enemy | Shops: McNeil, Wyndia, Coffee Shop, Plant, Faerie Village. Found: McNeil, Mt. Glaus cave, Rhapala |
@@ -209,6 +217,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-gear-flower-jewel -->
+
+<!-- illustration:bof3-journey-tiara-in-31376-japanese -->
+![The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715305)
+
+*The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
+<!-- /illustration:bof3-journey-tiara-in-31376-japanese -->
 
 | Japanese | English | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- |

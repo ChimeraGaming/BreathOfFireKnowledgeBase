@@ -132,6 +132,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
 <!-- /illustration:bof3-gear-ryu-vigor -->
 
+<!-- illustration:bof3-gap-l10-14-in-31219-japanese -->
+![The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503)
+
+*The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
+<!-- /illustration:bof3-gap-l10-14-in-31219-japanese -->
+
 | Japanese | English | AP | Effect | Level |
 | --- | --- | --- | --- | --- |
 | リリフ | Heal | 4 | some HP of one member | Ryu 1, Momo 10 |
@@ -157,6 +165,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 <!-- /illustration:bof3-gear-ryu-barrier -->
+
+<!-- illustration:bof3-gear-ryu-protect-in-31239-japanese -->
+![リュウ (Ryu) reaches level 6 and learns カテクト (Protect).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908655)
+
+*リュウ (Ryu) reaches level 6 and learns カテクト (Protect).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-gear-ryu-protect-in-31239-japanese -->
 
 | Japanese | English | AP | Effect | Level |
 | --- | --- | --- | --- | --- |

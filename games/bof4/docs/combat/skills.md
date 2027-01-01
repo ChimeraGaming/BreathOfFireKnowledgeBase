@@ -115,6 +115,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
 <!-- /illustration:bof4-skill-skill-list -->
 
+<!-- illustration:bof4-rpgfan-scias-learns-in-41208-japanese -->
+![The Japanese message says that サイアス (Scias) has learned みだれ撃ち.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0181.gif)
+
+*The Japanese message says that サイアス (Scias) has learned みだれ撃ち.*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-scias-learns-in-41208-japanese -->
+
 Pictures from playthrough part [44](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
 
 | Japanese | English | AP | Element | Target | What it does | Learned from |

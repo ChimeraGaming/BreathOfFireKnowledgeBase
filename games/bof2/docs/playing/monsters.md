@@ -368,6 +368,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2051/).
 <!-- /illustration:bof2-monster-51-010 -->
 
+<!-- illustration:bof2-gear-harpyheal-in-22342-japanese -->
+![ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.](https://stat.ameba.jp/user_images/20140923/13/pu2014/e7/c9/p/o0360024013075612818.png)
+
+*ハーピー (Harpy) in タグジの森 casts リリフ (Cure 1). バグベア stands beside her.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-gear-harpyheal-in-22342-japanese -->
+
 | Japanese | English | Lv | HP / AP | Atk / Def / Agi / Mag | EXP | Zenny | Type | Drops |
 | --- | --- | ---: | --- | --- | ---: | ---: | --- | --- |
 | マジシャンマミー | M.Mummy | 13 | 47 / 5 | 52 / 31 / 57 / 3 | 30 | 23 | Undead | きつけやく (LifePl) 1/64 |
