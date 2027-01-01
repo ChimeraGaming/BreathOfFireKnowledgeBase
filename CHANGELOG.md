@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.169 - 2027-01-01
+
+- Breath of Fire V: a page on how the game was made, with early sketches and all release dates.
+- Breath of Fire IV: the way to the shops, with the release dates of all versions.
+
 ## 0.3.168 - 2027-01-01
 
 - Breath of Fire III: a page of official art with the main picture, its background and five dragons.

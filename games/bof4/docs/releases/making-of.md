@@ -18,7 +18,7 @@ Official art book, September 14, 2000. Capcom (game artwork); Tatsuya Yoshikawa 
 | Hironobu Takeshita | Producer |
 | 吉川達哉 (Tatsuya Yoshikawa) | Character design |
 
-Contents: [plan](#40331), [what was left out](#40332), [names with a hidden meaning](#40333), [art](#40334), [battles and mini-games](#40335).
+Contents: [plan](#40331), [what was left out](#40332), [names with a hidden meaning](#40333), [art](#40334), [battles and mini-games](#40335), [the way to the shops](#40336).
 
 ## [40331] The plan
 
@@ -162,6 +162,31 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 - The mini-games were tied to the dragon forms so that good players get a reward, but nobody needs to win them to finish the game. The ones that raise a dragon can be played again for the same reason.
 - Fishing with a fishing controller is harder than with a normal one.
 
-Source for this page: [The Graphics of Breath of Fire IV, staff interview](https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/), translated by RJ Seitz and edited by Odjn Ryu. We did not compare it with the Japanese book.
+## [40336] The way to the shops
+
+In May 1999 a comment by Yoshiki Okamoto of Capcom was taken to mean a game for PlayStation 2 with a network. On July 28, 1999 it was clear that the game would come to the first PlayStation.
+
+| Date | What happened |
+| --- | --- |
+| November 30, 1999 | Last day for readers of the magazine Dengeki PlayStation to send in ideas for weapons and items |
+| January 14, 2000 | The magazine names four winners. Their items are in the 電撃 (Dengeki) shop of the game |
+| April 27, 2000 | Release in Japan |
+| July 21, 2000 | A disc with the magazine opens the shop |
+| November 29, 2000 | Release in North America. The shop is in the data but cannot be opened |
+| Early August 2001 | Release in Europe |
+| September 12, 2002 | Cheaper Japanese edition, PlayStation the Best |
+| March 2003 | Windows version in Europe |
+| May 30, 2003 | Windows version in Japan |
+| June 9, 2003 | Windows version in Taiwan, 龍戰士4 |
+| July 15, 2003 | Windows version in mainland China, 龙战士4 |
+| July 8, 2005 | New Japanese Windows edition by SourceNext |
+| July 6, 2011 | Download version for PlayStation 3 and PSP in Japan |
+| August 16, 2011 | Download version in North America. Europe never got one |
+| April 25, 2025 | GOG sells the Windows version again |
+| April 1, 2026 | The Windows version comes to Steam |
+
+The dates and the story of the shop are from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire-iv/).
+
+Source for the other parts of this page: [The Graphics of Breath of Fire IV, staff interview](https://www.dragnier.net/breath-of-fire-series/merchandise/artbooks/the-graphics-of-breath-of-fire-iv/), translated by RJ Seitz and edited by Odjn Ryu. We did not compare it with the Japanese book.
 
 [Game versions](index.md) | [Scenes cut from the English version](../story/cut-scenes.md) | [Mini-games and puzzles](../playing/minigames.md) | [Master index](../master-index.md)

@@ -158398,5 +158398,202 @@
       "Mogu"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof5-making-party",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50331",
+    "title": "The party",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2032/56-bof5-misc02.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2032/",
+    "width": 485,
+    "height": 700,
+    "alt": "リン (Lin), ニーナ (Nina) and リュウ (Ryu) stand between broken cables and red rock.",
+    "caption": "リン (Lin), ニーナ (Nina) and リュウ (Ryu) stand between broken cables and red rock.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-making-sketch-ryu",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50332",
+    "title": "Early sketches of リュウ (Ryu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/161-bof5-sketch-ryu2.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2009/",
+    "width": 970,
+    "height": 700,
+    "alt": "Early sketches of リュウ (Ryu): a boy with a backpack and a small flying animal, and older versions with swords.",
+    "caption": "Early sketches of リュウ (Ryu): a boy with a backpack and a small flying animal, and older versions with swords.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-making-sketch-lin",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50332",
+    "title": "Early sketches of リン (Lin), 2",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/138-bof5-sketch-lin2.gif",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/",
+    "width": 870,
+    "height": 700,
+    "alt": "More early sketches of リン (Lin): with long hair, with a tail and a long skirt, with a sword and a pistol, and in desert clothes with a jewel on the forehead.",
+    "caption": "More early sketches of リン (Lin): with long hair, with a tail and a long skirt, with a sword and a pistol, and in desert clothes with a jewel on the forehead.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-making-counter-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50333",
+    "title": "Battle HUD and D-Counter",
+    "kind": "screenshot",
+    "imageUrl": "https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-05.jpg",
+    "sourcePage": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
+    "width": 640,
+    "height": 480,
+    "alt": "The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.",
+    "caption": "The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.",
+    "version": "Japanese promotional image published February 17, 2016; capture build unidentified",
+    "credit": "Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Nina",
+      "D-Counter",
+      "Magic"
+    ],
+    "language": "japanese",
+    "scene": "bof5-making-counter"
+  },
+  {
+    "id": "bof5-making-counter-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50333",
+    "title": "Nina casts Jolt",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/8-008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/",
+    "width": 696,
+    "height": 524,
+    "alt": "Nina casts Jolt below the HP and AP displays of the party.",
+    "caption": "Nina casts Jolt below the HP and AP displays of the party.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Nina",
+      "Jolt"
+    ],
+    "language": "english",
+    "scene": "bof5-making-counter"
+  },
+  {
+    "id": "bof5-making-title-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50335",
+    "title": "The Japanese title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggmSs9fsMFLbOhU426TVtouLUbcJfPbUfB7dGwMRk8N-XVE41DmavMH9npwJZihIDN7v8w9n52EM-0g287hyqejxExBRmRvs7F3aoDqDA_AZJH3y6mpN-AltJ9Wxo6Z_j-e1hVy_4n6VxS/s512/BoF5-1.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-2.html",
+    "width": 512,
+    "height": 448,
+    "alt": "The title screen of the Japanese version. It carries the number V and ドラゴンクォーター in katakana.",
+    "caption": "The title screen of the Japanese version. It carries the number V and ドラゴンクォーター in katakana.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "ブレス オブ ファイア V ドラゴンクォーター",
+      "Title screen"
+    ],
+    "language": "japanese",
+    "scene": "bof5-making-title"
+  },
+  {
+    "id": "bof5-making-title-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50335",
+    "title": "The English title screen",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/4-004.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 696,
+    "height": 524,
+    "alt": "The title screen of the PAL version, without the number V.",
+    "caption": "The title screen of the PAL version, without the number V.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "Breath of Fire: Dragon Quarter",
+      "Title screen"
+    ],
+    "language": "english",
+    "scene": "bof5-making-title"
   }
 ]
