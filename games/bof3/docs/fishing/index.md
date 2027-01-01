@@ -15,7 +15,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 *Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
 <!-- /illustration:bof3-labyrinth-barramundi -->
 
 <!-- illustration:bof3-rpgfan-coin-lure -->

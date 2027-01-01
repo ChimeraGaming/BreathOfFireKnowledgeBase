@@ -35,7 +35,7 @@ English-language guide capture; platform, region and executable revision unident
 
 *ペコロス (Peco) stands with the forest animals under the 森の賢樹 in the woods near the プラント. The text calls it the lord of the forest that people have long relied on.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
 <!-- /illustration:bof3-labyrinth-sage-tree -->
 
 | Character | Useful strengths | Personal field action |

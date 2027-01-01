@@ -2,6 +2,8 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 11 of them for Breath of Fire III in story order, with the title that Capcom gave each scene. The text follows the published reports. This page has story spoilers.
 
+For the whole story in pictures, see the journey: [part 1](journey.md)
+
 ## [32411] 閉じ込められた2人
 
 Ryu and Nina escape from 闘都 (Genmel) to ボウモウ山. メイソン (Mason), who runs the work site at the top, hides them in his cabin. It is a trap. He locks them in and tells バリオ (Balio) and サント (Sunder). [Report](https://dengekionline.com/elem/000/001/120/1120904/).

@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.68 - 2027-01-01
+
+- Added the first part of the journey of III: the dragon in Dauna Mine, the boy in Cedar Woods, Bunyan, the Nue on Mt. Glaus and the thanks of McNeil.
+- It has 64 pictures, 32 scenes in Japanese and English each.
+- Corrected the label of 10 pictures from the diary 今日も迷宮を往く. They show the PlayStation version, not the PSP version.
+
 ## 0.3.67 - 2027-01-01
 
 - Added a page of side trips to the guide of II with 21 pictures: the people of TownShip, cooking, treasure chests in the sea, the fish merchant, the lone weapon shop, hidden rooms and the music player.

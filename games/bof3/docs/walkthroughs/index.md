@@ -85,7 +85,7 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 *古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
 <!-- /illustration:bof3-labyrinth-ancient-city -->
 
 ## [32404] Preparing Shisu

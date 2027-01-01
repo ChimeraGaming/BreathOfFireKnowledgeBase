@@ -15,7 +15,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 *リュウ (Ryu), ニーナ (Nina) and ガーランド (Garr) fight リフレクター and アサシン in 機械墓場, the place before コロニー.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
 <!-- /illustration:bof3-labyrinth-reflector-assassin -->
 
 <!-- illustration:bof3-rpgfan-goblins -->
@@ -31,7 +31,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 *レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight two めつつき beside the trees. Question marks fill the enemy health bars.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
 <!-- /illustration:bof3-labyrinth-metsutsuki -->
 
 <!-- illustration:bof3-rpgfan-bombers -->
@@ -47,7 +47,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 *Two アンモナイカ attack リュウ (Ryu), レイ (Rei) and ガーランド (Garr) at the front of the ship on the way to 彼の地.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
 <!-- /illustration:bof3-labyrinth-ammonaika -->
 
 <!-- illustration:bof3-rpgfan-insector-dragnfly -->
@@ -63,7 +63,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 *レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight the boss of the chickens in the にわとり小屋, the chicken house at the マクニール manor. ピヨちゃん is the enemy listed.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-labyrinth-piyochan -->
 
 <!-- illustration:bof3-rpgfan-gisshan-charyb-scylla -->
@@ -79,7 +79,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 *The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.*
 
-Japanese PSP version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
 <!-- /illustration:bof3-labyrinth-zublo-old-man -->
 
 ## [31401] Finding the right reference
