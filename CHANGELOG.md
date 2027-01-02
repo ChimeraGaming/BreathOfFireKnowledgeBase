@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.239 - 2027-01-02
+
+- Breath of Fire II: added findings from two Japanese players (how to learn Thunder from Barose, cooking, things that go away) and what each friend says after the fight in the circus.
+- Breath of Fire I: added a clear Japanese screenshot of the fight with Cerl.
+
 ## 0.3.238 - 2027-01-02
 
 - Breath of Fire II: added three Japanese screenshots (the flying TownShip, Ryu as a dragon against E.Dragon, the menu after fusions) and replaced three photos or small pictures by clear screenshots.

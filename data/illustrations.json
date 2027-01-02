@@ -159194,6 +159194,33 @@
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-ps4janeka-cerl-thunder-japanese",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11279",
+    "title": "Thunder against Cerl",
+    "imageUrl": "https://ps4.tokyo/wp-content/uploads/2020/03/2020031920034900-80F923768D742848D9C9A08632967120.jpg",
+    "sourcePage": "https://ps4.tokyo/bof1/",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) as a blue dragon strikes カーラ (Cerl) with いかずち (thunder) in 時空の塔 (Tock), beside ぷかぎゅる (Puka), ニーナ (Nina) and ディース (Bleu).",
+    "caption": "リュウ (Ryu) as a blue dragon strikes カーラ (Cerl) with いかずち (thunder) in 時空の塔 (Tock), beside ぷかぎゅる (Puka), ニーナ (Nina) and ディース (Bleu).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】).",
+    "topics": [
+      "transformations",
+      "bosses"
+    ],
+    "subjects": [
+      "カーラ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "id": "bof1-chihaya-e-15-japanese",
     "file": "games/bof1/docs/combat/dragons-and-fusions.md",

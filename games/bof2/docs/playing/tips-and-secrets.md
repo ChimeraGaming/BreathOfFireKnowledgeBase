@@ -923,7 +923,7 @@ Choose one of the three ways to be cooked before the fight. Whoever chooses noth
 - **1 HP:** a fallen hero has 1 HP again after leaving and joining the party. ちりょくのみ (WFruit) and ねこまたぎ (Bait) also help to get there.
 - **Few AP:** use up magic. リュウ (Ryu) only has to turn into a dragon.
 
-The [color of the dragon's tear](index.md#22308) decides what he teaches: パダーマ (Flame) for orange and yellow, レイギル (Freeze) for yellow green and emerald green, and ドメガ (Missile) for anything above. RRPG would give ドメガ (Missile) to アスパー (Spar), who has many AP but few attacks, and to ニーナ (Nina), who learns it only at level 57. Our [list of magic](../combat/spells.md) follows another guide, which says four times and names a fourth spell. ([RRPG, 習得イベント](https://rrpg.jp/breath_of_fire_2/learn.html))
+The [color of the dragon's tear](index.md#22308) decides what he teaches: パダーマ (Flame) for orange and yellow, レイギル (Freeze) for yellow green and emerald green, and ドメガ (Missile) for anything above. RRPG would give ドメガ (Missile) to アスパー (Spar), who has many AP but few attacks, and to ニーナ (Nina), who learns it only at level 57. The fourth spell in our [list of magic](../combat/spells.md) is バル (Thunder). The writer of [思想V](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99) learned it on the Nintendo Switch version: turn the tear black, come with 1 HP and 1 AP, and answer yes three times. ([RRPG, 習得イベント](https://rrpg.jp/breath_of_fire_2/learn.html))
 
 ## [22386] More ways through, place by place
 
@@ -947,5 +947,32 @@ RRPG goes through the whole game in seven charts. These are the points that our 
 | 天の塔 (Sky Tower) | The party has three minutes under water. The time stops in the menu, but not in battle. Go left and up to the sixth floor for the shaman of wind. To the right are a weapon shop and two chests, but no air after the shop ([RRPG, 攻略チャート５](https://rrpg.jp/breath_of_fire_2/chart_5.html)) |
 | Looking for パティ (Patty) | After the news in コットの砦 (Kotto) she is already at home: second floor of 共同体 (TownShip), the room in the middle. The other places can be left out ([RRPG, 攻略チャート７](https://rrpg.jp/breath_of_fire_2/chart_7.html)) |
 | 無限の塔 (Infinity) | デルダン (Exit) leads to ドラグニール (Dologany) from the lower part, and outside from the upper part. ヒュール (Warp) does not know ドラグニール ([RRPG, 攻略チャート７](https://rrpg.jp/breath_of_fire_2/chart_7.html)) |
+
+## [22387] What another long play showed
+
+薙, who writes [思想V](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99), played the game in 2008 and 2009, and again on Nintendo Switch in 2020. These are findings of that second time:
+
+- **The fight with アーガス (Augus).** リンプー (Katt) falls from a single blow of his, and better equipment does not change that. She falls even so without harm to the story: the writer of a [diary from 2004](http://amatsu.sakura.ne.jp/note/notep4.htm) lost her there, won with ランド (Rand), and レイ (Ray) brought her back.
+- **Spells in good order.** The menu keeps the order in which リュウ (Ryu) learns things. Who wants アプリフ (Cure 2) to stand before the stronger dragons takes only the chests behind the waterfall at first, and comes back for the dragons when リュウ (Ryu) has the spell.
+- **Cooking.** こんじょうだま (GutsBL) also comes from four きす (Unagi). They cost more than two かきごおり (ShaveIce), but nine of them fit in one place of the bag, so fewer trips are needed. Two かみなりおこし (Frizbee) were enough for a ハードせんべい (Biscuit) here, while RRPG says four.
+- **Shopping.** ガンツ (Guntz) is the best place for the ingredients as soon as the whale carries the party. The storage is next to the item shop, and both are open at night.
+- **Only for a time.** バロウズ (Barose) and the オートボウ (AutoBW) in the tower of memory are both out of reach once that part of the story is over.
+- **ハバルク (Habaruku).** Behind ゲイト村 (Gate) he used nothing but マレクタ (Drain), in 2008 and in 2020. The second time he fell without having done any damage.
+
+## [22388] What each friend says about the head of the circus
+
+After the fight with 団長 (M-C-Tusk) the second member of the party speaks, first about him and then about アスパー (Spar), who opens the cage alone. [思想V](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99) has the Japanese lines of all seven. In short:
+
+| Friend | About 団長 (M-C-Tusk) | About アスパー (Spar) |
+| --- | --- | --- |
+| リンプー (Katt) | Who thinks up a cruel show should try dying himself | So you could get out from the start? |
+| ニーナ (Nina) | It is awful that people come to see such a thing | Why did you not flee, when you might have been killed? |
+| ボッシュ (Bow) | He did not seem like a demon when he came to モトの町 (HomeTown) | You could have come out at any time? |
+| ランド (Rand) | One after the other lets a demon take hold of him | Are you making fun of us? |
+| ステン (Sten) | Nothing is as sad as beating a person who became a demon. Nobody becomes one gladly | Why did you not come out until now? |
+| タペタ (Jean) | There are other things that are fun to see. At first he surely knew that | You were not a prisoner, so you had a reason to stay |
+| ディース (Bleu) | The world must be full of such people | You have courage, staying there on purpose |
+
+The lines of ディース (Bleu) can be heard only when she joins right after the くじらベル (W.Bell) is found.
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

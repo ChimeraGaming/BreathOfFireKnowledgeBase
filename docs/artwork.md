@@ -5516,6 +5516,7 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: A small dragon against コダイバナ (FlowerX) | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html) |
 | Breath of Fire I: A white dragon against かいぞうニコル (RugaX) | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html) |
 | Breath of Fire I: A golden dragon against カーラ (Cerl) | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html) |
+| Breath of Fire I: Thunder against Cerl | Japanese version on Nintendo Switch | Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】). [Source](https://ps4.tokyo/bof1/) |
 | Breath of Fire I: All nine dragons on the Game Boy Advance | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html) |
 | Breath of Fire I: カイザードラゴン (Rudra) fills the screen | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html) |
 | Breath of Fire I: カイザードラゴン (Rudra) against ゾーゴン (Zog) | Japanese version on Nintendo Switch | Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】). [Source](https://ps4.tokyo/bof1/) |

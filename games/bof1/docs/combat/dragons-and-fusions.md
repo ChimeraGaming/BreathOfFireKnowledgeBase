@@ -190,6 +190,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグ
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html).
 <!-- /illustration:bof1-chihaya-d-73-japanese -->
 
+<!-- illustration:bof1-ps4janeka-cerl-thunder-japanese -->
+![リュウ (Ryu) as a blue dragon strikes カーラ (Cerl) with いかずち (thunder) in 時空の塔 (Tock), beside ぷかぎゅる (Puka), ニーナ (Nina) and ディース (Bleu).](https://ps4.tokyo/wp-content/uploads/2020/03/2020031920034900-80F923768D742848D9C9A08632967120.jpg)
+
+*リュウ (Ryu) as a blue dragon strikes カーラ (Cerl) with いかずち (thunder) in 時空の塔 (Tock), beside ぷかぎゅる (Puka), ニーナ (Nina) and ディース (Bleu).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】). [Source](https://ps4.tokyo/bof1/).
+<!-- /illustration:bof1-ps4janeka-cerl-thunder-japanese -->
+
 | Dragon | AP | Defense | Damage |
 | --- | --- | --- | --- |
 | スノウドラゴン (IceDgn) | 20 | 124% | 190 ice, all enemies |

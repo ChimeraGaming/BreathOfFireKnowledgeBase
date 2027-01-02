@@ -3463,5 +3463,67 @@
     "evidence": [
       "https://ps4.tokyo/bof2/"
     ]
+  },
+  {
+    "id": "bof2-amatsu-diary",
+    "name": "ＢＯＦ２プレイ日記",
+    "author": "Name not given on the page",
+    "originalUrl": "http://amatsu.sakura.ne.jp/note/notep4.htm",
+    "canonicalUrl": "http://amatsu.sakura.ne.jp/note/notep4.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom or Game Boy Advance; not stated"
+    ],
+    "description": "A diary in 13 entries from March 2004, from the first town to both endings. The second half is on a page of its own.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://amatsu.sakura.ne.jp/note/notep4.htm",
+    "limitations": [
+      "In Japanese.",
+      "It is a diary with the feelings of the writer, not a guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "http://amatsu.sakura.ne.jp/note/notep4.htm"
+    ]
+  },
+  {
+    "id": "bof2-shisou-v-notes",
+    "name": "ブレスオブファイア2の個人的な雑文を垂れ流す",
+    "author": "薙",
+    "originalUrl": "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99",
+    "canonicalUrl": "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Long notes from 2020 on a second thorough play, in the order of the story, with the lines of seven friends after the fight in the circus.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99",
+    "limitations": [
+      "In Japanese.",
+      "The writer calls it private notes. Some jokes are for adults."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99"
+    ]
   }
 ]
