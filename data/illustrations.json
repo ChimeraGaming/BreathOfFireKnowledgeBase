@@ -817,8 +817,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 596,
     "height": 575,
-    "alt": "Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.",
-    "caption": "Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.",
+    "alt": "Nina spreads her wings before the large face of Ryu. Behind her are Bleu with her staff, Bo with his bow and Ox. Below them are Gobi with his abacus, Mogu with his claws, and Karn, who is small and dark. Capcom sold this official artwork as an art print in 2015.",
+    "caption": "Nina spreads her wings before the large face of Ryu. Behind her are Bleu with her staff, Bo with his bow and Ox. Below them are Gobi with his abacus, Mogu with his claws, and Karn, who is small and dark. Capcom sold this official artwork as an art print in 2015.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -828,8 +828,14 @@
       "characters"
     ],
     "subjects": [
-      "Official artwork",
-      "Nina"
+      "Nina",
+      "Ryu",
+      "Bleu",
+      "Bo",
+      "Ox",
+      "Gobi",
+      "Mogu",
+      "Karn"
     ],
     "language": "none"
   },
@@ -38246,8 +38252,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
     "width": 850,
     "height": 540,
-    "alt": "Six monsters from the beginning of the game, among them a Gloom and a Flea.",
-    "caption": "Six monsters from the beginning of the game, among them a Gloom and a Flea.",
+    "alt": "Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: Beak, Gloom and マッドマン (Creep).",
+    "caption": "Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: Beak, Gloom and マッドマン (Creep).",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38257,9 +38263,12 @@
       "enemies"
     ],
     "subjects": [
-      "Enemies",
+      "スライム (Slime)",
+      "リーパー (Flea)",
+      "ビルブル (Bulla)",
+      "Beak",
       "Gloom",
-      "Flea"
+      "マッドマン (Creep)"
     ],
     "language": "none"
   },
@@ -38274,8 +38283,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
     "width": 880,
     "height": 590,
-    "alt": "Eight monsters, among them a Zombie, a beetle, a spider and a knight in blue armor.",
-    "caption": "Eight monsters, among them a Zombie, a beetle, a spider and a knight in blue armor.",
+    "alt": "Upper row: グラニッド (P.Bug), スパイダー (Spider), Zard and Blurb. Lower row: ゾンビ (Zombie), Stool, S.Rider and G.Knight.",
+    "caption": "Upper row: グラニッド (P.Bug), スパイダー (Spider), Zard and Blurb. Lower row: ゾンビ (Zombie), Stool, S.Rider and G.Knight.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38285,8 +38294,14 @@
       "enemies"
     ],
     "subjects": [
-      "Enemies",
-      "Zombie"
+      "グラニッド (P.Bug)",
+      "スパイダー (Spider)",
+      "Zard",
+      "Blurb",
+      "ゾンビ (Zombie)",
+      "Stool",
+      "S.Rider",
+      "G.Knight"
     ],
     "language": "none"
   },
@@ -38301,8 +38316,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
     "width": 820,
     "height": 530,
-    "alt": "Eight monsters. The upper row shows guards with a bow, a trident and a halberd, and a walking helmet.",
-    "caption": "Eight monsters. The upper row shows guards with a bow, a trident and a halberd, and a walking helmet.",
+    "alt": "Upper row: ボウマン (Bowman), ランサー (Lancer), WarHog and Midget. Lower row: Mage, Ameblob, Fungus and Tronk.",
+    "caption": "Upper row: ボウマン (Bowman), ランサー (Lancer), WarHog and Midget. Lower row: Mage, Ameblob, Fungus and Tronk.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38312,7 +38327,14 @@
       "enemies"
     ],
     "subjects": [
-      "Enemies"
+      "ボウマン (Bowman)",
+      "ランサー (Lancer)",
+      "WarHog",
+      "Midget",
+      "Mage",
+      "Ameblob",
+      "Fungus",
+      "Tronk"
     ],
     "language": "none"
   },
@@ -38327,8 +38349,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2048/",
     "width": 830,
     "height": 540,
-    "alt": "Eight monsters, among them a scorpion, a cactus with one eye, a fish and a treasure chest with eyes.",
-    "caption": "Eight monsters, among them a scorpion, a cactus with one eye, a fish and a treasure chest with eyes.",
+    "alt": "Upper row: シャドウ (Shadow), a fly, スカルピオ (Scorp) and Cactus. Lower row: Creon, E.Chest, Fishy and Tentacle.",
+    "caption": "Upper row: シャドウ (Shadow), a fly, スカルピオ (Scorp) and Cactus. Lower row: Creon, E.Chest, Fishy and Tentacle.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38338,7 +38360,13 @@
       "enemies"
     ],
     "subjects": [
-      "Enemies"
+      "シャドウ (Shadow)",
+      "スカルピオ (Scorp)",
+      "Cactus",
+      "Creon",
+      "E.Chest",
+      "Fishy",
+      "Tentacle"
     ],
     "language": "none"
   },
@@ -38353,8 +38381,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
     "width": 880,
     "height": 550,
-    "alt": "Seven monsters, among them a ghost, a burning bird and a big frog with a tuft of hair.",
-    "caption": "Seven monsters, among them a ghost, a burning bird and a big frog with a tuft of hair.",
+    "alt": "Upper row: a winged insect, Blaze, スライムデビル (SlimeX) and ICU. Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.",
+    "caption": "Upper row: a winged insect, Blaze, スライムデビル (SlimeX) and ICU. Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38364,7 +38392,12 @@
       "enemies"
     ],
     "subjects": [
-      "Enemies"
+      "Blaze",
+      "スライムデビル (SlimeX)",
+      "ICU",
+      "フェニックス (Phoenix)",
+      "ガーゴイル (Gargoyle)",
+      "ブリーブ (Frog)"
     ],
     "language": "none"
   },
@@ -38409,8 +38442,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
     "width": 880,
     "height": 560,
-    "alt": "Six enemies: two squids, a flower, a crab, a moth and a roach.",
-    "caption": "Six enemies: two squids, a flower, a crab, a moth and a roach.",
+    "alt": "Upper row: シーナイト (Squid), テンタクルス (Octo) and コダイバナ (FlowerX). Lower row: デスクラブ (Pincher), ドリーマー (Mothro) and ゴキブリ (K.Roach).",
+    "caption": "Upper row: シーナイト (Squid), テンタクルス (Octo) and コダイバナ (FlowerX). Lower row: デスクラブ (Pincher), ドリーマー (Mothro) and ゴキブリ (K.Roach).",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38421,8 +38454,12 @@
       "bosses"
     ],
     "subjects": [
-      "Enemies",
-      "Bosses"
+      "シーナイト (Squid)",
+      "テンタクルス (Octo)",
+      "コダイバナ (FlowerX)",
+      "デスクラブ (Pincher)",
+      "ドリーマー (Mothro)",
+      "ゴキブリ (K.Roach)"
     ],
     "language": "none"
   },
@@ -38437,8 +38474,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2051/",
     "width": 950,
     "height": 400,
-    "alt": "マッスル (Gremlin), at the left, a worm that breaks out of the ground, and a big fowl.",
-    "caption": "マッスル (Gremlin), at the left, a worm that breaks out of the ground, and a big fowl.",
+    "alt": "From left to right: マッスル (Gremlin), サンドウォーム (SandWorm), which breaks out of the ground, and コカトリス (GrimFowl).",
+    "caption": "From left to right: マッスル (Gremlin), サンドウォーム (SandWorm), which breaks out of the ground, and コカトリス (GrimFowl).",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38449,8 +38486,9 @@
       "bosses"
     ],
     "subjects": [
-      "Gremlin",
-      "Bosses"
+      "マッスル (Gremlin)",
+      "サンドウォーム (SandWorm)",
+      "コカトリス (GrimFowl)"
     ],
     "language": "none"
   },
@@ -38494,8 +38532,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2053/",
     "width": 900,
     "height": 430,
-    "alt": "From left to right: カーラ (Cerl), ゴダ (Goda) and a reaper with a scythe.",
-    "caption": "From left to right: カーラ (Cerl), ゴダ (Goda) and a reaper with a scythe.",
+    "alt": "From left to right: カーラ (Cerl), ゴダ (Goda) and しにがみ (Morteo) with his scythe.",
+    "caption": "From left to right: カーラ (Cerl), ゴダ (Goda) and しにがみ (Morteo) with his scythe.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38506,9 +38544,9 @@
       "bosses"
     ],
     "subjects": [
-      "Cerl",
-      "Goda",
-      "Morte"
+      "カーラ (Cerl)",
+      "ゴダ (Goda)",
+      "しにがみ (Morteo)"
     ],
     "language": "none"
   },
@@ -38772,8 +38810,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2047/",
     "width": 660,
     "height": 670,
-    "alt": "The full picture from the box of the Japanese GBA version, with ニーナ (Nina) in front of the other heroes.",
-    "caption": "The full picture from the box of the Japanese GBA version, with ニーナ (Nina) in front of the other heroes.",
+    "alt": "The full picture from the box of the Japanese GBA version. ニーナ (Nina) stands before the large face of リュウ (Ryu). Behind her are ディース (Bleu) with her staff, ギリアム (Bo) with his bow and ビルダー (Ox). Below them are マニーロ (Gobi) with his abacus, モグ (Mogu) with his claws, and ダンク (Karn), who is small and dark.",
+    "caption": "The full picture from the box of the Japanese GBA version. ニーナ (Nina) stands before the large face of リュウ (Ryu). Behind her are ディース (Bleu) with her staff, ギリアム (Bo) with his bow and ビルダー (Ox). Below them are マニーロ (Gobi) with his abacus, モグ (Mogu) with his claws, and ダンク (Karn), who is small and dark.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -38783,8 +38821,14 @@
       "characters"
     ],
     "subjects": [
-      "Nina",
-      "Game Boy Advance"
+      "ニーナ (Nina)",
+      "リュウ (Ryu)",
+      "ディース (Bleu)",
+      "ギリアム (Bo)",
+      "ビルダー (Ox)",
+      "マニーロ (Gobi)",
+      "モグ (Mogu)",
+      "ダンク (Karn)"
     ],
     "language": "none"
   },
@@ -46959,8 +47003,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 599,
     "height": 844,
-    "alt": "Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.",
-    "caption": "Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.",
+    "alt": "Ryu draws his sword in front of Katt, Jean the frog, Bow with his crossbow, Rand and Spar. Nina flies above them on black wings. Capcom sold this official artwork as an art print in 2015.",
+    "caption": "Ryu draws his sword in front of Katt, Jean the frog, Bow with his crossbow, Rand and Spar. Nina flies above them on black wings. Capcom sold this official artwork as an art print in 2015.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -46970,7 +47014,13 @@
       "characters"
     ],
     "subjects": [
-      "Official artwork"
+      "Ryu",
+      "Nina",
+      "Katt",
+      "Jean",
+      "Bow",
+      "Rand",
+      "Spar"
     ],
     "language": "none"
   },
@@ -65451,8 +65501,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2049/",
     "width": 980,
     "height": 460,
-    "alt": "Eight ordinary monsters. The source does not name them.",
-    "caption": "Eight ordinary monsters. The source does not name them.",
+    "alt": "Upper row: コープス (Corpse), ちびゴブリン (S.Goblin), ドコドン (Docaden) and マジシャンマミー (M.Mummy). Lower row: ファハン (Monoped), ソルジャーナッツ (Seenates), シザーヘルム (H.Crab) and a beetle with blue bubbles on its back.",
+    "caption": "Upper row: コープス (Corpse), ちびゴブリン (S.Goblin), ドコドン (Docaden) and マジシャンマミー (M.Mummy). Lower row: ファハン (Monoped), ソルジャーナッツ (Seenates), シザーヘルム (H.Crab) and a beetle with blue bubbles on its back.",
     "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
     "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -65462,7 +65512,13 @@
       "enemies"
     ],
     "subjects": [
-      "Monsters"
+      "コープス (Corpse)",
+      "ちびゴブリン (S.Goblin)",
+      "ドコドン (Docaden)",
+      "マジシャンマミー (M.Mummy)",
+      "ファハン (Monoped)",
+      "ソルジャーナッツ (Seenates)",
+      "シザーヘルム (H.Crab)"
     ],
     "language": "none"
   },
@@ -65666,8 +65722,8 @@
     "sourcePage": "https://videogameartarchive.com/post/189213314622/enemies-from-breath-of-fire-ii-on-the-super",
     "width": 1280,
     "height": 1280,
-    "alt": "Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.",
-    "caption": "Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.",
+    "alt": "ロードスラッグ (RoadSlug) in a royal cloak, ソルジャーナッツ (Seenates) with a spear, and マジシャンマミー (M.Mummy) with a wizard hat.",
+    "caption": "ロードスラッグ (RoadSlug) in a royal cloak, ソルジャーナッツ (Seenates) with a spear, and マジシャンマミー (M.Mummy) with a wizard hat.",
     "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
     "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -65677,7 +65733,9 @@
       "enemies"
     ],
     "subjects": [
-      "monsters"
+      "ロードスラッグ (RoadSlug)",
+      "ソルジャーナッツ (Seenates)",
+      "マジシャンマミー (M.Mummy)"
     ],
     "language": "none"
   },
@@ -65692,8 +65750,8 @@
     "sourcePage": "https://videogameartarchive.com/post/189211184426/enemies-from-breath-of-fire-ii-on-the-super",
     "width": 1280,
     "height": 830,
-    "alt": "Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.",
-    "caption": "Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.",
+    "alt": "ちびゴブリン (S.Goblin), and a round plant with red shoes.",
+    "caption": "ちびゴブリン (S.Goblin), and a round plant with red shoes.",
     "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
     "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -65703,7 +65761,7 @@
       "enemies"
     ],
     "subjects": [
-      "monsters"
+      "ちびゴブリン (S.Goblin)"
     ],
     "language": "none"
   },
@@ -114228,8 +114286,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 1024,
     "height": 768,
-    "alt": "Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.",
-    "caption": "Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.",
+    "alt": "Ryu and Nina meet Su Ryong, the Tree Dragon, in the forest. Creative Uncut titles the picture Forest Creature Concept Art. The name is our conclusion: the face is the same as on the portrait of Su Ryong in the game.",
+    "caption": "Ryu and Nina meet Su Ryong, the Tree Dragon, in the forest. Creative Uncut titles the picture Forest Creature Concept Art. The name is our conclusion: the face is the same as on the portrait of Su Ryong in the game.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114239,10 +114297,9 @@
       "locations"
     ],
     "subjects": [
-      "Forest artwork",
       "Ryu",
       "Nina",
-      "Forest Creature"
+      "Su Ryong"
     ],
     "language": "none"
   },
@@ -114284,8 +114341,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
     "width": 334,
     "height": 476,
-    "alt": "A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.",
-    "caption": "A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.",
+    "alt": "Nina and Cray, with his ringed tail, look up from the rocks at a tall creature in the sea at sunset. It is probably Hae Ryong, the Sea Dragon. Creative Uncut titles the picture Creature Concept Art.",
+    "caption": "Nina and Cray, with his ringed tail, look up from the rocks at a tall creature in the sea at sunset. It is probably Hae Ryong, the Sea Dragon. Creative Uncut titles the picture Creature Concept Art.",
     "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
     "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114295,8 +114352,9 @@
       "locations"
     ],
     "subjects": [
-      "Sea artwork",
-      "Creature Concept Art"
+      "Nina",
+      "Cray",
+      "Hae Ryong"
     ],
     "language": "none"
   },
@@ -164216,8 +164274,8 @@
     "sourcePage": "https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the",
     "width": 1280,
     "height": 1080,
-    "alt": "Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).",
-    "caption": "Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).",
+    "alt": "リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate).",
+    "caption": "リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate).",
     "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
     "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -164227,8 +164285,10 @@
       "story"
     ],
     "subjects": [
-      "dragon",
-      "children"
+      "リュウ (Ryu)",
+      "ユア",
+      "ゲイト村 (Gate)",
+      "バレリー"
     ],
     "language": "japanese"
   },

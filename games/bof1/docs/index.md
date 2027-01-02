@@ -51,9 +51,9 @@ English version. Capcom (game imagery); Scintilla (Breath of Fire playthrough); 
 <!-- /illustration:bof1-lp-nina-rescue -->
 
 <!-- illustration:bof1-capcom-art-print -->
-![Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/011.jpg)
+![Nina spreads her wings before the large face of Ryu. Behind her are Bleu with her staff, Bo with his bow and Ox. Below them are Gobi with his abacus, Mogu with his claws, and Karn, who is small and dark. Capcom sold this official artwork as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/011.jpg)
 
-*Nina spreads her wings above the other characters in this official artwork. Capcom sold it as an art print in 2015.*
+*Nina spreads her wings before the large face of Ryu. Behind her are Bleu with her staff, Bo with his bow and Ox. Below them are Gobi with his abacus, Mogu with his claws, and Karn, who is small and dark. Capcom sold this official artwork as an art print in 2015.*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof1-capcom-art-print -->

@@ -260,12 +260,12 @@ The commands have the names of the fan translation. The form is lost when the he
 
 ## [21015] Monsters and bosses
 
-Bosses and ordinary monsters were drawn in color. Two of the sheets give names and a short text in Japanese.
+Bosses and ordinary monsters were drawn in color. Two of the sheets give names and a short text in Japanese. The other ordinary monsters have no names in the source. We named them by comparing them with [the enemies in the game](../playing/monsters.md).
 
 <!-- illustration:bof2-art-monsters -->
-![Eight ordinary monsters. The source does not name them.](https://lparchive.org/Breath-of-Fire-II/Update%2049/6-bof2-monster1.jpg)
+![Upper row: コープス (Corpse), ちびゴブリン (S.Goblin), ドコドン (Docaden) and マジシャンマミー (M.Mummy). Lower row: ファハン (Monoped), ソルジャーナッツ (Seenates), シザーヘルム (H.Crab) and a beetle with blue bubbles on its back.](https://lparchive.org/Breath-of-Fire-II/Update%2049/6-bof2-monster1.jpg)
 
-*Eight ordinary monsters. The source does not name them.*
+*Upper row: コープス (Corpse), ちびゴブリン (S.Goblin), ドコドン (Docaden) and マジシャンマミー (M.Mummy). Lower row: ファハン (Monoped), ソルジャーナッツ (Seenates), シザーヘルム (H.Crab) and a beetle with blue bubbles on its back.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2049/).
 <!-- /illustration:bof2-art-monsters -->
@@ -327,17 +327,17 @@ Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the
 <!-- /illustration:bof2-art-sheet-golem -->
 
 <!-- illustration:bof2-art-sheet-slug -->
-![Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.](https://64.media.tumblr.com/22b3b9b0af2f66fb14cae28b1509ba01/tumblr_py2kqld9Z31tu022ro1_r2_1280.png)
+![ロードスラッグ (RoadSlug) in a royal cloak, ソルジャーナッツ (Seenates) with a spear, and マジシャンマミー (M.Mummy) with a wizard hat.](https://64.media.tumblr.com/22b3b9b0af2f66fb14cae28b1509ba01/tumblr_py2kqld9Z31tu022ro1_r2_1280.png)
 
-*Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.*
+*ロードスラッグ (RoadSlug) in a royal cloak, ソルジャーナッツ (Seenates) with a spear, and マジシャンマミー (M.Mummy) with a wizard hat.*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189213314622/enemies-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-sheet-slug -->
 
 <!-- illustration:bof2-art-sheet-onion -->
-![Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.](https://64.media.tumblr.com/cc8cbce9d9f7d410549bc8a5ed18c2d3/tumblr_py2kpytoUu1tu022ro1_r2_1280.png)
+![ちびゴブリン (S.Goblin), and a round plant with red shoes.](https://64.media.tumblr.com/cc8cbce9d9f7d410549bc8a5ed18c2d3/tumblr_py2kpytoUu1tu022ro1_r2_1280.png)
 
-*Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.*
+*ちびゴブリン (S.Goblin), and a round plant with red shoes.*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189211184426/enemies-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-sheet-onion -->
@@ -592,12 +592,14 @@ Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the
 The text is titled ストーリー. It says that 500 years have passed since the eight heroes, and that their story has become a legend. The boy リュウ (Ryu) lives with his father and his little sister in the remote village ゲイト.
 
 <!-- illustration:bof2-art-story-page -->
-![Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).](https://64.media.tumblr.com/13061c5e3717d32bf2356f67bf62ae9f/tumblr_py2l08GZxr1tu022ro2_1280.jpg)
+![リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate).](https://64.media.tumblr.com/13061c5e3717d32bf2356f67bf62ae9f/tumblr_py2l08GZxr1tu022ro2_1280.jpg)
 
-*Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).*
+*リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate).*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the).
 <!-- /illustration:bof2-art-story-page -->
+
+The page does not name the two children, but the blue hair, the white dress and the red shoes of the girl are those of [ユア](#21012), and the boy has the blue hair of リュウ. The game begins at this place: [ユア runs off to the sleeping dragon](../story/prologue.md#22413). Much later the dragon turns out to be [their mother バレリー](../story/journey-6.md).
 
 The page about the ドラゴンズ・ティア (Dragon's Tear) is shown with [its colors](../playing/index.md#22308).
 

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.190 - 2027-01-02
+
+- Breath of Fire I, II and IV: names for the children, heroes, dragons and about 50 monsters in official drawings that had only been described.
+
 ## 0.3.189 - 2027-01-02
 
 - Breath of Fire I, II and III: 18 Japanese pictures beside the English ones of the same place, in ten sections that had no Japanese picture.

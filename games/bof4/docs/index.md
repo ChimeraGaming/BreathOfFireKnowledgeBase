@@ -255,9 +255,9 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 RPGFan does not title these drawings. Where a drawing also appears in the [Creative Uncut gallery](https://www.creativeuncut.com/art_breath-of-fire-4_b.html), the caption uses the title given there.
 
 <!-- illustration:bof4-artwork-forest -->
-![Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg)
+![Ryu and Nina meet Su Ryong, the Tree Dragon, in the forest. Creative Uncut titles the picture Forest Creature Concept Art. The name is our conclusion: the face is the same as on the portrait of Su Ryong in the game.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-012.jpg)
 
-*Ryu and Nina stand in a forest beside a giant creature that looks like a tree. Creative Uncut titles it Forest Creature Concept Art.*
+*Ryu and Nina meet Su Ryong, the Tree Dragon, in the forest. Creative Uncut titles the picture Forest Creature Concept Art. The name is our conclusion: the face is the same as on the portrait of Su Ryong in the game.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-forest -->
@@ -271,9 +271,9 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 <!-- /illustration:bof4-artwork-sand -->
 
 <!-- illustration:bof4-artwork-sea -->
-![A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg)
+![Nina and Cray, with his ringed tail, look up from the rocks at a tall creature in the sea at sunset. It is probably Hae Ryong, the Sea Dragon. Creative Uncut titles the picture Creature Concept Art.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-nosto.jpg)
 
-*A tall creature rises above the water at sunset while two figures watch from the rocks. Creative Uncut titles it Creature Concept Art.*
+*Nina and Cray, with his ringed tail, look up from the rocks at a tall creature in the sea at sunset. It is probably Hae Ryong, the Sea Dragon. Creative Uncut titles the picture Creature Concept Art.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. Title from the Creative Uncut gallery. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-sea -->

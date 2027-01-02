@@ -504,46 +504,46 @@ Ryu turns into dragons, ダンク (Karn) fuses with other members of the party, 
 The source sorts these by how far the game had come.
 
 <!-- illustration:bof1-art-mob1 -->
-![Six monsters from the beginning of the game, among them a Gloom and a Flea.](https://lparchive.org/Breath-of-Fire/Update%2047/3-bof1-mob01.jpg)
+![Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: Beak, Gloom and マッドマン (Creep).](https://lparchive.org/Breath-of-Fire/Update%2047/3-bof1-mob01.jpg)
 
-*Six monsters from the beginning of the game, among them a Gloom and a Flea.*
+*Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: Beak, Gloom and マッドマン (Creep).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-mob1 -->
 
 <!-- illustration:bof1-art-mob2 -->
-![Eight monsters, among them a Zombie, a beetle, a spider and a knight in blue armor.](https://lparchive.org/Breath-of-Fire/Update%2047/4-bof1-mob02.jpg)
+![Upper row: グラニッド (P.Bug), スパイダー (Spider), Zard and Blurb. Lower row: ゾンビ (Zombie), Stool, S.Rider and G.Knight.](https://lparchive.org/Breath-of-Fire/Update%2047/4-bof1-mob02.jpg)
 
-*Eight monsters, among them a Zombie, a beetle, a spider and a knight in blue armor.*
+*Upper row: グラニッド (P.Bug), スパイダー (Spider), Zard and Blurb. Lower row: ゾンビ (Zombie), Stool, S.Rider and G.Knight.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-mob2 -->
 
 <!-- illustration:bof1-art-mob3 -->
-![Eight monsters. The upper row shows guards with a bow, a trident and a halberd, and a walking helmet.](https://lparchive.org/Breath-of-Fire/Update%2047/5-bof1-mob03.jpg)
+![Upper row: ボウマン (Bowman), ランサー (Lancer), WarHog and Midget. Lower row: Mage, Ameblob, Fungus and Tronk.](https://lparchive.org/Breath-of-Fire/Update%2047/5-bof1-mob03.jpg)
 
-*Eight monsters. The upper row shows guards with a bow, a trident and a halberd, and a walking helmet.*
+*Upper row: ボウマン (Bowman), ランサー (Lancer), WarHog and Midget. Lower row: Mage, Ameblob, Fungus and Tronk.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-mob3 -->
 
 <!-- illustration:bof1-art-mob4 -->
-![Eight monsters, among them a scorpion, a cactus with one eye, a fish and a treasure chest with eyes.](https://lparchive.org/Breath-of-Fire/Update%2048/5-bof1-mob04.jpg)
+![Upper row: シャドウ (Shadow), a fly, スカルピオ (Scorp) and Cactus. Lower row: Creon, E.Chest, Fishy and Tentacle.](https://lparchive.org/Breath-of-Fire/Update%2048/5-bof1-mob04.jpg)
 
-*Eight monsters, among them a scorpion, a cactus with one eye, a fish and a treasure chest with eyes.*
+*Upper row: シャドウ (Shadow), a fly, スカルピオ (Scorp) and Cactus. Lower row: Creon, E.Chest, Fishy and Tentacle.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2048/).
 <!-- /illustration:bof1-art-mob4 -->
 
 <!-- illustration:bof1-art-mob5 -->
-![Seven monsters, among them a ghost, a burning bird and a big frog with a tuft of hair.](https://lparchive.org/Breath-of-Fire/Update%2051/3-bof1-mob05.jpg)
+![Upper row: a winged insect, Blaze, スライムデビル (SlimeX) and ICU. Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.](https://lparchive.org/Breath-of-Fire/Update%2051/3-bof1-mob05.jpg)
 
-*Seven monsters, among them a ghost, a burning bird and a big frog with a tuft of hair.*
+*Upper row: a winged insect, Blaze, スライムデビル (SlimeX) and ICU. Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2051/).
 <!-- /illustration:bof1-art-mob5 -->
 
-The source names only a few of them, so the captions describe the others. [playthrough part 47](https://lparchive.org/Breath-of-Fire/Update%2047/), [playthrough part 48](https://lparchive.org/Breath-of-Fire/Update%2048/), [playthrough part 51](https://lparchive.org/Breath-of-Fire/Update%2051/).
+The source names only a few of them. We named the others by comparing them with [the enemies in the game](../combat/monsters.md), where some have other colors. For the fly and the winged insect we found no match. [playthrough part 47](https://lparchive.org/Breath-of-Fire/Update%2047/), [playthrough part 48](https://lparchive.org/Breath-of-Fire/Update%2048/), [playthrough part 51](https://lparchive.org/Breath-of-Fire/Update%2051/).
 
 ## [11015] Bosses
 
@@ -558,17 +558,17 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 <!-- /illustration:bof1-art-boss1 -->
 
 <!-- illustration:bof1-art-boss2 -->
-![Six enemies: two squids, a flower, a crab, a moth and a roach.](https://lparchive.org/Breath-of-Fire/Update%2051/5-bof1-mob07.jpg)
+![Upper row: シーナイト (Squid), テンタクルス (Octo) and コダイバナ (FlowerX). Lower row: デスクラブ (Pincher), ドリーマー (Mothro) and ゴキブリ (K.Roach).](https://lparchive.org/Breath-of-Fire/Update%2051/5-bof1-mob07.jpg)
 
-*Six enemies: two squids, a flower, a crab, a moth and a roach.*
+*Upper row: シーナイト (Squid), テンタクルス (Octo) and コダイバナ (FlowerX). Lower row: デスクラブ (Pincher), ドリーマー (Mothro) and ゴキブリ (K.Roach).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2051/).
 <!-- /illustration:bof1-art-boss2 -->
 
 <!-- illustration:bof1-art-boss3 -->
-![マッスル (Gremlin), at the left, a worm that breaks out of the ground, and a big fowl.](https://lparchive.org/Breath-of-Fire/Update%2051/6-bof1-mob08.jpg)
+![From left to right: マッスル (Gremlin), サンドウォーム (SandWorm), which breaks out of the ground, and コカトリス (GrimFowl).](https://lparchive.org/Breath-of-Fire/Update%2051/6-bof1-mob08.jpg)
 
-*マッスル (Gremlin), at the left, a worm that breaks out of the ground, and a big fowl.*
+*From left to right: マッスル (Gremlin), サンドウォーム (SandWorm), which breaks out of the ground, and コカトリス (GrimFowl).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2051/).
 <!-- /illustration:bof1-art-boss3 -->
@@ -582,9 +582,9 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 <!-- /illustration:bof1-art-boss4 -->
 
 <!-- illustration:bof1-art-boss5 -->
-![From left to right: カーラ (Cerl), ゴダ (Goda) and a reaper with a scythe.](https://lparchive.org/Breath-of-Fire/Update%2053/2-bof1-mob10.jpg)
+![From left to right: カーラ (Cerl), ゴダ (Goda) and しにがみ (Morteo) with his scythe.](https://lparchive.org/Breath-of-Fire/Update%2053/2-bof1-mob10.jpg)
 
-*From left to right: カーラ (Cerl), ゴダ (Goda) and a reaper with a scythe.*
+*From left to right: カーラ (Cerl), ゴダ (Goda) and しにがみ (Morteo) with his scythe.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2053/).
 <!-- /illustration:bof1-art-boss5 -->
@@ -674,9 +674,9 @@ The name on the left is from the Japanese version. The short name in brackets is
 These pictures show several heroes or a scene. Dragnier says that the picture with the monster in the water is by Keiji Inafune, and that the one in the manner of Street Fighter II was made as a parody.
 
 <!-- illustration:bof1-art-gbabox -->
-![The full picture from the box of the Japanese GBA version, with ニーナ (Nina) in front of the other heroes.](https://lparchive.org/Breath-of-Fire/Update%2047/1-bof1-gba2.jpg)
+![The full picture from the box of the Japanese GBA version. ニーナ (Nina) stands before the large face of リュウ (Ryu). Behind her are ディース (Bleu) with her staff, ギリアム (Bo) with his bow and ビルダー (Ox). Below them are マニーロ (Gobi) with his abacus, モグ (Mogu) with his claws, and ダンク (Karn), who is small and dark.](https://lparchive.org/Breath-of-Fire/Update%2047/1-bof1-gba2.jpg)
 
-*The full picture from the box of the Japanese GBA version, with ニーナ (Nina) in front of the other heroes.*
+*The full picture from the box of the Japanese GBA version. ニーナ (Nina) stands before the large face of リュウ (Ryu). Behind her are ディース (Bleu) with her staff, ギリアム (Bo) with his bow and ビルダー (Ox). Below them are マニーロ (Gobi) with his abacus, モグ (Mogu) with his claws, and ダンク (Karn), who is small and dark.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-gbabox -->

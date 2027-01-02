@@ -35,9 +35,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-lp-first-fusion -->
 
 <!-- illustration:bof2-capcom-art-print -->
-![Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/012.jpg)
+![Ryu draws his sword in front of Katt, Jean the frog, Bow with his crossbow, Rand and Spar. Nina flies above them on black wings. Capcom sold this official artwork as an art print in 2015.](https://www.4gamer.net/games/227/G022777/20150831057/SS/012.jpg)
 
-*Official artwork of the cast below a dark winged figure. Capcom sold it as an art print in 2015.*
+*Ryu draws his sword in front of Katt, Jean the frog, Bow with his crossbow, Rand and Spar. Nina flies above them on black wings. Capcom sold this official artwork as an art print in 2015.*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof2-capcom-art-print -->
