@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.285 - 2027-01-02
+
+- Added tested download links to the top of the page on the five Japanese phone games, and for each game whether it can still be had.
+
 ## 0.3.284 - 2027-01-02
 
 - Added the figures for magic from the Japanese manual of Breath of Fire III, with photos of its pages.

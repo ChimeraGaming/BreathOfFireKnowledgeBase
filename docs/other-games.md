@@ -1,12 +1,33 @@
 # Other official Breath of Fire games
 
-The sources below cover five official Japanese mobile titles. Current download availability is not established. Japanese titles are retained, while romanized names and English glosses are reference forms rather than official localized titles. Announced dates are labeled separately from confirmed launches. The list covers the inspected releases and services, not every edition.
+The sources below cover five official Japanese mobile titles. Japanese titles are retained, while romanized names and English glosses are reference forms rather than official localized titles. Announced dates are labeled separately from confirmed launches. The list covers the inspected releases and services, not every edition.
+
+## Downloads
+
+We found no official download for any of the five. Capcom sold them through Japanese phone services, and the service that sold the card game has [closed](https://www.timeextension.com/news/2025/12/more-old-capcom-mobile-games-have-been-saved-from-digital-oblivion-including-a-breath-of-fire-iv-card-game).
+
+Fans keep old Japanese phone games alive in the Keitai Archive. Its free program, Keitai World Launcher, runs them on Windows. Three of the five are in the archive's list:
+
+| Game | In the archive's list |
+| --- | --- |
+| [Breath of Daifugō](#breath-of-daifug) | Yes, the DoCoMo version, listed as Breath of Daifugo |
+| [Ryū no Tsurishi](#breath-of-fire-ry-no-tsurishi) | Yes, the DoCoMo version, listed as Breath of Fire - Dragon Fisher |
+| [Honō no Ken to Kaze no Mahō](#breath-of-fire-iv-hon-no-ken-to-kaze-no-mah) | Yes, the au EZweb version, listed as Breath of Fire IV ~ Sword of Fire and the Magic of Wind ~ |
+| [Yōsei-tachi to Hikari no Kagi](#breath-of-fire-iv-y-sei-tachi-to-hikari-no-kagi) | No |
+| [Kioku no Daiju](#breath-of-fire-iv-kioku-no-daiju) | No |
+
+- [Download page of Keitai World Launcher](https://keitaiarchive.org/downloads.html), with what has to be installed first
+- [Keitai World Launcher for Windows](https://keitaiarchive.org/KeitaiWorldLauncher.zip), a zip file of 206 MB
+- [Source code of the launcher](https://github.com/Yuvi-App/Keitai-World-Launcher)
+- [Search the archive's list](https://keitaiarchive.org/search.html)
+
+All four links worked on January 2, 2027. This is a fan project and not from Capcom. We have not run the program or the games ourselves.
 
 ## Breath of Daifugō
 
 **Japanese title:** ブレス オブ 大富豪
 
-A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003 through DoCoMo's i-mode, J-Phone's J-Sky and au's EZweb services. The contemporary report names endless and elimination modes. [Launch report by 北村孝和, GAME Watch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
+**Download:** no official one found. The Keitai Archive lists the DoCoMo version for [Keitai World Launcher](#downloads).
 
 <!-- illustration:mobile-daifugo-cards -->
 ![A round of daifugō against マスター (Ershin), who has 10 cards left. The ace of diamonds lies on the table, and the text says that it is the turn of マスター. The ten cards of the player are at the bottom.](https://game.watch.impress.co.jp/docs/20030804/cap03.gif)
@@ -15,6 +36,8 @@ A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003
 
 Japanese i-mode image published August 4, 2003. Capcom (game image); 北村孝和 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
 <!-- /illustration:mobile-daifugo-cards -->
+
+A daifugō card game featuring the IV cast. Capcom launched it on August 4, 2003 through DoCoMo's i-mode, J-Phone's J-Sky and au's EZweb services. The contemporary report names endless and elimination modes. [Launch report by 北村孝和, GAME Watch](https://game.watch.impress.co.jp/docs/20030804/cap.htm).
 
 A June 2004 official trial report uses the later Vodafone live! branding alongside i-mode and EZweb. That carrier-name change does not create another game entry. [Trial report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/20040601/capcom.htm).
 
@@ -46,9 +69,7 @@ Japanese EZweb Java phase3 image, published October 13, 2004; client revision un
 
 **Japanese title:** ブレス オブ ファイア 竜の釣り師
 
-**English gloss:** Dragon Fisherman
-
-A standalone fishing game. Capcom's preserved product page describes 34 fish species, Manillo trading and collection records, and lists a DoCoMo version. The March 25, 2010 archive capture and the page's copyright year do not establish its original launch date. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html).
+**Download:** no official one found. The Keitai Archive lists the DoCoMo version for [Keitai World Launcher](#downloads).
 
 <!-- illustration:mobile-fishing-systems -->
 ![The original strip puts fishing, a catch result and Manillo trading side by side. It belongs to the later BREW release covered by ITmedia. The catch is a ヤマメ of 36 cm for 180 points. The shop sells 竿 (rods) and ルアー (lures). Manillo says: "This is the shop of Manillo. Have a look around."](https://image.itmedia.co.jp/mobile/articles/0510/14/ms_emic1.jpg)
@@ -57,6 +78,10 @@ A standalone fishing game. Capcom's preserved product page describes 34 fish spe
 
 Japanese au EZweb / BREW image published October 14, 2005. Capcom (game images); ITmedia Mobile (report and publication). Capturer not named. [Source](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
 <!-- /illustration:mobile-fishing-systems -->
+
+**English gloss:** Dragon Fisherman
+
+A standalone fishing game. Capcom's preserved product page describes 34 fish species, Manillo trading and collection records, and lists a DoCoMo version. The March 25, 2010 archive capture and the page's copyright year do not establish its original launch date. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html).
 
 The December 1, 2004 GAME Watch digest records a Vodafone release. ITmedia separately reports an au EZweb/BREW release on October 13, 2005. The 2005 date therefore belongs to that carrier version, not the first confirmed appearance of the game. An initial i-mode launch day is not established by these sources. [2004 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200412.htm), [BREW launch report, ITmedia Mobile](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
 
@@ -72,9 +97,7 @@ An unsigned February 6, 2006 review identifies the handset as **A5503SA** and re
 
 **Japanese title:** ブレス オブ ファイアIV アクションRPG ～炎の剣と風の魔法～
 
-**English gloss:** The Sword of Fire and the Magic of Wind
-
-A new action RPG episode in which Ryu and Nina explore five dungeons. The November 1, 2007 GAME Watch digest records its i-mode release; Inside's same-day coverage describes the new story and switching between the two characters. [2007 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200711.htm), [contemporary release coverage, Inside](https://www.inside-games.jp/article/2007/11/01/24711.html).
+**Download:** no official one found. The Keitai Archive lists the au EZweb version for [Keitai World Launcher](#downloads).
 
 <!-- illustration:mobile-hono-combat -->
 ![Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article. The box at the bottom right shows マスター (Ershin) with an SP bar.](https://www.inside-games.jp/imgs/zoom/18673.jpg)
@@ -83,6 +106,10 @@ A new action RPG episode in which Ryu and Nina explore five dungeons. The Novemb
 
 Japanese DoCoMo i-mode image published November 1, 2007. Capcom (game image); 階堂 綾野 (report); Inside / IID (publication). Capturer not named. [Source](https://www.inside-games.jp/article/img/2007/11/01/24711/18673.html).
 <!-- /illustration:mobile-hono-combat -->
+
+**English gloss:** The Sword of Fire and the Magic of Wind
+
+A new action RPG episode in which Ryu and Nina explore five dungeons. The November 1, 2007 GAME Watch digest records its i-mode release; Inside's same-day coverage describes the new story and switching between the two characters. [2007 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200711.htm), [contemporary release coverage, Inside](https://www.inside-games.jp/article/2007/11/01/24711.html).
 
 Capcom's March 25, 2010 archived catalogue separately lists DoCoMo, au and SoftBank versions. It distinguishes monthly DoCoMo access from per-download au/SoftBank pricing. Exact initial au and SoftBank release days remain unchecked; their copyright years are not used as release dates. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325165049id_/http://www.capcom.co.jp/keitai/action/action37.html).
 
@@ -118,9 +145,7 @@ The report also says assigning a companion can trigger events. Its separate sect
 
 **Japanese title:** ブレスオブファイアIV 妖精たちと光のカギ
 
-**English gloss:** The Fairies and the Key of Light
-
-A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
+**Download:** none found, official or not. The [Keitai Archive](#downloads) does not list it.
 
 <!-- illustration:mobile-yosei-village -->
 ![The village that the player builds for the fairies: stone houses with red roofs, trees and broken fences. The orange square marks a place on the ground.](https://game.watch.impress.co.jp/docs/20081104/bof02.jpg)
@@ -129,6 +154,10 @@ A sequel to the mobile action RPG, adding fairy-town development alongside dunge
 
 Japanese i-mode / FOMA image published November 4, 2008. Capcom (game image); 滝沢修 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/20081104/bof02.htm).
 <!-- /illustration:mobile-yosei-village -->
+
+**English gloss:** The Fairies and the Key of Light
+
+A sequel to the mobile action RPG, adding fairy-town development alongside dungeon exploration. Capcom released it for i-mode on November 4, 2008, with FOMA 703i/903i-series and later compatibility subject to exclusions. GAME Watch's review identifies Capcom as developer and distributor. [Launch report by 滝沢修](https://game.watch.impress.co.jp/docs/20081104/bof.htm), [review by 日高文典](https://game.watch.impress.co.jp/docs/20081204/bof.htm).
 
 The May 21, 2009 GAME Watch digest separately records its EZweb release. This later carrier edition is kept under the same title. [2009 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digests/169814.html).
 
@@ -168,9 +197,7 @@ The launch story summary refers to eight Fairy Stones; the review describes ten.
 
 **Japanese title:** ブレスオブファイアIV 記憶の大樹
 
-**English gloss:** The Great Tree of Memory
-
-Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 as its scheduled distribution date. The story concerns restoring a withered world tree by recovering its gems. [April 28 report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/news/443123.html), [April 29 report by D, Inside](https://www.inside-games.jp/article/2011/04/29/48837.html).
+**Download:** none found, official or not. The [Keitai Archive](#downloads) does not list it.
 
 <!-- illustration:mobile-kioku-equipment -->
 ![The ring menu of リュウ (Ryu) with the カイザーリング. It raises HP from 4788 to 6224 and 賢さ (wisdom) from 179 to 214, and it stops all bad states.](https://asset.watch.impress.co.jp/img/gmw/docs/443/123/20.jpg)
@@ -179,6 +206,10 @@ Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 a
 
 Japanese i-mode announcement image published April 28, 2011. Capcom (game image); 石田賀津男 (report); GAME Watch / Impress (publication). Capturer not named. [Source](https://game.watch.impress.co.jp/docs/news/443123.html).
 <!-- /illustration:mobile-kioku-equipment -->
+
+**English gloss:** The Great Tree of Memory
+
+Capcom's third IV mobile action RPG was announced for i-mode, with May 2, 2011 as its scheduled distribution date. The story concerns restoring a withered world tree by recovering its gems. [April 28 report by 石田賀津男, GAME Watch](https://game.watch.impress.co.jp/docs/news/443123.html), [April 29 report by D, Inside](https://www.inside-games.jp/article/2011/04/29/48837.html).
 
 ### Equipment menu instruction
 
