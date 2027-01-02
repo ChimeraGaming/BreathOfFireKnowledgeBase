@@ -49,6 +49,8 @@ Guide scope matters: confirm platform, localization, optional-content coverage, 
 | Training, quick levels and rare items | [Training and rare items](training.md): a plan of masters for each hero, with pictures |
 | Character growth and lessons | [Masters](../masters/index.md): growth modifiers, lesson levels, recruitment checkpoints and source conflicts |
 | Getting past the bosses while staying at a low level | [Bosses at a low level](low-level-bosses.md): a plan for each boss, and who carries the items that raise a value |
+| How the small games are played | [Minigames step by step](minigames.md): chopping wood, the well, the crane, the floating platforms and more |
+| Small discoveries, names and challenges | [Little known facts](little-known-facts.md) |
 | Ryu's transformations | [Dragon transformations](../dragons/index.md): gene identifiers, attributed AP costs and named combinations |
 | Fishing and Giotto | [Fishing](../fishing/index.md): ranks, scoring, gear and trade-table scope |
 | Fairy Village | [Running the Faerie Village](../fairy-village/running.md), [village mechanics and research](../fairy-village/index.md) |

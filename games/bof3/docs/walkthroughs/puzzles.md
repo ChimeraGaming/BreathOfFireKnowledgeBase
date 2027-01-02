@@ -1,6 +1,6 @@
 # [32560] Puzzles and Hidden Ways
 
-How to get past the puzzles of Breath of Fire III, in the order of the story, with English pictures.
+How to get past the puzzles of Breath of Fire III, in the order of the story, with English pictures. Games that need timing or a steady hand are on [Minigames Step by Step](minigames.md).
 
 The directions come from the walkthrough of Almar's Guides: [Chapter 1](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/), [Chapter 2](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/), [Chapter 3](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/) and [Chapter 4](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/). We have not tried them ourselves. The words Repsol and AA under プラント (Plant) and the bridge of crates are the same in the [playthrough of Rabbi Raccoon](https://lparchive.org/Breath-of-Fire-III/).
 

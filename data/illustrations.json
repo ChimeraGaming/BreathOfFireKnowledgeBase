@@ -193784,5 +193784,488 @@
     ],
     "language": "english",
     "scene": "bof3-botaoka-boss-ammonite-in-32592-english"
+  },
+  {
+    "id": "bof3-journey-blocks-in-32574-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32574",
+    "title": "ガーランド moves the blocks",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235460",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 639,
+    "height": 399,
+    "alt": "ガーランド (Garr) pushes stone blocks in 天使の塔 (Angel Tower) to build a way across.",
+    "caption": "ガーランド (Garr) pushes stone blocks in 天使の塔 (Angel Tower) to build a way across.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天使の塔",
+      "ガーランド",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-blocks-in-32574-english"
+  },
+  {
+    "id": "bof3-journey-blocks-in-32574-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32574",
+    "title": "Garr moves the blocks",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/107-SLUS_004.22_21012013_191138_0043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr has pushed two stone blocks together in Angel Tower to build a way across.",
+    "caption": "Garr has pushed two stone blocks together in Angel Tower to build a way across.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Angel Tower",
+      "Garr",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-blocks-in-32574-english"
+  },
+  {
+    "id": "bof3-journey-salvage-in-32575-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "サルベージ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524605",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/809/",
+    "width": 638,
+    "height": 440,
+    "alt": "The チーフ (Foreman) and ガーランド (Garr) pull a machine out of the sea at 機械浜 (Steel Beach). A man with flags gives the signal. The text: \"What you will do now is salvage work...\"",
+    "caption": "The チーフ (Foreman) and ガーランド (Garr) pull a machine out of the sea at 機械浜 (Steel Beach). A man with flags gives the signal. The text: \"What you will do now is salvage work...\"",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "チーフ",
+      "ガーランド",
+      "ペコロス",
+      "機械浜"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-salvage-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-salvage-in-32575-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "Salvage",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/27-SLUS_004.22_29012013_113812_0231.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Foreman and Garr pull a machine out of the sea at Steel Beach. A man with flags gives the signal.",
+    "caption": "The Foreman and Garr pull a machine out of the sea at Steel Beach. A man with flags gives the signal.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "Foreman",
+      "Garr",
+      "Rei",
+      "Steel Beach"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-salvage-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-vinegar-in-32575-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "スーの水",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422896",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/820/",
+    "width": 639,
+    "height": 438,
+    "alt": "ガーランド (Garr) has drawn water from the well at the coffee shop. He gets スーの水 (vinegar) for it. リュウ (Ryu) and レイ (Rei) stand behind him.",
+    "caption": "ガーランド (Garr) has drawn water from the well at the coffee shop. He gets スーの水 (vinegar) for it. リュウ (Ryu) and レイ (Rei) stand behind him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "スーの水",
+      "ガーランド",
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-vinegar-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-vinegar-in-32575-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "Vinegar",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/92-SLUS_004.22_29012013_160950_0243.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "Garr has drawn water from the well at the Coffee Shop. He gets vinegar for it. Momo and Ryu stand behind him.",
+    "caption": "Garr has drawn water from the well at the Coffee Shop. He gets vinegar for it. Momo and Ryu stand behind him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "Vinegar",
+      "Garr",
+      "Momo",
+      "Ryu",
+      "Coffee Shop"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-vinegar-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-greenhouse-in-32575-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "Gas in the greenhouse",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312040",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 640,
+    "height": 384,
+    "alt": "リュウ (Ryu), モモ (Momo) and ペコロス (Peco) next to the greenhouse of プラント (Plant). Chrysm gas is leaking inside.",
+    "caption": "リュウ (Ryu), モモ (Momo) and ペコロス (Peco) next to the greenhouse of プラント (Plant). Chrysm gas is leaking inside.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "プラント",
+      "リュウ",
+      "モモ",
+      "ペコロス"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-greenhouse-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-greenhouse-in-32575-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "Gas in the greenhouse",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2015/31-SLUS_004.22_27012013_081500_0166.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2015/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu, Momo and Peco next to the greenhouse of the Plant. The green color is leaking chrysm gas.",
+    "caption": "Ryu, Momo and Peco next to the greenhouse of the Plant. The green color is leaking chrysm gas.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Plant",
+      "Ryu",
+      "Momo",
+      "Peco"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-greenhouse-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-crates-in-32575-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "The crane",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457396",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/828/",
+    "width": 640,
+    "height": 480,
+    "alt": "A crane moves a crate in the 黒い船 (Black Ship). The button on the right steers it.",
+    "caption": "A crane moves a crate in the 黒い船 (Black Ship). The button on the right steers it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "黒い船"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-crates-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-crates-in-32575-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32575",
+    "title": "The crane",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/15-SLUS_004.22_03022013_100022_0459.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "The last crate in the Black Ship stands far up on the others. The button on the right steers the crane.",
+    "caption": "The last crate in the Black Ship stands far up on the others. The button on the right steers the crane.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Black Ship"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-crates-in-32575-english"
+  },
+  {
+    "id": "bof3-journey-antenna-in-32576-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32576",
+    "title": "The antenna",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895423",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) at the controls of the antenna on top of the tower. ニーナ (Nina) waits, and モモ (Momo) comes up the ladder.",
+    "caption": "リュウ (Ryu) at the controls of the antenna on top of the tower. ニーナ (Nina) waits, and モモ (Momo) comes up the ladder.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-antenna-in-32576-english"
+  },
+  {
+    "id": "bof3-journey-antenna-in-32576-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32576",
+    "title": "The antenna",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/174-SLUS_004.22_03022013_144038_0660.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu and Momo at the controls of the antenna on top of the tower. The sign tells how to align the Portal Antenna.",
+    "caption": "Ryu and Momo at the controls of the antenna on top of the tower. The sign tells how to align the Portal Antenna.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Momo",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-antenna-in-32576-english"
+  },
+  {
+    "id": "bof3-journey-workbot-in-32576-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32576",
+    "title": "The robot in ファクトリー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504778",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.",
+    "caption": "リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ファクトリー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-workbot-in-32576-english"
+  },
+  {
+    "id": "bof3-journey-workbot-in-32576-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/minigames.md",
+    "section": "32576",
+    "title": "The Workbot in the Factory",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2020/117-SLUS_004.22_03022013_154029_0912.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2020/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu at the Workbot Control Panel in the Factory. The round robot at the top left moves when he moves.",
+    "caption": "Ryu at the Workbot Control Panel in the Factory. The round robot at the top left moves when he moves.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Workbot",
+      "Factory"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-workbot-in-32576-english"
+  },
+  {
+    "id": "bof3-labyrinth-play-tiamat-in-32595-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/little-known-facts.md",
+    "section": "32595",
+    "title": "ティアマト",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590388",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.",
+    "caption": "リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ティアマト",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-labyrinth-play-tiamat-in-32595-english"
+  },
+  {
+    "id": "bof3-labyrinth-play-tiamat-in-32595-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/little-known-facts.md",
+    "section": "32595",
+    "title": "Tiamat",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB_ZDN5ZjGFiZksP5B7ykwT92aVUveCClEqaI6sv5GrI68OcgyqMcnTM4DjlITd3Fz3o6hxUE6G4mu4czOI8LARLdFmvUKwjinupmfuESE3pW5tfwdvtV9N8wVBQQHsfJakbDjkBw1ko3WeQklq5kRBMjXiCWx1m3EBOgywjt5Tr7FH5yDSGeQWGmm/s1440/ULES00193_01067.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Ryu as Tiamat fights a FoulWeed and a Plant42. The rest of the party is inside him.",
+    "caption": "Ryu as Tiamat fights a FoulWeed and a Plant42. The rest of the party is inside him.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Tiamat",
+      "Ryu",
+      "FoulWeed",
+      "Plant42"
+    ],
+    "language": "english",
+    "scene": "bof3-labyrinth-play-tiamat-in-32595-english"
   }
 ]

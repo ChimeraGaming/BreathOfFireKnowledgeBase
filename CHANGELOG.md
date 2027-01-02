@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.269 - 2027-01-02
+
+- Added a page on how the minigames are played, and a page with little known facts, name origins and challenges, to Breath of Fire III.
+
 ## 0.3.268 - 2027-01-02
 
 - Added a page on the bosses at a low level to Breath of Fire III, and 47 text guides for Breath of Fire III, IV and Dragon Quarter as new resources.
