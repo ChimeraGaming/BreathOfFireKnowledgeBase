@@ -359,7 +359,11 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 | Place | One night |
 | --- | --- |
 | 共同体 (Faerie Village) | 10 zenny |
+| マクニール村 (McNeil Village) | 30 zenny |
 | プラント (Plant) | 30 zenny |
+| クリフ (Cliff) | 30 zenny |
+| オアシス (Oasis) | 30 zenny |
+| 関所 (Checkpoint) | 50 zenny |
 | ウインディア (Wyndia) | 50 zenny |
 | ラパラ (Rhapala) | 50 zenny |
 | 闘技場 (Arena) | 100 zenny |
@@ -372,7 +376,7 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Only a night at an inn brings back maximum HP that was lost in battle. A camp does not.
 
-Sources: the prices are from the [English guide of Jeroen Broks](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_5.txt), and the note on maximum HP is from the [guide of Fritz Fraundorf](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt). We have not compared the prices with the Japanese version.
+Sources: the prices are from the [English guide of Jeroen Broks](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_5.txt), and the note on maximum HP is from the [guide of Fritz Fraundorf](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt). The Japanese guide of [mobarpg](https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a23) has the same prices, and adds マクニール村, クリフ, オアシス and 関所.
 
 
 [Equipment and items](index.md) | [Weapons](weapons.md) | [Armor](armor.md) | [Items](list.md) | [Shops](shop-lists.md) | [Magic](../combat/spells.md) | [Master index](../master-index.md)

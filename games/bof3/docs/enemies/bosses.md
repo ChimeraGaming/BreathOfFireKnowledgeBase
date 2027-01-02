@@ -881,6 +881,11 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 **マジックマスター (ArchMage), without one.** リュウ (Ryu) turns into ウォリア (Warrior) with グロース (Gross), パワー and サンダー (Thunder), which absorbs lightning. He uses 気合ため (Focus) twice and then オーラスマッシュ, while the others defend. レイ (Rei) uses はいすいのじん in the third round, and everybody strikes in the fourth. Put on a new せいれい石 whenever one is used up.
 
+**Both of them, with a dragon.** DavidK519 beats them with レイ (Rei), リュウ (Ryu) and モモ (Momo) in チェーン, in [another English guide](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_21.txt). レイ (Rei) wears two いだてんのたび and uses 大防御 every round, so the formation never breaks. モモ (Momo) uses ハサート on レイ (Rei) at the start, and everybody soon has EX turns.
+
+- **マジックマスター (ArchMage):** モモ (Momo) wears せいれい石 and 雷のゆびわ. リュウ (Ryu) becomes カイザードラゴン with アンフィニ (Infinity), トランス and ライト (Radiance), and uses 気合ため in the first EX turn. In the second round he uses シャドウウォーク (Shadowwalk), and in the EX turn after it once more, while レイ (Rei) adds オーラスマッシュ and モモ (Momo) her strongest magic.
+- **バーサーカー (Berserkr):** モモ (Momo) wears ぐれんのゆびわ. リュウ (Ryu) joins パワー, フレイム (Flame) and プロテクト (Defender), which keeps the fire whip from hurting him. He uses 気合ため in the round and オーラスマッシュ in the EX turn, for about 2,000 each time. レイ (Rei) steals the ぶしんの小手 with ぶんどり (Pilfer) in his EX turns, and モモ (Momo) heals リュウ (Ryu). When バーサーカー (Berserkr) casts バーサーク (Berserk) on itself, finish it at once.
+
 **Almost every other boss, with レイ (Rei) doing the work.** At level 40 he wears スライサー (Slicer), いだてんのたび (Speed Boots), 夢のイヤリング (Dream Ring) and no armor at all. Each round he uses 大防御 (Resist), and in his EX turn あばれる (Blitz). When AP runs low he uses ねる (Snooze) in an EX turn. It gives back about 5 AP, and the ring keeps him awake. This works as long as he acts before the enemy, but not against バーサーカー (Berserkr) and マジックマスター (ArchMage).
 
 ## [31428] Tactics from the Japanese walkthrough

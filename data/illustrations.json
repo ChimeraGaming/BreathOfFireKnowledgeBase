@@ -195918,5 +195918,156 @@
     ],
     "language": "english",
     "scene": "bof3-monster-21-67-in-31463-english"
+  },
+  {
+    "id": "bof1-journey-string-in-11373-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11373",
+    "title": "さいふのひも",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9a89777d0f29d17fed2835fe132a3b05.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53658/",
+    "width": 256,
+    "height": 224,
+    "alt": "The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night. The text: \"Ah, this purse has a string... You got me there, ha ha ha.\"",
+    "caption": "The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night. The text: \"Ah, this purse has a string... You got me there, ha ha ha.\"",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "闇の町",
+      "宿屋"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-string-in-11373-english"
+  },
+  {
+    "id": "bof1-journey-string-in-11373-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/shops.md",
+    "section": "11373",
+    "title": "The string on the pouch",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2014/3-002.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2014/",
+    "width": 480,
+    "height": 320,
+    "alt": "The string on the Pouch stops the thief in the inn of Bleak.",
+    "caption": "The string on the Pouch stops the thief in the inn of Bleak.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Bleak",
+      "Pouch"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-string-in-11373-english"
+  },
+  {
+    "id": "bof2-rpgfan-town-shops-in-21345-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21345",
+    "title": "HomeTown gate",
+    "kind": "screenshot",
+    "imageUrl": "https://rpgkessaku.com/wp-content/uploads/2020/06/2020052823593700-80F923768D742848D9C9A08632967120.jpg",
+    "sourcePage": "https://rpgkessaku.com/jissenjyoho/bress2.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "At the gate of HomeTown, below the same INN and SHOP, a man says that he saw a stranger near フタビ山 to the south.",
+    "caption": "At the gate of HomeTown, below the same INN and SHOP, a man says that he saw a stranger near フタビ山 to the south.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "HomeTown",
+      "Inn",
+      "Shop",
+      "フタビ山"
+    ],
+    "language": "japanese",
+    "scene": "bof2-rpgfan-town-shops-in-21345-english"
+  },
+  {
+    "id": "bof2-rpgfan-town-shops-in-21345-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21345",
+    "title": "HomeTown",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.",
+    "caption": "Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Inn",
+      "Shop",
+      "HomeTown",
+      "Spar",
+      "Sten",
+      "Bow",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof2-rpgfan-town-shops-in-21345-english"
+  },
+  {
+    "id": "bof4-mini-informant-in-41478",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/shops.md",
+    "section": "41478",
+    "title": "The informant in Sarai",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/52-Breath_of_Fire_IV_00275.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "Nina asks the informant in front of the inn in サライの町 (Sarai) about sandflier parts.",
+    "caption": "Nina asks the informant in front of the inn in サライの町 (Sarai) about sandflier parts.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "settlements"
+    ],
+    "subjects": [
+      "Nina",
+      "サライの町",
+      "Sarai",
+      "Informant"
+    ],
+    "language": "english"
   }
 ]

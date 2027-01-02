@@ -4,7 +4,7 @@ Every shop of Breath of Fire II with its goods and prices, in Japanese and Engli
 
 Goods and prices come from [RRPG](https://rrpg.jp/breath_of_fire_2/shop.html), and the English names from [KWhazit](https://kwhazit.ucoz.net/trans/BoF2/genitem.html). Shops buy things for half of the price.
 
-Contents: [towns](#21341), [TownShip](#21342), [Manillo](#21343), [the medal game](#21344).
+Contents: [towns](#21341), [TownShip](#21342), [Manillo](#21343), [the medal game](#21344), [inns](#21345).
 
 ## [21341] Shops in the towns
 
@@ -206,5 +206,39 @@ English fan translation, shown in a playthrough; not the official English text. 
 | きょじんのたて (GiantSH) | Shield for ランド (Rand). There is no other way to get it |
 
 A medal flies to the board, and the prizes that lie between two medals are won, as in Othello. There are twelve medals. They lie in カペタン村 (Capitan), the room of ディース (Bleu), 音楽の国 (Tunlan), ガンツ (Guntz), ハイランド城 (Highfort, two), ナマンダ寺院 (Namanda), ウインディア城 (Windia Castle), the inn 祈りの宿, エブライ (Evrai) and in two chests in the sea. Those in ハイランド城 (Highfort) and エブライ (Evrai) can be missed. [RRPG, medals](https://rrpg.jp/breath_of_fire_2/medal.html).
+## [21345] What a night at the inn costs
+
+<!-- illustration:bof2-rpgfan-town-shops-in-21345-japanese -->
+![At the gate of HomeTown, below the same INN and SHOP, a man says that he saw a stranger near フタビ山 to the south.](https://rpgkessaku.com/wp-content/uploads/2020/06/2020052823593700-80F923768D742848D9C9A08632967120.jpg)
+
+*At the gate of HomeTown, below the same INN and SHOP, a man says that he saw a stranger near フタビ山 to the south.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress2.html).
+<!-- /illustration:bof2-rpgfan-town-shops-in-21345-japanese -->
+
+<!-- illustration:bof2-rpgfan-town-shops-in-21345-english -->
+![Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif)
+
+*Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-rpgfan-town-shops-in-21345-english -->
+
+| Place | One night |
+| --- | --- |
+| モトの町 (HomeTown) | 10 zenny |
+| コルセアの町 (Coursair) | 20 zenny |
+| ウインディア (Windia) | 30 zenny |
+| カペタン村 (Capitan) | 40 zenny |
+| スイマー城 (SimaFort) | 50 zenny |
+| ガンツ (Guntz) | 50 zenny |
+| 音楽の国 (Tunlan) | 50 zenny |
+| ハイランド城 (Highfort) | 10 zenny |
+| 青年の町, the town of youth in the mind of the 大賢樹 | Free |
+| ファマ村 (FarmTown) | 50 zenny |
+| ドラグニール (Dologany) | Free |
+
+Source: the Japanese guide of [mobarpg](https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22).
+
 
 [Equipment and items](index.md) | [Weapons](weapons.md) | [Armor](armor.md) | [Items](list.md) | [Shops](shops.md) | [Magic](../combat/spells.md) | [Master index](../master-index.md)

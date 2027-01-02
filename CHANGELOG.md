@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.278 - 2027-01-02
+
+- Added to Breath of Fire, II and IV: what a night at each inn costs. Four more inns are on the list of Breath of Fire III.
+- Added to Breath of Fire III: a way to beat ArchMage and Berserkr with a dragon.
+
 ## 0.3.277 - 2027-01-02
 
 - Added to Breath of Fire III: height, weight and likes of the heroes, the price of each inn, where each piece of music plays, and more ways to beat Berserkr and ArchMage.

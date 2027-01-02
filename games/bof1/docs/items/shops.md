@@ -6,7 +6,7 @@ The tables follow 攻略大作戦 ([shops](https://way78.com/sfc/1993/bof1/shop.
 
 The shops in ナナイおうこく (Nanai), トトールむら (Tuntar) and the two towns in dreams are only open for a part of the story, and so is the weapon shop in ひかりのまち (Auria). For weapon shop 2 in マッカ (Prima) the guide writes 30% more, but the prices are 10% above normal.
 
-Contents: [Flea Market](#11369), [Drogen to Tuntar](#11370), [Auria to Gant](#11371), [Gust to Carmen](#11372).
+Contents: [Flea Market](#11369), [Drogen to Tuntar](#11370), [Auria to Gant](#11371), [Gust to Carmen](#11372), [inns](#11373).
 
 ## [11369] The Flea Market
 
@@ -241,5 +241,44 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | Shop | Price | Goods |
 | --- | --- | --- |
 | Weapon shop | normal price | トライデントボウ (Tri-BW) 12,000, アイスネイル (IcyCW) 15,000, かえんのつるぎ (FlameSD) 20,000, かいらくレイピア (LoyalRP) 25,000, だいちのよろい (WorldAR) 12,000, ふはいのかぶと (PowerHT) 20,000, ホーリィシールド (MystSH) 20,000, すかしのふく (LightCL) 30,000 |
+## [11373] What a night at the inn costs
+
+<!-- illustration:bof1-journey-string-in-11373-japanese -->
+![The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night. The text: "Ah, this purse has a string... You got me there, ha ha ha."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9a89777d0f29d17fed2835fe132a3b05.png)
+
+*The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night. The text: "Ah, this purse has a string... You got me there, ha ha ha."*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
+<!-- /illustration:bof1-journey-string-in-11373-japanese -->
+
+<!-- illustration:bof1-journey-string-in-11373-english -->
+![The string on the Pouch stops the thief in the inn of Bleak.](https://lparchive.org/Breath-of-Fire/Update%2014/3-002.png)
+
+*The string on the Pouch stops the thief in the inn of Bleak.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2014/).
+<!-- /illustration:bof1-journey-string-in-11373-english -->
+
+| Place | One night |
+| --- | --- |
+| ウインディア (Winlan) | 80 zenny |
+| ロメロ村 (Romero) | 60 zenny |
+| タタール村 (Tantar) | 60 zenny |
+| トトール村 (Tuntar) | 59 zenny, one less than in Tantar |
+| カンタベル (Camlon) | 1 zenny |
+| 光の町 (Auria) | 200 zenny |
+| 闇の町 (Bleak) | Free, but 200 zenny are stolen in the night. A ひもつきさいふ (Pouch) stops the thief |
+| マッカ (Prima) | 300 zenny in the west, 200 zenny in the east |
+| ガンツ (Gant) | 50 zenny |
+| 風の村 (Gust) | 80 zenny |
+| 音楽の国 (Tunlan) | 300 zenny |
+| 夢の町 (Dream Town) | 10 zenny |
+| 春の村 (Spring) | 100 zenny |
+| 悪夢の町 (Mare Town) | 10 zenny |
+| チャム村 (Carmen) | 80 zenny |
+| 帝都 (Scande) | 400 zenny |
+
+Sources: the Japanese guide of [mobarpg](https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a2). The diaries of [ぽっぽブログ](https://studiopoppo.jp/poppoblog/game-play/52832/) give the same prices for every place but カンタベル and 闇の町, and tell the two inns of マッカ apart.
+
 
 [Weapons](weapons.md) | [Armor](armor.md) | [Items](list.md) | [Equipment and items](index.md) | [Master index](../master-index.md)

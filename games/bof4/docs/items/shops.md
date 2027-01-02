@@ -8,7 +8,7 @@ The Japanese list has another price for しずく in サライの町 (5), 皮よ
 
 What the マニーロ屋 (Manillo shops) want in fish is on [Trading fish](../playing/index.md#42302).
 
-Contents: [サライの町](#41451), [チャンバ](#41452), [キリア村](#41453), [セネスタ](#41454), [ハシビトの町](#41455), [アスタナ](#41456), [ルディア](#41457), [フーレンの里](#41458), [ウインディア](#41459), [チェクの村](#41460), [シェド](#41461), [シューク](#41462), [リプ](#41463), [コウシア村](#41464), [チクア村](#41465), [パウク村](#41466), [帝都](#41467), [妖精村](#41468), [捨てられた村](#41469).
+Contents: [inns](#41478), [サライの町](#41451), [チャンバ](#41452), [キリア村](#41453), [セネスタ](#41454), [ハシビトの町](#41455), [アスタナ](#41456), [ルディア](#41457), [フーレンの里](#41458), [ウインディア](#41459), [チェクの村](#41460), [シェド](#41461), [シューク](#41462), [リプ](#41463), [コウシア村](#41464), [チクア村](#41465), [パウク村](#41466), [帝都](#41467), [妖精村](#41468), [捨てられた村](#41469).
 
 ## [41451] サライの町 (Sarai)
 
@@ -619,5 +619,35 @@ Pictures from playthrough part [53](https://lparchive.org/Breath-of-Fire-IV/Upda
 | Shop | つまようじ | Toothpick | 20 |
 | Shop | おハシ | Chopsticks | 40 |
 | Shop | ストロー | Straw | 20 |
+## [41478] What a night at the inn costs
+
+<!-- illustration:bof4-mini-informant-in-41478 -->
+![Nina asks the informant in front of the inn in サライの町 (Sarai) about sandflier parts.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/52-Breath_of_Fire_IV_00275.jpg)
+
+*Nina asks the informant in front of the inn in サライの町 (Sarai) about sandflier parts.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-mini-informant-in-41478 -->
+
+| Place | One night |
+| --- | --- |
+| サライの町 (Sarai) | 30 zenny |
+| チャンバ (Chamba) | Free |
+| キリア村 (Kyria) | Free |
+| アスタナ (Astana) | 30 zenny |
+| シェド (Shyde) | 100 zenny |
+| フーレンの里 (Worent) | Free |
+| ウインディア (Wyndia) | 200 zenny |
+| チェクの村 (Chek) | Free |
+| シューク (Shikk) | 100 zenny |
+| リプ (Lyp) | 50 zenny |
+| チクア村 (Chiqua) | Free |
+| パウク村 (Pauk) | 100 zenny |
+| 帝都 (Chedo) | 30 zenny |
+
+A free night in a camp does as much as an inn, as long as nobody has lost maximum HP. That comes back only in a proper bed.
+
+Source: the [English guide of Happy Matt](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_13.txt), written from the Japanese version.
+
 
 [Weapons](weapons.md) | [Body armor](armor.md) | [Helmets, boots and accessories](accessories.md) | [Items and crafting](index.md) | [Master index](../master-index.md)
