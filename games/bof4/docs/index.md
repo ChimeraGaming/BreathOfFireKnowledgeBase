@@ -71,6 +71,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Character records and save containers | [Save data](save-data/index.md) |
 | Existing extraction and editing tools | [Development tools](tools/index.md) |
 | Evidence and open questions | [Research](research/index.md) |
+| The way through the game in order | [Walkthrough](playing/walkthrough.md) |
 | Masters, fish and treasure trades, faerie jobs, dragons and the smith | [Playing the Game](playing/index.md) |
 | Answers for the mini-games and puzzles, and what can be lost for good | [Mini-games and puzzles](playing/minigames.md) |
 | Profiles, starting values, Wills and magic of each member | [Characters](combat/characters.md) |
