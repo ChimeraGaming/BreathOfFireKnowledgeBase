@@ -420,6 +420,14 @@ Picture of the Game Boy Advance version, shown in a playthrough. Capcom (artwork
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
 <!-- /illustration:bof2-kiroe-240707-1-japanese -->
 
+<!-- illustration:bof2-book-gba -->
+![The painting for the Game Boy Advance version, with two parts of it shown larger. A green-haired figure with black wings floats above リュウ (Ryu) and his friends.](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-02.jpg)
+
+*The painting for the Game Boy Advance version, with two parts of it shown larger. A green-haired figure with black wings floats above リュウ (Ryu) and his friends.*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof2-book-gba -->
+
 The full pictures appear in the story, two of them at the end. Which one the player sees depends on the ending. See [The Journey, Part 6](../story/journey-6.md). [playthrough part 97](https://lparchive.org/Breath-of-Fire-II/Update%2097/).
 
 ## [21017] Larger pictures
@@ -455,7 +463,7 @@ Covers and release dates are on [Game versions](../releases/index.md). [playthro
 
 ## [21018] A sketch and drawings from the manual
 
-Dragnier has an official sketch of [リンプー (Katt)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/) and drawings from the Japanese manual. More small drawings in the same style are on the [Video Game Art Archive](https://videogameartarchive.com/tagged/breath+of+fire+ii).
+Dragnier has an official sketch of [リンプー (Katt)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/) and drawings from the Japanese manual. The rough sketches come from the [photo review of the English art book](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works). The book says that only details of Ryu changed from draft to final drawing. More small drawings in the same style are on the [Video Game Art Archive](https://videogameartarchive.com/tagged/breath+of+fire+ii).
 
 <!-- illustration:bof2-art-katt-sketch -->
 ![A pencil sketch of リンプー (Katt) with her staff across her shoulders. It has the pose of the finished drawing.](https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Rinpoo-Character-Sketch.png)
@@ -552,6 +560,14 @@ Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189250157491/chibi-artwork-from-breath-of-fire-ii-on-the).
 <!-- /illustration:bof2-art-small-fight -->
+
+<!-- illustration:bof2-book-sketches -->
+![Rough sketches of リュウ (Ryu), ニーナ (Nina) and ランド (Rand), each with a first draft beside the final drawing. Below are リンプー (Katt), ボッシュ (Bow) and ステン (Sten).](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-06.jpg)
+
+*Rough sketches of リュウ (Ryu), ニーナ (Nina) and ランド (Rand), each with a first draft beside the final drawing. Below are リンプー (Katt), ボッシュ (Bow) and ステン (Sten).*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof2-book-sketches -->
 
 - リンプー (Katt) goes back in part to a girl in the manga ウルフガイ (WolfGuy) of 1970. The girl is called フースー and can turn into a tiger.
 - Katt learns three strong spells early but has too little AP for them. The writer Makoto Ikehara explained that Katt admires wisdom and wants to be like ニーナ (Nina).

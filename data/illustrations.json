@@ -114591,6 +114591,92 @@
     "language": "none"
   },
   {
+    "id": "bof4-book-concept",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Concept art",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-09.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "Two pages of concept art. On the left the party rests between rocks. On the right is リュウ (Ryu), with a white-haired figure and two beasts in front of him.",
+    "caption": "Two pages of concept art. On the left the party rests between rocks. On the right is リュウ (Ryu), with a white-haired figure and two beasts in front of him.",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "party"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-book-backgrounds",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Towns and their people",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-11.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "Paintings of セネスタ (Synesta), ルディア (Ludia), フーレンの里 (Worent) and the castle of ウインディア (Wyndia), with people who live in the towns.",
+    "caption": "Paintings of セネスタ (Synesta), ルディア (Ludia), フーレンの里 (Worent) and the castle of ウインディア (Wyndia), with people who live in the towns.",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "settlements"
+    ],
+    "subjects": [
+      "セネスタ (Synesta)",
+      "ルディア (Ludia)",
+      "フーレンの里 (Worent)",
+      "ウインディア (Wyndia)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-book-sketches",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/index.md",
+    "section": "40005",
+    "title": "Rough sketches of people",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-12.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "Two pages with rough sketches of people, among them those of チャンバ (Chamba), キリア村 (Kyria) and the フーレン (Woren) tribes.",
+    "caption": "Two pages with rough sketches of people, among them those of チャンバ (Chamba), キリア村 (Kyria) and the フーレン (Woren) tribes.",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "チャンバ (Chamba)",
+      "キリア村 (Kyria)",
+      "フーレン (Woren)"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof4-memory-cray-joins",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/index.md",
@@ -154409,6 +154495,33 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-book-gba",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21016",
+    "title": "The painting for the Game Boy Advance",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-02.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "The painting for the Game Boy Advance version, with two parts of it shown larger. A green-haired figure with black wings floats above リュウ (Ryu) and his friends.",
+    "caption": "The painting for the Game Boy Advance version, with two parts of it shown larger. A green-haired figure with black wings floats above リュウ (Ryu) and his friends.",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "party"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof2-kiroe-240707-7-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/prologue.md",
@@ -161205,6 +161318,37 @@
     "language": "japanese"
   },
   {
+    "id": "bof2-book-sketches",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Rough sketches of the heroes",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-06.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "Rough sketches of リュウ (Ryu), ニーナ (Nina) and ランド (Rand), each with a first draft beside the final drawing. Below are リンプー (Katt), ボッシュ (Bow) and ステン (Sten).",
+    "caption": "Rough sketches of リュウ (Ryu), ニーナ (Nina) and ランド (Rand), each with a first draft beside the final drawing. Below are リンプー (Katt), ボッシュ (Bow) and ステン (Sten).",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "ランド (Rand)",
+      "リンプー (Katt)",
+      "ボッシュ (Bow)",
+      "ステン (Sten)"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof1-diff-gba-portraits-english",
     "gameId": "bof1",
     "file": "games/bof1/docs/versions/differences.md",
@@ -163370,6 +163514,64 @@
       "pendant",
       "sword",
       "dagger"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-book-sketches",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31015",
+    "title": "Rough sketches of bosses and places",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-08.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "On the left, bosses, with ミリア (Myria) in her monster form at the bottom. On the right, ダウナ鉱山 (Dauna Mine) above and the inside of Wyndia Castle below.",
+    "caption": "On the left, bosses, with ミリア (Myria) in her monster form at the bottom. On the right, ダウナ鉱山 (Dauna Mine) above and the inside of Wyndia Castle below.",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "locations"
+    ],
+    "subjects": [
+      "ミリア (Myria)",
+      "ダウナ鉱山 (Dauna Mine)",
+      "Wyndia Castle"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-book-monsters",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51067",
+    "title": "Two pages of monsters",
+    "kind": "photograph",
+    "imageUrl": "https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-14.jpg",
+    "sourcePage": "https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works",
+    "width": 500,
+    "height": 334,
+    "alt": "Drawings of monsters. On the left page are Nugget, Duke, Duke Lord and Cyclops. The blue ball with two eyes on the right is a kind of Goo.",
+    "caption": "Drawings of monsters. On the left page are Nugget, Duke, Duke Lord and Cyclops. The blue ball with two eyes on the right is a kind of Goo.",
+    "version": "Photo of the book Breath of Fire: Official Complete Works, English edition of 2014",
+    "credit": "Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Nugget",
+      "Duke",
+      "Duke Lord",
+      "Cyclops"
     ],
     "language": "none"
   }

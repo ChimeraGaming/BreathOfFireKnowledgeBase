@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.185 - 2027-01-02
+
+- Breath of Fire II, III, IV and V: seven photos of the official art book with rough sketches, concept art, towns and monsters.
+
 ## 0.3.184 - 2027-01-02
 
 - Breath of Fire II: 17 official Japanese pictures, among them the drawn world map, the page about the Dragon's Tear, named monsters, items and small drawings of the heroes.

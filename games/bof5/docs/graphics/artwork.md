@@ -2,7 +2,7 @@
 
 Official drawings and early sketches for Breath of Fire V: Dragon Quarter. Scintilla collected them as bonus art at the end of the playthrough parts at the Let's Play Archive. The source does not say in which book they were printed. Some pictures give away the story.
 
-Contents: [the party](#51061), [Rangers, トリニティ (Trinity) and others](#51062), [the Regents](#51063), [dragons and fights](#51064), [early sketches and unused places](#51065), [the early Nina](#51066).
+Contents: [the party](#51061), [Rangers, トリニティ (Trinity) and others](#51062), [the Regents](#51063), [dragons and fights](#51064), [early sketches and unused places](#51065), [the early Nina](#51066), [monsters](#51067).
 
 ## [51061] The party
 
@@ -479,5 +479,17 @@ Concept artwork on Dragnier; the page does not say where it was first printed. C
 - As the story took shape, Nina became a frail girl.
 - At one point Nina had black wings, as in [Breath of Fire II](../../../bof2/docs/assets/artwork.md#21018).
 - Nina is usually the one who talks, and リュウ (Ryu) the one who is silent. In this game it is the other way round.
+
+## [51067] Monsters
+
+The official art book has pages with drawings of monsters. This photo comes from a [photo review of the English art book](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works). The enemies of the game are on [Combat](../combat/index.md).
+
+<!-- illustration:bof5-book-monsters -->
+![Drawings of monsters. On the left page are Nugget, Duke, Duke Lord and Cyclops. The blue ball with two eyes on the right is a kind of Goo.](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-14.jpg)
+
+*Drawings of monsters. On the left page are Nugget, Duke, Duke Lord and Cyclops. The blue ball with two eyes on the right is a kind of Goo.*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof5-book-monsters -->
 
 [Graphics and model drawing](index.md) | [The journey](../story/journey.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

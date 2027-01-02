@@ -2,7 +2,7 @@
 
 This page shows official art of Breath of Fire III that is not on the page of the [characters](../characters/index.md#31107). It comes from the [artwork page of Dragnier](https://www.dragnier.net/breath-of-fire-iii-artwork/).
 
-Contents: [larger pictures](#31011), [dragons](#31012), [weapons](#31013), [armor, rings and other items](#31014).
+Contents: [larger pictures](#31011), [dragons](#31012), [weapons](#31013), [armor, rings and other items](#31014), [rough sketches](#31015).
 
 ## [31011] Larger pictures
 
@@ -274,5 +274,17 @@ Official artwork of the PlayStation version on Dragnier; the page does not say w
 <!-- /illustration:bof3-art-item-coupons -->
 
 Dragnier has one more drawing of a suit of armor with wings of gold, but does not know its name.
+
+## [31015] Rough sketches
+
+These are pages 86 and 87 of the official art book, from a [photo review of the English art book](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works). The book says that the face of ミリア (Myria) was carried over faithfully to the game. The pictures of Wyndia Castle show the great hall, the kitchen, the dungeon and, at the bottom right, the room of ニーナ (Nina).
+
+<!-- illustration:bof3-book-sketches -->
+![On the left, bosses, with ミリア (Myria) in her monster form at the bottom. On the right, ダウナ鉱山 (Dauna Mine) above and the inside of Wyndia Castle below.](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-08.jpg)
+
+*On the left, bosses, with ミリア (Myria) in her monster form at the bottom. On the right, ダウナ鉱山 (Dauna Mine) above and the inside of Wyndia Castle below.*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof3-book-sketches -->
 
 [Graphics and assets](index.md) | [Characters](../characters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

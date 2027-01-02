@@ -344,7 +344,7 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 
 ## [40005] Design sheets
 
-These sheets come from RPGFan's artwork gallery and show people of the towns. Some have handwritten notes in Japanese.
+These sheets come from RPGFan's artwork gallery and show people of the towns. Some have handwritten notes in Japanese. The photos of book pages come from a [photo review of the English art book](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
 
 <!-- illustration:bof4-design-01 -->
 ![Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch01.jpg)
@@ -433,6 +433,30 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-art-crater-dragon -->
+
+<!-- illustration:bof4-book-concept -->
+![Two pages of concept art. On the left the party rests between rocks. On the right is リュウ (Ryu), with a white-haired figure and two beasts in front of him.](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-09.jpg)
+
+*Two pages of concept art. On the left the party rests between rocks. On the right is リュウ (Ryu), with a white-haired figure and two beasts in front of him.*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof4-book-concept -->
+
+<!-- illustration:bof4-book-backgrounds -->
+![Paintings of セネスタ (Synesta), ルディア (Ludia), フーレンの里 (Worent) and the castle of ウインディア (Wyndia), with people who live in the towns.](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-11.jpg)
+
+*Paintings of セネスタ (Synesta), ルディア (Ludia), フーレンの里 (Worent) and the castle of ウインディア (Wyndia), with people who live in the towns.*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof4-book-backgrounds -->
+
+<!-- illustration:bof4-book-sketches -->
+![Two pages with rough sketches of people, among them those of チャンバ (Chamba), キリア村 (Kyria) and the フーレン (Woren) tribes.](https://www.parkablogs.com/sites/default/files/2014/breath-of-fire-12.jpg)
+
+*Two pages with rough sketches of people, among them those of チャンバ (Chamba), キリア村 (Kyria) and the フーレン (Woren) tribes.*
+
+Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
+<!-- /illustration:bof4-book-sketches -->
 
 RPGFan does not say when they were drawn, so we cannot tell how early they are. One note on the モグラ sheet says ちゅーんもモグラの亜種？にする, which means "make the ちゅーん a kind of mole too?". It is a question from the time when the people of the game were still being planned. The sheet with the heading セネスタ (Synesta) is under [character artwork](#40003).
 
