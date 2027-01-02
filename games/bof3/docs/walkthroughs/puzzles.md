@@ -368,5 +368,85 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 | The pond of メルリープ (Meryleep) | First help the faeries against the dolphin. Then knock the rock into the pond with ペコロス (Peco) |
 
 Sources: [chapter 1](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter1/) and [chapter 3](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter3/) of the walkthrough, and [How to Unlock Meryleep as a Master](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
+## [32565] The riddles of モモの塔 (Momo's Tower)
+
+**The chest under water outside.** Hit the crystal inside the tower with the magic of ニーナ (Nina). From then on there are 30 seconds to hit the four crystals around the chest. The water goes down, and the time that is left decides what the chest holds:
+
+| Seconds left | Chest |
+| --- | --- |
+| 6 or more | ひょうがのゆびわ (Ring of Ice) |
+| 5 | 知力の実 (Wisdom Fruit) |
+| Fewer than 5 | 純げんきだま (MultiVitamin) |
+
+Each of the three can be had once. Leave the tower, come back and finish with another time. RRPG says that the first one is hard, and that it can also be tried later.
+
+**The number panels beside the room with the explosion.** This is one order that works. The number tells when to step on the panel, and one panel is used two times:
+
+| Left | Second | Third | Right |
+| --- | --- | --- | --- |
+| 6 | 5 | 2 | 1 |
+| 7 | 4 and 8 | 3 | |
+| 10 | 9 | | 15 |
+| 11 | 12 | 13 | 14 |
+
+**The beams.** The magic of Nina on the crystal moves them. Red takes HP, blue takes AP and purple poisons. Watch that the beams do not hit リュウ (Ryu) and モモ (Momo). ([RRPG, chapter 2](https://rrpg.jp/breath_of_fire_3/chart_2.html))
+
+## [32566] Training ベイト (Beyd), and making シースー (Shisu)
+
+**Training.** A practice fight lasts up to 20 turns. What happens in it decides what ベイト (Beyd) gains:
+
+| In the fight | Gain |
+| --- | --- |
+| Damage he takes | Maximum HP |
+| Damage he deals | Attack, at least 2 even if he deals none |
+| Times he defends | Defense |
+
+RRPG gives him weak armor first and beats him at once with the strongest attack, several times, until his HP are high. Then he gets the good armor back for the duel. In the duel, ジグ (Zig) always looks away in the turn after a critical hit. Heal Beyd in that time first and attack Zig afterwards, because damage makes him look back. ([RRPG, chapter 3](https://rrpg.jp/breath_of_fire_3/chart_3.html))
+
+**Shisu.** The best mix is 10 parts fish, 8 parts rice, 2 parts water and 4 parts サビ草 (Horseradish). The size of the slice follows the largest シオタ (Mackerel) you have caught. Each squeeze makes the rice smaller, and two squeezes are best. With a Mackerel of size 70, RRPG used 15 rice, 3 water and 7 Horseradish and got the best thanks, a シャーマンリング (Shaman'sRing). ([RRPG, chapter 5](https://rrpg.jp/breath_of_fire_3/chart_5.html))
+
+## [32567] 鉄塔 (Antenna Tower), ファクトリー (Factory) and the desert
+
+**The three switches of the tower.** Each one opens another way:
+
+1. East switch: 時の砂 (Hourglass) behind the east door.
+2. South switch: しっこくのつえ (LacquerStaff) behind the south door.
+3. North switch: cross the bar from the raised part in the west to reach the next floor.
+
+**The moving plates of the tower.** Move the north plate to the lower left, then the west plate to the lower right. Move the south plate to the upper right, upper left, lower left and then the center.
+
+**The first electric floor of the Factory.** The levers go back after a while. Pull the first lever, go on and wait a little before the second. Pull the second and then quickly the first again, and run through before the block rises.
+
+**The robot of the Factory.** It moves together with リュウ (Ryu) once the control panel is on. These steps bring it to its three levers. RRPG ends each row with "Ｂ", which seems to stand for pulling the lever.
+
+| Lever | Steps |
+| --- | --- |
+| 1 | Down, down, right, up, up, down, left, left, down, left |
+| 2 | Up, right, up, up, right, right, left, left, left |
+| 3 | Up, up, left |
+
+**死せる砂漠 (Desert of Death).** RRPG finds this way the simplest: walk northeast for four nights, toward the star called にせの北星 (false north star). Then walk north, toward 北の大星 (great star of the north). Within one night the party climbs a dune and meets マンモ (Manmo). After a fight or a camp the party may face another way, so check both stars again. ([RRPG, chapter 6](https://rrpg.jp/breath_of_fire_3/chart_6.html))
+
+## [32568] ミリア (Station Myria), and the way through the mind
+
+**The shock panels of ラボラトリー (Laboratory).** A square is safe if it shows neither plus nor minus, or one of each on top of each other. RRPG sets the three panels like this:
+
+| Panel | Setting |
+| --- | --- |
+| Left | The plus of the top row on the fourth square from the right |
+| Middle | The plus of the bottom row on the third square from the right |
+| Right | The plus of the bottom row on the third square from the right |
+
+The damage is small, so walking through also works.
+
+**心の中 (in the mind).** リュウ (Ryu) walks alone here:
+
+1. Go to the upper left and hear the voice of ニーナ (Nina). Speak to the dragon statue and turn back.
+2. Hear the voice of レイ (Rei) and go to the upper left. Speak to the dragon statue and wait there for a while.
+3. Hear the voice of モモ (Momo) and step into the warp.
+4. Follow the way, which has almost no side paths. Hear ガーランド (Garr) and ペコロス (Peco), and step into the next warp.
+5. Hear the voice of Ryu himself. The fight with ヘルライダー (Arwan) follows.
+
+**The last way down.** At the forks go upper right, upper left and lower left. Among the samples go upper left, upper left again, and then always upper right. This way meets only [samples](../enemies/bosses.md#31437) 8 and 100 to 102. Near the door at the end are the last diary for saving and a bed. ([RRPG, chapter 7](https://rrpg.jp/breath_of_fire_3/chart_7.html))
 
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Training and rare items](training.md) | [Guests from other Capcom games](guests.md) | [Treasure](../items/treasure.md) | [Bosses](../enemies/bosses.md) | [Master index](../master-index.md)

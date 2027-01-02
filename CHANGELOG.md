@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.208 - 2027-01-02
+
+- Breath of Fire III: added solutions for the riddles of Momo's Tower, the Antenna Tower, the Factory, the Laboratory and the way through the mind, how Beyd's training works, and the best mix for Shisu.
+
 ## 0.3.207 - 2027-01-02
 
 - Breath of Fire III: list all seventeen fishing places with their fish, and the largest size, the points and the lures of each fish.
