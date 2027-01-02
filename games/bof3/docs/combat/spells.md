@@ -76,6 +76,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2025/).
 <!-- /illustration:bof3-gear-garr-inferno -->
 
+<!-- illustration:bof3-sfc2020-manual-attack-magic-japanese -->
+![The attack magic in the manual of the first Japanese edition: AP, element, one or all enemies, and the damage to expect. The colors stand for the elements, such as red for fire and light blue for ice.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/6b/0b/j/o0720128014822874824.jpg)
+
+*The attack magic in the manual of the first Japanese edition: AP, element, one or all enemies, and the damage to expect. The colors stand for the elements, such as red for fire and light blue for ice.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-attack-magic-japanese -->
+
 | Japanese | English | AP | Effect | Level |
 | --- | --- | --- | --- | --- |
 | パダム | Flare | 2 | fire on one enemy | Garr 13 |
@@ -103,6 +111,21 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 | アイスブレス | Icebreath | 4 | ice on all enemies, stronger with more HP left | Peco 30 |
 | 炎のやり | Pyrokinesis | 1 | fire on one enemy | Garr 13 |
 | 会心撃 | Gambit | 0 | always a critical hit if it hits, but it often misses | Garr 21 |
+
+**What the Japanese manual says.** It gives the damage to expect, always with the word 程度, "about":
+
+| About | Magic |
+| --- | --- |
+| 10 | パダム (Flare), レイガ (Frost) |
+| 15 | バル (Jolt) |
+| 20 | パダーマ (Fireblast), シェーザ (Cyclone) |
+| 30 | ババル (Lightning), シェザーガ (Typhoon), メガ (Simoon) |
+| 35 | ガダブレダ (Quake) |
+| 40 | パドラーマ (Inferno), レイギル (Iceblast), グレイゴル (Blizzard) |
+| 60 | ドメガ (Sirocco), メコム (Ragnarok) |
+| 100 | バルハラー (Myollnir) |
+
+It calls メコム an attack with meteorites and its element physical. Source: [photos of the manual](https://ameblo.jp/sfc-2020/entry-12626532436.html) by the player sfc-2020.
 
 ## [31219] Healing
 
@@ -140,6 +163,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
 <!-- /illustration:bof3-gap-l10-14-in-31219-japanese -->
 
+<!-- illustration:bof3-sfc2020-manual-healing-magic-japanese -->
+![The healing magic on page 34 of the manual of the first Japanese edition: AP, element, one or all members, and the effect.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/37/59/j/o0720128014822874812.jpg)
+
+*The healing magic on page 34 of the manual of the first Japanese edition: AP, element, one or all members, and the effect.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-healing-magic-japanese -->
+
 | Japanese | English | AP | Effect | Level |
 | --- | --- | --- | --- | --- |
 | リリフ | Heal | 4 | some HP of one member | Ryu 1, Momo 10 |
@@ -153,6 +184,8 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 | リバルラ | Resurrect | 20 | revives one member with full HP | Ryu 31 |
 | レクタ | Drain | 3 | takes HP from one enemy | Nina 18 |
 | マレクタ | Leech Power | 0 | takes AP from one enemy | Nina 23 |
+
+**What the Japanese manual says.** リリフ (Heal) gives back 20 HP, アプリフ (Rejuvenate) 40 and トプリフ (Restore) 100. リフラル (Vitalize) gives 40 HP to everybody and リフレスト (Vigor) 100. リバル (Raise Dead) works three times out of four and gives a quarter of the full HP. レクタ (Drain) takes 20% of the HP of an enemy, and マレクタ (Leech Power) 20% of its AP. Source: [photos of the manual](https://ameblo.jp/sfc-2020/entry-12626532436.html) by the player sfc-2020.
 
 ## [31239] Support
 
@@ -174,6 +207,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
 <!-- /illustration:bof3-gear-ryu-protect-in-31239-japanese -->
 
+<!-- illustration:bof3-sfc2020-manual-support-magic-japanese -->
+![The support magic on page 35 of the manual of the first Japanese edition. リュウ (Ryu) and ニーナ (Nina) stand above the table.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/bb/10/j/o0720128014822874816.jpg)
+
+*The support magic on page 35 of the manual of the first Japanese edition. リュウ (Ryu) and ニーナ (Nina) stand above the table.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-support-magic-japanese -->
+
 | Japanese | English | AP | Effect | Level |
 | --- | --- | --- | --- | --- |
 | ストール | Blunt | 1 | lowers attack of one enemy | Nina 9 |
@@ -191,5 +232,18 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 | うらない | Foretell | 0 | foretells the battle | Momo 10 |
 | 毒ブレス | Venom Breath | 3 | poisons all enemies | Peco 17 |
 | スイートブレス | Dream Breath | 3 | puts all enemies to sleep | Peco 10 |
+**What the Japanese manual says.** These changes last until the end of the battle:
+
+| Magic | Change |
+| --- | --- |
+| カテクト (Protect), ミカテクト (Shield) | Defense up by 20% |
+| ギガート (Might) | Attack up by 25% |
+| ハサート (Speed) | Agility up by 50% |
+| ストール (Blunt) | Attack of the enemy down by 10% |
+| ディル (Weaken) | Defense of the enemy down by 50% |
+| ダール (Slow) | Agility of the enemy down by 50% |
+
+Barrier halves all damage that is not physical. Source: [photos of the manual](https://ameblo.jp/sfc-2020/entry-12626532436.html) by the player sfc-2020.
+
 
 [Equipment and items](../items/index.md) | [Weapons](../items/weapons.md) | [Armor](../items/armor.md) | [Items](../items/list.md) | [Shops](../items/shop-lists.md) | [Magic](spells.md) | [Master index](../master-index.md)

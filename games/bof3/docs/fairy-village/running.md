@@ -38,6 +38,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-labyrinth-village-board-in-31857-english -->
 
+<!-- illustration:bof3-sfc2020-village-starved-japanese -->
+![The board of the 共同体 (Faerie Village) under the title 人口変動, changes in the population: one faerie, ツォレルン, has died because there was not enough food.](https://stat.ameba.jp/user_images/20201002/21/sfc-2020/08/81/j/o1080060814828788384.jpg)
+
+*The board of the 共同体 (Faerie Village) under the title 人口変動, changes in the population: one faerie, ツォレルン, has died because there was not enough food.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 レイよ虎になれ‼). [Source](https://ameblo.jp/sfc-2020/entry-12629018927.html).
+<!-- /illustration:bof3-sfc2020-village-starved-japanese -->
+
 Talk to the faerie in front of the small house to open the work board. Put the faeries on 狩り (Hunt), 開拓 (Clear), 建築 (Build) or a room. The wooden board near the entrance tells what has changed since the last visit.
 
 **Time passes only with battles.** Battles that the party runs away from [count too](gifts.md#31804). Nothing happens during a visit.

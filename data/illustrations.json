@@ -108420,6 +108420,35 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-shop-kombinat-japanese",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "The shop of コンビナート",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201005/20/sfc-2020/d4/80/j/o1080060814830399874.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12629639389.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The shop of コンビナート (Kombinat) at its full prices: ヒートショーテル (Heat Shotel), power 76 and weight 3, costs 9,500 zenny.",
+    "caption": "The shop of コンビナート (Kombinat) at its full prices: ヒートショーテル (Heat Shotel), power 76 and weight 3, costs 9,500 zenny.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 新大陸に到着‼神の見ぬ大地⁉).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "コンビナート",
+      "ヒートショーテル"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gear-kombinat-shop"
+  },
+  {
     "id": "bof3-gear-kombinat-shop",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/shop-lists.md",
@@ -108444,7 +108473,8 @@
     "subjects": [
       "The weapon shop of Kombinat"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gear-kombinat-shop"
   },
   {
     "id": "bof3-gear-dragnier-shop",
@@ -108474,6 +108504,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-shop-caer-xhan-japanese",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "The shop of 古の都",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201008/21/sfc-2020/82/85/j/o1080060814831894579.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630279548.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The weapon shop of 古の都 (Caer Xhan) at its full prices: ふはいの剣 (SeekingSword), power 110 and weight 2, costs 20,000 zenny. The line above says that the power of heroes lives in it.",
+    "caption": "The weapon shop of 古の都 (Caer Xhan) at its full prices: ふはいの剣 (SeekingSword), power 110 and weight 2, costs 20,000 zenny. The line above says that the power of heroes lives in it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 古の都…ミリアを倒すため).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "古の都",
+      "ふはいの剣"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gear-caer-xhan-shop"
+  },
+  {
     "id": "bof3-gear-caer-xhan-shop",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/shop-lists.md",
@@ -108498,7 +108557,8 @@
     "subjects": [
       "The weapon shop of Caer Xhan"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gear-caer-xhan-shop"
   },
   {
     "id": "bof3-gear-angler-rod-in-31384-japanese",
@@ -108557,6 +108617,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-shop-village-weapons-japanese",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31384",
+    "title": "The weapon shop of the 共同体",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201007/22/sfc-2020/7d/e3/j/o1080060814831463132.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630090034.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The weapon shop for ability in the 共同体 (Faerie Village). ウロボロス (Ouroboros), power 80 and weight 5, raises magic power and costs 22,000 zenny, more than the 9,872 that リュウ (Ryu) has.",
+    "caption": "The weapon shop for ability in the 共同体 (Faerie Village). ウロボロス (Ouroboros), power 80 and weight 5, raises magic power and costs 22,000 zenny, more than the 9,872 that リュウ (Ryu) has.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 死せぬ砂漠へ‼果てしない砂漠の旅).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "共同体",
+      "ウロボロス"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gear-village-weapons"
+  },
+  {
     "id": "bof3-gear-village-weapons",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/shop-lists.md",
@@ -108582,7 +108671,8 @@
     "subjects": [
       "The weapon shop of the Faerie Village"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-gear-village-weapons"
   },
   {
     "id": "bof3-gear-village-handyman",
@@ -180336,6 +180426,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-beyd-result-japanese",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32566",
+    "title": "The result of a training",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200928/16/sfc-2020/b0/3b/j/o1080060814826587246.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12628060216.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The result after one training with ベイト (Beyd): 2 blocks gave 2 defense, 301 points of damage received gave 15 HP, and 9 points of damage dealt gave 2 attack.",
+    "caption": "The result after one training with ベイト (Beyd): 2 blocks gave 2 defense, 301 points of damage received gave 15 HP, and 9 points of damage dealt gave 2 attack.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 ベイトの愛のプロポーズ大作戦指導⁉).",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "ベイト",
+      "training result"
+    ],
+    "language": "japanese",
+    "scene": "bof3-beyd-results"
+  },
+  {
     "id": "bof3-beyd-results",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -180362,7 +180480,8 @@
       "training",
       "results"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-beyd-results"
   },
   {
     "id": "bof3-shisu-kimiko",
@@ -197890,6 +198009,653 @@
       "リュウ",
       "ティーポ",
       "back of the box"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-box-front-japanese",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30321",
+    "title": "Front of the first Japanese box",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/3e/b4/j/o1080060814822874770.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The front of the first Japanese box from 1997: リュウ (Ryu) with his sword, ニーナ (Nina) with open wings, レイ (Rei) in front and ガーランド (Garr) behind them, before a wide valley.",
+    "caption": "The front of the first Japanese box from 1997: リュウ (Ryu) with his sword, ニーナ (Nina) with open wings, レイ (Rei) in front and ガーランド (Garr) behind them, before a wide valley.",
+    "version": "Japanese PlayStation version; photo of the box",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "technical",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "first edition"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-box-back-japanese",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30321",
+    "title": "Back of the first Japanese box",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/06/d9/j/o1080060814822874777.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The back of the first Japanese box. The red line says that with the awakening of the dragon the fate of each of them began to move.",
+    "caption": "The back of the first Japanese box. The red line says that with the awakening of the dragon the fate of each of them began to move.",
+    "version": "Japanese PlayStation version; photo of the box",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "first edition",
+      "back of the box"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-box-contents-japanese",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30321",
+    "title": "What came in the first Japanese box",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/b9/c8/j/o1080060814822874769.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "In the first Japanese box: the red manual, a survey card addressed to Capcom in Osaka, and the spine card with the words 竜に捧げる, \"dedicated to the dragon\", the number SLPS 00990 and the price of 5,800 yen.",
+    "caption": "In the first Japanese box: the red manual, a survey card addressed to Capcom in Osaka, and the spine card with the words 竜に捧げる, \"dedicated to the dragon\", the number SLPS 00990 and the price of 5,800 yen.",
+    "version": "Japanese PlayStation version; photo of the contents of the box",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "manual",
+      "spine card",
+      "survey card"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-cd-flyer-japanese",
+    "file": "games/bof3/docs/releases/books-and-music.md",
+    "section": "30343",
+    "title": "Flyer for the two CDs",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/45/3b/j/o1080060814822874780.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The flyer in the game box for the two CDs, with ニーナ (Nina) as an adult and as a child. Left the soundtrack for September 19, right the drama album for October 17. The large words speak of precious music and a drama of fantasy.",
+    "caption": "The flyer in the game box for the two CDs, with ニーナ (Nina) as an adult and as a child. Left the soundtrack for September 19, right the drama album for October 17. The large words speak of precious music and a drama of fantasy.",
+    "version": "Japanese PlayStation version; photo of the flyer",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "technical",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "soundtrack",
+      "drama CD"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-ryu-nina-japanese",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "リュウ and ニーナ in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/1c/98/j/o1080060814822874785.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "リュウ (Ryu) and ニーナ (Nina) in the manual of the first Japanese edition from 1997. It has the same texts and field actions, with other small pictures.",
+    "caption": "リュウ (Ryu) and ニーナ (Nina) in the manual of the first Japanese edition from 1997. It has the same texts and field actions, with other small pictures.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-teepo-rei-peco-japanese",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "ティーポ, レイ and ペコロス in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/9f/14/j/o1080060814822874790.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "ティーポ (Teepo), レイ (Rei) and ペコロス (Peco) in the manual of the first Japanese edition. レイ stands in the fold between the two pages.",
+    "caption": "ティーポ (Teepo), レイ (Rei) and ペコロス (Peco) in the manual of the first Japanese edition. レイ stands in the fold between the two pages.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ",
+      "ペコロス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-momo-garr-japanese",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "モモ and ガーランド in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/06/cd/j/o1080060814822874802.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "モモ (Momo) with ハニー (Honey), and ガーランド (Garr), on pages 30 and 31 of the manual of the first Japanese edition. In the small picture ガーランド pushes a large block.",
+    "caption": "モモ (Momo) with ハニー (Honey), and ガーランド (Garr), on pages 30 and 31 of the manual of the first Japanese edition. In the small picture ガーランド pushes a large block.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "モモ",
+      "ガーランド",
+      "ハニー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-kick-sign-japanese",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31101",
+    "title": "The sign about kicking and cutting",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200923/20/sfc-2020/ad/f3/j/o1080060814824141995.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12627043448.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "ティーポ (Teepo) and リュウ (Ryu) read a sign by the path. It asks people not to kick or cut things without need. Those are the field actions of these two.",
+    "caption": "ティーポ (Teepo) and リュウ (Ryu) read a sign by the path. It asks people not to kick or cut things without need. Those are the field actions of these two.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 マクニールの屋敷‼).",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ティーポ",
+      "リュウ",
+      "field action"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-attack-magic-japanese",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31209",
+    "title": "Attack magic in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/6b/0b/j/o0720128014822874824.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 720,
+    "height": 1280,
+    "alt": "The attack magic in the manual of the first Japanese edition: AP, element, one or all enemies, and the damage to expect. The colors stand for the elements, such as red for fire and light blue for ice.",
+    "caption": "The attack magic in the manual of the first Japanese edition: AP, element, one or all enemies, and the damage to expect. The colors stand for the elements, such as red for fire and light blue for ice.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "attack magic",
+      "manual"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-healing-magic-japanese",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31219",
+    "title": "Healing magic in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/37/59/j/o0720128014822874812.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 720,
+    "height": 1280,
+    "alt": "The healing magic on page 34 of the manual of the first Japanese edition: AP, element, one or all members, and the effect.",
+    "caption": "The healing magic on page 34 of the manual of the first Japanese edition: AP, element, one or all members, and the effect.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "healing magic",
+      "manual"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-support-magic-japanese",
+    "file": "games/bof3/docs/combat/spells.md",
+    "section": "31239",
+    "title": "Support magic in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/bb/10/j/o0720128014822874816.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 720,
+    "height": 1280,
+    "alt": "The support magic on page 35 of the manual of the first Japanese edition. リュウ (Ryu) and ニーナ (Nina) stand above the table.",
+    "caption": "The support magic on page 35 of the manual of the first Japanese edition. リュウ (Ryu) and ニーナ (Nina) stand above the table.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "support magic",
+      "manual"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-manual-horse-brothers-japanese",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31422",
+    "title": "バリオ and サント in the first manual",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200921/16/sfc-2020/38/e6/j/o0720128014822874795.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626532436.html",
+    "width": 720,
+    "height": 1280,
+    "alt": "Page 33 of the manual of the first Japanese edition. Above are ハレモノグミ, メイジグミ and めだまグミ. Below are the horse brothers, leaders in a secret organization around ウィンディア (Wyndia): the calm and clever バリオ (Balio) and his somewhat foolish younger brother サント (Sunder). They bear リュウ (Ryu) a grudge and hunt him.",
+    "caption": "Page 33 of the manual of the first Japanese edition. Above are ハレモノグミ, メイジグミ and めだまグミ. Below are the horse brothers, leaders in a secret organization around ウィンディア (Wyndia): the calm and clever バリオ (Balio) and his somewhat foolish younger brother サント (Sunder). They bear リュウ (Ryu) a grudge and hunt him.",
+    "version": "Japanese PlayStation version; photo of the manual",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼).",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "バリオ",
+      "サント",
+      "めだまグミ",
+      "manual"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-tower-outside-japanese",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "Outside the tower",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200926/16/sfc-2020/e4/a9/j/o1080060814825538945.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12627633227.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "Outside モモの塔 (Momo's Tower): リュウ (Ryu) between the merchant and the water, with one of the purple crystals at the edge.",
+    "caption": "Outside モモの塔 (Momo's Tower): リュウ (Ryu) between the merchant and the water, with one of the purple crystals at the edge.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼).",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "モモの塔",
+      "リュウ",
+      "crystal"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-tower-crystal-japanese",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The crystal inside the tower",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200926/16/sfc-2020/41/74/j/o1080060814825538948.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12627633227.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The purple crystal inside モモの塔 (Momo's Tower), with リュウ (Ryu) and ニーナ (Nina) before it. Stairs lead down into the water.",
+    "caption": "The purple crystal inside モモの塔 (Momo's Tower), with リュウ (Ryu) and ニーナ (Nina) before it. Stairs lead down into the water.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼).",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "モモの塔",
+      "ニーナ",
+      "crystal inside"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-tower-cubes-japanese",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The colored cubes in the tower",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200926/16/sfc-2020/00/43/j/o1080060814825538960.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12627633227.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "モモ (Momo), リュウ (Ryu) and ニーナ (Nina) among the colored cubes in モモの塔 (Momo's Tower). The text: \"This looks like a switch. Push it?\"",
+    "caption": "モモ (Momo), リュウ (Ryu) and ニーナ (Nina) among the colored cubes in モモの塔 (Momo's Tower). The text: \"This looks like a switch. Push it?\"",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼).",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "モモの塔",
+      "モモ",
+      "switch"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-tower-beam-japanese",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The beam in the tower",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200926/16/sfc-2020/6e/0d/j/o1080060814825538968.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12627633227.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "A beam crosses the corridor of モモの塔 (Momo's Tower), and the crystal on the rail below it glows. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) stand before it.",
+    "caption": "A beam crosses the corridor of モモの塔 (Momo's Tower), and the crystal on the rail below it glows. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) stand before it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼).",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "モモの塔",
+      "モモ",
+      "beam"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-shop-mcneil-japanese",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31380",
+    "title": "The item shop of マクニール村",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200923/15/sfc-2020/2e/69/j/o1080060814824005858.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12626990432.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The item shop of マクニール村 (McNeil) with its eleven goods, from 薬草 (Healing Herb) for 10 zenny to シンカー (Sinker) for 20. The line above says that the lure is used for fishing. リュウ (Ryu) has 4 zenny.",
+    "caption": "The item shop of マクニール村 (McNeil) with its eleven goods, from 薬草 (Healing Herb) for 10 zenny to シンカー (Sinker) for 20. The line above says that the lure is used for fishing. リュウ (Ryu) has 4 zenny.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 ゾロっとゾロリ⁉).",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "マクニール村",
+      "item shop"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-shop-rhapala-japanese",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31382",
+    "title": "The weapon shop of ラパラ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200928/16/sfc-2020/56/fa/j/o1080060814826587228.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12628060216.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The weapon and armor shop of ラパラ (Rhapala). フレイムゴースト (Flame Chrysm) costs 500 zenny and has power 50, weight 1 and the element of fire.",
+    "caption": "The weapon and armor shop of ラパラ (Rhapala). フレイムゴースト (Flame Chrysm) costs 500 zenny and has power 50, weight 1 and the element of fire.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 ベイトの愛のプロポーズ大作戦指導⁉).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "ラパラ",
+      "weapon shop"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-dirty-rags-japanese",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31375",
+    "title": "An explorer brings きたないぬのきれ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201007/22/sfc-2020/a2/a5/j/o1080060814831463136.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630090034.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "A faerie explorer shows レイ (Rei) what she got on this expedition: きたないぬのきれ (Dirty Rags). The antique shop pays 1,500 zenny for it.",
+    "caption": "A faerie explorer shows レイ (Rei) what she got on this expedition: きたないぬのきれ (Dirty Rags). The antique shop pays 1,500 zenny for it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 死せぬ砂漠へ‼果てしない砂漠の旅).",
+    "topics": [
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "共同体",
+      "きたないぬのきれ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-village-starved-japanese",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31857",
+    "title": "The board tells of a death",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201002/21/sfc-2020/08/81/j/o1080060814828788384.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12629018927.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The board of the 共同体 (Faerie Village) under the title 人口変動, changes in the population: one faerie, ツォレルン, has died because there was not enough food.",
+    "caption": "The board of the 共同体 (Faerie Village) under the title 人口変動, changes in the population: one faerie, ツォレルン, has died because there was not enough food.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 レイよ虎になれ‼).",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "共同体",
+      "board",
+      "food"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-gold-egg-japanese",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31439",
+    "title": "きんのたまご behind its shield",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201009/14/sfc-2020/39/79/j/o1080060814832173906.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630279548.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "きんのたまご (Gold Egg), a row of golden eggs, sits behind a green shield, facing レイ (Rei), リュウ (Ryu) and ニーナ (Nina).",
+    "caption": "きんのたまご (Gold Egg), a row of golden eggs, sits behind a green shield, facing レイ (Rei), リュウ (Ryu) and ニーナ (Nina).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 古の都…ミリアを倒すため).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "きんのたまご",
+      "shield"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-wraith-barrier-japanese",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31447",
+    "title": "ガードソウル loses a barrier",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201010/17/sfc-2020/99/32/j/o1080060814832723143.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630640547.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "Two ガードソウル (Wraith) face ニーナ (Nina), リュウ (Ryu) and レイ (Rei). The line says that the barrier against lightning is gone. From now on lightning hurts that one.",
+    "caption": "Two ガードソウル (Wraith) face ニーナ (Nina), リュウ (Ryu) and レイ (Rei). The line says that the barrier against lightning is gone. From now on lightning hurts that one.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 クリア達成終わったあとにはじまるリュウ達の物語 後半).",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ガードソウル",
+      "barrier"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof3-sfc2020-red-dragon-tower-japanese",
+    "file": "games/bof3/docs/dragons/forms.md",
+    "section": "31514",
+    "title": "リュウ as a red dragon in the tower",
+    "imageUrl": "https://stat.ameba.jp/user_images/20200925/21/sfc-2020/6e/b0/j/o1080060814825171988.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12627479252.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "リュウ (Ryu) as a red dragon and ニーナ (Nina) fight two やけっぱちオーク (Orc) in モモの塔 (Momo's Tower).",
+    "caption": "リュウ (Ryu) as a red dragon and ニーナ (Nina) fight two やけっぱちオーク (Orc) in モモの塔 (Momo's Tower).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 子供の底力と勇気とたくましさ).",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "やけっぱちオーク",
+      "red dragon"
     ],
     "language": "japanese"
   }

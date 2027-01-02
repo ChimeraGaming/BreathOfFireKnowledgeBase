@@ -431,6 +431,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 RRPG collected what makes an enemy of either half of the game act in another way. It matters for skills too, because some of them are shown only then.
 
+<!-- illustration:bof3-sfc2020-gold-egg-japanese -->
+![きんのたまご (Gold Egg), a row of golden eggs, sits behind a green shield, facing レイ (Rei), リュウ (Ryu) and ニーナ (Nina).](https://stat.ameba.jp/user_images/20201009/14/sfc-2020/39/79/j/o1080060814832173906.jpg)
+
+*きんのたまご (Gold Egg), a row of golden eggs, sits behind a green shield, facing レイ (Rei), リュウ (Ryu) and ニーナ (Nina).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 古の都…ミリアを倒すため). [Source](https://ameblo.jp/sfc-2020/entry-12630279548.html).
+<!-- /illustration:bof3-sfc2020-gold-egg-japanese -->
+
 | Enemy | When | What happens |
 | --- | --- | --- |
 | ゴブリンエリート (BossGbln) | Other goblins are there | Uses めいれい (Influence) |

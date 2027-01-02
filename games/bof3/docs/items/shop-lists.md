@@ -10,6 +10,14 @@ Every shop of Breath of Fire III with its goods and prices in zenny, and what �
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
 <!-- /illustration:bof3-gear-inoculation -->
 
+<!-- illustration:bof3-sfc2020-shop-mcneil-japanese -->
+![The item shop of マクニール村 (McNeil) with its eleven goods, from 薬草 (Healing Herb) for 10 zenny to シンカー (Sinker) for 20. The line above says that the lure is used for fishing. リュウ (Ryu) has 4 zenny.](https://stat.ameba.jp/user_images/20200923/15/sfc-2020/2e/69/j/o1080060814824005858.jpg)
+
+*The item shop of マクニール村 (McNeil) with its eleven goods, from 薬草 (Healing Herb) for 10 zenny to シンカー (Sinker) for 20. The line above says that the lure is used for fishing. リュウ (Ryu) has 4 zenny.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 ゾロっとゾロリ⁉). [Source](https://ameblo.jp/sfc-2020/entry-12626990432.html).
+<!-- /illustration:bof3-sfc2020-shop-mcneil-japanese -->
+
 The lists come from [RRPG](https://rrpg.jp/breath_of_fire_3/shop.html), and the English names from Almar's lists of [shops](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/shops/) and [Manillo shops](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/misc/lists/manillo-shops/). Both have the same goods at the same prices. How the game rounds discounts is on the page for [prices and transactions](shops.md).
 
 ドーピング屋 (the inoculation shops) in ウインディア (Wyndia), ラパラ (Rhapala), ウルカン・タパ (Urkan Tapa) and ジャンク村 (Junk Town) sell protection instead of goods: against fire, ice, lightning, earth, wind, mental attacks, status changes or death. In the [English version](https://lparchive.org/Breath-of-Fire-III/Update%2008/) they are called Flameblock, Frostblock, Thunderblock, Earthblock, Windblock, Mindblock, Changeblock and Deathblock. One costs the level of the member times 10 zenny and lasts until the next rest.
@@ -107,6 +115,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 <!-- /illustration:bof3-gear-sekine-shop -->
 
+<!-- illustration:bof3-sfc2020-shop-rhapala-japanese -->
+![The weapon and armor shop of ラパラ (Rhapala). フレイムゴースト (Flame Chrysm) costs 500 zenny and has power 50, weight 1 and the element of fire.](https://stat.ameba.jp/user_images/20200928/16/sfc-2020/56/fa/j/o1080060814826587228.jpg)
+
+*The weapon and armor shop of ラパラ (Rhapala). フレイムゴースト (Flame Chrysm) costs 500 zenny and has power 50, weight 1 and the element of fire.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 ベイトの愛のプロポーズ大作戦指導⁉). [Source](https://ameblo.jp/sfc-2020/entry-12628060216.html).
+<!-- /illustration:bof3-sfc2020-shop-rhapala-japanese -->
+
 | Place | Shop | Goods |
 | --- | --- | --- |
 | ラパラ (Rhapala) | 武具屋 (Weapons and armor) | フレイムゴースト (Flame Chrysm) 500, えんげつとう (Moon Sword) 2,000, ロングスピア (Long Spear) 1,000, クオータスタッフ (QuarterStaff) 1,100, スパイクナックル (Spiked Claws) 1,300, ブレストアーマー (Breastplate) 1,000, スケイルアーマー (Scale Mail) 1,450, ガントレット (Gauntlet) 400, バックラー (Buckler) 1,100, ガラスのドミノ (Glass Domino) 450, きしのかぶと (Knight'sHelm) 720 |
@@ -123,7 +139,7 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 ## [31383] Parch to Caer Xhan
 
-The pictures show lower prices, because the party has マーチャントパス (Coupons), which take 20% off.
+The English pictures show lower prices, because the party has マーチャントパス (Coupons), which take 20% off.
 
 <!-- illustration:bof3-journey-dragnier-map-in-31383-japanese -->
 ![リュウ (Ryu) at ドラグニール (Dragnier) on the map, the town of the 竜族 (Brood) who gave up their power and fled here.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895446)
@@ -141,6 +157,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
 <!-- /illustration:bof3-labyrinth-ancient-city-in-31383-japanese -->
 
+<!-- illustration:bof3-sfc2020-shop-kombinat-japanese -->
+![The shop of コンビナート (Kombinat) at its full prices: ヒートショーテル (Heat Shotel), power 76 and weight 3, costs 9,500 zenny.](https://stat.ameba.jp/user_images/20201005/20/sfc-2020/d4/80/j/o1080060814830399874.jpg)
+
+*The shop of コンビナート (Kombinat) at its full prices: ヒートショーテル (Heat Shotel), power 76 and weight 3, costs 9,500 zenny.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 新大陸に到着‼神の見ぬ大地⁉). [Source](https://ameblo.jp/sfc-2020/entry-12629639389.html).
+<!-- /illustration:bof3-sfc2020-shop-kombinat-japanese -->
+
 <!-- illustration:bof3-gear-kombinat-shop -->
 ![The shop of Kombinat has the Heat Shotel, power 76 and weight 3, for 7,600 zenny instead of 9,500.](https://lparchive.org/Breath-of-Fire-III/Update%2019/92-SLUS_004.22_03022013_102138_0639.png)
 
@@ -156,6 +180,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
 <!-- /illustration:bof3-gear-dragnier-shop -->
+
+<!-- illustration:bof3-sfc2020-shop-caer-xhan-japanese -->
+![The weapon shop of 古の都 (Caer Xhan) at its full prices: ふはいの剣 (SeekingSword), power 110 and weight 2, costs 20,000 zenny. The line above says that the power of heroes lives in it.](https://stat.ameba.jp/user_images/20201008/21/sfc-2020/82/85/j/o1080060814831894579.jpg)
+
+*The weapon shop of 古の都 (Caer Xhan) at its full prices: ふはいの剣 (SeekingSword), power 110 and weight 2, costs 20,000 zenny. The line above says that the power of heroes lives in it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 古の都…ミリアを倒すため). [Source](https://ameblo.jp/sfc-2020/entry-12630279548.html).
+<!-- /illustration:bof3-sfc2020-shop-caer-xhan-japanese -->
 
 <!-- illustration:bof3-gear-caer-xhan-shop -->
 ![The shop of Caer Xhan has the SeekingSword, power 110 and weight 2, for 16,000 zenny instead of 20,000.](https://lparchive.org/Breath-of-Fire-III/Update%2021/66-SLUS_004.22_03022013_162730_0267.png)
@@ -195,6 +227,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-gear-village-emphasis -->
+
+<!-- illustration:bof3-sfc2020-shop-village-weapons-japanese -->
+![The weapon shop for ability in the 共同体 (Faerie Village). ウロボロス (Ouroboros), power 80 and weight 5, raises magic power and costs 22,000 zenny, more than the 9,872 that リュウ (Ryu) has.](https://stat.ameba.jp/user_images/20201007/22/sfc-2020/7d/e3/j/o1080060814831463132.jpg)
+
+*The weapon shop for ability in the 共同体 (Faerie Village). ウロボロス (Ouroboros), power 80 and weight 5, raises magic power and costs 22,000 zenny, more than the 9,872 that リュウ (Ryu) has.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 死せぬ砂漠へ‼果てしない砂漠の旅). [Source](https://ameblo.jp/sfc-2020/entry-12630090034.html).
+<!-- /illustration:bof3-sfc2020-shop-village-weapons-japanese -->
 
 <!-- illustration:bof3-gear-village-weapons -->
 ![The weapon shop for ability shows Ouroboros, power 80 and weight 5, which also raises intelligence. Prices are 20% lower because of the Coupons.](https://lparchive.org/Breath-of-Fire-III/Update%2016/69-SLUS_004.22_28012013_154010_0274.png)

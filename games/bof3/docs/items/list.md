@@ -214,6 +214,14 @@ The antique shop in the 共同体 (Faerie Village) pays 100 times the ordinary p
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-gear-ladon-icon -->
 
+<!-- illustration:bof3-sfc2020-dirty-rags-japanese -->
+![A faerie explorer shows レイ (Rei) what she got on this expedition: きたないぬのきれ (Dirty Rags). The antique shop pays 1,500 zenny for it.](https://stat.ameba.jp/user_images/20201007/22/sfc-2020/a2/a5/j/o1080060814831463136.jpg)
+
+*A faerie explorer shows レイ (Rei) what she got on this expedition: きたないぬのきれ (Dirty Rags). The antique shop pays 1,500 zenny for it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 死せぬ砂漠へ‼果てしない砂漠の旅). [Source](https://ameblo.jp/sfc-2020/entry-12630090034.html).
+<!-- /illustration:bof3-sfc2020-dirty-rags-japanese -->
+
 | Japanese | English | Ordinary shop | Antique shop |
 | --- | --- | --- | --- |
 | 土器 | Clay Vase | 1 | 100 |

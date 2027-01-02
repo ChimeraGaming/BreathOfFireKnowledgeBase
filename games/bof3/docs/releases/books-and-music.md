@@ -22,7 +22,15 @@ In I and II your party can hunt animals. In III it cannot. In the interview in t
 
 ## [30343] The drama CD
 
-[ブレス オブ ファイア Ⅲ ドラマ・アルバム](https://shopping.bookoff.co.jp/used/0001108397) is a radio play on one CD. ファーストスマイルエンタテインメント published it on October 17, 1997, five weeks after the game, as FSCA-10019. ニーナ (Nina) looks back on the story from childhood to the beginning of the adult years. Some voices are not those of the game:
+[ブレス オブ ファイア Ⅲ ドラマ・アルバム](https://shopping.bookoff.co.jp/used/0001108397) is a radio play on one CD. ファーストスマイルエンタテインメント published it on October 17, 1997, five weeks after the game, as FSCA-10019. ニーナ (Nina) looks back on the story from childhood to the beginning of the adult years. The flyer in the game box names the price of 2,548 yen and says that 氷上恭子 (Kyoko Hikami), the voice of ニーナ, also sings an image song on it. Some voices are not those of the game:
+
+<!-- illustration:bof3-sfc2020-cd-flyer-japanese -->
+![The flyer in the game box for the two CDs, with ニーナ (Nina) as an adult and as a child. Left the soundtrack for September 19, right the drama album for October 17. The large words speak of precious music and a drama of fantasy.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/45/3b/j/o1080060814822874780.jpg)
+
+*The flyer in the game box for the two CDs, with ニーナ (Nina) as an adult and as a child. Left the soundtrack for September 19, right the drama album for October 17. The large words speak of precious music and a drama of fantasy.*
+
+Japanese PlayStation version; photo of the flyer. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-cd-flyer-japanese -->
 
 | Character | Game | Drama CD |
 | --- | --- | --- |
@@ -31,7 +39,7 @@ In I and II your party can hunt animals. In III it cannot. In the interview in t
 | ペコロス (Peco) | かみむら愛 | 松浦有希子 |
 | ガーランド (Garr) | 藤本幸弘 | 大塚明夫 |
 
-Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2III), [RENOTE, page 19](https://renote.net/articles/322948/page/19).
+Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2III), [RENOTE, page 19](https://renote.net/articles/322948/page/19), a [photo of the flyer](https://ameblo.jp/sfc-2020/entry-12626532436.html) by the player sfc-2020.
 
 ## [30344] Guide books, drawings and comics
 
@@ -68,6 +76,8 @@ The art book ブレス オブ ファイア オフィシャルコンプリート�
 | --- | --- | --- | --- |
 | ブレス オブ ファイアIII オリジナルサウンドトラック | September 19, 1997 | ファーストスマイル | One CD with a part of the music and some new arrangements |
 | ブレス オブ ファイアI〜V オリジナル・サウンドトラック スペシャルボックス | March 31, 2006 | セルピュータ, Capcom's music label, CPCA-10146 to 10156 | 11 CDs with nearly all the music of I to V. Only 2,000 boxes were made |
+
+The soundtrack from 1997 has the number FSCA-10015 and cost 2,548 yen, as the [flyer](#30343) says.
 
 Source: [Japanese Wikipedia on the series](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2).
 ## [30346] Where each piece plays

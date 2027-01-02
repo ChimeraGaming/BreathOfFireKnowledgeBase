@@ -46,6 +46,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
 <!-- /illustration:bof3-labyrinth-l12-5-japanese -->
 
+<!-- illustration:bof3-sfc2020-kick-sign-japanese -->
+![ティーポ (Teepo) and リュウ (Ryu) read a sign by the path. It asks people not to kick or cut things without need. Those are the field actions of these two.](https://stat.ameba.jp/user_images/20200923/20/sfc-2020/ad/f3/j/o1080060814824141995.jpg)
+
+*ティーポ (Teepo) and リュウ (Ryu) read a sign by the path. It asks people not to kick or cut things without need. Those are the field actions of these two.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 マクニールの屋敷‼). [Source](https://ameblo.jp/sfc-2020/entry-12627043448.html).
+<!-- /illustration:bof3-sfc2020-kick-sign-japanese -->
+
 | Character | Useful strengths | Personal field action |
 | --- | --- | --- |
 | Ryu | Healing and flexible physical or dragon attacks | Swing a sword to cut or strike objects |
@@ -284,7 +292,7 @@ Sources: a Japanese guide site has a page for each of them ([リュウ](http://i
 
 ## [31110] What the Japanese manual says about them
 
-The manual of the Japanese PSP version calls them いっしょに旅をする仲間, "the friends who travel with you". In our own words, it tells this:
+The manual of the Japanese PSP version calls them いっしょに旅をする仲間, "the friends who travel with you". The manual of the first edition on PlayStation has the same texts. In our own words, it tells this:
 
 <!-- illustration:bof3-manual-ryu-nina-japanese -->
 ![Pages 32 and 33 of the Japanese manual: リュウ (Ryu) and ニーナ (Nina), each as an adult and as a child. The small pictures show their field actions: he cuts with his sword, she throws magic.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/13/fe/j/o1078144014962954824.jpg)
@@ -318,6 +326,30 @@ Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26�
 Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
 <!-- /illustration:bof3-manual-garr-japanese -->
 
+<!-- illustration:bof3-sfc2020-manual-ryu-nina-japanese -->
+![リュウ (Ryu) and ニーナ (Nina) in the manual of the first Japanese edition from 1997. It has the same texts and field actions, with other small pictures.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/1c/98/j/o1080060814822874785.jpg)
+
+*リュウ (Ryu) and ニーナ (Nina) in the manual of the first Japanese edition from 1997. It has the same texts and field actions, with other small pictures.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-ryu-nina-japanese -->
+
+<!-- illustration:bof3-sfc2020-manual-teepo-rei-peco-japanese -->
+![ティーポ (Teepo), レイ (Rei) and ペコロス (Peco) in the manual of the first Japanese edition. レイ stands in the fold between the two pages.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/9f/14/j/o1080060814822874790.jpg)
+
+*ティーポ (Teepo), レイ (Rei) and ペコロス (Peco) in the manual of the first Japanese edition. レイ stands in the fold between the two pages.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-teepo-rei-peco-japanese -->
+
+<!-- illustration:bof3-sfc2020-manual-momo-garr-japanese -->
+![モモ (Momo) with ハニー (Honey), and ガーランド (Garr), on pages 30 and 31 of the manual of the first Japanese edition. In the small picture ガーランド pushes a large block.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/06/cd/j/o1080060814822874802.jpg)
+
+*モモ (Momo) with ハニー (Honey), and ガーランド (Garr), on pages 30 and 31 of the manual of the first Japanese edition. In the small picture ガーランド pushes a large block.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-momo-garr-japanese -->
+
 | Character | What the manual says | Field action |
 | --- | --- | --- |
 | リュウ (Ryu) | A descendant of the dragon clan with its immense power, and a survivor of the dragons that are said to be extinct. He can change into a dragon. As a child he mostly heals. As an adult his hidden power comes out | 剣で斬る, cut with the sword |
@@ -326,11 +358,11 @@ Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26�
 | レイ (Rei) | An orphan who looks after ティーポ and リュウ, like an older brother to both. He seems careless, but feels responsible. He is so quick that he avoids attacks, and enemies rarely surprise him | 鍵を開ける, open locks |
 | ペコロス (Peco) | One of the changed crops from the test farm. His words and his way of life are a complete riddle. High HP that comes back by itself each turn. He often hits back and can learn breath attacks | 頭突き, butt with the head |
 | モモ (Momo) | A scholar who studies how the old machines and ghost ore work. Outside of machines she is clumsy and no great help, but her good cheer and her luck carry the others. Her bazooka is strong, and she is good at support and healing magic | バズーカ, bazooka |
-| ガーランド (Garr) | The winner of the 大武会, the great tournament. His spear and his fire magic hit very hard. Loyal and true to his word, he travels with a goal of his own | The photo cuts off the label. The small picture shows him in front of a large rock |
+| ガーランド (Garr) | The winner of the 大武会, the great tournament. His spear and his fire magic hit very hard. Loyal and true to his word, he travels with a goal of his own, meets リュウ and the others on the way and joins them | 押す, push |
 
 The page of モモ also has ハニー (Honey), a machine soldier that runs on ghost energy. モモ studies it. The manual adds that ハニー is not one of the party.
 
-Source: photos of the manual by the player [千早](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+Sources: photos of the PSP manual by the player [千早](https://ameblo.jp/chihayafuru0402/entry-12682154171.html) and of the first manual by the player [sfc-2020](https://ameblo.jp/sfc-2020/entry-12626532436.html). The manual also has figures for the [magic](../combat/spells.md).
 
 
 [Combat](../combat/index.md) | [Masters](../masters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

@@ -445,6 +445,38 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html).
 <!-- /illustration:bof3-tower-desk -->
 
+<!-- illustration:bof3-sfc2020-tower-outside-japanese -->
+![Outside モモの塔 (Momo's Tower): リュウ (Ryu) between the merchant and the water, with one of the purple crystals at the edge.](https://stat.ameba.jp/user_images/20200926/16/sfc-2020/e4/a9/j/o1080060814825538945.jpg)
+
+*Outside モモの塔 (Momo's Tower): リュウ (Ryu) between the merchant and the water, with one of the purple crystals at the edge.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼). [Source](https://ameblo.jp/sfc-2020/entry-12627633227.html).
+<!-- /illustration:bof3-sfc2020-tower-outside-japanese -->
+
+<!-- illustration:bof3-sfc2020-tower-crystal-japanese -->
+![The purple crystal inside モモの塔 (Momo's Tower), with リュウ (Ryu) and ニーナ (Nina) before it. Stairs lead down into the water.](https://stat.ameba.jp/user_images/20200926/16/sfc-2020/41/74/j/o1080060814825538948.jpg)
+
+*The purple crystal inside モモの塔 (Momo's Tower), with リュウ (Ryu) and ニーナ (Nina) before it. Stairs lead down into the water.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼). [Source](https://ameblo.jp/sfc-2020/entry-12627633227.html).
+<!-- /illustration:bof3-sfc2020-tower-crystal-japanese -->
+
+<!-- illustration:bof3-sfc2020-tower-cubes-japanese -->
+![モモ (Momo), リュウ (Ryu) and ニーナ (Nina) among the colored cubes in モモの塔 (Momo's Tower). The text: "This looks like a switch. Push it?"](https://stat.ameba.jp/user_images/20200926/16/sfc-2020/00/43/j/o1080060814825538960.jpg)
+
+*モモ (Momo), リュウ (Ryu) and ニーナ (Nina) among the colored cubes in モモの塔 (Momo's Tower). The text: "This looks like a switch. Push it?"*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼). [Source](https://ameblo.jp/sfc-2020/entry-12627633227.html).
+<!-- /illustration:bof3-sfc2020-tower-cubes-japanese -->
+
+<!-- illustration:bof3-sfc2020-tower-beam-japanese -->
+![A beam crosses the corridor of モモの塔 (Momo's Tower), and the crystal on the rail below it glows. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) stand before it.](https://stat.ameba.jp/user_images/20200926/16/sfc-2020/6e/0d/j/o1080060814825538968.jpg)
+
+*A beam crosses the corridor of モモの塔 (Momo's Tower), and the crystal on the rail below it glows. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) stand before it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 天才天然美少女モモ登場‼). [Source](https://ameblo.jp/sfc-2020/entry-12627633227.html).
+<!-- /illustration:bof3-sfc2020-tower-beam-japanese -->
+
 | Seconds left | Chest |
 | --- | --- |
 | 6 or more | ひょうがのゆびわ (Ring of Ice) |
@@ -469,6 +501,14 @@ Each of the three can be had once. Leave the tower, come back and finish with an
 ## [32566] Training ベイト (Beyd), and making シースー (Shisu)
 
 **Training.** A practice fight lasts up to 20 turns. What happens in it decides what ベイト (Beyd) gains:
+
+<!-- illustration:bof3-sfc2020-beyd-result-japanese -->
+![The result after one training with ベイト (Beyd): 2 blocks gave 2 defense, 301 points of damage received gave 15 HP, and 9 points of damage dealt gave 2 attack.](https://stat.ameba.jp/user_images/20200928/16/sfc-2020/b0/3b/j/o1080060814826587246.jpg)
+
+*The result after one training with ベイト (Beyd): 2 blocks gave 2 defense, 301 points of damage received gave 15 HP, and 9 points of damage dealt gave 2 attack.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 ベイトの愛のプロポーズ大作戦指導⁉). [Source](https://ameblo.jp/sfc-2020/entry-12628060216.html).
+<!-- /illustration:bof3-sfc2020-beyd-result-japanese -->
 
 <!-- illustration:bof3-beyd-results -->
 ![The results after one training with ベイト (Beyd): 12 blocks gave 12 defense, 653 points of damage received gave 32 HP, and 62 points of damage dealt gave 4 power.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA5iyJ00isgte4AcRdMSI50OSrm3R6xG67t2XHWy06DNbj0NLofLPCDBGVAv4Y9ilHmq0s21K1rLStydOaBR3mtGEa7uhRxQ_8hAnwjOsCgWB5vwgI0RceIjvfEQhA_r5_Z1_bXEI5ingzBTuTrFFhLrsOK0auRn0EgvbStOzEBWgvFgJ7hm9VVrZa/s1440/ULES00193_00438.jpg)

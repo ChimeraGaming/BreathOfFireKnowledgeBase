@@ -154,6 +154,14 @@ This goes for ドラゴンパピー, ドラゴン, ウォリア and ベヒモス
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-flame-in-31514 -->
 
+<!-- illustration:bof3-sfc2020-red-dragon-tower-japanese -->
+![リュウ (Ryu) as a red dragon and ニーナ (Nina) fight two やけっぱちオーク (Orc) in モモの塔 (Momo's Tower).](https://stat.ameba.jp/user_images/20200925/21/sfc-2020/6e/b0/j/o1080060814825171988.jpg)
+
+*リュウ (Ryu) as a red dragon and ニーナ (Nina) fight two やけっぱちオーク (Orc) in モモの塔 (Momo's Tower).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 子供の底力と勇気とたくましさ). [Source](https://ameblo.jp/sfc-2020/entry-12627479252.html).
+<!-- /illustration:bof3-sfc2020-red-dragon-tower-japanese -->
+
 | Gene | Adds | With マジカル (Eldritch) | Protects from | Weak to |
 | --- | --- | --- | --- | --- |
 | フレイム (Flame) | Flame Claw, Flame Breath | パドラーマ (Inferno), 10 AP | fire | ice |

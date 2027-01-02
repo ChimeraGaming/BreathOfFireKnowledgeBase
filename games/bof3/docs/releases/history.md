@@ -20,6 +20,30 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 ## [30321] Japanese original and PSP port
 
+<!-- illustration:bof3-sfc2020-box-front-japanese -->
+![The front of the first Japanese box from 1997: リュウ (Ryu) with his sword, ニーナ (Nina) with open wings, レイ (Rei) in front and ガーランド (Garr) behind them, before a wide valley.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/3e/b4/j/o1080060814822874770.jpg)
+
+*The front of the first Japanese box from 1997: リュウ (Ryu) with his sword, ニーナ (Nina) with open wings, レイ (Rei) in front and ガーランド (Garr) behind them, before a wide valley.*
+
+Japanese PlayStation version; photo of the box. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-box-front-japanese -->
+
+<!-- illustration:bof3-sfc2020-box-back-japanese -->
+![The back of the first Japanese box. The red line says that with the awakening of the dragon the fate of each of them began to move.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/06/d9/j/o1080060814822874777.jpg)
+
+*The back of the first Japanese box. The red line says that with the awakening of the dragon the fate of each of them began to move.*
+
+Japanese PlayStation version; photo of the box. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-box-back-japanese -->
+
+<!-- illustration:bof3-sfc2020-box-contents-japanese -->
+![In the first Japanese box: the red manual, a survey card addressed to Capcom in Osaka, and the spine card with the words 竜に捧げる, "dedicated to the dragon", the number SLPS 00990 and the price of 5,800 yen.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/b9/c8/j/o1080060814822874769.jpg)
+
+*In the first Japanese box: the red manual, a survey card addressed to Capcom in Osaka, and the spine card with the words 竜に捧げる, "dedicated to the dragon", the number SLPS 00990 and the price of 5,800 yen.*
+
+Japanese PlayStation version; photo of the contents of the box. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-box-contents-japanese -->
+
 | Edition | Date |
 | --- | --- |
 | Japan, PlayStation | 1997-09-11 |

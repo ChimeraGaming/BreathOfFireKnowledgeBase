@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.284 - 2027-01-02
+
+- Added the figures for magic from the Japanese manual of Breath of Fire III, with photos of its pages.
+- Added the first Japanese box with what came in it, the flyer for the soundtrack and the drama CD, and the hero pages of the first manual.
+- Gave Momo's Tower, shops, antiques, the Faerie Village and other places of Breath of Fire III Japanese pictures.
+
 ## 0.3.283 - 2027-01-02
 
 - Added what the Japanese PSP manual says about each hero of Breath of Fire III, with photos of its pages, and the box of the cheaper Japanese PSP edition.

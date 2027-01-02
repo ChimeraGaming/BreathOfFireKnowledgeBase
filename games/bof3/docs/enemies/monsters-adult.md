@@ -527,6 +527,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2022/).
 <!-- /illustration:bof3-monster-22-82 -->
 
+<!-- illustration:bof3-sfc2020-wraith-barrier-japanese -->
+![Two ガードソウル (Wraith) face ニーナ (Nina), リュウ (Ryu) and レイ (Rei). The line says that the barrier against lightning is gone. From now on lightning hurts that one.](https://stat.ameba.jp/user_images/20201010/17/sfc-2020/99/32/j/o1080060814832723143.jpg)
+
+*Two ガードソウル (Wraith) face ニーナ (Nina), リュウ (Ryu) and レイ (Rei). The line says that the barrier against lightning is gone. From now on lightning hurts that one.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 クリア達成終わったあとにはじまるリュウ達の物語 後半). [Source](https://ameblo.jp/sfc-2020/entry-12630640547.html).
+<!-- /illustration:bof3-sfc2020-wraith-barrier-japanese -->
+
 | Japanese | English | Place | HP | EXP | Zenny | Weak to | Items | Skills |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | エリミネーター | DeathBot | O-BARD (Station Myria) | 450 | 960 | 100 | lightning | ダマスカスメイル (DamascusMail), アトミックボム (Atomic Bomb) | 3連撃 (Triple Blow) |

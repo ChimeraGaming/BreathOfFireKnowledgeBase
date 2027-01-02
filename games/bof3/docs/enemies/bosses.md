@@ -310,6 +310,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-boss-garr-arena -->
 
+<!-- illustration:bof3-sfc2020-manual-horse-brothers-japanese -->
+![Page 33 of the manual of the first Japanese edition. Above are ハレモノグミ, メイジグミ and めだまグミ. Below are the horse brothers, leaders in a secret organization around ウィンディア (Wyndia): the calm and clever バリオ (Balio) and his somewhat foolish younger brother サント (Sunder). They bear リュウ (Ryu) a grudge and hunt him.](https://stat.ameba.jp/user_images/20200921/16/sfc-2020/38/e6/j/o0720128014822874795.jpg)
+
+*Page 33 of the manual of the first Japanese edition. Above are ハレモノグミ, メイジグミ and めだまグミ. Below are the horse brothers, leaders in a secret organization around ウィンディア (Wyndia): the calm and clever バリオ (Balio) and his somewhat foolish younger brother サント (Sunder). They bear リュウ (Ryu) a grudge and hunt him.*
+
+Japanese PlayStation version; photo of the manual. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 竜に捧げるPlayStation‼). [Source](https://ameblo.jp/sfc-2020/entry-12626532436.html).
+<!-- /illustration:bof3-sfc2020-manual-horse-brothers-japanese -->
+
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Balio and Sunder (バリオ, サント) | Cedar Woods |  |  |  | Protein, Life Shard |  |  | [part 8](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-8.html) |
