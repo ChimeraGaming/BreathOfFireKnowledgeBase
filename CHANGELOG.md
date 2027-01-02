@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.287 - 2027-01-02
+
+- Added to Dragon Quarter how much Party XP each place can give, from a Japanese player who gave all of it to Ryu.
+
 ## 0.3.286 - 2027-01-02
 
 - Added the Japanese Super Famicom boxes of Breath of Fire and Breath of Fire II, with manual and cartridge.

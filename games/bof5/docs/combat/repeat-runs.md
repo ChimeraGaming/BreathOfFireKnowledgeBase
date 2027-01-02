@@ -116,5 +116,43 @@ The new save has the levels of the one and the Party XP, equipment and locker of
 - Do not worry about the number of saves, but keep the time under eight hours.
 
 How the points are counted is on [D-Ratio and SOL evidence](ranking-and-sol.md).
+## [51287] All Party XP for リュウ (Ryu)
+
+The Japanese player outi-asobi finished the game a ninth time with one rule: all three fight for Party XP, but only リュウ (Ryu) gets it. The diary notes how much one pass through each place gave:
+
+| Place | Most Party XP noted | Ryu's level after it |
+| --- | --- | --- |
+| Start, with 33,254 Party XP kept from the eighth game | | 28 |
+| バイオ公社行きリフト (Lift to BioCorp) | 1,385 | 29 |
+| 廃物遺棄坑 (Waste Shaft) | 4,200 | 30 |
+| 下層区行きリフト (the lift to LowSector) | 4,784 | 31 |
+| 公社ラボ (BioCorp Labs) | 16,958 | 35 |
+| 氷結廃道 (Frozen Road) | 13,507 | 36 |
+| 集積庫 (Storage), three fights | 16,104 | 38 |
+| 工業区 (First Industrial Sector) | 20,139 | 41 |
+| 放棄商業区 (Old TradeSector), A and B | 8,636 | 42 |
+| 放棄商業区 (Old TradeSector), C and D | 12,632 | 43 |
+| ライフライン (Lifeline) | 20,885 | 45 |
+| メインシャフト (Main Shaft) | 51,954 | 48 |
+| 電気供給ビル (PowerOne) | 35,316 | 50 |
+| 中央省庁区 (Centre) to セメタリー (Cemetery) | 84,408 | 55 |
+| End of the game | | 59 |
+
+At the end ニーナ (Nina) and リン (Lin) were at level 45 from the ordinary experience alone. The D-Counter stood at about 17% after the three fights in 集積庫 (Storage), 47% after メインシャフト (Main Shaft) and 88% at the end.
+
+How the player got so much out of each place:
+
+- Carry 20 ゴールドEXP (Gold XP), which double the experience, and one おとしだま (Present).
+- Save before each place, learn where the enemies stand, and try again until the result is good. In one game the enemies stayed the same after loading, but the white boxes held something else each time.
+- The number of enemies in one fight matters most. Draw them together with bait. Lin can push the others closer with her shots on the field.
+- Some enemies fall asleep from ねむりキノコ (Sleepyshroom). Put the ones in front to sleep, and lure the ones behind with うまにく (Fresh Meat).
+- Weaken strong enemies with bombs before the fight, so that they fall in the EX Turn.
+- Take a weak weapon along at a high level. Otherwise a weak enemy dies on the field and never becomes part of a large fight.
+- Take off Ryu's shield. That gives him more AP.
+
+In the seventh game the same player did this with Nina and brought her to level 60. That time the other two had to be knocked out shortly before the end of each fight, because experience goes only to those who stand. Friends cannot be hit on purpose, so the player had to wait for the enemies to do it. Giving out Party XP is the easier way.
+
+Sources: outi-asobi, [ninth game](https://ameblo.jp/outi-asobi/entry-12770566763.html) and [seventh game](https://ameblo.jp/outi-asobi/entry-12768603183.html). We have not tried it.
+
 
 [Playing](playing.md) | [Equipment and items](equipment.md) | [Kokon Horay](kokon-horay.md) | [Treasure](treasure.md) | [Enemies](monsters.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

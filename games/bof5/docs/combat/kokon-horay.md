@@ -18,6 +18,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 - Equipment, items, Party XP and zenny are shared with the main game, and the treasure can be taken out. Party XP that was used inside does not come back.
 - The key for the box appears, and the way down opens, when every enemy on the floor is beaten.
 - Enemies leave no items.
+- All three always fight here. A Japanese player went in right after starting again, when リュウ (Ryu) is still alone, and ニーナ (Nina) and リン (Lin) stood beside him in the first battle. ([outi-asobi](https://ameblo.jp/outi-asobi/entry-12769245817.html))
 - Progress is not kept. The next visit starts on the first floor again, and the boxes are full again.
 
 More Backpacks and plenty of Party XP make it much easier. Most equipment found here has to be identified by the shop outside. [銀の意思](https://www.silver-intention.com/Game/BOF5/Kokohore.php), [playthrough part 40](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2040/), [playthrough part 48](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
