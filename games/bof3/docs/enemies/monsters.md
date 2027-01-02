@@ -411,5 +411,37 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 - ナイトロード (Vampire) gives more experience when ナイトバット (NightBat) is left alive.
 
 ([【レベル上げ】目つぶし利用](https://www.game-bof3.com/level-up/lvup-metubusi/), [【レベル上げ】ズブロ火山](https://www.game-bof3.com/level-up/lvup-zuburokazan/), [【敵データ】通常](https://www.game-bof3.com/enemy-data/enemy-zako/))
+## [31439] Enemies that change what they do
+
+RRPG collected what makes an enemy of either half of the game act in another way. It matters for skills too, because some of them are shown only then.
+
+| Enemy | When | What happens |
+| --- | --- | --- |
+| ゴブリンエリート (BossGbln) | Other goblins are there | Uses めいれい (Influence) |
+| ダメゴブリン (Goblin) | Nobody gives it orders | Uses やる気なし (Unmotivate) |
+| ぐんたいこうもり (Bat) | It is almost dead | Uses 邪気 (Gloom). みねうち (Backhand) gets it there safely |
+| サンダークライ (Volt) | Hit by thunder | Gets stronger and uses バル (Jolt) once. Gives three times the experience |
+| タールマン (Tar Man) | Hit by ice | Freezes, and its defense drops |
+| ポチプロトタイプ (ProtoBot), アーマーポチ (ArmorBot), リカバータンク (TankBot) | Hit by thunder | Is confused |
+| ハイパーポチ (HyperBot) | Hit by thunder | Gets stronger |
+| ヌイグルミ (Gooey) | A hero of level 51 or more is in front | Uses 黒の炎 (Ebonfire) |
+| トリックスター (Tricker) | Blind | Uses ねらい撃ち (Target) |
+| カザンガン (Vulcan) | Hit by fire | Starts to move and uses だいふんか (Lavaburst) |
+| ゴキゴッキ (GntRoach) | Together with ヒルオウ (FireSlug) or インセクター (Fly Man) | Uses あぶら (Douse) |
+| ゾンビドクター (ZombieDr) | At half its HP | Heals itself with リフラル (Vitalize), which kills it |
+| ボムシード (BombSeed) | At half its HP | Gets angry and uses 自爆 (Sacrifice) |
+| ケロロロロ (KingToad) | Together with ウッパ (Sleepy) | Uses めいれい (Influence) |
+| リカバータンク (TankBot) | Other enemies are there | Uses タクレマ (Transfer) |
+| リフレクター | Hit by an element | Answers fire with 炎のかべ (Wall of Fire), ice with レイギル (Iceblast), thunder with 雷撃 (Thunder Clap), and holiness with アプリフ (Rejuvenate) |
+| ハッスルじじい (Codger) | Its AP are used up, after two turns of シャッフルページ | Uses とびげり (Flying Kick) |
+| すなさそり (Scorpion) | It is the last one | Uses たつまき (Tornado) |
+| エリミネーター (DeathBot) | After パリア (Barrier), カテクト (Protect) and ギガート (Might) | Uses ３連撃 (Triple Blow) |
+| ナイトロード (Vampire) | ナイトバット (NightBat) is beaten first | Stops healing itself, but gives half the experience |
+| マジックマスター (ArchMage) | Only one hero is left | Uses ベネディクション (Benediction) on the party |
+| バーサーカー (Berserkr) | Its HP are low | Uses バーサーク (Berserk). It does not fall after three turns as a hero would |
+| リビングアーマー (Armor), ミストアーマー (Mist Man) | Hit twice by weapons | The armor cracks at the start of the next turn, and it no longer leaves its rare item. Use magic, or finish it within one turn |
+
+きんのたまご (Gold Egg) holds 20,000 zenny and loses a fifth of it with each hit. ラーバビースト (Lava Man) reaches 65,535 experience after fifteen hits of fire. Magic of ice then helps, with equipment that absorbs fire. ([RRPG, 裏技・小ネタ](https://rrpg.jp/breath_of_fire_3/other.html))
+
 
 [Enemies and bosses](index.md) | [Enemies of the childhood](monsters.md) | [Enemies of the adult years](monsters-adult.md) | [Bosses](bosses.md) | [Armor](../items/armor.md) | [Magic](../combat/spells.md) | [Master index](../master-index.md)

@@ -833,5 +833,39 @@ If all six are saved, he teaches リバル (Renew), which brings a fallen friend
 | スイマー城 (SimaFort) | With タペタ (Jean) in the lead, Y at the docks leaves the castle at once |
 | The cave of the ウパルパ (Uparupa) | Only two of the eight can be caught. Let one go after the fight, and you win a prize. Go in again after that for a second one |
 | マオリ山 (Mt. Maori) | Bring リンプー (Katt) or ニーナ (Nina) to talk to the old man, and ステン (Sten) to cross the gaps. Take a photo of the mushroom you have to find |
+## [22375] The faces in the floor of 盗人の墓 (Thieves' Tomb)
+
+A fight on one of the faces on the second floor down has an effect when it is over. Running away counts too. RRPG lists what can happen:
+
+| Face | What can happen |
+| --- | --- |
+| Angry, red | The first hero is almost dead. Or everybody is poisoned, 500 zenny are lost, or the party falls one floor |
+| Smiling, green | The first hero gets all HP back and is healed. A visitor of the site also got a つきのしずく |
+| Cheerful, yellow | Everybody gets HP and AP back and is healed. Or 100 zenny are found, or the party moves to the upper part |
+| Strange, blue | The first hero is cursed, 1 zenny is found, 300 zenny are lost, or the スターブリンガー (StarrSD) is found. The sword is rare |
+
+([RRPG, 攻略チャート６](https://rrpg.jp/breath_of_fire_2/chart_6.html))
+
+## [22376] The moving rooms of バンドオ教会 (Bando)
+
+On the second floor down, each step on an arrow moves the rooms behind the doors. What waits there depends on how often they were moved to the right. To go past four, stand on the right arrow and wait for some minutes.
+
+| Moved to the right | Behind the door |
+| --- | --- |
+| 0 | Nothing |
+| 1 | Chest with the スネークスタッフ (SnakeST) |
+| 2, 3 and 8 | A prison cell |
+| 4 | The stairs down |
+| 5 and 10 | A fight with エバきょう |
+| 6 | Chest with the ほしのたて (StarSH) |
+| 7 | Chest with the クリムゾンガーブ (CrmsnCL) |
+| 9 | セイニィ (Seny), the shaman of holiness |
+
+The arrows stop working after the boss of this place, so open the chests before. セイニィ (Seny) is not lost: when the party goes into エバ大教会 (St. Eva Church), she moves to the first room, number 0. ([RRPG, 攻略チャート６](https://rrpg.jp/breath_of_fire_2/chart_6.html))
+
+## [22377] The hidden sentence in the teaching of エバ (St. Eva)
+
+Before the party enters エバ大教会 (St. Eva Church) it hears the teaching of エバ, a prayer of twelve lines. RRPG noticed that the first letters of its lines, read from top to bottom, make a sentence: エバワヤミノシハイシヤカ. We read it as エバは闇の支配者か, which means "Is Eva the ruler of darkness?" This works only in the Japanese text. ([RRPG, 裏技・小ネタ](https://rrpg.jp/breath_of_fire_2/other.html))
+
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.206 - 2027-01-02
+
+- Breath of Fire II: explain the faces in the Thieves' Tomb, the moving rooms of Bando and the hidden sentence in the teaching of St. Eva.
+- Breath of Fire III: list what makes enemies change what they do.
+
 ## 0.3.205 - 2027-01-02
 
 - Add a walkthrough of Breath of Fire, from the burning village to the good ending.
