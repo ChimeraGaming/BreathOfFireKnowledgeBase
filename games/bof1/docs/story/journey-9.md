@@ -111,9 +111,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-dragonht-japanese -->
 
 <!-- illustration:bof1-journey-dragonht -->
-![Ryu fishes the DragonHT out of the well east of Arad.](https://lparchive.org/Breath-of-Fire/Update%2039/53-041.png)
+![Ryu fishes the DragonHT out of the well southwest of Arad.](https://lparchive.org/Breath-of-Fire/Update%2039/53-041.png)
 
-*Ryu fishes the DragonHT out of the well east of Arad.*
+*Ryu fishes the DragonHT out of the well southwest of Arad.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
 <!-- /illustration:bof1-journey-dragonht -->

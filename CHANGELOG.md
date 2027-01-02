@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.218 - 2027-01-02
+
+- Breath of Fire I: added a world map with the Japanese names of all towns and dungeons, and a map of the wells, digging places and dragon plates.
+- Added the guide they come from to the resources.
+- Corrected where the well with the DragonHT is: southwest of Arad, not east.
+
 ## 0.3.217 - 2027-01-02
 
 - Breath of Fire I: added 13 Japanese pictures of the fight under Nanai, the key, Camlon, Winlan with princess Nina, and Romero.

@@ -3178,5 +3178,36 @@
     "evidence": [
       "https://videogameartarchive.com/tagged/breath+of+fire"
     ]
+  },
+  {
+    "id": "bof1-drink592-guide",
+    "name": "ブレスオブファイア 攻略 SFC版",
+    "author": "drink592 (風雨雷記のブログ)",
+    "originalUrl": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "canonicalUrl": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Guide through the whole game on one page, with two world maps, about 90 small maps of dungeons, the HP of bosses, routes through the dream towers, and tricks.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "limitations": [
+      "In Japanese.",
+      "The tips were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://ameblo.jp/drink592/entry-12769304593.html"
+    ]
   }
 ]

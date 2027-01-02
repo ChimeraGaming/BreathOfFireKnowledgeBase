@@ -163,7 +163,7 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
 <!-- /illustration:bof1-secret-13-086 -->
 
-Say no 24 times before the yes, and she wears other colors. ゲームの里 describes her as pink. She has one more appearance at the [end of the game](../items/index.md#11381).
+Say no 24 times before the yes, and she wears other colors. ゲームの里 describes her as pink, and [drink592](https://ameblo.jp/drink592/entry-12769304593.html) as dressed in red instead of blue. She has one more appearance at the [end of the game](../items/index.md#11381).
 
 Sources: [裏ワザ・小ネタ情報](https://way78.com/sfc/1993/bof1/koneta.html), [裏技・小ネタ](https://gesato.com/sfc/bof/koneta.html) and [part 13](https://lparchive.org/Breath-of-Fire/Update%2013/) of the playthrough.
 
@@ -405,8 +405,8 @@ English Game Boy Advance version, as the guide states; revision not stated. Capc
 | パスラの浮島 (Agua) | A little northwest of Romero. Bo has to be in front |
 | 巨人 (Stone Robot) | East of Agua and Romero. Bo has to be in front. Go in by the left leg |
 | The first Dragon Shrine | South of the volcano, over the hardened lava. It is very small, between four trees |
-| Fairy Woods | A patch of flowers in the woods south of the shrine, and a second one in the open field to the east |
-| 光の町 (Auria) | Through Cape Cave, southwest of the Fairy Woods. Take the southern way out |
+| 妖精の森 (Fairy Woods) | A patch of flowers in the woods south of the shrine, and a second one in the open field to the east |
+| 光の町 (Auria) | Through 岬の洞窟 (Cape Cave), southwest of the Fairy Woods. Take the southern way out |
 | 闇の町 (Bleak) | East of the cave behind Auria, past a large tower that comes later |
 
 ([Chapter 1](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/), [Chapter 2](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/))

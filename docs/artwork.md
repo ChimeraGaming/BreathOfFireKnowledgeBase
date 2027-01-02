@@ -5805,6 +5805,8 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire V: Dragon Quarter: RPGの世界を旅しよう！キャンペーン, front | Flyer from the box of the Japanese version, 2002 | Sony Computer Entertainment (flyer); Capcom and the other makers (game imagery); 空目ハルヒコ (photo). [Source](https://note.com/harutsume/n/n95a21f2447c2) |
 | Breath of Fire V: Dragon Quarter: RPGの世界を旅しよう！キャンペーン, back | Flyer from the box of the Japanese version, 2002 | Sony Computer Entertainment (flyer); Capcom and the other makers (game imagery); 空目ハルヒコ (photo). [Source](https://note.com/harutsume/n/n95a21f2447c2) |
 | Breath of Fire III: The board of the 共同体 | Japanese PlayStation version | Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16) |
+| Breath of Fire I: World map with Japanese names | Japanese guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: Wells, digging places and dragon plates | Japanese guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
 <!-- illustrations:end -->
 
 ## Record details

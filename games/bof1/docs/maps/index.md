@@ -321,5 +321,120 @@ Some places never open in the normal game. They have their own page: [DrWarp and
 | [Tock](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Tock.png) | [South Castle](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-SouthCastle.png) | [Mogu's Hole 4](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole4.png) |
 | [Mogu's Hole 5](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Mogu%27sHole5.png) | [Dragon Palace 3](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-DragonPalace3.png) | [Scande](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Scande.png) |
 | [Pagoda](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Pagoda.png) | [Old Woman's Home](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-OldWoman%27sHome.png) | [Obelisk](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFire-Obelisk.png) |
+## [10991] The world map with the Japanese names
+
+drink592 shows this map at the start of the [guide](https://ameblo.jp/drink592/entry-12769304593.html).
+
+<!-- illustration:bof1-drink592-world-map -->
+![The world of Breath of Fire I. Red letters A to U are towns and villages, blue numbers 1 to 33 are caves, woods, towers and castles, and pink names are small places. The boxes below show the inside of the heart of モグ (Mogu) and 悪夢の町 (Mare Town).](https://stat.ameba.jp/user_images/20221026/09/drink592/0f/3b/g/o0581058315193699495.gif)
+
+*The world of Breath of Fire I. Red letters A to U are towns and villages, blue numbers 1 to 33 are caves, woods, towers and castles, and pink names are small places. The boxes below show the inside of the heart of モグ (Mogu) and 悪夢の町 (Mare Town).*
+
+Japanese guide map for the Super Famicom version. Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html).
+<!-- /illustration:bof1-drink592-world-map -->
+
+| On the map | Town or village | English name or meaning |
+| --- | --- | --- |
+| A | ドラグニール | Drogen |
+| B | カンタベル | Camlon |
+| C | ナナイ王国 | Nanai |
+| D | ウインディア | Winlan |
+| E | ロメロ村 | Romero |
+| F | タタール | Tantar |
+| G | トトール | Tuntar |
+| H | 光の町 | Auria |
+| I | 闇の町 | Bleak |
+| J | ヂューン | Arad |
+| K | マッカ | Prima |
+| L | ガンツ | Gant |
+| M | 彷徨える都市 | Wisdon |
+| N | 風の村 | Gust |
+| O | グラモール | Gramor |
+| P | 音楽の国 | Tunlan |
+| Q | 夢の国 | Dream Town, in the dream of モグ (Mogu) |
+| R | 春の村 | Spring |
+| S | 悪夢の町 | Mare Town |
+| T | チャム村 | Carmen |
+| U | 帝都 | Scande |
+
+| On the map | Cave, wood, tower or castle | English name or meaning |
+| --- | --- | --- |
+| 1 | カンタベル城 | The castle of Camlon |
+| 2 | 大地の神殿 | The palace of the earth under Nanai |
+| 3 | アウラの洞窟 | Aura Cave |
+| 4 | ラムイの森 | Ramui Woods, called Karma Forest at VGMaps |
+| 5 | カーマの塔 | Karma |
+| 6 | 嘆きの森 | Forest of Despair |
+| 7 | 黒竜族の砦 | The fort of the Dark Dragons |
+| 8 | 安らぎの洞窟 | Ease Cave, called Cleansing Water Cave at VGMaps |
+| 9 | パスラの浮島 | Agua |
+| 10 | 巨人の体内 | Inside the Stone Robot |
+| 11 | 湖畔の洞窟 | Lake Cave |
+| 12 | 岬の洞窟 | Cape Cave |
+| 13 | 光と闇の洞窟 | Light And Dark Cave |
+| 14 | 砂漠の洞窟 | Desert Cave |
+| 15 | 盗人の墓 | Krypt |
+| 16 | 光と闇の塔 | Tower of Darkness |
+| 17 | 黒竜族の船 | The ship of the Dark Dragons |
+| 18 | 黒竜族の隠し砦 | The hidden fort of the Dark Dragons |
+| 19 | ナバルの城 | Nabal Castle |
+| 20 | 彷徨える都市 | Wisdon |
+| 21 | 海底火山 | The undersea volcano |
+| 22 | 四天王研究所 | The laboratory of キュラ (Cort) |
+| 23 | 夢魔の塔 | The tower in the dream of Mogu |
+| 24 | トラウマの荒野 | Wilderness, in the same dream |
+| 25 | 春の村への洞窟 | The cave to Spring |
+| 26 | 天の塔 | Spyre |
+| 27 | 悪夢の塔 | Mare Tower |
+| 28 | チャム村への洞窟 | The cave to Carmen |
+| 29 | 時空の塔 | Tock |
+| 30 | 南の城 | South Castle |
+| 31 | 帝都 | Scande |
+| 32 | 女神の塔 | Tyr's Tower |
+| 33 | 浮遊要塞 | Obelisk |
+
+| Small places in pink and blue | Meaning |
+| --- | --- |
+| 竜の祠1 to 竜の祠4 | The four Dragon Shrines. See [Dragon Shrines and saving](#10985) |
+| 巨人の墓場 | The graveyard of the giants, around the Stone Robot |
+| 妖精の森 | Fairy Woods |
+| 花畑 | The field of flowers beside the Fairy Woods |
+| 孤島のばーさん | The old woman on the lonely island |
+| 無人島 | The deserted island |
+| 武器マニアのじいさん | The old man who is mad about weapons |
+| かえるの洞窟 | Frog Cave |
+| 海溝 | The sea trench, which only a large fish can cross |
+
+## [10992] Wells, digging places and dragon plates
+
+The same [guide](https://ameblo.jp/drink592/entry-12769304593.html) ends with a second map for the places to fish, dig and cry.
+
+<!-- illustration:bof1-drink592-extras-map -->
+![The same world with red marks: 釣 for fishing places, 井戸 for wells, 掘 for ground where モグ (Mogu) digs, and 鳴 for dragon plates where ぷかぎゅる (Puka) cries. スライサー (Tri-Rang) is on the island at the top.](https://stat.ameba.jp/user_images/20221026/09/drink592/83/de/g/o0463045015193699505.gif)
+
+*The same world with red marks: 釣 for fishing places, 井戸 for wells, 掘 for ground where モグ (Mogu) digs, and 鳴 for dragon plates where ぷかぎゅる (Puka) cries. スライサー (Tri-Rang) is on the island at the top.*
+
+Japanese guide map for the Super Famicom version. Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html).
+<!-- /illustration:bof1-drink592-extras-map -->
+
+| On the map | Meaning | What to do there |
+| --- | --- | --- |
+| 釣1, 釣2 | Fishing places | リュウ (Ryu) fishes with a rod and bait. どフグ (P.Fish) bites only at 釣2, the broken bridge near 帝都 (Scande) |
+| 井戸1 | Well near タタール村 (Tantar) | こけむすせきばん (Slab) |
+| 井戸2 | Well southwest of ヂューン (Arad) | ドラゴンヘルム (DragonHT) |
+| 井戸3 | Well west of パスラの浮島 (Agua) | ドラゴンブレード (DragonSD) |
+| 井戸4 | Well east of グラモール (Gramor), among the mountains | ドラゴンシールド (DragonSH) |
+| 掘1 | Ground with a dragon mark, north of カンタベル (Camlon) | モグ (Mogu) digs. ダンク (Karn) learns ランクル (Doof) |
+| 掘2 | Ground with a dragon mark, east of the 巨人 (Stone Robot) | Four chests |
+| 掘3 | Ground with a dragon mark, northeast of 時空の塔 (Tock) | えいゆうのゆみ (HeroBW) |
+| 掘4 | Small island northeast of ロメロ村 (Romero) | ゆうきのベルト (Sash) and more |
+| 掘5 | Southeast of 帝都 (Scande) | こいするぼうし (LoveHT), ほしのたて (StarSH) and more |
+| 鳴1 | Dragon plate north of 光の町 (Auria) | ダンク (Karn) cries as ぷかぎゅる (Puka): よるのうでわ (DarkBR) |
+| 鳴2 | Dragon plate southwest of 風の村 (Gust) | あいのうでわ (LoveBR) |
+| 鳴3 | Dragon plate east of チャム村 (Carmen) | かぜのうでわ (WindBR) |
+| スライサー | Small island north of パスラの浮島 (Agua) | スライサー (Tri-Rang), in the left one of two pillars |
+
+The wells need the たくみのさお (the rod from 音楽の国 or the free market). The short list at the end of the guide swaps the bracelets of 鳴2 and 鳴3. Its own walkthrough, and our [list of equipment](../items/armor.md), have them as shown here.
+
 
 [DrWarp and places you cannot reach](warp-and-unused-places.md) | [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)

@@ -28770,8 +28770,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
     "width": 480,
     "height": 320,
-    "alt": "Ryu fishes the DragonHT out of the well east of Arad.",
-    "caption": "Ryu fishes the DragonHT out of the well east of Arad.",
+    "alt": "Ryu fishes the DragonHT out of the well southwest of Arad.",
+    "caption": "Ryu fishes the DragonHT out of the well southwest of Arad.",
     "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -40795,8 +40795,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
     "width": 480,
     "height": 320,
-    "alt": "Ryu fishes the DragonHT out of the well east of Arad.",
-    "caption": "Ryu fishes the DragonHT out of the well east of Arad.",
+    "alt": "Ryu fishes the DragonHT out of the well southwest of Arad.",
+    "caption": "Ryu fishes the DragonHT out of the well southwest of Arad.",
     "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -167307,6 +167307,61 @@
       "妖精の村",
       "Faerie Village",
       "人口変動"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-drink592-world-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10991",
+    "title": "World map with Japanese names",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221026/09/drink592/0f/3b/g/o0581058315193699495.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 581,
+    "height": 583,
+    "alt": "The world of Breath of Fire I. Red letters A to U are towns and villages, blue numbers 1 to 33 are caves, woods, towers and castles, and pink names are small places. The boxes below show the inside of the heart of モグ (Mogu) and 悪夢の町 (Mare Town).",
+    "caption": "The world of Breath of Fire I. Red letters A to U are towns and villages, blue numbers 1 to 33 are caves, woods, towers and castles, and pink names are small places. The boxes below show the inside of the heart of モグ (Mogu) and 悪夢の町 (Mare Town).",
+    "version": "Japanese guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "World map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-drink592-extras-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/index.md",
+    "section": "10992",
+    "title": "Wells, digging places and dragon plates",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221026/09/drink592/83/de/g/o0463045015193699505.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 463,
+    "height": 450,
+    "alt": "The same world with red marks: 釣 for fishing places, 井戸 for wells, 掘 for ground where モグ (Mogu) digs, and 鳴 for dragon plates where ぷかぎゅる (Puka) cries. スライサー (Tri-Rang) is on the island at the top.",
+    "caption": "The same world with red marks: 釣 for fishing places, 井戸 for wells, 掘 for ground where モグ (Mogu) digs, and 鳴 for dragon plates where ぷかぎゅる (Puka) cries. スライサー (Tri-Rang) is on the island at the top.",
+    "version": "Japanese guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps",
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "World map"
     ],
     "language": "japanese"
   }
