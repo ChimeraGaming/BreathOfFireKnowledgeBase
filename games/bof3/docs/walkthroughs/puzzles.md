@@ -364,6 +364,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-journey-hut-in-32564-japanese -->
 
+<!-- illustration:bof3-botaoka-mayfly-dolphin -->
+![At the shore of the faerie village メイフライ and two more faeries stand around モモ (Momo) and scold the red かんさいイルカ (Dolphin) in the water. リュウ (Ryu) stands in front. The text: "That's right, you idiot!"](https://assets.st-note.com/img/1771827549-YBH2SwRrVIzZ3kXjFvtcplMu.png?width=1200)
+
+*At the shore of the faerie village メイフライ and two more faeries stand around モモ (Momo) and scold the red かんさいイルカ (Dolphin) in the water. リュウ (Ryu) stands in front. The text: "That's right, you idiot!"*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-mayfly-dolphin -->
+
 | Place | What to do |
 | --- | --- |
 | The house of ババデル (Bunyan) | Put レイ (Rei) in front to pick the lock. The Beef Jerky is in the cabinet downstairs |

@@ -158,6 +158,14 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_竜変身禁止02). [Source](https://ameblo.jp/pu2014/entry-12156284063.html).
 <!-- /illustration:bof3-pu2014-84063-02-japanese -->
 
+<!-- illustration:bof3-botaoka-game-over -->
+![The GAME OVER screen after the whole party has fallen. ティーポ (Teepo), リュウ (Ryu) and レイ (Rei) lie in a circle of light.](https://assets.st-note.com/img/1770534543-SUranKQEvZDcAqw64Ru1yVo3.png?width=1200)
+
+*The GAME OVER screen after the whole party has fallen. ティーポ (Teepo), リュウ (Ryu) and レイ (Rei) lie in a circle of light.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-botaoka-game-over -->
+
 | Boss | Place | HP | EXP | Zenny | Steal | Drop | Learn | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nue (ぬえ) | Cabin on Mt. Glaus | 140 | 95 | 20 | Power Food |  |  | [part 4](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-4.html) |

@@ -82060,6 +82060,39 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-botaoka-mayfly-dolphin",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32564",
+    "title": "メイフライ and the dolphin",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-YBH2SwRrVIzZ3kXjFvtcplMu.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "At the shore of the faerie village メイフライ and two more faeries stand around モモ (Momo) and scold the red かんさいイルカ (Dolphin) in the water. リュウ (Ryu) stands in front. The text: \"That's right, you idiot!\"",
+    "caption": "At the shore of the faerie village メイフライ and two more faeries stand around モモ (Momo) and scold the red かんさいイルカ (Dolphin) in the water. リュウ (Ryu) stands in front. The text: \"That's right, you idiot!\"",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "メイフライ",
+      "モモ",
+      "Momo",
+      "リュウ",
+      "Ryu",
+      "かんさいイルカ",
+      "Dolphin"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-almar-dauna-mine-switches",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -154145,6 +154178,37 @@
     "language": "japanese"
   },
   {
+    "id": "bof3-botaoka-game-over",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31421",
+    "title": "GAME OVER",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-SUranKQEvZDcAqw64Ru1yVo3.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "The GAME OVER screen after the whole party has fallen. ティーポ (Teepo), リュウ (Ryu) and レイ (Rei) lie in a circle of light.",
+    "caption": "The GAME OVER screen after the whole party has fallen. ティーポ (Teepo), リュウ (Ryu) and レイ (Rei) lie in a circle of light.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "ティーポ",
+      "Teepo",
+      "レイ",
+      "Rei"
+    ],
+    "language": "japanese"
+  },
+  {
     "gameId": "bof3",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -166551,14 +166615,14 @@
     "section": "42479",
     "title": "リュウ and ニーナ in the opening film",
     "kind": "screenshot",
-    "imageUrl": "https://assets.st-note.com/img/1744756231-mCZWASvBXao7HLYTOn4DfKIN.jpg?width=800",
-    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
-    "width": 800,
-    "height": 607,
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRosQsO7MzmAgSNRRLGV3JyguIs8JwQZhJ-voHa4SuXTq9ik5HO4nUbSAoVApiwnpssV1WBuKuI1a5VjyhO50lAr127Uc4Du3H2HJkQN02eb7XMqsDy9yU_GLw1InCDAoTFmKh7lkhcdxr/w640-h480/BoF4-001.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-1.html",
+    "width": 640,
+    "height": 480,
     "alt": "The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.",
     "caption": "The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.",
-    "version": "Japanese version; photo of the screen",
-    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 1).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-02",
@@ -166662,6 +166726,62 @@
       "Cray",
       "サイアス",
       "Scias"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-opening-nina",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "ニーナ in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230703/22/sfc-2020/bc/d3/j/o1080077315307846992.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810017908.html",
+    "width": 800,
+    "height": 573,
+    "alt": "The opening film: ニーナ (Nina) floats above a path in the woods with her hands raised, and a staff in front of her is wrapped in flames.",
+    "caption": "The opening film: ニーナ (Nina) floats above a path in the woods with her hands raised, and a staff in front of her is wrapped in flames.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (BOFシリーズ4作目のソフトに初挑戦‼ブレスオブファイアⅣうつろわざるもの).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-opening-ursula",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "アースラ in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230706/20/sfc-2020/a3/dc/j/o1024102415308987442.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12810616342.html",
+    "width": 800,
+    "height": 800,
+    "alt": "The opening film: アースラ (Ursula) in her red uniform looks down with a frown, and blue sparks trail past her.",
+    "caption": "The opening film: アースラ (Ursula) in her red uniform looks down with a frown, and blue sparks trail past her.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "アースラ",
+      "Ursula"
     ],
     "language": "japanese"
   },
@@ -166772,6 +166892,34 @@
       "RPGの世界を旅しよう！キャンペーン",
       "ナポリ",
       "Naples"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-botaoka-village-board",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/mechanics.md",
+    "section": "31835",
+    "title": "The board of the 共同体",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-gXiFcLGBtNaSlCfVkZpn3Q9Y.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "The board of the faerie village, page 1 of 2, with the heading 人口変動 (changes in the population). Two faeries have died, ラグ and エリオク, both because there was not enough food.",
+    "caption": "The board of the faerie village, page 1 of 2, with the heading 人口変動 (changes in the population). Two faeries have died, ラグ and エリオク, both because there was not enough food.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "妖精の村",
+      "Faerie Village",
+      "人口変動"
     ],
     "language": "japanese"
   }

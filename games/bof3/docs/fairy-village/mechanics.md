@@ -141,6 +141,14 @@ The same cell handler opens the management-event mode at integer cell `(63, 14)`
 
 The report groups deaths in pages of seven, joins in pages of twenty, and other updates in pages of eight. A high bit on a death-list index selects the expedition-failure explanation; an unmarked index selects food shortage. These flags explain the source's `index | 0x80` write on exploration loss. [Source: report handlers](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu05/07/fairy_scene.c).
 
+<!-- illustration:bof3-botaoka-village-board -->
+![The board of the faerie village, page 1 of 2, with the heading 人口変動 (changes in the population). Two faeries have died, ラグ and エリオク, both because there was not enough food.](https://assets.st-note.com/img/1771827551-gXiFcLGBtNaSlCfVkZpn3Q9Y.png?width=1200)
+
+*The board of the faerie village, page 1 of 2, with the heading 人口変動 (changes in the population). Two faeries have died, ラグ and エリオク, both because there was not enough food.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-village-board -->
+
 Report rendering, input handling and graphics are separate source relationships from the state calculations documented here.
 
 ## [31836] Room capacity follows the village area

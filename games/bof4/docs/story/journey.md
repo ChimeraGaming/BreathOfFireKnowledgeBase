@@ -15,14 +15,14 @@ Scenes from the first chapter of Breath of Fire IV that show the same place or m
 
 ## [42479] The opening film
 
-Whoever waits at the title screen sees a drawn film. In it リュウ (Ryu) speaks a short line, the only one apart from his voice in battle, writes N.K. in the [article with these pictures](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+Whoever waits at the title screen sees a drawn film. In it リュウ (Ryu) speaks a short line, the only one apart from his voice in battle, writes N.K. in the [article with most of these pictures](https://note.com/joyous_camel929/n/ncfdcbe9040db).
 
 <!-- illustration:bof4-opening-ryu-nina -->
-![The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.](https://assets.st-note.com/img/1744756231-mCZWASvBXao7HLYTOn4DfKIN.jpg?width=800)
+![The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRosQsO7MzmAgSNRRLGV3JyguIs8JwQZhJ-voHa4SuXTq9ik5HO4nUbSAoVApiwnpssV1WBuKuI1a5VjyhO50lAr127Uc4Du3H2HJkQN02eb7XMqsDy9yU_GLw1InCDAoTFmKh7lkhcdxr/w640-h480/BoF4-001.jpg)
 
 *The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.*
 
-Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 1). [Source](https://sol-rappy.blogspot.com/2016/06/4-1.html).
 <!-- /illustration:bof4-opening-ryu-nina -->
 
 <!-- illustration:bof4-opening-dragon -->
@@ -48,6 +48,22 @@ Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコン
 
 Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
 <!-- /illustration:bof4-opening-ryu-cray-scias -->
+
+<!-- illustration:bof4-opening-nina -->
+![The opening film: ニーナ (Nina) floats above a path in the woods with her hands raised, and a staff in front of her is wrapped in flames.](https://stat.ameba.jp/user_images/20230703/22/sfc-2020/bc/d3/j/o1080077315307846992.jpg?caw=800)
+
+*The opening film: ニーナ (Nina) floats above a path in the woods with her hands raised, and a staff in front of her is wrapped in flames.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (BOFシリーズ4作目のソフトに初挑戦‼ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12810017908.html).
+<!-- /illustration:bof4-opening-nina -->
+
+<!-- illustration:bof4-opening-ursula -->
+![The opening film: アースラ (Ursula) in her red uniform looks down with a frown, and blue sparks trail past her.](https://stat.ameba.jp/user_images/20230706/20/sfc-2020/a3/dc/j/o1024102415308987442.jpg?caw=800)
+
+*The opening film: アースラ (Ursula) in her red uniform looks down with a frown, and blue sparks trail past her.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
+<!-- /illustration:bof4-opening-ursula -->
 
 First a dragon crosses the blue sky, and リュウ and ニーナ (Nina) look up at it. Then everything turns red, and the party stands before フォウル (Fou-Lu).
 

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.216 - 2027-01-02
+
+- Breath of Fire IV: added Nina and Ursula from the opening film, and a sharper picture of Ryu and Nina.
+- Breath of Fire III: added the board of the faerie village, the faeries with the dolphin, and the GAME OVER screen of the Japanese version.
+
 ## 0.3.215 - 2027-01-02
 
 - Added Japanese pictures to eight parts of Breath of Fire I to IV that had only English ones: easy to miss things, residents, hard ways and the world map, dragon forms, and how to make an enemy use its skill.
