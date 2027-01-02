@@ -4,6 +4,8 @@ What the members can carry in Breath of Fire V: Dragon Quarter. Japanese names a
 
 Weapons, shields and suits can have a number from +1 to +9. In the English shops each step adds a tenth of the price. A weapon gains 3 attack or magic for each step, and a suit gains 1 defense and 1 movement. An item found in a box or left by an enemy has to be identified by Jaju before it can be worn.
 
+Seven names are proven by [Kokon Horay](kokon-horay.md): the [floor list](https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_2.txt) of Kouli gives the English treasure of every floor, and the Japanese guides give the Japanese one. Super Heavy, Blind Check, Lockproof, Protector, Vari Ribbon, Hymnal and Flame Blaster come from there. The playthrough calls the last one Flame Cannon, but the skill list of RPGClassics also has Flame Blaster, with the two skills of the プラーミャルーチ. Stun Check is from the [tips](https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt) of Elkayhm.
+
 ## [51295] Weapons
 
 リュウ (Ryu) uses swords, ニーナ (Nina) uses wands, and リン (Lin) uses guns.
@@ -93,7 +95,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | スナイーピル | SniperScope | 8,000 | 9 | 26 |  | 13 | +50% |  |
 | ラキエータ | Stinger | 80,000 | 4 | 44 |  | 15 | -25% |  |
 | バムバルディ | Grenade | 118,000 | 6 | 40 |  | 3 | -10% |  |
-| プラーミャルーチ | Flame Cannon | 3,200 | 5 | 18 |  | 4 | -10% | Fire |
+| プラーミャルーチ | Flame Blaster | 3,200 | 5 | 18 |  | 4 | -10% | Fire |
 | リオートルーチ | IceCannon | 3,200 | 5 | 18 |  | 4 | -10% | Ice |
 | グロームルーチ | ThunderRifle | 3,200 | 5 | 18 |  | 4 | -10% | Electric |
 | プイリソース | Cleaner | 3,200 | 5 | 20 |  | 9 | +10% |  |
@@ -137,7 +139,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | ヘビィスーツ | Heavy Suit | 2,200 | 22 |  | Strong but very heavy |
 | ストライダスーツ |  | 8,400 | 17 | 15 | Good balance of defense and weight |
 | スーパーライト | Superlight | 4,000 | 12 | 25 | Light, with decent defense |
-| スーパーヘビィ |  | 9,600 | 34 | 5 | Heavy, with the best defense |
+| スーパーヘビィ | Super Heavy | 9,600 | 34 | 5 | Heavy, with the best defense |
 | ファイアシール | Fire Gear | 3,300 | 16 | 5 | Fire damage is halved |
 | アイスシール | Ice Gear | 3,300 | 16 | 5 | Ice damage is halved |
 | プラズマシール | Plasma Gear | 3,300 | 16 | 5 | Electric damage is halved |
@@ -171,9 +173,9 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | ウィルスチェック | Virus Check | 2,700 | 12 | 5 | Stops virus |
 | カオスチェック | Chaos Check | 2,700 | 12 | 5 | Stops confusion |
 | スリープチェック | Sleep Check | 2,700 | 12 | 5 | Stops sleep |
-| ブラインチェック |  | 2,700 | 12 | 5 | Stops blind |
+| ブラインチェック | Blind Check | 2,700 | 12 | 5 | Stops blind |
 | バインドチェック |  | 2,700 | 12 | 5 | Stops bind |
-| スタンチェック |  | 2,700 | 12 | 5 | Stops stun |
+| スタンチェック | Stun Check | 2,700 | 12 | 5 | Stops stun |
 | ロックチェック |  | 2,700 | 12 | 5 | Stops lock |
 | ワースチェック |  | 3,300 | 14 | 5 | Stops ワース (Death) |
 | インパクチェック | Impact Check | 3,000 | 13 | 5 | Cuts knockback by 75% |
@@ -202,7 +204,7 @@ The suits of ニーナ (Nina) against elements and status problems all seem to e
 | ブラインプルーフ |  | 3,000 | 14 | 5 | Stops blind |
 | バインドプルーフ | Bindproof | 3,000 | 14 | 5 | Stops bind |
 | スタンプルーフ | Stunproof | 3,000 | 14 | 5 | Stops stun |
-| ロックプルーフ |  | 3,000 | 14 | 5 | Stops lock |
+| ロックプルーフ | Lockproof | 3,000 | 14 | 5 | Stops lock |
 | ワースプルーフ | Deathproof | 3,600 | 16 | 5 | Stops ワース (Death) |
 | インパクプルーフ |  | 3,300 | 15 | 5 | Cuts knockback by 75% |
 | プリンセスガード |  | 9,600 | 12 | 5 | Status problems happen less often |
@@ -250,7 +252,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | レンジャーシェル | Ranger Shell | リュウ (Ryu) | 320 | 3 | 3 | Takes any shield skill |
 | ライオットガード | Riot Guard | リュウ (Ryu) | 4,000 | 6 | 1 | Takes any shield skill |
 | バックラー | Buckler | リュウ (Ryu) | 1,600 | 8 | 5 | Takes no skill |
-| プロテクション |  | リュウ (Ryu) | 3,200 | 16 | 3 | Takes no skill |
+| プロテクション | Protector | リュウ (Ryu) | 3,200 | 16 | 3 | Takes no skill |
 | チョバムプレート | ChobhamPlate | リュウ (Ryu) | 9,000 | 24 | 1 | Takes no skill |
 | ソリッドリング | Solid Ring | ニーナ (Nina) | 800 |  |  | Physical attacks and shots -25% |
 | ソリッドループ | Solid Loop | ニーナ (Nina) | 2,400 |  |  | Physical attacks and shots -50% |
@@ -268,11 +270,11 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | ソリッドブレス |  | リン (Lin) | 2,400 |  |  | Physical attacks and shots -50% |
 | アストラルリボン | Astra Ribbon | リン (Lin) | 800 |  |  | Magic -25% |
 | アストラルブレス |  | リン (Lin) | 2,400 |  |  | Magic -50% |
-| バリアブルリボン |  | リン (Lin) | 5,000 |  |  | All damage -25% |
+| バリアブルリボン | Vari Ribbon | リン (Lin) | 5,000 |  |  | All damage -25% |
 | バリアブルブレス |  | リン (Lin) | 15,000 |  |  | All damage -50% |
 | ソウルリボン | Soul Ribbon | リン (Lin) | 24,000 |  |  | All damage -25% to -75%, depending on the HP left |
 | トロイーツァ | TriCharger | リン (Lin) | 320 | 3 | 3 | Takes any shield skill |
-| イヴァーンギリィ |  | リン (Lin) | 4,000 | 6 | 1 | Takes any shield skill |
+| イヴァーンギリィ | Hymnal | リン (Lin) | 4,000 | 6 | 1 | Takes any shield skill |
 | ブラスリエート | Bangle | リン (Lin) | 1,600 | 8 | 5 | Takes no skill |
 | ブリローク |  | リン (Lin) | 3,200 | 16 | 3 | Takes no skill |
 | スヴィエート | Lightwave | リン (Lin) | 9,000 | 24 | 1 | Takes no skill |

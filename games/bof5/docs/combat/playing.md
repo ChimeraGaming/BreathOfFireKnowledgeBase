@@ -332,7 +332,7 @@ These numbers are from [part 8](https://lparchive.org/Breath-Of-Fire-Dragon-Quar
 
 ## [51236] SOL: starting again
 
-Give up in the menu (L2) leads to two choices. SOL: Restart goes back to the start of the game, and SOL: Restore goes back to the last save.
+Give up in the menu (L2) leads to two choices. SOL: Restart goes back to the start of the game, and SOL: Restore goes back to the last save. How players use this to gather experience and items is on [Repeat runs](repeat-runs.md).
 
 <!-- illustration:bof5-capcom-scene-tutorial-girl-in-51236-japanese -->
 ![Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.](https://www.4gamer.net/games/227/G022777/20150831057/SS/008.jpg)

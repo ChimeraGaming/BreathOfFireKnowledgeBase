@@ -194267,5 +194267,172 @@
     ],
     "language": "english",
     "scene": "bof3-labyrinth-play-tiamat-in-32595-english"
+  },
+  {
+    "id": "bof5-play-02-104-in-51277",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/repeat-runs.md",
+    "section": "51277",
+    "title": "SOL Restart and SOL Restore",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/104-104.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The two choices after Give up: SOL: Restart and SOL: Restore.",
+    "caption": "The two choices after Give up: SOL: Restart and SOL: Restore.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "SOL Restart",
+      "SOL Restore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-boss-zeno-sword-in-51278-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/repeat-runs.md",
+    "section": "51278",
+    "title": "ゼノ draws her sword",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-hDOpENk2AUUU6rGDdE7EPlCFxCzamimR7FaPGPqbl2FPvqxcMw09FOAEH1nZHjLQp9Gc4pw4Svv38Y5863gX7MJVTWzK6M-iePs0Pro4hzxKcpjQH6PGgcsk5kN7EL9VPkMtdRobZKcV/s512/BoF5-35.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-9.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ゼノ (Zeno) draws her sword before the last of the three fights.",
+    "caption": "ゼノ (Zeno) draws her sword before the last of the three fights.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "characters"
+    ],
+    "subjects": [
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-boss-zeno-sword-in-51278-english"
+  },
+  {
+    "id": "bof5-boss-zeno-sword-in-51278-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/repeat-runs.md",
+    "section": "51278",
+    "title": "Zeno",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/135-133.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/",
+    "width": 696,
+    "height": 524,
+    "alt": "Zeno draws her sword before the third fight in Storage.",
+    "caption": "Zeno draws her sword before the third fight in Storage.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Zeno",
+      "Storage"
+    ],
+    "language": "english",
+    "scene": "bof5-boss-zeno-sword-in-51278-english"
+  },
+  {
+    "id": "bof5-rpgclassics-drillbug-in-51278",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/repeat-runs.md",
+    "section": "51278",
+    "title": "Drillbug",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/drillbug.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 219,
+    "height": 223,
+    "alt": "Drillbug, a small brown bird with two feelers. Place: 氷結廃道 (Frozen Road).",
+    "caption": "Drillbug, a small brown bird with two feelers. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Drillbug"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-frogressor-in-51278",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/repeat-runs.md",
+    "section": "51278",
+    "title": "FroGressor",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/frogressor.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 257,
+    "height": 223,
+    "alt": "FroGressor, a green frog with wings. Place: 氷結廃道 (Frozen Road).",
+    "caption": "FroGressor, a green frog with wings. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "FroGressor"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-kokon-tracker-in-51279",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/repeat-runs.md",
+    "section": "51279",
+    "title": "The Tracker from floor 38 of Kokon Horay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/65-065.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "The Tracker from floor 38 of Kokon Horay in the item list. It shows all enemies on the small map.",
+    "caption": "The Tracker from floor 38 of Kokon Horay in the item list. It shows all enemies on the small map.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Tracker",
+      "Kokon Horay"
+    ],
+    "language": "english"
   }
 ]

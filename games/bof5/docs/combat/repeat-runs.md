@@ -1,0 +1,104 @@
+# [51276] Repeat Runs for Experience and Items
+
+SOL: Restore keeps some things and takes others back. A player called Elkayhm built short rounds on that in 2003, and wrote them down in [Tips and Tricks](https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt). This page retells them in short. What SOL: Restore keeps is listed under [SOL: starting again](playing.md#51236).
+
+## [51277] How a round works
+
+The Party XP, the money and everything in a locker stay. The D-Counter goes back to the value of the last save. So リュウ (Ryu) may be a dragon as much as he likes during a round.
+
+<!-- illustration:bof5-play-02-104-in-51277 -->
+![The two choices after Give up: SOL: Restart and SOL: Restore.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/104-104.png)
+
+*The two choices after Give up: SOL: Restart and SOL: Restore.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-104-in-51277 -->
+
+1. Load the game at a テレコーダー (Telecorder) and take what helps out of the locker.
+2. Go to the place, turn into the dragon and beat everything.
+3. Break the boxes, pick up everything and go back.
+4. Put the good items into the locker and sell the rest.
+5. Do **not** save. Hold L2 in the menu, choose Give up and then SOL: Restore.
+
+- Carry ゴールドEXP (Gold XP) for more experience and a おとしだま (Present) for more items.
+- Pull all enemies together with a bait such as the こんらんキノコ (Confushroom), and beat them in one round. That gives the most Party XP.
+- At a save point first save, then break the boxes near it. After every SOL: Restore they are back with other items.
+- Keep the real way through the game apart from these rounds, and watch the D-Counter only there.
+- About five minutes for a round is best.
+
+## [51278] Six rounds
+
+Place names are those of the English version.
+
+<!-- illustration:bof5-boss-zeno-sword-in-51278-japanese -->
+![ゼノ (Zeno) draws her sword before the last of the three fights.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-hDOpENk2AUUU6rGDdE7EPlCFxCzamimR7FaPGPqbl2FPvqxcMw09FOAEH1nZHjLQp9Gc4pw4Svv38Y5863gX7MJVTWzK6M-iePs0Pro4hzxKcpjQH6PGgcsk5kN7EL9VPkMtdRobZKcV/s512/BoF5-35.jpg)
+
+*ゼノ (Zeno) draws her sword before the last of the three fights.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 9). [Source](https://sol-rappy.blogspot.com/2015/08/5-9.html).
+<!-- /illustration:bof5-boss-zeno-sword-in-51278-japanese -->
+
+<!-- illustration:bof5-boss-zeno-sword-in-51278-english -->
+![Zeno draws her sword before the third fight in Storage.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/135-133.png)
+
+*Zeno draws her sword before the third fight in Storage.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2014/).
+<!-- /illustration:bof5-boss-zeno-sword-in-51278-english -->
+
+<!-- illustration:bof5-rpgclassics-drillbug-in-51278 -->
+![Drillbug, a small brown bird with two feelers. Place: 氷結廃道 (Frozen Road).](https://tartarus.rpgclassics.com/bof5/monsters/drillbug.jpg)
+
+*Drillbug, a small brown bird with two feelers. Place: 氷結廃道 (Frozen Road).*
+
+Picture of the enemy without text; region and revision not stated. Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine). [Source](https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml).
+<!-- /illustration:bof5-rpgclassics-drillbug-in-51278 -->
+
+<!-- illustration:bof5-rpgclassics-frogressor-in-51278 -->
+![FroGressor, a green frog with wings. Place: 氷結廃道 (Frozen Road).](https://tartarus.rpgclassics.com/bof5/monsters/frogressor.jpg)
+
+*FroGressor, a green frog with wings. Place: 氷結廃道 (Frozen Road).*
+
+Picture of the enemy without text; region and revision not stated. Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine). [Source](https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml).
+<!-- /illustration:bof5-rpgclassics-frogressor-in-51278 -->
+
+| Round | Start and end | Time | What it gives |
+| --- | --- | --- | --- |
+| ボッシュ (Bosch) | EndSector Borough | 5 min | 6,000 zenny, the skill 穿 (Fang) to steal, and two boxes that can hold items to raise a value. Good as a first try |
+| ゼノ (Zeno) | Frozen Road 4F | 5 min | The three fights in the 集積庫 (Storage): 8,847 XP and 7,602 Party XP, or twice that with 20 ゴールドEXP (Gold XP). The 紫音剣 (Violet Blade) can be sold |
+| AP and HP | CorpLab 5F | 4 min | Up to 5 APアップ (AP Plus) from five Drillbugs and two GooSapphires on Frozen Road 1F, and up to 8 HPアップ (HP Plus) from the アグロッサ (Aggrossers) and the FroGressor in the next room |
+| Longfoot | CorpLab Entrance | 3 min | Up to 10 ロングフット (Longfoot) from ten Buzz on CorpLab 2F. リン (Lin) has to be strong enough to shoot them on the field |
+| Zenny | CorpLab Entrance | 2 min | 10,000 zenny from the カナクイ (Kanaphage) on CorpLab 3F North. It has to fall at one blow, for example to 砕け散るがいい！！ (Shatter!) of リン (Lin) from close by |
+| Boxes only | MidSector Mall | 1 min | Twelve white boxes and a yellow one behind the place where タントラ (Tantra) was fought. Two of them can hold パワーフード (Power Meal), プロテイン (Protein), ジュジュ (Juju) or リフレックス (Reflex) |
+
+The numbers are the most that one round gave, not the usual result.
+
+## [51279] Two saves, and the D-Ratio of 1/4
+
+**Using everything and keeping it.** Elkayhm found that two saves of the same moment can be put together. One is the normal save at a テレコーダー (Telecorder), the other the temporary one that Quit makes.
+
+<!-- illustration:bof5-kokon-tracker-in-51279 -->
+![The Tracker from floor 38 of Kokon Horay in the item list. It shows all enemies on the small map.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/65-065.png)
+
+*The Tracker from floor 38 of Kokon Horay in the item list. It shows all enemies on the small map.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
+<!-- /illustration:bof5-kokon-tracker-in-51279 -->
+
+1. Load the normal save. Choose Quit at once, which makes the temporary save.
+2. Load the normal save again. Give out all Party XP and use up the items in the locker that raise values. Save at the テレコーダー (Telecorder).
+3. Go back to the title, but not with Quit, because that would write over the temporary save.
+4. Load the temporary save. It still has all the Party XP and items. Do nothing but Give up and SOL: Restore, and agree to save.
+
+The new save has the levels of the one and the Party XP, equipment and locker of the other. It needs a セーブトークン (Save Token) each time. Elkayhm wrote about the English PlayStation 2 version, and we have not tried it. The European version [is said to save differently](index.md#51203).
+
+**For a D-Ratio of 1/4** the same guide advises:
+
+- Do not aim for it in the first game. Some doors and boxes need a good D-Ratio first.
+- Always carry the 動体探知機 (Tracker), so that fewer enemies get the first turn.
+- Leave [Kokon Horay](kokon-horay.md) for the last save point, when there are the most Backpacks and the 大救急セット (Trauma Kit) is sold. It takes about three hours. First finish the game without it from a copy of the save. If that gives 1/16, everything else was right.
+- Do not worry about the number of saves, but keep the time under eight hours.
+
+How the points are counted is on [D-Ratio and SOL evidence](ranking-and-sol.md).
+
+[Playing](playing.md) | [Equipment and items](equipment.md) | [Kokon Horay](kokon-horay.md) | [Treasure](treasure.md) | [Enemies](monsters.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

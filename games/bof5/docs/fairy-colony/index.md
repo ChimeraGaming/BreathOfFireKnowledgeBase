@@ -136,7 +136,7 @@ A market becomes one of four shops. Each list is in the order of the guide:
 | Skills | まじない (Hex), パダーマ (Fireblast), レイギル (Iceblast), ババル (Lightning), ウェポン強化 (Weapon Boost), シールド強化 (Shield Boost), カットスペース (Cutspace), バイン, ダール (Slow), かぶと割り |
 | リュウ (Ryu) | インパクトシール+3 (Impact Gear), バリアブルシェル, ルビーメーザー, プラズマメーザー (Plasma Maser), バリアブルガード, サファイアメーザ (Sapphire Maser), プロテクトスーツ (Protect Suit), 剛剣+8 (Strong Sword), チョバムプレート (ChobhamPlate), リギエーンダ (Legend Blade) |
 | ニーナ (Nina) | アンテナ+5 (Antenna), インパクチェック+3 (Impact Check), バリアブルリング (Bari Ring), ホーリーハート (Holy Heart), アンテナDX (DeluxAntenna), バリアブルループ, ディバインコート+1 (Divine Coat), デモニックサイズ (Demonscythe), プラチナアーク (Platinum Arc), ウィザードワンド+1 (Wizard Wand) |
-| リン (Lin) | プラーミャルーチ+2 (Flame Cannon), バリアブルリボン+1, インパクプルーフ+2, グロームルーチ+3 (ThunderRifle), リオートルーチ+4 (IceCannon), バリアブルブレス, クイックガーター+6 (Quick Garter), セーブクイーン+1 (SaveQueen), スヴィエート (Lightwave), バムバルディ+1 (Grenade) |
+| リン (Lin) | プラーミャルーチ+2 (Flame Blaster), バリアブルリボン+1, インパクプルーフ+2, グロームルーチ+3 (ThunderRifle), リオートルーチ+4 (IceCannon), バリアブルブレス, クイックガーター+6 (Quick Garter), セーブクイーン+1 (SaveQueen), スヴィエート (Lightwave), バムバルディ+1 (Grenade) |
 
 ([真攻略園 華板口: laboratory](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennkyuujyo.htm), [market](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...sijyou.htm))
 

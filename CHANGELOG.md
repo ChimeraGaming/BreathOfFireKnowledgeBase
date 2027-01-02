@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.270 - 2027-01-02
+
+- Added a page on repeat runs for experience and items to Breath of Fire V, and filled in missing English names of 8 items and of the enemies on the floors of Kokon Horay.
+
 ## 0.3.269 - 2027-01-02
 
 - Added a page on how the minigames are played, and a page with little known facts, name origins and challenges, to Breath of Fire III.

@@ -152,7 +152,7 @@ Picture of the enemy without text; region and revision not stated. Capcom (game 
 | バウンサー (Bouncer) | 18 | 280 | 90 | 100% | 100% | 100% | Lightning (Nina's skill) | Zennypurse |
 | ママナゲット (Mama Nugget) | 18 | 400 | ? | 150% | 100% | heals | Plasma Gear, Juju | Fresh Meat |
 | グミプリズム (GooPrism) | 20 | ? | 252 | 100% | 100% | 100% | varies |  |
-| Bon Appetit | 21 | 40 | 42 | 200% | 200% | 200% | Aid Kit | Wake Up |
+| ボスペティ (Bon Appetit) | 21 | 40 | 42 | 200% | 200% | 200% | Aid Kit | Wake Up |
 | カローヴァ (Deathcow) | 22 | 530 | 90 | 100% | 50% | 100% | Impact Gear+1, HP Plus | Fresh Meat, Wild Swing (Ryu's skill) |
 | Queen Buzz | 24 | ? | 102 | 200% | 100% | 100% | Longfoot | Multimeds |
 | ラフレシア (Rafflesia) | 32 | 400 | ? | 150% | 75% | 100% | Sleep Check+2, HP Plus | Multimeds |
@@ -176,7 +176,7 @@ Picture of the enemy without text; region and revision not stated. Capcom (game 
 - **バウンサー (Bouncer):** 公社ラボ (BioCorp Labs). It comes when a Patroller sees you, and shoots to stun.
 - **ママナゲット (Mama Nugget):** バイオ公社行きリフト (Lift to BioCorp). It is friendly until a ナゲット (Nugget) dies.
 - **グミプリズム (GooPrism):** バイオ公社行きリフト (Lift to BioCorp), 公社ラボ (BioCorp Labs), 第二工業区 (Second Industrial Sector), ライフライン (Lifeline). Its element, its attacks and its prize change with the element that hits it. Look at its profile.
-- **Bon Appetit:** 公社ラボ (BioCorp Labs), ライフライン (Lifeline). It leaves a healing item, so hunt it.
+- **ボスペティ (Bon Appetit):** 公社ラボ (BioCorp Labs), ライフライン (Lifeline). It leaves a healing item, so hunt it.
 - **カローヴァ (Deathcow):** バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector), 氷結廃道 (Frozen Road). Its Wild Swing reaches everybody near it. Keep away.
 - **Queen Buzz:** 公社ラボ (BioCorp Labs). With her there, the Buzz attack much more.
 - **ラフレシア (Rafflesia):** 公社ラボ (BioCorp Labs). Each magic attack makes it stronger, but also worth more experience.

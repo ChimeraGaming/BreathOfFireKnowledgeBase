@@ -51,7 +51,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | B3F | マジカルワンド+6 | Magic Wand+6 | Flying enemies. Attack from a distance or with electricity |
 | B4F | ブラインドシール+4 | Blind Gear+4 |  |
 | B5F | みねうち | Bladesmack | ドヴォークゥ (De-Volve), weak to ice |
-| B6F | ブラインチェック+5 |  | ワンダーBOX (Wonder Box). Hit it once from far away and leave |
+| B6F | ブラインチェック+5 | Blind Check+5 | ワンダーBOX (Wonder Box). Hit it once from far away and leave |
 | B7F | アフターマート+7 | AutoRifle+7 | カローヴァ (Death Cow) |
 | B8F | スリープチェック+5 | Sleep Check+5 |  |
 | B9F | スタンプルーフ+4 | Stunproof+4 | Invisible グミエレメント (Goo Elements) hide behind the others |
@@ -62,12 +62,12 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | B14F | インパクチェック+4 | Impact Check+4 | ワームマン (Worm-Man) |
 | B15F | 風塵 | Duststorm |  |
 | B16F | ゴールドEXP | Gold XP | 邪公ザ・ナイト (Duke Knight) and ガー・パイク (GarPike). The Duke Knight reaches 5 m |
-| B17F | バリアブルリボン+3 |  | カナクイ (Kanaphage) |
-| B18F | プラーミャルーチ+5 | Flame Cannon+5 | ワームマン (Worm-Man) and ドヴォークゥ (De-Volve). Neither moves until the party comes close |
+| B17F | バリアブルリボン+3 | Vari Ribbon+3 | カナクイ (Kanaphage) |
+| B18F | プラーミャルーチ+5 | Flame Blaster+5 | ワームマン (Worm-Man) and ドヴォークゥ (De-Volve). Neither moves until the party comes close |
 | B19F | スヴィエート | Lightwave |  |
 | B20F | アクトディレイ | Act Delay | Three アームストロング (Armstrongs) |
 | B21F | エクセルスーツ+4 | Excel Suit+4 | A ガー・スナイパー (GarSniper) hides, and its shots do not pass through blocks |
-| B22F | ロックプルーフ+4 |  | グミプリズム (Goo Prism), hard to see |
+| B22F | ロックプルーフ+4 | Lockproof+4 | グミプリズム (Goo Prism), hard to see |
 | B23F | ファイアプルーフ+5 | Fireproof+5 | 邪公ザ・ナイト (Duke Knights) |
 | B24F | ミラージュ爆弾 | Mirage Bomb | トライリザード (Trilizard) changes its weak point every turn |
 | B25F | こいつはおまけさ | A Present! | 邪公ザ・ロード (Duke Lord), トライリザード (Trilizard) and ガー・スナイパー (GarSniper) |
@@ -112,9 +112,9 @@ On B29F the guide has ラキエータ. Its price, attack, weight and accuracy ar
 | B31F | チョバムプレート+2 | ChobhamPlate+2 | Three アームストロング (Armstrongs) |
 | B32F | タリスマン+6 | Talisman+6 | カロン (Karon) uses ワース (Death) |
 | B33F | ホーリーハート | Holy Heart | クラッシュハート (Crushedheart) dodges less after ice magic |
-| B34F | プロテクション+3 |  | カナクイDX (KanaphageDX) and グミプリズム (Goo Prism) |
+| B34F | プロテクション+3 | Protector+3 | カナクイDX (KanaphageDX) and グミプリズム (Goo Prism) |
 | B35F | カットスペース | Cutspace | グミオウ (Goo King). Take the stealing skills off first, because it gets much stronger when its スポンジ (Sponge) is stolen |
-| B36F | イヴァーンギリィ+6 |  | バドゥマハネバン (Mahadevan) grows stronger when it is the last one left |
+| B36F | イヴァーンギリィ+6 | Hymnal+6 | バドゥマハネバン (Mahadevan) grows stronger when it is the last one left |
 | B37F | インパクトシール+8 | Impact Gear+8 | 邪公ザ・ナイト (Duke Knight) |
 | B38F | 動体探知機 | Tracker | The Tracker shows every enemy on the small map |
 | B39F | ウィザードワンド+7 | Wizard Wand+7 | 邪公ザ・ロード (Duke Lord) and クラッシュハート (Crushedheart) |
@@ -124,7 +124,7 @@ On B29F the guide has ラキエータ. Its price, attack, weight and accuracy ar
 | B43F | セーブクイーン+5 | SaveQueen+5 | クリープストーカ (Creepstalker) dodges less after ice magic |
 | B44F | ウィザードワンド+9 | Wizard Wand+9 | Only クラッシュハート (Crushedhearts) |
 | B45F | バルハラー | Valhalla | 邪公ザ・ナイト (Duke Knight) and パンタグリエル (Pantagruel) |
-| B46F | スーパーヘビィ+7 |  | カナクイDX (KanaphageDX) casts パドラーム (Inferno) |
+| B46F | スーパーヘビィ+7 | Super Heavy+7 | カナクイDX (KanaphageDX) casts パドラーム (Inferno) |
 | B47F | ブキ+7 | Buki+7 | ダークストーカ (Darkstalker) steals items, and here they are not given back |
 | B48F | バムバルディ+9 | Grenade+9 | ケルベロス (Cerberus) and 邪公ザ・ロード (Duke Lord) |
 | B49F | リギエーンダ+9 | Legend Blade+9 | The strongest enemies together. Fight them one at a time |
@@ -132,42 +132,42 @@ On B29F the guide has ラキエータ. Its price, attack, weight and accuracy ar
 
 ## [51299] Every enemy, floor by floor
 
-A Japanese guide counts the enemies of each floor. English names are given where they are known.
+A Japanese guide counts the enemies of each floor. English names are given where they are known. Duke Leader, Bon Appetit, Guard Ant, Prima, Fire Goo and Ice Goo are our conclusion: the English [floor list](https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_2.txt) of Kouli has them on the same floors. Its numbers differ a little on some floors.
 
 | Floor | Enemies |
 | --- | --- |
 | B1F | 8 ナゲット (Nugget), 1 ママナゲット (Mama Nugget), 1 パパナゲット (Papa Nugget) |
-| B2F | 3 邪公, 3 邪公ザ・コマンド, 1 グミエレメント (Goo Element) |
-| B3F | 4 アグロッサ, 4 ランタンバット |
-| B4F | 4 邪公ザ・ハンター, 2 邪公ザ・マギ, 1 邪公ザ・バトラー |
+| B2F | 3 邪公 (Duke), 3 邪公ザ・コマンド (Duke Leader), 1 グミエレメント (Goo Element) |
+| B3F | 4 アグロッサ (Aggrosser), 4 ランタンバット (Lantern Bat) |
+| B4F | 4 邪公ザ・ハンター (Duke Hunter), 2 邪公ザ・マギ (Duke Magi), 1 邪公ザ・バトラー (Duke Battler) |
 | B5F | 3 ドヴォークゥ (De-Volve) |
-| B6F | 3 邪公ザ・ハンター, 3 邪公ザ・ランサー, 1 ワンダーBOX (Wonder Box) |
-| B7F | 1 ブィーク, 1 カローヴァ (Death Cow) |
-| B8F | 6 邪公ザ・マギ, 1 邪公ザ・バトラー |
-| B9F | 3 グミプラズマ, 3 グミルビー, 2 グミエレメント (Goo Element) |
-| B10F | 10 エボンファイア (Ebonfire), 1 バフォメット, 1 バドゥマハネバン (Mahadevan) |
-| B11F | 5 ブィーク, 3 ボスペティ |
-| B12F | 5 ブラックウィドウ, 3 ラフレシア (Rafflesia) |
+| B6F | 3 邪公ザ・ハンター (Duke Hunter), 3 邪公ザ・ランサー (Duke Lancer), 1 ワンダーBOX (Wonder Box) |
+| B7F | 1 ブィーク (Beak), 1 カローヴァ (Death Cow) |
+| B8F | 6 邪公ザ・マギ (Duke Magi), 1 邪公ザ・バトラー (Duke Battler) |
+| B9F | 3 グミプラズマ (GooPlasma), 3 グミルビー (GooRuby), 2 グミエレメント (Goo Element) |
+| B10F | 10 エボンファイア (Ebonfire), 1 バフォメット (Baphomet), 1 バドゥマハネバン (Mahadevan) |
+| B11F | 5 ブィーク (Beak), 3 ボスペティ (Bon Appetit) |
+| B12F | 5 ブラックウィドウ (Black Widow), 3 ラフレシア (Rafflesia) |
 | B13F | 4 サビクイ (Rustphage), 1 ドヴォークゥ (De-Volve), 1 ギガンテス (Gigantis) |
-| B14F | 4 アグロッサ, 4 ワームマン (Worm-Man) |
-| B15F | 8 ガードアント |
+| B14F | 4 アグロッサ (Aggrosser), 4 ワームマン (Worm-Man) |
+| B15F | 8 ガードアント (Guard Ant) |
 | B16F | 4 ガー・パイク (GarPike), 2 邪公ザ・ナイト (Duke Knight) |
-| B17F | 2 ガー・スナイパー (GarSniper), 3 邪公ザ・マギ, 1 カナクイ (Kanaphage) |
+| B17F | 2 ガー・スナイパー (GarSniper), 3 邪公ザ・マギ (Duke Magi), 1 カナクイ (Kanaphage) |
 | B18F | 2 ドヴォークゥ (De-Volve), 3 ワームマン (Worm-Man) |
-| B19F | 5 アグロッサ, 2 プリーマ, 1 ヘンハオチー |
-| B20F | 3 ブラックウィドウ, 3 アームストロング (Armstrong) |
-| B21F | 4 ガー・パイク (GarPike), 2 ガー・スナイパー (GarSniper), 2 ブィーク |
+| B19F | 5 アグロッサ (Aggrosser), 2 プリーマ (Prima), 1 ヘンハオチー |
+| B20F | 3 ブラックウィドウ (Black Widow), 3 アームストロング (Armstrong) |
+| B21F | 4 ガー・パイク (GarPike), 2 ガー・スナイパー (GarSniper), 2 ブィーク (Beak) |
 | B22F | 2 カナクイ (Kanaphage), 3 カナクイDX (KanaphageDX), 2 グミプリズム (Goo Prism) |
 | B23F | 7 邪公ザ・ナイト (Duke Knight) |
 | B24F | 1 トライリザード (Trilizard), 6 ワームマン (Worm-Man) |
 | B25F | 4 ガー・スナイパー (GarSniper), 2 トライリザード (Trilizard), 1 邪公ザ・ロード (Duke Lord) |
-| B26F | 5 アブラクイ, 3 ギガンテス (Gigantis) |
-| B27F | 5 エボンファイア (Ebonfire), 2 バフォメット, 1 ケルベロス (Cerberus) |
+| B26F | 5 アブラクイ (Petrophage), 3 ギガンテス (Gigantis) |
+| B27F | 5 エボンファイア (Ebonfire), 2 バフォメット (Baphomet), 1 ケルベロス (Cerberus) |
 | B28F | 2 ワームマン (Worm-Man), 4 ギガンテス (Gigantis) |
 | B29F | 3 ガー・パイク (GarPike), 3 ガー・スナイパー (GarSniper), 1 トライリザード (Trilizard) |
 | B30F | 4 ワームマン (Worm-Man), 2 ナーヴマン (Nerveman) |
 | B31F | 2 ナーヴマン (Nerveman), 3 アームストロング (Armstrong) |
-| B32F | 3 カロン (Karon), 3 レッサーカロン |
+| B32F | 3 カロン (Karon), 3 レッサーカロン (Lesser Karon) |
 | B33F | 3 クラッシュハート (Crushedheart), 2 ガー・パイク (GarPike), 2 ガー・スナイパー (GarSniper) |
 | B34F | 3 グミプリズム (Goo Prism), 3 カナクイDX (KanaphageDX) |
 | B35F | 3 クラッシュハート (Crushedheart), 3 グミオウ (Goo King) |
@@ -177,7 +177,7 @@ A Japanese guide counts the enemies of each floor. English names are given where
 | B39F | 3 クラッシュハート (Crushedheart), 2 邪公ザ・ロード (Duke Lord) |
 | B40F | 4 邪公ザ・ナイト (Duke Knight), 1 ガルガンチュア (Gargantua) |
 | B41F | 4 邪公ザ・ナイト (Duke Knight), 4 ナーヴマン (Nerveman) |
-| B42F | 1 グミプリズム (Goo Prism), 1 グミプリャーニャ, 1 グミリオート, 1 グミエレメント (Goo Element), 1 グミクリスタル, 1 グミオウ (Goo King) |
+| B42F | 1 グミプリズム (Goo Prism), 1 グミプリャーニャ (Fire Goo), 1 グミリオート (Ice Goo), 1 グミエレメント (Goo Element), 1 グミクリスタル, 1 グミオウ (Goo King) |
 | B43F | 4 クリープストーカ (Creepstalker) |
 | B44F | 8 クラッシュハート (Crushedheart) |
 | B45F | 3 邪公ザ・ナイト (Duke Knight), 2 邪公ザ・ロード (Duke Lord), 1 パンタグリエル (Pantagruel) |

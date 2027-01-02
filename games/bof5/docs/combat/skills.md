@@ -371,12 +371,12 @@ The [skill list of RPGClassics](https://tartarus.rpgclassics.com/bof5/skills.sht
 | --- | --- |
 | こっちに来な！ (C'mere!) | Stolen from タントラ (Tantra) of level 49, held by プイリソース (Cleaner) |
 | あいさつがわりさ (Greetings) | Box on the 氷結廃道 (Frozen Road), 1F, held by アフターマート (AutoRifle) |
-| ほらほら (Hey, hey!) | Held by Flame Blaster, ピスタリエート (Handgun), リオートルーチ (IceCannon) and ルゥジョー (Pistol) |
+| ほらほら (Hey, hey!) | Held by プラーミャルーチ (Flame Blaster), ピスタリエート (Handgun), リオートルーチ (IceCannon) and ルゥジョー (Pistol) |
 | これはどう？ (How's That?) | Box in the ライフライン (Lifeline), upper east side |
 | そこ！ (There!) | Box in the 廃物遺棄坑 (Waste Shaft), 6F, held by スナイーピル (SniperScope) |
 | 遅い！ (Too slow!!) | Box in the 第二工業区 (Second Industrial Sector), 2F north |
 | 見逃してやるよ！ (Go on!) | Stolen from クリープストーカ (Creepstalker) |
-| 貫け！ (Keep at it!) | Held by Flame Blaster, リオートルーチ (IceCannon) and グロームルーチ (ThunderRifle) |
+| 貫け！ (Keep at it!) | Held by プラーミャルーチ (Flame Blaster), リオートルーチ (IceCannon) and グロームルーチ (ThunderRifle) |
 | 邪魔だよ！ (Outta My Way) | Held by ルゥジョー (Pistol) |
 | 逃がさないよ！ (Stay here!) | Held by ルゥジョー (Pistol) |
 | くらえ！ (Take this!) | Stolen from アシモフ (Asimov) in the 集積庫 (Storage) |
