@@ -189870,5 +189870,912 @@
       "Boat"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-side-maniro-in-21343",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21343",
+    "title": "まいど！ 武器屋でおま",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/55/4d/p/o0360024013091783064.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The fish merchant マニーロ opens his weapon shop for リュウ (Ryu) at a fishing spot southwest of ファマ村 (FarmTown).",
+    "caption": "The fish merchant マニーロ opens his weapon shop for リュウ (Ryu) at a fishing spot southwest of ファマ村 (FarmTown).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "マニーロ",
+      "リュウ",
+      "Fishing"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-swimmer-in-21343",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21343",
+    "title": "The merchant in the water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/21-Gobi.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "A fish merchant, whom this translation calls a Manillo, swims among the fish below Ryu.",
+    "caption": "A fish merchant, whom this translation calls a Manillo, swims among the fish below Ryu.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Ryu",
+      "Manillo",
+      "Fishing"
+    ],
+    "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-19-4-in-21229",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21229",
+    "title": "ゾンビアタック",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/60ca67246fdacb9f004e751617d2c17f_709199c7fc62bb1363fb01c38f75c4b6.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4350709",
+    "width": 1600,
+    "height": 900,
+    "alt": "The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).",
+    "caption": "The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "マンソン",
+      "バンドオ教会"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-spot-emperor-in-21395-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/best-equipment.md",
+    "section": "21395",
+    "title": "The water southeast of 共同体",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/7f/dc/p/o0360024013091783065.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) stands at the fishing spot southeast of 共同体 (TownShip) that only the great bird can reach. The chest here holds the こうていの剣.",
+    "caption": "リュウ (Ryu) stands at the fishing spot southeast of 共同体 (TownShip) that only the great bird can reach. The chest here holds the こうていの剣.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "リュウ",
+      "Fishing"
+    ],
+    "language": "japanese",
+    "scene": "bof2-side-spot-emperor-in-21395-english"
+  },
+  {
+    "id": "bof2-side-spot-emperor-in-21395-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/best-equipment.md",
+    "section": "21395",
+    "title": "The water with the Emperor Edge",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu stands at the fishing spot where the chest holds the Emperor Edge. It is evening.",
+    "caption": "Ryu stands at the fishing spot where the chest holds the Emperor Edge. It is evening.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing"
+    ],
+    "language": "english",
+    "scene": "bof2-side-spot-emperor-in-21395-english"
+  },
+  {
+    "id": "bof2-side-spot-life-in-21395-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/best-equipment.md",
+    "section": "21395",
+    "title": "The water near ゲイト村",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/57/ac/p/o0360024013091783063.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) and the party at the fishing spot northwest of ゲイト村 (Gate). The chest here holds the 命の鎧.",
+    "caption": "リュウ (Ryu) and the party at the fishing spot northwest of ゲイト村 (Gate). The chest here holds the 命の鎧.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "リュウ",
+      "Fishing",
+      "ゲイト村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-side-spot-life-in-21395-english"
+  },
+  {
+    "id": "bof2-side-spot-life-in-21395-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/best-equipment.md",
+    "section": "21395",
+    "title": "The water near Gate",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2074/18-Breath_of_Fire_II_%28USA%29016.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.",
+    "caption": "Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "Ryu",
+      "Fishing",
+      "Gate",
+      "Nina",
+      "Rand",
+      "Sten"
+    ],
+    "language": "english",
+    "scene": "bof2-side-spot-life-in-21395-english"
+  },
+  {
+    "id": "bof3-journey-sample-nue-in-31437-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31437",
+    "title": "サンプル1",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827553-pbhPiM0EJeIny3RKVskqND4B.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ヌエ (Nue) from the childhood is back as サンプル1 (Sample 1), more than one of it at once. モモ (Momo) and ガーランド (Garr) fight them.",
+    "caption": "ヌエ (Nue) from the childhood is back as サンプル1 (Sample 1), more than one of it at once. モモ (Momo) and ガーランド (Garr) fight them.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ヌエ",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-sample-nue-in-31437-english"
+  },
+  {
+    "id": "bof3-journey-sample-nue-in-31437-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31437",
+    "title": "Sample 1",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/11-SLUS_004.22_04022013_131150_0932.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "Three Nues from the childhood are back as Sample 1. Ryu fights them as a small dragon with Momo and Garr.",
+    "caption": "Three Nues from the childhood are back as Sample 1. Ryu fights them as a small dragon with Momo and Garr.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Nue",
+      "Ryu",
+      "Momo",
+      "Garr",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-sample-nue-in-31437-english"
+  },
+  {
+    "id": "bof3-journey-sample-three-in-31437-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31437",
+    "title": "サンプル3",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181341",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "ミクバ (Mikba) as a winged demon is back as サンプル3 (Sample 3), and there are two of them. モモ (Momo), レイ (Rei) and リュウ (Ryu) fight.",
+    "caption": "ミクバ (Mikba) as a winged demon is back as サンプル3 (Sample 3), and there are two of them. モモ (Momo), レイ (Rei) and リュウ (Ryu) fight.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ミクバ",
+      "モモ",
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-sample-three-in-31437-english"
+  },
+  {
+    "id": "bof3-journey-sample-three-in-31437-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31437",
+    "title": "Sample 3",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/21-SLUS_004.22_04022013_131600_0175.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "Mikba as a winged demon is back as Sample 3, and there are two of them. Ryu fights as a large horned dragon.",
+    "caption": "Mikba as a winged demon is back as Sample 3, and there are two of them. Ryu fights as a large horned dragon.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Mikba",
+      "Ryu",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-sample-three-in-31437-english"
+  },
+  {
+    "id": "bof3-journey-sample-four-in-31437-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31437",
+    "title": "サンプル4",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181345",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "サンプル4 (Sample 4), a large bird that does not appear as a boss before. リュウ (Ryu) and レイ (Rei) fight it.",
+    "caption": "サンプル4 (Sample 4), a large bird that does not appear as a boss before. リュウ (Ryu) and レイ (Rei) fight it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-sample-four-in-31437-english"
+  },
+  {
+    "id": "bof3-journey-sample-four-in-31437-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31437",
+    "title": "Sample 4",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2024/40-SLUS_004.22_04022013_132212_0401.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2024/",
+    "width": 512,
+    "height": 384,
+    "alt": "Sample 4, a large bird that does not appear as a boss before. Rei and Ryu, as a dragon, fight it.",
+    "caption": "Sample 4, a large bird that does not appear as a boss before. Rei and Ryu, as a dragon, fight it.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Rei",
+      "Ryu",
+      "Orbital Station Myria"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-sample-four-in-31437-english"
+  },
+  {
+    "id": "bof3-find-13-25-in-31374",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/list.md",
+    "section": "31374",
+    "title": "Protein",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/25-SLUS_004.22_21012013_182541_0124.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco opens the chest with Protein on the outside of Mt. Zublo. Ryu and Momo are with him.",
+    "caption": "Peco opens the chest with Protein on the outside of Mt. Zublo. Ryu and Momo are with him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Protein"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-journey-mygas-in-31601-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31601",
+    "title": "The offer of メイガス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173539",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 639,
+    "height": 401,
+    "alt": "メイガス (Mygas) offers to teach his magic and to be their master.",
+    "caption": "メイガス (Mygas) offers to teach his magic and to be their master.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "メイガス",
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-mygas-in-31601-english"
+  },
+  {
+    "id": "bof3-journey-mygas-in-31601-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31601",
+    "title": "The great wizard Mygas",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/53-SLUS_004.22_24122012_112603_0136.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "Mygas introduces himself as a great wizard beside the tree stump.",
+    "caption": "Mygas introduces himself as a great wizard beside the tree stump.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Mygas",
+      "Rei",
+      "Ryu",
+      "Teepo"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-mygas-in-31601-english"
+  },
+  {
+    "id": "bof3-journey-master-in-31603-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31603",
+    "title": "ババデル as a master",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173642",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 638,
+    "height": 404,
+    "alt": "ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.",
+    "caption": "ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ババデル",
+      "リュウ",
+      "Masters"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-master-in-31603-english"
+  },
+  {
+    "id": "bof3-journey-master-in-31603-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31603",
+    "title": "Bunyan as a master",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2007/5-SLUS_004.22_04012013_145255_0428.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2007/",
+    "width": 512,
+    "height": 384,
+    "alt": "As an apprentice of Bunyan, Ken (Ryu) learns Risky Blow.",
+    "caption": "As an apprentice of Bunyan, Ken (Ryu) learns Risky Blow.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Ryu",
+      "Risky Blow",
+      "Masters"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-master-in-31603-english"
+  },
+  {
+    "id": "bof3-skill-18-145-in-31603",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/masters/index.md",
+    "section": "31603",
+    "title": "Mind Sword from Emitai",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/126-SLUS_004.22_30012013_141730_0536.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "Emitai teaches Mind Sword in his hut near Dauna Mine. Momo, Rei and Ryu have come to him.",
+    "caption": "Emitai teaches Mind Sword in his hut near Dauna Mine. Momo, Rei and Ryu have come to him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "Mind Sword from Emitai"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-manillo-in-31705",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31705",
+    "title": "Catching a Manillo",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/72-SLUS_004.22_24122012_114535_0259.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "A Manillo of 102 cm is on the line, worth 250 points. It opens its shop when it is landed.",
+    "caption": "A Manillo of 102 cm is on the line, worth 250 points. It opens its shop when it is landed.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Catching a Manillo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-gear-trade-chain-cap-in-31705",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31705",
+    "title": "Trading fish for a Chain Cap",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/103-SLUS_004.22_07012013_114957_0796.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Manillo south of the Tower wants one Bass and three Blowfish for a Chain Cap, defense 19 and weight 5.",
+    "caption": "The Manillo south of the Tower wants one Bass and three Blowfish for a Chain Cap, defense 19 and weight 5.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Trading fish for a Chain Cap"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-journey-shop-in-32437-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32437",
+    "title": "The item shop",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908658",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 639,
+    "height": 400,
+    "alt": "The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.",
+    "caption": "The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "きのさお",
+      "薬草",
+      "Item shop"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-shop-in-32437-english"
+  },
+  {
+    "id": "bof3-journey-shop-in-32437-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32437",
+    "title": "The item shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2004/51-SLUS_004.22_24122012_112442_0648.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2004/",
+    "width": 512,
+    "height": 384,
+    "alt": "The item shop sells Healing Herbs, a Wooden Rod for 40 zenny and bait such as the Worm.",
+    "caption": "The item shop sells Healing Herbs, a Wooden Rod for 40 zenny and bait such as the Worm.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "Wooden Rod",
+      "Healing Herb",
+      "Worm",
+      "Item shop"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-shop-in-32437-english"
+  },
+  {
+    "id": "bof3-gear-claymore-in-32437",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32437",
+    "title": "Claymore in the shop of Wyndia",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2008/30-SLUS_004.22_07012013_111251_0961.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2008/",
+    "width": 512,
+    "height": 384,
+    "alt": "The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.",
+    "caption": "The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "Claymore in the shop of Wyndia"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-journey-battlesuit-in-41278-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41278",
+    "title": "ギデオンアーマー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/d1/34/j/o1080081015310848872.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).",
+    "caption": "リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "ギデオンアーマー",
+      "リュウ",
+      "クレイ",
+      "アースラ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-battlesuit-in-41278-english"
+  },
+  {
+    "id": "bof4-journey-battlesuit-in-41278-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41278",
+    "title": "BttlSuit",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/40-Breath_of_Fire_IV_02454.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2046/",
+    "width": 640,
+    "height": 480,
+    "alt": "A BttlSuit in the base at Astana. The text says that repeated physical attacks make its armor useless.",
+    "caption": "A BttlSuit in the base at Astana. The text says that repeated physical attacks make its armor useless.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "story"
+    ],
+    "subjects": [
+      "BttlSuit",
+      "Astana"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-battlesuit-in-41278-english"
+  },
+  {
+    "id": "bof4-monster-morph-in-41278",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41278",
+    "title": "Morph in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/3-Breath_of_Fire_IV_02274.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "A クリエイター (Morph), the spirit of a smith, in front of a huge dinosaur. It leaves parts for armor when it is hit with magic.",
+    "caption": "A クリエイター (Morph), the spirit of a smith, in front of a huge dinosaur. It leaves parts for armor when it is hit with magic.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Morph"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-bandit-in-41278",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41278",
+    "title": "Bandit in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/21-Breath_of_Fire_IV_00625.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/",
+    "width": 640,
+    "height": 480,
+    "alt": "A バンデット (Bandit) with his bag. He uses the items in it unless they are stolen first.",
+    "caption": "A バンデット (Bandit) with his bag. He uses the items in it unless they are stolen first.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Bandit"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-siis-manillo-exchange-in-41487-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/best-equipment.md",
+    "section": "41487",
+    "title": "マニーロ屋 exchange list",
+    "kind": "screenshot",
+    "imageUrl": "https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png",
+    "sourcePage": "https://siissfile.fc2.net/blog-entry-678.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.",
+    "caption": "The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.",
+    "version": "Japanese version on PlayStation Vita",
+    "credit": "Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "マニーロ屋",
+      "Manillo Shop",
+      "羅刹覇王剣",
+      "Stamp card"
+    ],
+    "language": "japanese",
+    "scene": "bof4-siis-manillo-exchange-in-41487-english"
+  },
+  {
+    "id": "bof4-siis-manillo-exchange-in-41487-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/best-equipment.md",
+    "section": "41487",
+    "title": "Full Manillo stamp card",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/5-Breath_of_Fire_IV_02220.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/",
+    "width": 640,
+    "height": 480,
+    "alt": "The first stamp card of the Manillo Shop is full, with all twenty stamps.",
+    "caption": "The first stamp card of the Manillo Shop is full, with all twenty stamps.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "shops"
+    ],
+    "subjects": [
+      "Manillo stamp card"
+    ],
+    "language": "english",
+    "scene": "bof4-siis-manillo-exchange-in-41487-english"
+  },
+  {
+    "id": "bof4-nk-faerie-jobs-in-41842",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fairy-village/running.md",
+    "section": "41842",
+    "title": "Faeries at work",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744694189-HPuNnMDcXCR7t39o0ieQZ5br.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 600,
+    "alt": "The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.",
+    "caption": "The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "minigames",
+      "menus"
+    ],
+    "subjects": [
+      "共同体",
+      "妖精"
+    ],
+    "language": "japanese"
   }
 ]

@@ -190,6 +190,22 @@ For practical species/lure and location tables, use the [Japanese guide](https:/
 
 Manillo accepts fish in exchange for items. The inspected US data contains 55 trade rows and a 17-row shop-stock index; empty entries use `FF`. Those are different tables: the first describes exchanges, while the second selects exchanges for a shop. Source: [`g_FishingTrades` and `g_FishingShopStock`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/area/area030/04/data.c).
 
+<!-- illustration:bof3-gear-manillo-in-31705 -->
+![A Manillo of 102 cm is on the line, worth 250 points. It opens its shop when it is landed.](https://lparchive.org/Breath-of-Fire-III/Update%2004/72-SLUS_004.22_24122012_114535_0259.jpg)
+
+*A Manillo of 102 cm is on the line, worth 250 points. It opens its shop when it is landed.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2004/).
+<!-- /illustration:bof3-gear-manillo-in-31705 -->
+
+<!-- illustration:bof3-gear-trade-chain-cap-in-31705 -->
+![The Manillo south of the Tower wants one Bass and three Blowfish for a Chain Cap, defense 19 and weight 5.](https://lparchive.org/Breath-of-Fire-III/Update%2008/103-SLUS_004.22_07012013_114957_0796.png)
+
+*The Manillo south of the Tower wants one Bass and three Blowfish for a Chain Cap, defense 19 and weight 5.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
+<!-- /illustration:bof3-gear-trade-chain-cap-in-31705 -->
+
 At 2,000 points, check [Giotto's recruitment](../masters/index.md#31604). The [trade and reward reference](trades-and-rewards.md) follows fish payment, quantity limits, stored rank and the Ding Frog, Master's Rod and Fountain Pen branches. The complete postgame unlock flow and regional equivalence remain open.
 
 ## [31707] FISHING MODE of the PSP version

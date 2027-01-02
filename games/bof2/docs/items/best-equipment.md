@@ -16,6 +16,38 @@ Which weapon and armor suits each character best at the end of the game, and wha
 
 ## [21395] Where the best equipment comes from
 
+<!-- illustration:bof2-side-spot-emperor-in-21395-japanese -->
+![リュウ (Ryu) stands at the fishing spot southeast of 共同体 (TownShip) that only the great bird can reach. The chest here holds the こうていの剣.](https://stat.ameba.jp/user_images/20141008/21/pu2014/7f/dc/p/o0360024013091783065.png)
+
+*リュウ (Ryu) stands at the fishing spot southeast of 共同体 (TownShip) that only the great bird can reach. The chest here holds the こうていの剣.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
+<!-- /illustration:bof2-side-spot-emperor-in-21395-japanese -->
+
+<!-- illustration:bof2-side-spot-emperor-in-21395-english -->
+![Ryu stands at the fishing spot where the chest holds the Emperor Edge. It is evening.](https://lparchive.org/Breath-of-Fire-II/Update%2074/8-Breath_of_Fire_II_%28USA%29007.png)
+
+*Ryu stands at the fishing spot where the chest holds the Emperor Edge. It is evening.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
+<!-- /illustration:bof2-side-spot-emperor-in-21395-english -->
+
+<!-- illustration:bof2-side-spot-life-in-21395-japanese -->
+![リュウ (Ryu) and the party at the fishing spot northwest of ゲイト村 (Gate). The chest here holds the 命の鎧.](https://stat.ameba.jp/user_images/20141008/21/pu2014/57/ac/p/o0360024013091783063.png)
+
+*リュウ (Ryu) and the party at the fishing spot northwest of ゲイト村 (Gate). The chest here holds the 命の鎧.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
+<!-- /illustration:bof2-side-spot-life-in-21395-japanese -->
+
+<!-- illustration:bof2-side-spot-life-in-21395-english -->
+![Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.](https://lparchive.org/Breath-of-Fire-II/Update%2074/18-Breath_of_Fire_II_%28USA%29016.png)
+
+*Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
+<!-- /illustration:bof2-side-spot-life-in-21395-english -->
+
 | Item | Where |
 | --- | --- |
 | こうていのけん (EmpireSD) | Sea chest at the fishing place southeast of 共同体 (TownShip), only while the great bird can be used |

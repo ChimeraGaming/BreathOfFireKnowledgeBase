@@ -169,6 +169,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 Each of these raises one value for good.
 
+<!-- illustration:bof3-find-13-25-in-31374 -->
+![Peco opens the chest with Protein on the outside of Mt. Zublo. Ryu and Momo are with him.](https://lparchive.org/Breath-of-Fire-III/Update%2013/25-SLUS_004.22_21012013_182541_0124.png)
+
+*Peco opens the chest with Protein on the outside of Mt. Zublo. Ryu and Momo are with him.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
+<!-- /illustration:bof3-find-13-25-in-31374 -->
+
 | Japanese | English | Sell | Effect | Found |
 | --- | --- | --- | --- | --- |
 | 命のかけら | Life Shard | 100 | maximum HP +1 | McNeil Manor, Mt. Boumore, hut on a hill, Mt. Zublo, Dauna Mine, Station Myria |

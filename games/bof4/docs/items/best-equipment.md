@@ -20,6 +20,22 @@ Which weapon and armor suits each character best, and where both come from. The 
 
 The 羅刹覇王剣 (Render) grows with the number of battles. The guide needs about 198,000 fishing points for it:
 
+<!-- illustration:bof4-siis-manillo-exchange-in-41487-japanese -->
+![The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.](https://blog-imgs-142.fc2.com/s/i/i/siisfail/2020-11-02_16-26-42.png)
+
+*The exchange list at マニーロ屋 (Manillo Shop) gives the number of cards each item costs. 羅刹覇王剣 costs 99, and 99 cards are held.*
+
+Japanese version on PlayStation Vita. Capcom (game imagery); siis's File (【ブレスオブファイアⅣ】やり込みプレイ　その2). [Source](https://siissfile.fc2.net/blog-entry-678.html).
+<!-- /illustration:bof4-siis-manillo-exchange-in-41487-japanese -->
+
+<!-- illustration:bof4-siis-manillo-exchange-in-41487-english -->
+![The first stamp card of the Manillo Shop is full, with all twenty stamps.](https://lparchive.org/Breath-of-Fire-IV/Update%2042/5-Breath_of_Fire_IV_02220.jpg)
+
+*The first stamp card of the Manillo Shop is full, with all twenty stamps.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/).
+<!-- /illustration:bof4-siis-manillo-exchange-in-41487-english -->
+
 1. Trade for the とびまるのさお (Angling Rod) with Manillo in リプ (Lyp): two each of ジャケ, 火星だこ and ドラード.
 2. Buy the スプーン (Spoon) from the item shop of the fairies, which takes every fish.
 3. Catch a fish of the largest size (with the crown) of each kind first. Otherwise the trade for stamps costs points.

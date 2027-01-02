@@ -280,6 +280,14 @@ The sources differ on ボッシュ (Bow). The guide says that ねらう (Shot) w
 
 The game data has Japanese and English names for these too.
 
+<!-- illustration:bof2-sakekan-19-4-in-21229 -->
+![The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/60ca67246fdacb9f004e751617d2c17f_709199c7fc62bb1363fb01c38f75c4b6.png?width=1600)
+
+*The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９). [Source](https://sakekan.themedia.jp/posts/4350709).
+<!-- /illustration:bof2-sakekan-19-4-in-21229 -->
+
 | Japanese | English | What it does |
 | --- | --- | --- |
 | くさったいき | RotBrth | Puts party members on the way to the zombie state |

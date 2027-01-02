@@ -20,6 +20,14 @@ The faerie at the fountain takes the orders. Her screen shows the number of faer
 
 There are three faeries at the start and 20 at most. Each has one of four natures and three values.
 
+<!-- illustration:bof4-nk-faerie-jobs-in-41842 -->
+![The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.](https://assets.st-note.com/img/1744694189-HPuNnMDcXCR7t39o0ieQZ5br.jpg?width=800)
+
+*The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-faerie-jobs-in-41842 -->
+
 | Nature | Japanese | What the guides say |
 | --- | --- | --- |
 | Ordinary | ノーマル | No special traits |

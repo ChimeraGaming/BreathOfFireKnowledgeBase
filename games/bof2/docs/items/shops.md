@@ -155,6 +155,22 @@ RRPG thinks that the stock of ベレッタ (Beretta) changes with the events aft
 
 A [fish merchant](../playing/side-trips.md#22334) comes to these fishing spots, and only a コイン (Gold) catches him.
 
+<!-- illustration:bof2-side-maniro-in-21343 -->
+![The fish merchant マニーロ opens his weapon shop for リュウ (Ryu) at a fishing spot southwest of ファマ村 (FarmTown).](https://stat.ameba.jp/user_images/20141008/21/pu2014/55/4d/p/o0360024013091783064.png)
+
+*The fish merchant マニーロ opens his weapon shop for リュウ (Ryu) at a fishing spot southwest of ファマ村 (FarmTown).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
+<!-- /illustration:bof2-side-maniro-in-21343 -->
+
+<!-- illustration:bof2-side-swimmer-in-21343 -->
+![A fish merchant, whom this translation calls a Manillo, swims among the fish below Ryu.](https://lparchive.org/Breath-of-Fire-II/Update%2074/21-Gobi.png)
+
+*A fish merchant, whom this translation calls a Manillo, swims among the fish below Ryu.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
+<!-- /illustration:bof2-side-swimmer-in-21343 -->
+
 | Fishing spot | Goods and prices |
 | --- | --- |
 | Northeast of コルセアの町 (Coursair) | ぎんのナイフ (SilverDR) 1,200, てつのむねあて (IronML) 1,400, きしのかぶと (KnightHT) 790, シルクのてぶくろ (SilkGL) 1,200, てつのたて (IronSH) 1,200 |

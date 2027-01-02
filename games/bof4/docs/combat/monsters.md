@@ -653,6 +653,38 @@ The source gives the numbers 50 and 30 in the item fields of カウントグミ 
 
 [GAME大宝庫, special monsters](https://game.daihouko.com/bof/4/bof4.monster.tokusyu.htm) describes enemies that do not simply take damage.
 
+<!-- illustration:bof4-journey-battlesuit-in-41278-japanese -->
+![リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/d1/34/j/o1080081015310848872.jpg?caw=800)
+
+*リュウ (Ryu), クレイ (Cray) and アースラ (Ursula) fight a ギデオンアーマー (BttlSuit).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-journey-battlesuit-in-41278-japanese -->
+
+<!-- illustration:bof4-journey-battlesuit-in-41278-english -->
+![A BttlSuit in the base at Astana. The text says that repeated physical attacks make its armor useless.](https://lparchive.org/Breath-of-Fire-IV/Update%2046/40-Breath_of_Fire_IV_02454.jpg)
+
+*A BttlSuit in the base at Astana. The text says that repeated physical attacks make its armor useless.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
+<!-- /illustration:bof4-journey-battlesuit-in-41278-english -->
+
+<!-- illustration:bof4-monster-morph-in-41278 -->
+![A クリエイター (Morph), the spirit of a smith, in front of a huge dinosaur. It leaves parts for armor when it is hit with magic.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/3-Breath_of_Fire_IV_02274.jpg)
+
+*A クリエイター (Morph), the spirit of a smith, in front of a huge dinosaur. It leaves parts for armor when it is hit with magic.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-monster-morph-in-41278 -->
+
+<!-- illustration:bof4-monster-bandit-in-41278 -->
+![A バンデット (Bandit) with his bag. He uses the items in it unless they are stolen first.](https://lparchive.org/Breath-of-Fire-IV/Update%2012/21-Breath_of_Fire_IV_00625.jpg)
+
+*A バンデット (Bandit) with his bag. He uses the items in it unless they are stolen first.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
+<!-- /illustration:bof4-monster-bandit-in-41278 -->
+
 | Enemy | What happens |
 | --- | --- |
 | リビングアーマー (Armor), ギデオンアーマー (BttlSuit) | The thick armor lets almost no damage through until it cracks |

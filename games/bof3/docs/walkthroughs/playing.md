@@ -827,6 +827,30 @@ Sources: [SLTE](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthroug
 
 Prices are in zenny, and names are kept as the Japanese guide writes them. 幼少期限定 means that the shop is open only while Ryu is a child.
 
+<!-- illustration:bof3-journey-shop-in-32437-japanese -->
+![The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908658)
+
+*The item shop sells きのさお (Wooden Rod) for 40 zenny, the first fishing rod.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-journey-shop-in-32437-japanese -->
+
+<!-- illustration:bof3-journey-shop-in-32437-english -->
+![The item shop sells Healing Herbs, a Wooden Rod for 40 zenny and bait such as the Worm.](https://lparchive.org/Breath-of-Fire-III/Update%2004/51-SLUS_004.22_24122012_112442_0648.jpg)
+
+*The item shop sells Healing Herbs, a Wooden Rod for 40 zenny and bait such as the Worm.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2004/).
+<!-- /illustration:bof3-journey-shop-in-32437-english -->
+
+<!-- illustration:bof3-gear-claymore-in-32437 -->
+![The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.](https://lparchive.org/Breath-of-Fire-III/Update%2008/30-SLUS_004.22_07012013_111251_0961.png)
+
+*The weapon shop of Wyndia shows the Claymore with power 43 and weight 8. Its real weight is 10. Bronze Sword, Broad Sword and Mace are also for sale.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
+<!-- /illustration:bof3-gear-claymore-in-32437 -->
+
 | Place | Shop | Goods and prices |
 | --- | --- | --- |
 | マクニール村 (McNeil) | 武器屋 | ボロックナイフ 100, せいどうの剣 240, 皮よろい 180, リストバンド 30, 皮の盾 150, バンダナ 30, はちがね 120 |

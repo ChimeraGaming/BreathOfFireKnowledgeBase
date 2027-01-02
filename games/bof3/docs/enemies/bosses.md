@@ -710,6 +710,54 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…
 
 The サンプル (Samples) wait in the カプセルチャンバー below Station Myria, near the end of the game. The player [ッォｎ](https://ameblo.jp/tulonnote/entry-12593172385.html) gives these figures. Samples 100, 101 and 102 are listed as one group.
 
+<!-- illustration:bof3-journey-sample-nue-in-31437-japanese -->
+![ヌエ (Nue) from the childhood is back as サンプル1 (Sample 1), more than one of it at once. モモ (Momo) and ガーランド (Garr) fight them.](https://assets.st-note.com/img/1771827553-pbhPiM0EJeIny3RKVskqND4B.png?width=1200)
+
+*ヌエ (Nue) from the childhood is back as サンプル1 (Sample 1), more than one of it at once. モモ (Momo) and ガーランド (Garr) fight them.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-journey-sample-nue-in-31437-japanese -->
+
+<!-- illustration:bof3-journey-sample-nue-in-31437-english -->
+![Three Nues from the childhood are back as Sample 1. Ryu fights them as a small dragon with Momo and Garr.](https://lparchive.org/Breath-of-Fire-III/Update%2024/11-SLUS_004.22_04022013_131150_0932.png)
+
+*Three Nues from the childhood are back as Sample 1. Ryu fights them as a small dragon with Momo and Garr.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-journey-sample-nue-in-31437-english -->
+
+<!-- illustration:bof3-journey-sample-three-in-31437-japanese -->
+![ミクバ (Mikba) as a winged demon is back as サンプル3 (Sample 3), and there are two of them. モモ (Momo), レイ (Rei) and リュウ (Ryu) fight.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181341)
+
+*ミクバ (Mikba) as a winged demon is back as サンプル3 (Sample 3), and there are two of them. モモ (Momo), レイ (Rei) and リュウ (Ryu) fight.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
+<!-- /illustration:bof3-journey-sample-three-in-31437-japanese -->
+
+<!-- illustration:bof3-journey-sample-three-in-31437-english -->
+![Mikba as a winged demon is back as Sample 3, and there are two of them. Ryu fights as a large horned dragon.](https://lparchive.org/Breath-of-Fire-III/Update%2024/21-SLUS_004.22_04022013_131600_0175.png)
+
+*Mikba as a winged demon is back as Sample 3, and there are two of them. Ryu fights as a large horned dragon.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-journey-sample-three-in-31437-english -->
+
+<!-- illustration:bof3-journey-sample-four-in-31437-japanese -->
+![サンプル4 (Sample 4), a large bird that does not appear as a boss before. リュウ (Ryu) and レイ (Rei) fight it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181345)
+
+*サンプル4 (Sample 4), a large bird that does not appear as a boss before. リュウ (Ryu) and レイ (Rei) fight it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
+<!-- /illustration:bof3-journey-sample-four-in-31437-japanese -->
+
+<!-- illustration:bof3-journey-sample-four-in-31437-english -->
+![Sample 4, a large bird that does not appear as a boss before. Rei and Ryu, as a dragon, fight it.](https://lparchive.org/Breath-of-Fire-III/Update%2024/40-SLUS_004.22_04022013_132212_0401.png)
+
+*Sample 4, a large bird that does not appear as a boss before. Rei and Ryu, as a dragon, fight it.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2024/).
+<!-- /illustration:bof3-journey-sample-four-in-31437-english -->
+
 | Sample | Copy of | HP | EXP | Zenny | Steal | Drop | Learn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 3 ぬえ (Nue) | 290 | 95 | 50 | パワーフード (Power Food), 1/64 |  |  |

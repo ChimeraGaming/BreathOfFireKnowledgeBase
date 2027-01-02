@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.254 - 2027-01-02
+
+- Added 31 pictures to 12 sections that had none: shops, spells and equipment of Breath of Fire II, samples, masters, fishing and shops of III, and monsters, equipment and faeries of IV.
+
 ## 0.3.253 - 2027-01-02
 
 - Added how to catch the chickens of パウク村 (Pauk), what each flag on the sea marks, and how to catch チノ (Chino), to the mini-games of Breath of Fire IV.

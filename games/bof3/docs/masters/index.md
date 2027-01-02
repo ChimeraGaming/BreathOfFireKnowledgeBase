@@ -8,6 +8,22 @@ The numerical growth and lesson tables on this page follow the inspected US Play
 
 Look at the character's natural gain for the next level as well as the master's modifier. A negative modifier reduces that level's gain to a minimum of zero; it does not subtract points already earned. Growth bonuses already added to the base stats remain after leaving a master. Current-apprenticeship resistance and percentage effects are a separate system.
 
+<!-- illustration:bof3-journey-mygas-in-31601-japanese -->
+![メイガス (Mygas) offers to teach his magic and to be their master.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173539)
+
+*メイガス (Mygas) offers to teach his magic and to be their master.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-journey-mygas-in-31601-japanese -->
+
+<!-- illustration:bof3-journey-mygas-in-31601-english -->
+![Mygas introduces himself as a great wizard beside the tree stump.](https://lparchive.org/Breath-of-Fire-III/Update%2004/53-SLUS_004.22_24122012_112603_0136.jpg)
+
+*Mygas introduces himself as a great wizard beside the tree stump.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2004/).
+<!-- /illustration:bof3-journey-mygas-in-31601-english -->
+
 For example, a natural AP gain of 1 with an AP modifier of -2 produces no AP gain for that level. A natural gain of 4 with the same modifier produces 2. The checked level-up routine caps each resulting base stat at 999. [Source: `Char_ApplyLevelUps`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_apply_level_ups.c).
 
 Keep a note of the enrollment level. Leaving clears the active master and growth modifiers; enrolling records a new starting level. The shared learned-skill flags prevent a master lesson from being awarded again to a second character. Skill transfer is handled separately through Skill Ink. [Enrollment, quitting and lessons](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/sisyou/00/master.c), [PAL player guide](https://www.rpgsoluce.com/soluces/ps1/bof3/maitres/).
@@ -41,6 +57,30 @@ Source: `s_MenuMasterStats` and `Master_Enroll` in the [pinned master source](ht
 ## [31603] Lessons and rewards
 
 Numbers in parentheses are cumulative levels gained under that master. Normal lessons use the shared learned-ability flags. Bais, Lang, Lee and Wynn have dedicated reward branches, so their unused ordinary skill-table rows must not be interpreted as actual lessons.
+
+<!-- illustration:bof3-journey-master-in-31603-japanese -->
+![ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173642)
+
+*ババデル (Bunyan) asks リュウ (Ryu) if he wants to learn from him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-journey-master-in-31603-japanese -->
+
+<!-- illustration:bof3-journey-master-in-31603-english -->
+![As an apprentice of Bunyan, Ken (Ryu) learns Risky Blow.](https://lparchive.org/Breath-of-Fire-III/Update%2007/5-SLUS_004.22_04012013_145255_0428.png)
+
+*As an apprentice of Bunyan, Ken (Ryu) learns Risky Blow.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2007/).
+<!-- /illustration:bof3-journey-master-in-31603-english -->
+
+<!-- illustration:bof3-skill-18-145-in-31603 -->
+![Emitai teaches Mind Sword in his hut near Dauna Mine. Momo, Rei and Ryu have come to him.](https://lparchive.org/Breath-of-Fire-III/Update%2018/126-SLUS_004.22_30012013_141730_0536.png)
+
+*Emitai teaches Mind Sword in his hut near Dauna Mine. Momo, Rei and Ryu have come to him.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
+<!-- /illustration:bof3-skill-18-145-in-31603 -->
 
 | Master | Lessons |
 | --- | --- |
