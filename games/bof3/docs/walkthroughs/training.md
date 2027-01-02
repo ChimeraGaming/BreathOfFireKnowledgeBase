@@ -470,4 +470,54 @@ Some of its tricks help in any game:
 The run found one difference between the languages: in the English version a random fight can carry the party past the blocks of 天使の塔 (Angel Tower). In the Japanese version this does not work. We have not tried these tips.
 
 
+## [32558] Agility of the bosses
+
+や, a speed runner of the Japanese version, wrote a [chart with the HP and the agility of the bosses](https://note.com/yakkyun893/n/ncb28701f5928) on the way. Whoever has at least twice the agility of the enemy gets an EX turn, and against several enemies their average counts. The column for the EX turn is our own sum from the chart and the [rule in the program](../combat/index.md#31201). It is the agility needed while all enemies still stand.
+
+| Boss | HP | Agility | For an EX turn | What the runner does |
+| --- | ---: | ---: | ---: | --- |
+| ぬえ (Nue), first and second time | 210, 290 | 12 | 24 | Throw fire bombs. Only レイ (Rei) hits by hand |
+| ポイチ (Pooch) | 260 | 12 | 24 | レイ (Rei) hits by hand |
+| ヒヨちゃん (Rocky) | 280 | 12 | 24 | 必殺の炎 (Firecracker) in the first turn |
+| トラスト (Torast) | 115 | 10 | 20 |  |
+| カッセン (Kassen) | 62 | 7 | 14 |  |
+| カルテル (Galtel) | 145 | 8 | 16 |  |
+| ドクセン (Doksen) | 140 | 11 | 22 |  |
+| コンガーマリト (Amalgam) | 520 | 10 | 20 | Mostly レイ (Rei) hits |
+| ミュートプラント (Mutant) | 500 | 13 | 26 | リュウ (Ryu) in front as a dragon. Two attacks with fire stop its healing |
+| ドダイ (Dodai) and クロー (Claw) | 2,000 and 220 | 17 | 34 | とっこう薬 (Ginseng) for the attacker |
+| エミタイ (Emitai) | 600 | 10 | 20 | リュウ (Ryu) as a dragon from ファイア (Flame) alone |
+| マッスルゴーレム (Golem), two | 750 | 10 | 20 |  |
+| ゴロツキ (Bully), three | 200 | 22, 10, 15 | 30 | サンダークラッカ (Taser) from ニーナ (Nina) |
+| スタリオン (Stallion) | 1,500 | 14 | 28 | リュウ (Ryu) as a dragon from プロテクト (Defender) alone |
+| ジグ (Zig) | 250 | 12 | 24 | スーパーコンボ (Super Combo) |
+| ゲイザー (Gazer) | 1,100 | 14 | 28 | 気合だめ (Focus), then スーパーコンボ (Super Combo) |
+| かんさいイルカ (Dolphin) | 1,200 | 21 | 42 | A dragon from サンダー (Thunder) |
+| ギシャボルゴ (Gisshan) with アービィ and ルーファス (Charyb and Scylla) | 800 and 1,000 | 20, 13, 13 | 30 | A dragon from アイス (Frost) |
+| ガーランド (Garr) | 380 | 11 | 22 | スーパーコンボ (Super Combo) |
+| ドラゴンゾンビ (Dragon Zombie) | 2,500 | 13 | 26 | 気合だめ (Focus) twice, then スーパーコンボ (Super Combo) |
+| ワータイガー (Weretiger) | 1,200 | 80 | 160 | スーパーコンボ (Super Combo) |
+| ミクバ (Mikba) | 2,400 | 17 | 34 | 気合だめ (Focus) twice, then スーパーコンボ (Super Combo), two times over |
+| おばけなめくじ (Huge Slug) | 2,500 | 24 | 48 | A ウォリア (Warrior) from ファイア (Flame) and パワー (Force) |
+| キノコルゲ (Shroom) | 3,000 | 25 | 50 | A ウォリア (Warrior) from パワー (Force) alone, オーラスマッシュ (Aura) twice |
+| ガイスト (Gaist) and the two torches | 2,500 and 300 | 25, 15, 15 | 36 | アイス (Frost), パワー (Force) and グロース (Gross) |
+| アングラ (Angler) | 3,000 | 20 | 40 | パワー (Force), ダーク (Shadow) and グロース (Gross), オーラスマッシュ (Aura) twice |
+| アンモナイカ (Ammonites) | 2,000 | 28 | 56 | サンダー (Thunder), パワー (Force) and グロース (Gross) |
+| エルダードラゴン (Elder) | 5,000 | 29 | 58 | 気合だめ (Focus) twice, then スーパーコンボ (Super Combo), two times over |
+| マンモ (Manmo) | 3,200 | 35 | 70 | 時の砂 (Hourglass), then アイス (Frost), パワー (Force) and グロース (Gross) |
+| ヘテロキメラ (Chimera) | 7,500 | 38 | 76 | パワー (Force) and グロース (Gross), オーラスマッシュ (Aura) again and again |
+| ヘルライダー (Arwan) | 2,400 | 36 | 72 | パワー (Force) and グロース (Gross) |
+| ドラゴンロード (Dragon Lord) | 12,500 | 41 | 82 | レイ (Rei) steals the ドラゴンブレイド (Dragon Blade) first. Then パワー (Force), ダーク (Shadow) and グロース (Gross) |
+| ミリア (Myria) | 20,000 | 52 | 104 | The same three genes, オーラスマッシュ (Aura) again and again |
+
+Some HP differ a little from [our lists of bosses](../enemies/bosses.md), which follow other guides. The chart leaves out サンプル７ (Sample 7), because the runner had no sure numbers for it.
+
+## [32559] Other advice from the same runner
+
+- **One in front.** In the formation with one leader, the leader strikes with one and a half times the power and three quarters of the defense, and is the target 10 times out of 16. The other two are the target 3 times out of 16 each. モモ (Momo) never strikes back and saves time there. Our notes on [formations](../combat/index.md#31202) and [targets](../combat/enemy-ai.md) show the same numbers in the program.
+- **No ambush.** With レイ (Rei), a ホークリング (Hawk's Ring) and a とうぞくのナイフ (ThievesKnife), his attention is 100, and he always notices the enemy.
+- **Running away.** In the whole run 147 of 205 fights to run from ended at the first try, 50 at the second and 8 at the third.
+- **Guarding** in the fight at the house of レイ (Rei) does not make the damage smaller.
+- **Learning from ババデル (Bunyan).** リュウ (Ryu) goes to him at level 6. Each level then gives 2 more HP, 2 more power and 1 more defense, but 2 less AP and 3 less intelligence.
+
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Masters](../masters/index.md) | [Steals and drops](../items/steal-and-drops.md) | [Monsters](../enemies/monsters-adult.md) | [Master index](../master-index.md)

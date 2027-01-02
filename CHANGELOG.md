@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.230 - 2027-01-02
+
+- Breath of Fire III: the HP and agility of the bosses with the speed needed for an EX turn, advice from a speed runner, and how strong four dragon forms make リュウ (Ryu).
+
 ## 0.3.229 - 2027-01-02
 
 - Breath of Fire V: Japanese pictures of the 検定屋 and of a huge ナゲット (Nugget) in the Fairy Colony, and of the last fight with the D-Counter at 40% and 100%. A direct picture of the save after a clear replaces a photo of the screen.

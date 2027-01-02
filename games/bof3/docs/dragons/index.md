@@ -410,3 +410,16 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 | Mammoth | ???, Miracle, Flame | 29 | Hardly ever. Ryu fights alone in it |
 
 The forms and the AP are in the pictures. We read the genes from their icons, and their costs in the [gene reference](#31502) add up to the same AP. The choice is the opinion of the writer. Source: [Almar's Favorite Dragon Transformations](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/). The same site has a [guide to all forms](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+
+## [31509] How strong each form makes リュウ (Ryu)
+
+The [chart of the speed runner や](https://note.com/yakkyun893/n/ncb28701f5928) gives four forms in percent of the normal values of リュウ (Ryu):
+
+| Form | Genes | HP | Power | Defense | Agility |
+| --- | --- | ---: | ---: | ---: | ---: |
+| カイザー (Kaiser) | | 300% | 250% | 250% | 150% |
+| ウォリアセカンド (Myrmidon) | | 180% | 300% | 120% | 150% |
+| ウォリア (Warrior) | パワー (Force) | 130% | 230% | 120% | 180% |
+| ウォリア (Warrior) | パワー (Force), グロース (Gross) | 150% | 260% | 150% | 210% |
+
+The runner likes the last one best. Its agility brings an [EX turn](../walkthroughs/training.md#32558) right after the change, and オーラスマッシュ (Aura) does the rest. The [numbers in the program](selection.md#31525) fit: a plain ウォリア (Warrior) has 150% agility, and each step up adds 30.
