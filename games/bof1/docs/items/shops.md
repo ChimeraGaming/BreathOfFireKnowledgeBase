@@ -28,7 +28,7 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2025/).
 <!-- /illustration:bof1-gear-flea-market -->
 
-He has to lead the party and stand behind the counter without a clerk. Customers then come to buy or to sell. Who says no to a price may get a better one, twice at most, or the customer leaves. The goods change twice in the story, and what was only sold in the stage before is gone. RRPG writes that the second stage starts with the arrival in おんがくのくに (Tunlan).
+He has to lead the party and stand behind the counter without a clerk. Customers then come to buy or to sell. Who says no to a price may get a better one, twice at most, or the customer leaves. The goods change twice in the story, and what was only sold in the stage before is gone. Whoever wants to buy should carry nothing that a shop would take, because then only sellers come. A rare piece is better bought at the first price, since a no can send the seller away for good ([表裏一体](https://omoteura.com/breath-of-fire/flea-market.html)). RRPG writes that the second stage starts with the arrival in おんがくのくに (Tunlan).
 
 | Stage | When | Goods and first price |
 | --- | --- | --- |

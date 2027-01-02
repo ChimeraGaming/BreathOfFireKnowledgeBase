@@ -49,6 +49,8 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | Flea Market, stage 1 | マニーロ (Gobi) can turn into the big fish | てんしのけん (LightRP), サンダーレイピア (ThundrRP), ぎんのナイフ (SilverDR), スナイプグラブ (HuntGL) |
 | Flea Market, stage 2 | ニーナ (Nina) can turn into the Great Bird | あんこくのナイフ (DarkDR), ビーストランス (Sleeper), てんしのむねあて (AngelAR), スピードのかぶと (AgileHT) |
 
+Some places close for good during the story, and the [list of them](../playing/tips-and-secrets.md#12333) says when.
+
 A few かわのたて (SuedeSH) and スピードのかぶと (AgileHT) can also be found.
 
 ## [11312] Equipment

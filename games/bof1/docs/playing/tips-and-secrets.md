@@ -4,7 +4,7 @@ What the values of the characters do, the rules of battle, and the small secrets
 
 Most of this comes from two Japanese guides to the Super Famicom version, 攻略大作戦 and [ゲームの里](https://gesato.com/sfc/bof/koneta.html). Other versions may differ. Where the pictures come from the Game Boy Advance version, its names are used.
 
-Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks](#12324), [Chun-Li in Bleak](#12325), [More secrets](#12326), [Guests from other Capcom games](#12331), [Day and night](#12332), [As early as possible](#12327), [Starting in the middle](#12328).
+Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks](#12324), [Chun-Li in Bleak](#12325), [More secrets](#12326), [Guests from other Capcom games](#12331), [Day and night](#12332), [Places that close for good](#12333), [Side events](#12334), [As early as possible](#12327), [Starting in the middle](#12328).
 
 ## [12321] Values
 
@@ -548,5 +548,68 @@ Three things change the time when they are used on the map. They are in the [ite
 | ひかりのかぎ (LtKey) | Turns night into day | ひかりのまち (Auria) |
 
 Dragnier has [more moving pictures](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/) of this game.
+## [12333] Places that close for good
+
+Some places can never be entered again, and what lies in them is lost. Take everything before the step in the last column.
+
+<!-- illustration:bof1-journey-volcano-in-12333-japanese -->
+![The 巨人 (Stone Robot) sinks into the volcano.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/652f803f8241f80373921d196869f25f.png)
+
+*The 巨人 (Stone Robot) sinks into the volcano.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
+<!-- /illustration:bof1-journey-volcano-in-12333-japanese -->
+
+<!-- illustration:bof1-journey-volcano-in-12333-english -->
+![The Stone Robot sinks into the volcano.](https://lparchive.org/Breath-of-Fire/Update%2011/54-047.png)
+
+*The Stone Robot sinks into the volcano.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2011/).
+<!-- /illustration:bof1-journey-volcano-in-12333-english -->
+
+| Place | It closes when |
+| --- | --- |
+| The room in ドラグニール (Drogen) where the game starts | リュウ (Ryu) goes down the stairs |
+| ナナイ王国 (Nanai) and 大地の神殿, the earth temple | The しょうぐん (Knight) in the temple is beaten |
+| トトール村 (Tuntar) | The wedding in タタール村 (Tantar), after the ゆうしゃのゆびわ (Ring) is fetched |
+| 巨人 (Stone Robot) | The マッスル (Gremlin) is beaten |
+| Each of the three Dragon Shrines | Its trial is over |
+| The weapon shop of 光の町 (Auria) | The しょうぐん (Knight) at the harbor is beaten |
+| The first ship of the 黒竜族 (Dark Dragons) | You talk to the captain in 光の町 (Auria) after the シーナイト (Squid) is beaten |
+| The map with the mice in 四天王研究所, the laboratory | You take the ネズミのくすり (M-Cura) |
+| トラウマの荒野 (Wilderness) and the rest of the dream of モグ (Mogu) | The ドリーマー (Mothro) is beaten |
+| 悪夢の塔, the tower in the dream of the ジグムト (Mote) | The ジグムト (Mote) is beaten |
+| All of 帝都 (Scande), and the later part of 女神の塔 (Tyr's Tower) | The scene at the top of 女神の塔 (Tyr's Tower) |
+
+The goods of the Flea Market change twice as well. What is for sale only for a time is on [Items that run out](../items/limited.md#11311), and what lies in each place is on [Treasure](../items/treasure.md).
+
+Source: [取り返しのつかない要素](https://omoteura.com/breath-of-fire/chart-limited.html) of 表裏一体.
+
+## [12334] Side events
+
+Nothing here is needed to finish the game. リュウ (Ryu) learns his dragons and ダンク (Karn) his fusions in side events too, and those are on [Dragons and fusions](../combat/dragons-and-fusions.md).
+
+<!-- illustration:bof1-planet0-z6-1-in-12334 -->
+![ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.](https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu2.webp)
+
+*ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/).
+<!-- /illustration:bof1-planet0-z6-1-in-12334 -->
+
+| Event | Where and when | What to do | What you get |
+| --- | --- | --- | --- |
+| The statue of the hero | The rebuilt カンタベル (Camlon), from the day ニーナ (Nina) joins in ウインディア (Winlan), not at night | リュウ (Ryu) leads and talks to the man in the middle of the town | The statue is unveiled |
+| The man with a hangover | Bar above the weapon shop of 光の町 (Auria) | Talk to him, buy a ふつかよいぐすり (Vitamn) in the item shop and bring it to him | 5,000 ゼニー |
+| The old man and the shoulders | Upper floor of the house in the northeast of 光の町 (Auria) | Let ニーナ (Nina) or ディース (Bleu) lead and say yes. It works once with each of them | 20,000 ゼニー |
+| Do not cut the trees | 妖精の森 (Fairy Woods) and 光の町 (Auria) | Talk to the fairy in the western woods and the man in the eastern woods, then to his mother in the northwestern house of the town. Say yes to the western fairy, talk to the eastern fairy and the man, and go back to his mother. Without the first two talks she does not ask for help | 20,000 ゼニー |
+| Money to keep quiet | Inn of 闇の町 (Bleak) | Sleep there with a ひもつきさいふ (Pouch), sold in 光の町 (Auria) | 5,000 ゼニー, and the inn is free from then on |
+| The magic trick | A house in 闇の町 (Bleak) at night | Say yes twice and pay 100 ゼニー, then see [Chun-Li in Bleak](#12325) | 春麗 (Chun-Li) |
+| The man who is led away | Gate of ガンツ (Gant), while マニーロ (Gobi) is alone and before he talks to the head of the merchants in マッカ (Prima) | Go there | A scene |
+| カーラ (Cerl) and エラン (Alan) | カーラの城 (South Castle), after ニーナ (Nina) is left behind in 時空の塔 (Tock) | Go in. Whoever fetches the どフグ (P.Fish) always sees it | A scene |
+| The show of ジュダス (Jade) | 浮遊要塞 (Obelisk), before the fight with him | Say yes and stand still, see [More secrets](#12326) | Eight enemies in turn |
+
+Source: [サブイベント攻略](https://omoteura.com/breath-of-fire/chart-subevent.html) of 表裏一体.
 
 [Playing the game](index.md) | [The eight heroes](heroes.md) | [Items that run out](../items/limited.md) | [Bosses](../combat/bosses.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

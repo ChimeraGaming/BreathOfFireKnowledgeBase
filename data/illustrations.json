@@ -192441,5 +192441,88 @@
       "さいごのちから against シスタードラゴン"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-journey-volcano-in-12333-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12333",
+    "title": "火口の巨人",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/652f803f8241f80373921d196869f25f.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53582/",
+    "width": 256,
+    "height": 224,
+    "alt": "The 巨人 (Stone Robot) sinks into the volcano.",
+    "caption": "The 巨人 (Stone Robot) sinks into the volcano.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "巨人"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-volcano-in-12333-english"
+  },
+  {
+    "id": "bof1-journey-volcano-in-12333-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12333",
+    "title": "Into the volcano",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2011/54-047.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2011/",
+    "width": 480,
+    "height": 320,
+    "alt": "The Stone Robot sinks into the volcano.",
+    "caption": "The Stone Robot sinks into the volcano.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Stone Robot"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-volcano-in-12333-english"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z6-1-in-12334",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12334",
+    "title": "The statue for the hero in カンタベル (Camlon)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu2.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play6/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.",
+    "caption": "ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カンタベル"
+    ],
+    "language": "japanese"
   }
 ]

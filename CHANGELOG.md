@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.262 - 2027-01-02
+
+- Added the places that close for good, a table of all side events, and advice for buying at the Flea Market to Breath of Fire I.
+
 ## 0.3.261 - 2027-01-02
 
 - Added a page to Breath of Fire I with the attacks of every boss, the damage of their magic, their weaknesses and the level at which the writer of the Japanese guide 表裏一体 won.
