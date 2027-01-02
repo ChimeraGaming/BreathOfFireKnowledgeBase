@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.199 - 2027-01-02
+
+- Add a walkthrough of Dragon Quarter from start to end, and what the Wonder Box and the Pandora Box leave.
+
 ## 0.3.198 - 2027-01-02
 
 - Add when each of the 24 SOL scenes of Dragon Quarter appears, every enemy on the 50 floors of Kokon Horay, and the jobs, shops, tests and livestock of the colony, from a Japanese guide that is new to the resource list.

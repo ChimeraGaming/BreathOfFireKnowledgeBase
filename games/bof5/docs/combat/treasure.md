@@ -102,4 +102,23 @@ The sources differ on the パンドラBOX (Pandora Box): for a win on the first 
 | ワンダーBOX (Wonder Box) | A treasure box from 工業区 (the Industrial Sector) to ライフライン (Lifeline) | An item that depends on its remaining HP when it blows itself up. With 51 to 250 HP left it is a ゴールドEXP (Gold XP) |
 | パンドラBOX (Pandora Box) | A container in 中央省庁区 (Centre) | An item that depends on the turn. On turn 1 it is a セブンスセンス (7th Sense) or a Save Token, on turn 2 a ゴールドEXP (Gold XP) |
 
+A Japanese guide has every step for two of them. ([ワンダーBOX](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...3.htm), [パンドラBOX](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...4.htm))
+
+| HP left of the ワンダーBOX (Wonder Box) | Item |
+| --- | --- |
+| 501 and more | きずセット (Heal Kit) |
+| 251 to 500 | セーブトークン (Save Token) |
+| 51 to 250 | ゴールドEXP (Gold XP) |
+| 11 to 50 | イヴァーンギリィ+1 |
+| 6 to 10 | 貫け！ (Keep at it!) |
+| 2 to 5 | ソウルリング (Soul Ring) |
+| 1 | ジャンク |
+
+| Turn of the パンドラBOX (Pandora Box) | Item |
+| --- | --- |
+| 1 | セブンスセンス (7th Sense) |
+| 2 | ゴールドEXP (Gold XP) |
+| 3 | セーブトークン (Save Token) |
+| 4 | ミラージュ大爆弾 (Mirage Blast) |
+
 [Skills](skills.md) | [Equipment and items](equipment.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

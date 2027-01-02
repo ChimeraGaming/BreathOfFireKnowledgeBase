@@ -63,6 +63,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | The lift train, Nina, Lin, the first fight with Bosch, LowSector and BioCorp | [The journey, part 1](story/journey.md) |
 | Zeno, the Dark Rangers, the Regents, Trinity, Lifeline, PowerOne and Centre | [The journey, part 2](story/journey-2.md) |
 | Elyon, the main gate, Chetyre and the ending | [The journey, part 3](story/journey-3.md) |
+| The way through the game in order | [Walkthrough](story/walkthrough.md) |
 | When each SOL scene appears | [SOL scenes](story/sol-scenes.md) |
 
 ## [50002] Scope
