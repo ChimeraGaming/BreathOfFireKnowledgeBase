@@ -338,6 +338,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2032/).
 <!-- /illustration:bof1-journey-bolster -->
 
+<!-- illustration:bof1-sakekan-17-1-japanese -->
+![The back of the princess of 音楽の国 (Tunlan) is the key to the safe. The text: "Three stars are drawn on the back of the princess."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/a602f5683582bdb2fc619b910dc15010_dbe34392b1d73e30703661412efe466e.png?width=1600)
+
+*The back of the princess of 音楽の国 (Tunlan) is the key to the safe. The text: "Three stars are drawn on the back of the princess."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１７). [Source](https://sakekan.themedia.jp/posts/3648856).
+<!-- /illustration:bof1-sakekan-17-1-japanese -->
+
 Three stars on her back show how to open the vault: blue, red and white. The party sees them in a reflection, so the order is the other way round. The chests in the vault can be opened when the statues are gone. [diary part 23](https://studiopoppo.jp/poppoblog/game-play/54905/), [diary part 24](https://studiopoppo.jp/poppoblog/game-play/54922/), [playthrough part 30](https://lparchive.org/Breath-of-Fire/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire/Update%2032/).
 
 ## [12474] The dream of モグ (Mogu)

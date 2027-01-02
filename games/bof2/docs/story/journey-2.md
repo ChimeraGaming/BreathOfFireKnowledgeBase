@@ -86,6 +86,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2027/).
 <!-- /illustration:bof2-journey-cell -->
 
+<!-- illustration:bof2-sakekan-08-4-japanese -->
+![The false prince of スイマー城 (SimaFort) wants to get rid of リュウ (Ryu) and ランド (Rand). The text: "Now leave the rest to me and hurry on your way. Yes / No" He asks again until the answer is はい (yes).](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/251f12fbca54dac0393160726b320ef2_6cca7d174e2e29b118937aa0c9636aeb.png?width=1600)
+
+*The false prince of スイマー城 (SimaFort) wants to get rid of リュウ (Ryu) and ランド (Rand). The text: "Now leave the rest to me and hurry on your way. Yes / No" He asks again until the answer is はい (yes).*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど８). [Source](https://sakekan.themedia.jp/posts/4209376).
+<!-- /illustration:bof2-sakekan-08-4-japanese -->
+
 His own soldiers arrest him. Only his sister ペタペ knows the truth. She gives the party gills, so that they can breathe under water and reach the cells. On the way they see the thief with the bat wings, who was caught in the castle. [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [playthrough part 26](https://lparchive.org/Breath-of-Fire-II/Update%2026/), [playthrough part 27](https://lparchive.org/Breath-of-Fire-II/Update%2027/).
 
 ## [22432] The ring of the prince
@@ -329,6 +337,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
 <!-- /illustration:bof2-kiroe-240815-8-japanese -->
+
+<!-- illustration:bof2-sakekan-09-1-japanese -->
+![ニーナ (Nina) and リンプー (Katt) ride up in the buckets of a lift that is driven by water, and リュウ (Ryu) waits below. The key from タタ opens the way to it.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/84696848963a5dbd5a60ca4e7e0855c8_05a4fae06840ed74906b77113a620938.png?width=1600)
+
+*ニーナ (Nina) and リンプー (Katt) ride up in the buckets of a lift that is driven by water, and リュウ (Ryu) waits below. The key from タタ opens the way to it.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど９). [Source](https://sakekan.themedia.jp/posts/4238014).
+<!-- /illustration:bof2-sakekan-09-1-japanese -->
 
 The party fetches the ingredients from under the castle: a giant cockroach, a worm and the 金バエ (GoldFly). The head cook has been won over by the false prince, and in the end the party has to fight him. His real form is クワドラ (Kuwadora). He tries to blow up the castle, but タペタ explains that the self-destruct device was a lie to keep thieves away. Behind it stands the ソルブレイド (SoleSD). Then タペタ (Jean) joins again. For the contest itself see [料理勝負](index.md), and for the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [diary entry of 2024-08-15](https://kiroe.hatenablog.com/entry/2024/08/15/164633), [playthrough part 30](https://lparchive.org/Breath-of-Fire-II/Update%2030/), [playthrough part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [playthrough part 32](https://lparchive.org/Breath-of-Fire-II/Update%2032/), [playthrough part 33](https://lparchive.org/Breath-of-Fire-II/Update%2033/), [playthrough part 34](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 

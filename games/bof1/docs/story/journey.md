@@ -298,6 +298,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2002/).
 <!-- /illustration:bof1-journey-thanks -->
 
+<!-- illustration:bof1-sakekan-02-1-japanese -->
+![The king of ナナイ王国 (Nanai) stands on the bridge to the old castle of カンタベル (Camlon) and talks to リュウ (Ryu). The text: "What are the Dark Dragons! What is a stinking monster! I will not give up!"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/011b8a58996a0342fe718fb0f412a5bd_a487bdc72389976cfc87d066ce7b115b.png?width=1600)
+
+*The king of ナナイ王国 (Nanai) stands on the bridge to the old castle of カンタベル (Camlon) and talks to リュウ (Ryu). The text: "What are the Dark Dragons! What is a stinking monster! I will not give up!"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２). [Source](https://sakekan.themedia.jp/posts/3575342).
+<!-- /illustration:bof1-sakekan-02-1-japanese -->
+
 The springs inside the castle give HP and AP back, so this is a good place to gain levels. The frog ブリープ waits at the end, see [Bosses](../combat/bosses.md). After the fight the ground shakes. The king fears that the Dark Dragons have found the machine hidden under ナナイ王国. [diary part 2](https://studiopoppo.jp/poppoblog/game-play/52875/), [playthrough part 2](https://lparchive.org/Breath-of-Fire/Update%2002/).
 
 ## [12414] ナナイ王国 (Nanai)
@@ -541,6 +549,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】). [Source](https://planet0.website/game-diary/breath-of-fire-play5/).
 <!-- /illustration:bof1-planet0-nina-soldiers-slimes-japanese -->
+
+<!-- illustration:bof1-sakekan-04-1-japanese -->
+![ニーナ (Nina) talks to リュウ (Ryu), who is asleep in the castle of ウインディア (Winlan), and he says a name in his sleep. The text: "Oh my! Calling out the name of a woman."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/bcceeae43bfec58638a88bddd7367a2e_db8777c64be746c47135e1309ef82fdd.png?width=1600)
+
+*ニーナ (Nina) talks to リュウ (Ryu), who is asleep in the castle of ウインディア (Winlan), and he says a name in his sleep. The text: "Oh my! Calling out the name of a woman."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど４). [Source](https://sakekan.themedia.jp/posts/3575418).
+<!-- /illustration:bof1-sakekan-04-1-japanese -->
 
 The king is ill. He fell ill after he opened a letter from ゾーゴン. While Ryu sleeps, the game switches to princess ニーナ, who sets out to get the medicine from the wizard of カーマの塔 (Karma). Two soldiers join her in アウラの洞窟, the cave near the city. [diary part 3](https://studiopoppo.jp/poppoblog/game-play/53103/), [playthrough part 4](https://lparchive.org/Breath-of-Fire/Update%2004/).
 

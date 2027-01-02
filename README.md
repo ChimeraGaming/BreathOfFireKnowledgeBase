@@ -408,6 +408,37 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Capcom (game imagery); 第0惑星 (【鍵の使い込み注意?!】ブレスオブファイア【画像多めのプレイ日記⑧】). | [The soldier leaves リュウ (Ryu) in カーマの塔 (Karma)](https://planet0.website/game-diary/breath-of-fire-play8/), [だいちのかぎ (E.Key) against まほうつかい (Wizard)](https://planet0.website/game-diary/breath-of-fire-play8/), [まほうつかい (Wizard) smiles boldly](https://planet0.website/game-diary/breath-of-fire-play8/), [The まほうつかい (Wizard) is beaten](https://planet0.website/game-diary/breath-of-fire-play8/), [ニーナ (Nina) at the bed of her father](https://planet0.website/game-diary/breath-of-fire-play8/) |
 | Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Capturer not separately named. | [パトロールリード beam warning](https://www.4gamer.net/games/227/G022777/20160224048/) |
 | Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. | [Class-change branches](https://www.4gamer.net/games/227/G022777/20160224048/), [Costume and equipment menu](https://www.4gamer.net/games/227/G022777/20160224048/), [Dragon-form status](https://www.4gamer.net/games/227/G022777/20160224048/), [Fellow presentation panel](https://www.4gamer.net/games/227/G022777/20160224048/), [Party and selected enemy](https://www.4gamer.net/games/227/G022777/20160224048/), [Basic and additional rewards](https://www.4gamer.net/games/227/G022777/20160224048/) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１). | [神にいのれ](https://sakekan.themedia.jp/posts/4112640) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１１). | [900000ゼニーかウパルパ](https://sakekan.themedia.jp/posts/4241647) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１２). | [ゲームの中の世界地図](https://sakekan.themedia.jp/posts/4243868), [アスパーが仲間に](https://sakekan.themedia.jp/posts/4243868) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１３). | [会議室の落とし穴](https://sakekan.themedia.jp/posts/4273325), [竜神のほこら](https://sakekan.themedia.jp/posts/4273325) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１４). | [ステンの合流](https://sakekan.themedia.jp/posts/4286483), [行きますか](https://sakekan.themedia.jp/posts/4286483) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１５). | [敵の残り](https://sakekan.themedia.jp/posts/4309944) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１６). | [残り時間](https://sakekan.themedia.jp/posts/4310362) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１７). | [父とよんでくれるのか](https://sakekan.themedia.jp/posts/4311267) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１８). | [大鳥](https://sakekan.themedia.jp/posts/4350215), [なんでこっち来るんだよ](https://sakekan.themedia.jp/posts/4350215) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９). | [ここからはキビシーぞ](https://sakekan.themedia.jp/posts/4350709), [さんせい・はんたい](https://sakekan.themedia.jp/posts/4350709), [ゾンビアタック](https://sakekan.themedia.jp/posts/4350709) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２). | [動かせそうな岩](https://sakekan.themedia.jp/posts/4137086) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０). | [大教会の門の問い](https://sakekan.themedia.jp/posts/4351204), [逃げるハバルク](https://sakekan.themedia.jp/posts/4351204) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２１). | [魔法で脱出](https://sakekan.themedia.jp/posts/4389966), [枯れたゲイトの森](https://sakekan.themedia.jp/posts/4389966) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２２). | [待つ を選ぶと](https://sakekan.themedia.jp/posts/4389999) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３). | [イーブルドラゴン](https://sakekan.themedia.jp/posts/4390045), [使命の子](https://sakekan.themedia.jp/posts/4390045), [自分の心と戦って](https://sakekan.themedia.jp/posts/4390045) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど３). | [バトルショーの噂](https://sakekan.themedia.jp/posts/4143037) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど４). | [トイレの住人](https://sakekan.themedia.jp/posts/4143111) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど５). | [リンプーがついて来た](https://sakekan.themedia.jp/posts/4143170), [ステンが仲間に](https://sakekan.themedia.jp/posts/4143170) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど６). | [モンスターハンター](https://sakekan.themedia.jp/posts/4196351) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど７). | [燃える魔女の塔](https://sakekan.themedia.jp/posts/4208902) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど８). | [にせ王子の頼み](https://sakekan.themedia.jp/posts/4209376), [鉄板の上](https://sakekan.themedia.jp/posts/4209376) |
+| Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど９). | [おけのリフト](https://sakekan.themedia.jp/posts/4238014) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１１). | [1000000ゼニー](https://sakekan.themedia.jp/posts/3615832) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１３). | [センシノボウレイ](https://sakekan.themedia.jp/posts/3648461), [もちものが いっぱい](https://sakekan.themedia.jp/posts/3648461) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１７). | [王女の背中](https://sakekan.themedia.jp/posts/3648856) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２). | [城の前の王様](https://sakekan.themedia.jp/posts/3575342) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２１). | [帝都の外](https://sakekan.themedia.jp/posts/3682847) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２２). | [ドラゴン・ソウル](https://sakekan.themedia.jp/posts/3682933) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２３). | [さいごのちから](https://sakekan.themedia.jp/posts/3682953) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２４). | [遅かったな](https://sakekan.themedia.jp/posts/3682982) |
+| Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど４). | [眠っている主人公](https://sakekan.themedia.jp/posts/3575418) |
 | Capcom (game images); ITmedia Mobile (report and publication). Capturer not named. | [Fishing, catch record and Manillo shop](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html) |
 | Capcom (game images); RPGFan (gallery) | [Breath of Fire Screenshots](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/), [Breath of Fire II Screenshots](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/), [Breath of Fire III Screenshots](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/), [Breath of Fire IV Screenshots](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/) |
 | Capcom (game); Nintendo (Virtual Console documentation publisher and host) | [Nintendo Japanese Virtual Console battle instructions](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_06.html) |
@@ -836,6 +867,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |
 | 滑川けいと (writer); Dengeki Online / KADOKAWA Game Linkage (publication) | [『ブレス オブ ファイア 6』の序盤を攻略！ 新米ムラオサに伝えたい4つのポイント (four tips for new players)](https://dengekionline.com/elem/000/001/228/1228366/) |
 | 滝沢修 (report); GAME Watch / Impress (publication); Capcom (game publisher). Identifies an existing phase2 edition and the new phase3 edition. | [EZweb Java phase3 edition report, October 13, 2004](https://game.watch.impress.co.jp/docs/20041013/capk.htm) |
+| 痴呆省 | [ブレス オブ ファイア ～竜の戦士～ GBA版](https://hmx9900.wordpress.com/2010/10/15/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2-%ef%bd%9e%e7%ab%9c%e3%81%ae%e6%88%a6%e5%a3%ab%ef%bd%9e%e3%80%80gba%e7%89%88/), [ブレス オブ ファイアII 使命の子 GBA版](https://hmx9900.wordpress.com/2010/10/17/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2ii-%e4%bd%bf%e5%91%bd%e3%81%ae%e5%ad%90%e3%80%80gba%e7%89%88/) |
 | 真攻略園 華板口 | [ブレスオブファイア２ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu2...index.htm), [ブレスオブファイア３ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu3...index.htm), [ブレスオブファイア４ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu4...index.htm), [ブレスオブファイア５ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu5...index.htm) |
 | 石田賀津男 (report); GAME Watch / Impress (publication); Capcom (announced lineup). | [Capcom mobile lineup and third IV action RPG announcement, April 28, 2011](https://game.watch.impress.co.jp/docs/news/443123.html) |
 | 空目ハルヒコ (note) | [『ブレスオブファイアV ドラゴンクォーター』という極限状態チート合戦＆性癖歪曲ゲームオーバー＆脳汁ぶっぱEDな傑作RPG【レトロゲーム紹介】](https://note.com/harutsume/n/n95a21f2447c2) |
@@ -850,6 +882,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 船津稔 (reporter); GAME Watch / Impress (publisher); Capcom (game imagery) | [カプコン、PS2「ブレス オブ ファイア V ドラゴンクォーター」テーマ曲は鬼束ちひろに決定](https://game.watch.impress.co.jp/docs/20020909/capcom.htm) |
 | 読んだ・行った・やった | [ブレスオブファイアⅣ 感想](https://rgp.yurecord.com/console-game/674/) |
 | 遊びゴコロ | [【ブレス オブ ファイアII 使命の子】スーパーファミコン1994年発売｜登場人物・共同体・究極合体・GBA版との違い](https://asobigokoro.work/breath-of-fire-ii-1994/) |
+| 酒缶 | [遅ればせながらワイルドにブレスオブをプレイするなど１ to ２４, ＦＩＮＡＬ](https://sakekan.themedia.jp/posts/3575280), [やっとのことでワイルドにブレスオブをプレイするなど１ to ２４, ＦＩＮＡＬ](https://sakekan.themedia.jp/posts/4112640) |
 | 銀の意思 | [銀の意思流攻略 ブレスオブファイア５ ドラゴンクォーター](https://www.silver-intention.com/Game/BOF5/) |
 | 階堂 綾野 (byline); Inside / IID (publication); Capcom (game publisher). The game's controls and companion shortcuts are separate from neighboring titles in the article. | [Contemporary mobile release coverage, November 1, 2007](https://www.inside-games.jp/article/2007/11/01/24711.html) |
 | 電撃ゲームアプリ (report); Capcom (announcement); Dengeki Online (publication) | [『ブレス オブ ファイア 6』火属性の星5フェローマサムネ、スンリーが登場 (May 2016 update)](https://dengekionline.com/elem/000/001/274/1274671/) |

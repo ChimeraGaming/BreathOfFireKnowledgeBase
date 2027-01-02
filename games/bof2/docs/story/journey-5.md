@@ -92,6 +92,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2077/).
 <!-- /illustration:bof2-journey-campfire -->
 
+<!-- illustration:bof2-sakekan-19-3-japanese -->
+![ティガ (Tiga) puts a question to リュウ (Ryu) in front of everybody in the コットの砦. The text: "So you are in favor of two of the same tribe getting together? さんせい (in favor) / はんたい (against)"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/7cddbf3483c794d47b43239219ac321c_a382f52c885263b3b91c243c4648c09b.png?width=1600)
+
+*ティガ (Tiga) puts a question to リュウ (Ryu) in front of everybody in the コットの砦. The text: "So you are in favor of two of the same tribe getting together? さんせい (in favor) / はんたい (against)"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９). [Source](https://sakekan.themedia.jp/posts/4350709).
+<!-- /illustration:bof2-sakekan-19-3-japanese -->
+
 The duel can be avoided with the answers to his two questions. Whoever fights always loses, and the story goes on the same way. At night リンプー and ティガ talk at the fire, and she stays with the resistance for a while. [diary entry of 2025-01-12](https://kiroe.hatenablog.com/entry/2025/01/12/175717), [playthrough part 76](https://lparchive.org/Breath-of-Fire-II/Update%2076/), [playthrough part 77](https://lparchive.org/Breath-of-Fire-II/Update%2077/).
 
 ## [22463] バンドオ教会 (Bando)
@@ -178,6 +186,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2079/).
 <!-- /illustration:bof2-journey-stickwithtiga -->
 
+<!-- illustration:bof2-sakekan-19-4-japanese -->
+![The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/60ca67246fdacb9f004e751617d2c17f_709199c7fc62bb1363fb01c38f75c4b6.png?width=1600)
+
+*The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９). [Source](https://sakekan.themedia.jp/posts/4350709).
+<!-- /illustration:bof2-sakekan-19-4-japanese -->
+
 リンプー (Katt) hits the statue and finds the stairs to a cellar full of bones. The priest マンソン is a monster and feeds the dead to his god. For the fight see [Bosses](../playing/bosses.md). The holy shaman セイニィ waits in a hidden room, and whoever does not find her now can get her later. [diary entry of 2025-01-12](https://kiroe.hatenablog.com/entry/2025/01/12/175717), [playthrough part 77](https://lparchive.org/Breath-of-Fire-II/Update%2077/), [playthrough part 79](https://lparchive.org/Breath-of-Fire-II/Update%2079/), [playthrough part 84](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
 
 ## [22464] The sermon
@@ -199,6 +215,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2081/).
 <!-- /illustration:bof2-journey-believers -->
+
+<!-- illustration:bof2-sakekan-20-1-japanese -->
+![The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: "What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス" A wrong answer leads to a fight with the そうへい.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9844db715bf0bf68543b51bae09a4071_e11328c4cdb38001dceb27d71984e7aa.png?width=1600)
+
+*The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: "What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス" A wrong answer leads to a fight with the そうへい.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０). [Source](https://sakekan.themedia.jp/posts/4351204).
+<!-- /illustration:bof2-sakekan-20-1-japanese -->
 
 He reads her thoughts aloud to draw out the resistance. ティガ (Tiga) goes to save her alone, and both are killed. After that レイ (Ray) stands in the way. He is a dragon too, and in the fight he wakes the last dragon power of リュウ (Ryu). He dies and tells the party where to find デイジイ. [diary entry of 2025-02-11](https://kiroe.hatenablog.com/entry/2025/02/11/190153), [playthrough part 79](https://lparchive.org/Breath-of-Fire-II/Update%2079/), [playthrough part 81](https://lparchive.org/Breath-of-Fire-II/Update%2081/).
 
@@ -253,6 +277,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
 <!-- /illustration:bof2-pu2014-70404-04-japanese -->
+
+<!-- illustration:bof2-sakekan-20-4-japanese -->
+![ハバルク (Habaruku) gets away from ランド (Rand), ボッシュ (Bow), リュウ (Ryu) and ニーナ (Nina) in the 大教会. The text: "That is, only if you can follow me .. Hu hu hu hu hu .."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/cc51c1c58c8ce26d6703d38ef63ee5b9_753d9091f6e17eb02a1865126dc05e9f.png?width=1600)
+
+*ハバルク (Habaruku) gets away from ランド (Rand), ボッシュ (Bow), リュウ (Ryu) and ニーナ (Nina) in the 大教会. The text: "That is, only if you can follow me .. Hu hu hu hu hu .."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０). [Source](https://sakekan.themedia.jp/posts/4351204).
+<!-- /illustration:bof2-sakekan-20-4-japanese -->
 
 He holds them apart and sends the others on. デイジイ comes back for him, pushes him out and dies between the walls. [diary entry of 2025-02-11](https://kiroe.hatenablog.com/entry/2025/02/11/190153), [playthrough part 82](https://lparchive.org/Breath-of-Fire-II/Update%2082/).
 
@@ -315,6 +347,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
 <!-- /illustration:bof2-pu2014-70404-06-japanese -->
+
+<!-- illustration:bof2-sakekan-21-4-japanese -->
+![The party has freed ガナー (Ganer) without hitting him. He stands between ボッシュ (Bow), ランド (Rand), リュウ (Ryu) and ディース (Bleu). The text: "I will get us out by magic .. Please hold on tight!"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9e8292121d7be67dd7b6cdfaa798be20_5359c25df3dc23a99ddd1d34a7564b19.png?width=1600)
+
+*The party has freed ガナー (Ganer) without hitting him. He stands between ボッシュ (Bow), ランド (Rand), リュウ (Ryu) and ディース (Bleu). The text: "I will get us out by magic .. Please hold on tight!"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２１). [Source](https://sakekan.themedia.jp/posts/4389966).
+<!-- /illustration:bof2-sakekan-21-4-japanese -->
 
 Only the three eyes should be hit in this fight, because the old man can be saved. He is ガナー (Ganer), the father of リュウ, who vanished ten years ago. His magic takes everyone to 共同体 (TownShip) before the building falls. In the field of デイジイ now stands the earth shaman ソロ. The playthrough says that she only comes after at least twenty gifts of money in the ナマンダ寺院 before the 大教会. [diary entry of 2025-02-11](https://kiroe.hatenablog.com/entry/2025/02/11/190153), [playthrough part 83](https://lparchive.org/Breath-of-Fire-II/Update%2083/), [playthrough part 84](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
 
@@ -448,6 +488,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2086/).
 <!-- /illustration:bof2-journey-bigbrother -->
 
+<!-- illustration:bof2-sakekan-21-5-japanese -->
+![The forest around ゲイト村 (Gate) has withered. ニーナ (Nina) calls the great bird, but a winged monster is in the air, and the party cannot fly away.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/2da2deec9ac80786d7fdbe013601ab68_6c6bafcaf64c50babf9fa8c786188cee.png?width=1600)
+
+*The forest around ゲイト村 (Gate) has withered. ニーナ (Nina) calls the great bird, but a winged monster is in the air, and the party cannot fly away.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２１). [Source](https://sakekan.themedia.jp/posts/4389966).
+<!-- /illustration:bof2-sakekan-21-5-japanese -->
+
 At the dragon the priest shows who he is: ハバルク (Habaruku) himself. He wants to kill her, because the life of one of the dragon people opens the last gate. The dragon strikes him away. The official English version calls him Habaruku in the story and Babaruku in the fight, says the playthrough. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 86](https://lparchive.org/Breath-of-Fire-II/Update%2086/).
 
 ## [22469] The choice
@@ -493,6 +541,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
 <!-- /illustration:bof2-kiroe-250721-14-japanese -->
+
+<!-- illustration:bof2-sakekan-22-5-japanese -->
+![The demons come out of the gate if リュウ (Ryu) chooses 待つ (wait). The story ends here: the evil god wins, and the history of the world stands still.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/6c7277a4780de8ce98d3210c7715ca99_76c45c013879c7ccc4c31b905dbacf44.png?width=1600)
+
+*The demons come out of the gate if リュウ (Ryu) chooses 待つ (wait). The story ends here: the evil god wins, and the history of the world stands still.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２２). [Source](https://sakekan.themedia.jp/posts/4389999).
+<!-- /illustration:bof2-sakekan-22-5-japanese -->
 
 Whoever waits sees the first ending: the evil god breaks out on his own, and the world is lost. The writer of the diary calls it nothing more than a game over. [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 86](https://lparchive.org/Breath-of-Fire-II/Update%2086/).
 

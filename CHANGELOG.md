@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.234 - 2027-01-02
+
+- Added 44 Japanese pictures to the story, map and monster pages of Breath of Fire I and II, with their text in English, and four Japanese pages with play notes to the resource lists.
+
 ## 0.3.233 - 2027-01-02
 
 - Books and music of Breath of Fire I to VI: about 20 more guide books, comics and art books, the days they came out, and the covers of the five American guide books.

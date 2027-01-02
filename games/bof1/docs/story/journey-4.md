@@ -236,6 +236,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2019/).
 <!-- /illustration:bof1-journey-islet -->
 
+<!-- illustration:bof1-sakekan-11-4-japanese -->
+![マニーロ (Gobi) offers his goods to リュウ (Ryu), ギリアム (Bo) and ニーナ (Nina) on the desert island. The text: "I will let you have it for 1000000 Zenny, so buy it! Yes / No"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/0d363085aadf3668791e046c758394a9_cf01a41240878ac783b48e74eb1131a2.png?width=1600)
+
+*マニーロ (Gobi) offers his goods to リュウ (Ryu), ギリアム (Bo) and ニーナ (Nina) on the desert island. The text: "I will let you have it for 1000000 Zenny, so buy it! Yes / No"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１１). [Source](https://sakekan.themedia.jp/posts/3615832).
+<!-- /illustration:bof1-sakekan-11-4-japanese -->
+
 マニーロ (Gobi) wants 1,000,000 ゼニー (GP) for them. He takes all money and items and leaves the rest as a debt. From here on you play マニーロ alone. [diary part 14](https://studiopoppo.jp/poppoblog/game-play/53776/), [playthrough part 19](https://lparchive.org/Breath-of-Fire/Update%2019/).
 
 ## [12443] マッカ (Prima)

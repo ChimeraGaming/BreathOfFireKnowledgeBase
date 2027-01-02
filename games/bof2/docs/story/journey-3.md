@@ -38,6 +38,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2046/).
 <!-- /illustration:bof2-journey-lastshow -->
 
+<!-- illustration:bof2-sakekan-11-5-japanese -->
+![The chief of the circus stands in front of the cage of アスパー (Spar). The text: "If you do not want me to kill this one, bring me 900000 Zenny or an ウパルパ, one or the other."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/4df72cd141593f5c9dbd1b3048877b36_cd53f9b585e496710d62ea64734c8a1b.png?width=1600)
+
+*The chief of the circus stands in front of the cage of アスパー (Spar). The text: "If you do not want me to kill this one, bring me 900000 Zenny or an ウパルパ, one or the other."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１１). [Source](https://sakekan.themedia.jp/posts/4241647).
+<!-- /illustration:bof2-sakekan-11-5-japanese -->
+
 The chief of the circus wants a lot of money for him, 900,000 Zenny in the playthrough, or an ウパルパ (Uparupa) in exchange. [diary entry of 2024-09-06](https://kiroe.hatenablog.com/entry/2024/09/06/175849), [playthrough part 46](https://lparchive.org/Breath-of-Fire-II/Update%2046/).
 
 ## [22442] The girl in the wood and the ウパルパ (Uparupa)
@@ -226,6 +234,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2048/).
 <!-- /illustration:bof2-journey-heorshe -->
 
+<!-- illustration:bof2-sakekan-12-5-japanese -->
+![The cage in the tent of the circus is empty, for the chief is beaten. The text: "アスパー has become a friend!" アスパー is Spar.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/d50ce1258b0442f52348e954868c912d_ebbec103407faa153cdf091616719385.png?width=1600)
+
+*The cage in the tent of the circus is empty, for the chief is beaten. The text: "アスパー has become a friend!" アスパー is Spar.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１２). [Source](https://sakekan.themedia.jp/posts/4243868).
+<!-- /illustration:bof2-sakekan-12-5-japanese -->
+
 The bars of the cage were only for show. アスパー (Spar) could have left at any time, but was waiting for people like リュウ (Ryu). What is said after the fight depends on the members of the party and their order, as the diary notes. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2024-09-06](https://kiroe.hatenablog.com/entry/2024/09/06/175849), [playthrough part 47](https://lparchive.org/Breath-of-Fire-II/Update%2047/), [playthrough part 48](https://lparchive.org/Breath-of-Fire-II/Update%2048/).
 
 ## [22444] 大賢樹 and 音楽の国 (Tunlan)
@@ -349,6 +365,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2052/).
 <!-- /illustration:bof2-journey-toolate -->
+
+<!-- illustration:bof2-sakekan-13-4-japanese -->
+![The floor of the throne room in ハイランド城 (Highfort) opens under アスパー (Spar), リュウ (Ryu) and ボッシュ (Bow) while シュプケー (Shupukay) looks on. ステン (Sten) has stayed behind and must go on alone.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/6efe5e660c1b39ae951effb04d2c26d7_33ef78c54607b10172d7583ae9481129.png?width=1600)
+
+*The floor of the throne room in ハイランド城 (Highfort) opens under アスパー (Spar), リュウ (Ryu) and ボッシュ (Bow) while シュプケー (Shupukay) looks on. ステン (Sten) has stayed behind and must go on alone.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１３). [Source](https://sakekan.themedia.jp/posts/4273325).
+<!-- /illustration:bof2-sakekan-13-4-japanese -->
 
 He was a commander and ran away after a terrible battle. The party meets the general シュプケー (Shupukay) and is caught, so ステン has to go on alone. His old friend トゥルボー (Torubo) fights him on a bridge, and when it breaks the two fight on while they fall. After that they work together to save the princess. [diary entry of 2024-09-08](https://kiroe.hatenablog.com/entry/2024/09/08/160946), [playthrough part 51](https://lparchive.org/Breath-of-Fire-II/Update%2051/), [playthrough part 52](https://lparchive.org/Breath-of-Fire-II/Update%2052/).
 
@@ -484,6 +508,22 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2055/).
 <!-- /illustration:bof2-journey-sorryall -->
 
+<!-- illustration:bof2-sakekan-14-1-japanese -->
+![ステン (Sten) has fallen through a pit in ハイランド城 (Highfort) and is back with リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar). The text: "ステン has met up with his friends again."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/bf5d89bf487fa8620db2a3543fac0718_b84f2ba331f858ae4bcb355e47fe05c1.png?width=1600)
+
+*ステン (Sten) has fallen through a pit in ハイランド城 (Highfort) and is back with リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar). The text: "ステン has met up with his friends again."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１４). [Source](https://sakekan.themedia.jp/posts/4286483).
+<!-- /illustration:bof2-sakekan-14-1-japanese -->
+
+<!-- illustration:bof2-sakekan-14-5-japanese -->
+![ステン (Sten) leads リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar) away over the bridge of ハイランド城 (Highfort). The text: "Uhyahyahya! Shall we go!"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/a9ba9b6c8a669ae549ecfbb5695f9109_b05efbbc8953ea608e66bb0868e45548.png?width=1600)
+
+*ステン (Sten) leads リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar) away over the bridge of ハイランド城 (Highfort). The text: "Uhyahyahya! Shall we go!"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１４). [Source](https://sakekan.themedia.jp/posts/4286483).
+<!-- /illustration:bof2-sakekan-14-5-japanese -->
+
 ステン (Sten) falls through a trapdoor and finds the others again. They beat the magic door and then シュプケー, while トゥルボー (Torubo) breaks the controls. The towers fall. ステン stays behind to work the lift by hand, and the others think that he is dead until he waits for them on the bridge. The princess gives the party the flute. For the fights see [Bosses](../playing/bosses.md). [diary entry of 2024-09-08](https://kiroe.hatenablog.com/entry/2024/09/08/160946), [playthrough part 53](https://lparchive.org/Breath-of-Fire-II/Update%2053/), [playthrough part 54](https://lparchive.org/Breath-of-Fire-II/Update%2054/), [playthrough part 55](https://lparchive.org/Breath-of-Fire-II/Update%2055/).
 
 ## [22447] Inside the queen of 音楽の国 (Tunlan)
@@ -561,6 +601,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
 <!-- /illustration:bof2-pu2014-26924-02-japanese -->
+
+<!-- illustration:bof2-sakekan-15-5-japanese -->
+![The menu inside the queen of 音楽の国 (Tunlan), on the floor called ひだりうえ (upper left). The small creature at the top shows that there are still enemies here. All of them have to be beaten.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/eeda894c35f9edeb66c1031d695ad039_7edd49bb4efdfb336a78c65757af9ab0.png?width=1600)
+
+*The menu inside the queen of 音楽の国 (Tunlan), on the floor called ひだりうえ (upper left). The small creature at the top shows that there are still enemies here. All of them have to be beaten.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１５). [Source](https://sakekan.themedia.jp/posts/4309944).
+<!-- /illustration:bof2-sakekan-15-5-japanese -->
 
 Only the exiled doctor ゲド can help. If リンプー (Katt) speaks to him she beats him with her staff, and if ニーナ (Nina) does the scene is a different one. He needs a mushroom from the top of his island. It makes the party small, and they go into the body of the queen to beat every monster there. The number of monsters in each room is fixed. As thanks they get the セラピの枕. [diary entry of 2024-09-15](https://kiroe.hatenablog.com/entry/2024/09/15/165841), [playthrough part 57](https://lparchive.org/Breath-of-Fire-II/Update%2057/), [playthrough part 59](https://lparchive.org/Breath-of-Fire-II/Update%2059/), [playthrough part 60](https://lparchive.org/Breath-of-Fire-II/Update%2060/).
 

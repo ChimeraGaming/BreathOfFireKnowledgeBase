@@ -30,6 +30,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
 <!-- /illustration:bof2-kiroe-240929-2-japanese -->
 
+<!-- illustration:bof2-sakekan-16-5-japanese -->
+![The party has only three minutes under water in the 天の塔, and the clock at the top left shows 02:57. The text: "There are rooms with air here and there .. You have to catch your breath in them."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/b3d2ac82e453d0049a81408cf9b5b8ca_8c0b64d100ea9923f85e343496b34d52.png?width=1600)
+
+*The party has only three minutes under water in the 天の塔, and the clock at the top left shows 02:57. The text: "There are rooms with air here and there .. You have to catch your breath in them."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１６). [Source](https://sakekan.themedia.jp/posts/4310362).
+<!-- /illustration:bof2-sakekan-16-5-japanese -->
+
 The fan translation calls it Heaven Tower. The party has three minutes under water there, and pockets of air start the time again. スプーナ made the fog because she had nothing better to do. She is one of the shamans who can join with the party in 共同体 (TownShip). [diary entry of 2024-09-29](https://kiroe.hatenablog.com/entry/2024/09/29/184401), [playthrough part 65](https://lparchive.org/Breath-of-Fire-II/Update%2065/), [playthrough part 66](https://lparchive.org/Breath-of-Fire-II/Update%2066/).
 
 ## [22452] ファマ村 (FarmTown)
@@ -336,6 +344,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
 <!-- /illustration:bof2-pu2014-32983-03-japanese -->
 
+<!-- illustration:bof2-sakekan-17-5-japanese -->
+![ニーナ (Nina) stands at the bed of her sick father, the king of ウインディア (Windia), with ランド (Rand), リュウ (Ryu) and アスパー (Spar). The text: "Oh! ニーナ .. Do you still call me .. father!?"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/6ae72c0ded4d5b7fa5e4bace1a3e568a_c9fbbaa101a3ff0325a35c1fb2abf7a9.png?width=1600)
+
+*ニーナ (Nina) stands at the bed of her sick father, the king of ウインディア (Windia), with ランド (Rand), リュウ (Ryu) and アスパー (Spar). The text: "Oh! ニーナ .. Do you still call me .. father!?"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１７). [Source](https://sakekan.themedia.jp/posts/4311267).
+<!-- /illustration:bof2-sakekan-17-5-japanese -->
+
 An old prophecy says that a child of the royal house with black wings brings ruin. Her parents were to kill her. They told the people that she had died of an illness and sent her away to the magic school in secret. [diary entry of 2024-10-27](https://kiroe.hatenablog.com/entry/2024/10/27/164503), [playthrough part 70](https://lparchive.org/Breath-of-Fire-II/Update%2070/).
 
 ## [22455] The test under the castle
@@ -381,6 +397,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
 <!-- /illustration:bof2-pu2014-32983-04-japanese -->
+
+<!-- illustration:bof2-sakekan-19-1-japanese -->
+![ニーナ (Nina) is alone in the test under the castle of ウインディア (Windia). The text: "It is quite something that you have come this far .. ...... but from here on it gets hard."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/284fc164143e3d3d3644e1ec9fac4f7e_40569856371d81395bb4e8157f745f13.png?width=1600)
+
+*ニーナ (Nina) is alone in the test under the castle of ウインディア (Windia). The text: "It is quite something that you have come this far .. ...... but from here on it gets hard."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９). [Source](https://sakekan.themedia.jp/posts/4350709).
+<!-- /illustration:bof2-sakekan-19-1-japanese -->
 
 The statues warn her that she will never be human again. Then she fights the guardian. He turns out to be her ancestor, the ニーナ of the first game, who tells why the people of ウインディア lost the power to become great birds. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2024-10-27](https://kiroe.hatenablog.com/entry/2024/10/27/164503), [playthrough part 71](https://lparchive.org/Breath-of-Fire-II/Update%2071/).
 
@@ -483,6 +507,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
 <!-- /illustration:bof2-pu2014-32983-06-japanese -->
+
+<!-- illustration:bof2-sakekan-18-4-japanese -->
+![The great bird flies over ウインディア (Windia). With ニーナ (Nina) in the lead the party can call it and fly over the whole world.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/8de18830acf80b7a4594d30e440377dd_f6a30bc31f63daf420a2a0d45091f931.png?width=1600)
+
+*The great bird flies over ウインディア (Windia). With ニーナ (Nina) in the lead the party can call it and fly over the whole world.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１８). [Source](https://sakekan.themedia.jp/posts/4350215).
+<!-- /illustration:bof2-sakekan-18-4-japanese -->
 
 She locks herself in and becomes the great bird in the place of ニーナ (Nina). From then on she carries the party over the whole world. In 共同体 (TownShip) every member of the party has something to say about it. [diary entry of 2024-10-27](https://kiroe.hatenablog.com/entry/2024/10/27/164503), [playthrough part 72](https://lparchive.org/Breath-of-Fire-II/Update%2072/), [playthrough part 73](https://lparchive.org/Breath-of-Fire-II/Update%2073/).
 
@@ -669,6 +701,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-kiroe-241215-10-japanese -->
+
+<!-- illustration:bof2-sakekan-18-5-japanese -->
+![ティガ (Tiga) steps up to リンプー (Katt) in the コットの砦, beside リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: "H-hey! Why are you coming over here!?"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/136900eeb0a6912dc1a5cb955c5edf24_b55bcb6ad37e5dc18aef3342f29fdd35.png?width=1600)
+
+*ティガ (Tiga) steps up to リンプー (Katt) in the コットの砦, beside リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: "H-hey! Why are you coming over here!?"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１８). [Source](https://sakekan.themedia.jp/posts/4350215).
+<!-- /illustration:bof2-sakekan-18-5-japanese -->
 
 They want to attack the 大教会 but have no money. Their sponsor went to the tomb of the thieves and has not come back, so the party goes to look. [diary entry of 2024-12-15](https://kiroe.hatenablog.com/entry/2024/12/15/164646), [playthrough part 75](https://lparchive.org/Breath-of-Fire-II/Update%2075/).
 

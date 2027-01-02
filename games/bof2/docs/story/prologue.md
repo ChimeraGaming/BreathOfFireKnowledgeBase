@@ -6,6 +6,14 @@ How the story of Breath of Fire II begins, up to the lost pet. The Japanese pict
 
 リュウ (Ryu) lives in the church of ゲイト村 (Gate) with his father ガナー (Ganer) and his little sister ユア.
 
+<!-- illustration:bof2-sakekan-01-1-japanese -->
+![The game opens with a great eye in the dark. The text: "Pray to God! Revere God! It will become the power of God ......"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/d73aa2252d9f74ff0816e4e89f2fb8c3_8d8d65258be9ceeb3e0f94d509509268.png?width=1600)
+
+*The game opens with a great eye in the dark. The text: "Pray to God! Revere God! It will become the power of God ......"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１). [Source](https://sakekan.themedia.jp/posts/4112640).
+<!-- /illustration:bof2-sakekan-01-1-japanese -->
+
 <!-- illustration:bof2-prologue-village-japanese -->
 ![リュウ (Ryu) as a child in front of the church of ゲイト村 (Gate). The village has no color yet.](https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/87/ab/j/o0854048013961376527.jpg)
 
@@ -329,6 +337,14 @@ Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Ca
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2004/).
 <!-- /illustration:bof2-prologue-collar -->
+
+<!-- illustration:bof2-sakekan-02-4-japanese -->
+![リュウ (Ryu) and ボッシュ (Bow) stand at a boulder in front of a cave on フタビ山 (Mt. Fubi). It has to be pushed aside. The text: "It looks as if this could be moved."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/2faed6a5084b5ff970df7a1709344204_13b61bed09900c4400d7cae1793dc97a.png?width=1600)
+
+*リュウ (Ryu) and ボッシュ (Bow) stand at a boulder in front of a cave on フタビ山 (Mt. Fubi). It has to be pushed aside. The text: "It looks as if this could be moved."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２). [Source](https://sakekan.themedia.jp/posts/4137086).
+<!-- /illustration:bof2-sakekan-02-4-japanese -->
 
 After the fight the trail leads to an old house west of the mountain. There ニロ wants to cook a little pig, and its collar shows that it is the pet スージー. The story goes on in [part 1](journey.md). For the fights see [Bosses](../playing/bosses.md). [diary of junkjunkgame, part 2](https://ameblo.jp/junkjunkgame/entry-12285680809.html), [playthrough part 3](https://lparchive.org/Breath-of-Fire-II/Update%2003/), [playthrough part 4](https://lparchive.org/Breath-of-Fire-II/Update%2004/).
 

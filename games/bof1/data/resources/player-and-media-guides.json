@@ -3336,5 +3336,67 @@
     "evidence": [
       "https://note.com/evanescent_/n/nb64a4a4e28fd"
     ]
+  },
+  {
+    "id": "bof1-sakekan-diary",
+    "name": "遅ればせながらワイルドにブレスオブをプレイするなど１ to ２４, ＦＩＮＡＬ",
+    "author": "酒缶",
+    "originalUrl": "https://sakekan.themedia.jp/posts/3575280",
+    "canonicalUrl": "https://sakekan.themedia.jp/posts/3575280",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Super Famicom version on Wii U"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A diary in 25 parts of a playthrough from 2018, with several pictures in each part, the levels of the party and the time played.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://sakekan.themedia.jp/posts/3575280",
+    "limitations": [
+      "In Japanese.",
+      "It tells what this player did and is not a full guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://sakekan.themedia.jp/posts/3575280"
+    ]
+  },
+  {
+    "id": "bof1-hmx9900-gba",
+    "name": "ブレス オブ ファイア ～竜の戦士～ GBA版",
+    "author": "痴呆省",
+    "originalUrl": "https://hmx9900.wordpress.com/2010/10/15/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2-%ef%bd%9e%e7%ab%9c%e3%81%ae%e6%88%a6%e5%a3%ab%ef%bd%9e%e3%80%80gba%e7%89%88/",
+    "canonicalUrl": "https://hmx9900.wordpress.com/2010/10/15/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2-%ef%bd%9e%e7%ab%9c%e3%81%ae%e6%88%a6%e5%a3%ab%ef%bd%9e%e3%80%80gba%e7%89%88/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Notes from 2010 on the Japanese Game Boy Advance version with 16 pictures, among them the fights with the last bosses and the ending.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hmx9900.wordpress.com/2010/10/15/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2-%ef%bd%9e%e7%ab%9c%e3%81%ae%e6%88%a6%e5%a3%ab%ef%bd%9e%e3%80%80gba%e7%89%88/",
+    "limitations": [
+      "In Japanese.",
+      "A few lines about a play through the game, not a guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://hmx9900.wordpress.com/2010/10/15/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2-%ef%bd%9e%e7%ab%9c%e3%81%ae%e6%88%a6%e5%a3%ab%ef%bd%9e%e3%80%80gba%e7%89%88/"
+    ]
   }
 ]

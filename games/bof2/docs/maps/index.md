@@ -214,6 +214,14 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-night-in-20985-english -->
 
+<!-- illustration:bof2-sakekan-13-5-japanese -->
+![ステン (Sten), alone in ハイランド城 (Highfort), stands before a dragon statue, where the game is saved. The pool beside it heals. The text: "Will you tell me about your journey? Yes / No"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/730d28604c5f3bb310c4b2ba2ef8ba42_eaf8c984102e0c8978d3d0f221a1b7a7.png?width=1600)
+
+*ステン (Sten), alone in ハイランド城 (Highfort), stands before a dragon statue, where the game is saved. The pool beside it heals. The text: "Will you tell me about your journey? Yes / No"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１３). [Source](https://sakekan.themedia.jp/posts/4273325).
+<!-- /illustration:bof2-sakekan-13-5-japanese -->
+
 Churches can also save the game. The priest talks about the party members and the current goal too. [Let's Play Archive, part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/)
 
 ## [20991] The world map with the Japanese names
@@ -227,6 +235,14 @@ drink592 shows this map at the start of the [guide](https://ameblo.jp/drink592/e
 
 Japanese guide map for the Super Famicom version. Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769472801.html).
 <!-- /illustration:bof2-drink592-world-map -->
+
+<!-- illustration:bof2-sakekan-12-1-japanese -->
+![The world map of Breath of Fire II as the game itself shows it, without names. The small dots are places.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/c4a15f660fc8b199c745c581fdbf5dc5_787754a4ba3ab1f077f233a498704d7c.png?width=1600)
+
+*The world map of Breath of Fire II as the game itself shows it, without names. The small dots are places.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１２). [Source](https://sakekan.themedia.jp/posts/4243868).
+<!-- /illustration:bof2-sakekan-12-1-japanese -->
 
 | On the map | English name or meaning |
 | --- | --- |

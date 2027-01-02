@@ -6040,6 +6040,34 @@
     "scene": "bof1-journey-thanks"
   },
   {
+    "id": "bof1-sakekan-02-1-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12413",
+    "title": "城の前の王様",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/011b8a58996a0342fe718fb0f412a5bd_a487bdc72389976cfc87d066ce7b115b.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3575342",
+    "width": 1600,
+    "height": 900,
+    "alt": "The king of ナナイ王国 (Nanai) stands on the bridge to the old castle of カンタベル (Camlon) and talks to リュウ (Ryu). The text: \"What are the Dark Dragons! What is a stinking monster! I will not give up!\"",
+    "caption": "The king of ナナイ王国 (Nanai) stands on the bridge to the old castle of カンタベル (Camlon) and talks to リュウ (Ryu). The text: \"What are the Dark Dragons! What is a stinking monster! I will not give up!\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ナナイ王国の王",
+      "カンタベル"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-guard-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6885,6 +6913,35 @@
       "Nina",
       "スライム",
       "Slime"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-sakekan-04-1-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12415",
+    "title": "眠っている主人公",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/bcceeae43bfec58638a88bddd7367a2e_db8777c64be746c47135e1309ef82fdd.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3575418",
+    "width": 1600,
+    "height": 900,
+    "alt": "ニーナ (Nina) talks to リュウ (Ryu), who is asleep in the castle of ウインディア (Winlan), and he says a name in his sleep. The text: \"Oh my! Calling out the name of a woman.\"",
+    "caption": "ニーナ (Nina) talks to リュウ (Ryu), who is asleep in the castle of ウインディア (Winlan), and he says a name in his sleep. The text: \"Oh my! Calling out the name of a woman.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど４).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "ウインディア"
     ],
     "language": "japanese"
   },
@@ -14438,6 +14495,34 @@
     "scene": "bof1-journey-islet"
   },
   {
+    "id": "bof1-sakekan-11-4-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-4.md",
+    "section": "12442",
+    "title": "1000000ゼニー",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/0d363085aadf3668791e046c758394a9_cf01a41240878ac783b48e74eb1131a2.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3615832",
+    "width": 1600,
+    "height": 900,
+    "alt": "マニーロ (Gobi) offers his goods to リュウ (Ryu), ギリアム (Bo) and ニーナ (Nina) on the desert island. The text: \"I will let you have it for 1000000 Zenny, so buy it! Yes / No\"",
+    "caption": "マニーロ (Gobi) offers his goods to リュウ (Ryu), ギリアム (Bo) and ニーナ (Nina) on the desert island. The text: \"I will let you have it for 1000000 Zenny, so buy it! Yes / No\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１１).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マニーロ",
+      "ゼニー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-seabed-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-4.md",
@@ -17698,6 +17783,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-shipleaves"
+  },
+  {
+    "id": "bof1-sakekan-13-4-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-5.md",
+    "section": "12453",
+    "title": "もちものが いっぱい",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/bb4286590a0b9b910aab8e1d4ed2b1a2_48bedbfceb91e49adf3857701671b1b9.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3648461",
+    "width": 1600,
+    "height": 900,
+    "alt": "コカトリス (GrimFowl) stand all around the party at their nests, but the egg cannot be taken, because there is no room for it. The text: \"You cannot carry any more.\" Keep one place free before the fight.",
+    "caption": "コカトリス (GrimFowl) stand all around the party at their nests, but the egg cannot be taken, because there is no room for it. The text: \"You cannot carry any more.\" Keep one place free before the fight.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１３).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "おおきなタマゴ",
+      "コカトリス"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-needhelp-japanese",
@@ -24706,6 +24819,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-bolster"
+  },
+  {
+    "id": "bof1-sakekan-17-1-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-7.md",
+    "section": "12473",
+    "title": "王女の背中",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/a602f5683582bdb2fc619b910dc15010_dbe34392b1d73e30703661412efe466e.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3648856",
+    "width": 1600,
+    "height": 900,
+    "alt": "The back of the princess of 音楽の国 (Tunlan) is the key to the safe. The text: \"Three stars are drawn on the back of the princess.\"",
+    "caption": "The back of the princess of 音楽の国 (Tunlan) is the key to the safe. The text: \"Three stars are drawn on the back of the princess.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１７).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "音楽の国",
+      "王女"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-backgramor-japanese",
@@ -34188,6 +34329,34 @@
     "scene": "bof1-journey-lightning"
   },
   {
+    "id": "bof1-sakekan-23-4-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-11.md",
+    "section": "12612",
+    "title": "さいごのちから",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/dc95d5c5afe77fedcc21f02795985396_747e88c193f5f7b23f889b7fe46b6016.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3682953",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu) has learned his last dragon form in the shrine below the water. The text: \"さけかん has gained the last power.\" The player has named リュウ (Ryu) さけかん.",
+    "caption": "リュウ (Ryu) has learned his last dragon form in the shrine below the water. The text: \"さけかん has gained the last power.\" The player has named リュウ (Ryu) さけかん.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２３).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "さいごのちから"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-scande-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-11.md",
@@ -34602,6 +34771,33 @@
     "scene": "bof1-journey-zoggate"
   },
   {
+    "id": "bof1-sakekan-21-4-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-11.md",
+    "section": "12613",
+    "title": "帝都の外",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/a7700b89b9c76924831b92e8a04a40e5_4beabd6c859c8b4f277827092891d16f.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3682847",
+    "width": 1600,
+    "height": 900,
+    "alt": "ギリアム (Bo), リュウ (Ryu), ニーナ (Nina) and ディース (Bleu) reach 帝都 (Scande) on foot. The tower of the emperor rises behind two rings of walls.",
+    "caption": "ギリアム (Bo), リュウ (Ryu), ニーナ (Nina) and ディース (Bleu) reach 帝都 (Scande) on foot. The tower of the emperor rises behind two rings of walls.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２１).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "帝都"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-hoodedman-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey-11.md",
@@ -34955,6 +35151,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-castlebreaks"
+  },
+  {
+    "id": "bof1-sakekan-22-1-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-11.md",
+    "section": "12614",
+    "title": "ドラゴン・ソウル",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9938ac15ef86c526aa2c20b99bdecacd_29e5c9d2a4488cb46fbf7b801f081245.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3682933",
+    "width": 1600,
+    "height": 900,
+    "alt": "マニーロ (Gobi) hears the song of the dragon in a house in 音楽の国 (Tunlan). This is how the party gets ドラゴン・ソウル (D.Hrt). The text: \"The soul of さけかん was shaken violently.\" The player has named リュウ (Ryu) さけかん.",
+    "caption": "マニーロ (Gobi) hears the song of the dragon in a house in 音楽の国 (Tunlan). This is how the party gets ドラゴン・ソウル (D.Hrt). The text: \"The soul of さけかん was shaken violently.\" The player has named リュウ (Ryu) さけかん.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２２).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ドラゴン・ソウル",
+      "音楽の国"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-saraalive-japanese",
@@ -36185,6 +36409,34 @@
     ],
     "language": "english",
     "scene": "bof1-journey-pagodablast"
+  },
+  {
+    "id": "bof1-sakekan-24-1-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/story/journey-12.md",
+    "section": "12623",
+    "title": "遅かったな",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/5d888c424f4f7f79115c877d4f37652e_47eff1bc0444090bc2acdf541407b6e0.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3682982",
+    "width": 1600,
+    "height": 900,
+    "alt": "ジュダス (Jade) has been waiting for リュウ (Ryu) after the fight with セイラ (Sara), the sister of リュウ. The text: \"You are late, さけかん. Did your big sister play with you?\" The player has named リュウ (Ryu) さけかん.",
+    "caption": "ジュダス (Jade) has been waiting for リュウ (Ryu) after the fight with セイラ (Sara), the sister of リュウ. The text: \"You are late, さけかん. Did your big sister play with you?\" The player has named リュウ (Ryu) さけかん.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２４).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ジュダス",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-alive-japanese",
@@ -42267,6 +42519,33 @@
     ],
     "language": "english",
     "scene": "bof1-monster-shadow"
+  },
+  {
+    "id": "bof1-sakekan-13-1-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/monsters.md",
+    "section": "11219",
+    "title": "センシノボウレイ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/dbc817132c22c217271f7f36c31375a8_7e256c38cd57d90ac4960c7a29993db8.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/3648461",
+    "width": 1600,
+    "height": 900,
+    "alt": "センシノボウレイ (G.Knight) takes 129 damage in a fight with ビルダー (Ox), リュウ (Ryu), ニーナ (Nina) and the fused シャイアン (Shin). The Japanese name means \"ghost of a warrior\".",
+    "caption": "センシノボウレイ (G.Knight) takes 129 damage in a fight with ビルダー (Ox), リュウ (Ryu), ニーナ (Nina) and the fused シャイアン (Shin). The Japanese name means \"ghost of a warrior\".",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１３).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "センシノボウレイ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-monster-gold-slime",
@@ -53394,6 +53673,33 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-01-1-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22412",
+    "title": "神にいのれ",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/d73aa2252d9f74ff0816e4e89f2fb8c3_8d8d65258be9ceeb3e0f94d509509268.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4112640",
+    "width": 1600,
+    "height": 900,
+    "alt": "The game opens with a great eye in the dark. The text: \"Pray to God! Revere God! It will become the power of God ......\"",
+    "caption": "The game opens with a great eye in the dark. The text: \"Pray to God! Revere God! It will become the power of God ......\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ゲイト村"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-prologue-village-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/prologue.md",
@@ -54370,6 +54676,35 @@
     "scene": "bof2-prologue-collar"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-02-4-japanese",
+    "file": "games/bof2/docs/story/prologue.md",
+    "section": "22418",
+    "title": "動かせそうな岩",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/2faed6a5084b5ff970df7a1709344204_13b61bed09900c4400d7cae1793dc97a.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4137086",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu) and ボッシュ (Bow) stand at a boulder in front of a cave on フタビ山 (Mt. Fubi). It has to be pushed aside. The text: \"It looks as if this could be moved.\"",
+    "caption": "リュウ (Ryu) and ボッシュ (Bow) stand at a boulder in front of a cave on フタビ山 (Mt. Fubi). It has to be pushed aside. The text: \"It looks as if this could be moved.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "フタビ山",
+      "リュウ",
+      "ボッシュ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-spring-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey.md",
@@ -55236,6 +55571,90 @@
     ],
     "subjects": [
       "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-04-1-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22422",
+    "title": "トイレの住人",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/fabe5499f6ceeda77214219ed7ac2cfa_5bd1c5051f7aaf10cac7af0b4eff445c.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4143111",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu) opens the toilet in the pub of コルセア (Coursair) and finds that a poor man lives in it. The text: \"Do not mind me, go ahead. ...... I am just poor and have no money, so I live here.\"",
+    "caption": "リュウ (Ryu) opens the toilet in the pub of コルセア (Coursair) and finds that a poor man lives in it. The text: \"Do not mind me, go ahead. ...... I am just poor and have no money, so I live here.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど４).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-03-5-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22422",
+    "title": "バトルショーの噂",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/1412c9e083bef1b4be123419a90315c0_b0f6b3fd9a6e1b3686dd71352810056b.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4143037",
+    "width": 1600,
+    "height": 900,
+    "alt": "A man in front of the arena of コルセア (Coursair) tells リュウ (Ryu) about the fight in which リンプー (Katt) appears. The text: \"A girl is going to be in the Battle Show.\"",
+    "caption": "A man in front of the arena of コルセア (Coursair) tells リュウ (Ryu) about the fight in which リンプー (Katt) appears. The text: \"A girl is going to be in the Battle Show.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど３).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "コルセアの町",
+      "バトルショー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-05-1-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22422",
+    "title": "リンプーがついて来た",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/cd603f38ac27c8e97cc3578b9cbb99c4_cd148c5bdf7c5a1e0fda32072c25c033.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4143170",
+    "width": 1600,
+    "height": 900,
+    "alt": "リンプー (Katt) joins リュウ (Ryu) and ランド (Rand) in the inn of コルセア (Coursair) to look for the thief with wings. The text: \"リンプー has come along!\"",
+    "caption": "リンプー (Katt) joins リュウ (Ryu) and ランド (Rand) in the inn of コルセア (Coursair) to look for the thief with wings. The text: \"リンプー has come along!\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど５).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リンプー",
+      "リュウ",
+      "ランド"
     ],
     "language": "japanese"
   },
@@ -56563,6 +56982,33 @@
     "scene": "bof2-journey-prince"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-07-3-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22426",
+    "title": "燃える魔女の塔",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/e45a3f7b345f5c2ee1c703fae453b492_74c821b003026e4a6238ee97fdf3bbb6.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4208902",
+    "width": 1600,
+    "height": 900,
+    "alt": "Flames burst out of the 魔女の塔 (Witch's Tower) in the middle of the forest.",
+    "caption": "Flames burst out of the 魔女の塔 (Witch's Tower) in the middle of the forest.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど７).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "魔女の塔"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-catdoor-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey.md",
@@ -56738,6 +57184,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-eaten"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-08-5-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22427",
+    "title": "鉄板の上",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/49f00c9a6a69312100685fdc8c4a0889_eaace7a7cb93d7b0ef3924f829c41014.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4209376",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) have become the meal. They stand on the grill of the やまねこレストラン, with jets of fire on both sides. The text: \"Well .. is it about done by now ..?\"",
+    "caption": "リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) have become the meal. They stand on the grill of the やまねこレストラン, with jets of fire on both sides. The text: \"Well .. is it about done by now ..?\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど８).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "山猫亭",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-carried-japanese",
@@ -57038,6 +57512,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-cell"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-08-4-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22431",
+    "title": "にせ王子の頼み",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/251f12fbca54dac0393160726b320ef2_6cca7d174e2e29b118937aa0c9636aeb.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4209376",
+    "width": 1600,
+    "height": 900,
+    "alt": "The false prince of スイマー城 (SimaFort) wants to get rid of リュウ (Ryu) and ランド (Rand). The text: \"Now leave the rest to me and hurry on your way. Yes / No\" He asks again until the answer is はい (yes).",
+    "caption": "The false prince of スイマー城 (SimaFort) wants to get rid of リュウ (Ryu) and ランド (Rand). The text: \"Now leave the rest to me and hurry on your way. Yes / No\" He asks again until the answer is はい (yes).",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど８).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "にせ王子",
+      "スイマー城"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-witchparty-japanese",
@@ -59640,6 +60142,34 @@
     "scene": "bof2-journey-lastshow"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-11-5-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22441",
+    "title": "900000ゼニーかウパルパ",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/4df72cd141593f5c9dbd1b3048877b36_cd53f9b585e496710d62ea64734c8a1b.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4241647",
+    "width": 1600,
+    "height": 900,
+    "alt": "The chief of the circus stands in front of the cage of アスパー (Spar). The text: \"If you do not want me to kill this one, bring me 900000 Zenny or an ウパルパ, one or the other.\"",
+    "caption": "The chief of the circus stands in front of the cage of アスパー (Spar). The text: \"If you do not want me to kill this one, bring me 900000 Zenny or an ウパルパ, one or the other.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１１).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アスパー",
+      "ウパルパ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-hunterdiary-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-3.md",
@@ -60286,6 +60816,33 @@
     "scene": "bof2-journey-heorshe"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-12-5-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22443",
+    "title": "アスパーが仲間に",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/d50ce1258b0442f52348e954868c912d_ebbec103407faa153cdf091616719385.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4243868",
+    "width": 1600,
+    "height": 900,
+    "alt": "The cage in the tent of the circus is empty, for the chief is beaten. The text: \"アスパー has become a friend!\" アスパー is Spar.",
+    "caption": "The cage in the tent of the circus is empty, for the chief is beaten. The text: \"アスパー has become a friend!\" アスパー is Spar.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１２).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "アスパー"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-forgetful-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-3.md",
@@ -60699,6 +61256,36 @@
     ],
     "language": "english",
     "scene": "bof2-journey-toolate"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-13-4-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22445",
+    "title": "会議室の落とし穴",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/6efe5e660c1b39ae951effb04d2c26d7_33ef78c54607b10172d7583ae9481129.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4273325",
+    "width": 1600,
+    "height": 900,
+    "alt": "The floor of the throne room in ハイランド城 (Highfort) opens under アスパー (Spar), リュウ (Ryu) and ボッシュ (Bow) while シュプケー (Shupukay) looks on. ステン (Sten) has stayed behind and must go on alone.",
+    "caption": "The floor of the throne room in ハイランド城 (Highfort) opens under アスパー (Spar), リュウ (Ryu) and ボッシュ (Bow) while シュプケー (Shupukay) looks on. ステン (Sten) has stayed behind and must go on alone.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１３).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ハイランド城",
+      "リュウ",
+      "アスパー",
+      "ボッシュ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-wrongmonkey-japanese",
@@ -61185,6 +61772,62 @@
     ],
     "language": "english",
     "scene": "bof2-journey-sorryall"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-14-1-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "ステンの合流",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/bf5d89bf487fa8620db2a3543fac0718_b84f2ba331f858ae4bcb355e47fe05c1.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4286483",
+    "width": 1600,
+    "height": 900,
+    "alt": "ステン (Sten) has fallen through a pit in ハイランド城 (Highfort) and is back with リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar). The text: \"ステン has met up with his friends again.\"",
+    "caption": "ステン (Sten) has fallen through a pit in ハイランド城 (Highfort) and is back with リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar). The text: \"ステン has met up with his friends again.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１４).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "ハイランド城"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-14-5-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22446",
+    "title": "行きますか",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/a9ba9b6c8a669ae549ecfbb5695f9109_b05efbbc8953ea608e66bb0868e45548.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4286483",
+    "width": 1600,
+    "height": 900,
+    "alt": "ステン (Sten) leads リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar) away over the bridge of ハイランド城 (Highfort). The text: \"Uhyahyahya! Shall we go!\"",
+    "caption": "ステン (Sten) leads リュウ (Ryu), ボッシュ (Bow) and アスパー (Spar) away over the bridge of ハイランド城 (Highfort). The text: \"Uhyahyahya! Shall we go!\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１４).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "ハイランド城"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-gedstick-japanese",
@@ -64132,6 +64775,35 @@
     "scene": "bof2-journey-campfire"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-19-3-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22462",
+    "title": "さんせい・はんたい",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/7cddbf3483c794d47b43239219ac321c_a382f52c885263b3b91c243c4648c09b.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4350709",
+    "width": 1600,
+    "height": 900,
+    "alt": "ティガ (Tiga) puts a question to リュウ (Ryu) in front of everybody in the コットの砦. The text: \"So you are in favor of two of the same tribe getting together? さんせい (in favor) / はんたい (against)\"",
+    "caption": "ティガ (Tiga) puts a question to リュウ (Ryu) in front of everybody in the コットの砦. The text: \"So you are in favor of two of the same tribe getting together? さんせい (in favor) / はんたい (against)\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ティガ",
+      "リンプー",
+      "コットの砦"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-saynie-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-5.md",
@@ -64436,6 +65108,34 @@
     "scene": "bof2-journey-stickwithtiga"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-19-4-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22463",
+    "title": "ゾンビアタック",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/60ca67246fdacb9f004e751617d2c17f_709199c7fc62bb1363fb01c38f75c4b6.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4350709",
+    "width": 1600,
+    "height": 900,
+    "alt": "The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).",
+    "caption": "The priest マンソン (Manson) under バンドオ教会 (Bando) uses ゾンビアタック (zombie attack) on リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９).",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "マンソン",
+      "バンドオ教会"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-believers-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-5.md",
@@ -64494,6 +65194,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-believers"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-20-1-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22464",
+    "title": "大教会の門の問い",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9844db715bf0bf68543b51bae09a4071_e11328c4cdb38001dceb27d71984e7aa.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4351204",
+    "width": 1600,
+    "height": 900,
+    "alt": "The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: \"What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス\" A wrong answer leads to a fight with the そうへい.",
+    "caption": "The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: \"What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス\" A wrong answer leads to a fight with the そうへい.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "大教会",
+      "エバ教"
+    ],
+    "language": "japanese"
   },
   {
     "gameId": "bof2",
@@ -65274,6 +66002,35 @@
     "scene": "bof2-journey-bigbrother"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-21-5-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22468",
+    "title": "枯れたゲイトの森",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/2da2deec9ac80786d7fdbe013601ab68_6c6bafcaf64c50babf9fa8c786188cee.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4389966",
+    "width": 1600,
+    "height": 900,
+    "alt": "The forest around ゲイト村 (Gate) has withered. ニーナ (Nina) calls the great bird, but a winged monster is in the air, and the party cannot fly away.",
+    "caption": "The forest around ゲイト村 (Gate) has withered. ニーナ (Nina) calls the great bird, but a winged monster is in the air, and the party cannot fly away.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２１).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ゲイト村",
+      "ニーナ",
+      "大鳥"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-fatedchild-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-5.md",
@@ -65524,6 +66281,33 @@
     "scene": "bof2-journey-gateprice"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-23-1-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22471",
+    "title": "イーブルドラゴン",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/4e66da74987b8c736b60c108700676be_baa2d2ba38ac8b0ad9109b81bd73660b.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4390045",
+    "width": 1600,
+    "height": 900,
+    "alt": "イーブルドラゴン (E.Dragon), one of the enemies behind the gate, fights リュウ (Ryu), ランド (Rand), ディース (Bleu) and ボッシュ (Bow).",
+    "caption": "イーブルドラゴン (E.Dragon), one of the enemies behind the gate, fights リュウ (Ryu), ランド (Rand), ディース (Bleu) and ボッシュ (Bow).",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３).",
+    "topics": [
+      "story",
+      "enemies"
+    ],
+    "subjects": [
+      "イーブルドラゴン"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-journey-dragontown-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-6.md",
@@ -65636,6 +66420,34 @@
     ],
     "language": "english",
     "scene": "bof2-journey-couldonlywait"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-23-4-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22472",
+    "title": "使命の子",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/14b1f6d78fd6f4d32894c6809a3b6ca3_f4ac44c1e1b4445629f2200c9c9da2e7.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4390045",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu) comes out of the door at the foot of the tower in ドラグニール and is greeted at once. The text: \"Truly the 使命の子!!\" 使命の子 (child of destiny) is also the subtitle of the game.",
+    "caption": "リュウ (Ryu) comes out of the door at the foot of the tower in ドラグニール and is greeted at once. The text: \"Truly the 使命の子!!\" 使命の子 (child of destiny) is also the subtitle of the game.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ドラグニール"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-journey-firstsight-japanese",
@@ -156309,6 +157121,33 @@
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-06-4-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22425",
+    "title": "モンスターハンター",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/05dc166354896f4518c0b4da825ea8b5_d7fd6da79a74efbf3c821cc5f2d39b87.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4196351",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu) talks to a man in a house full of hunters, which the party finds on the way after ウインディア (Windia). The text: \"I am a monster hunter.\"",
+    "caption": "リュウ (Ryu) talks to a man in a house full of hunters, which the party finds on the way after ウインディア (Windia). The text: \"I am a monster hunter.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど６).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "id": "bof2-pu2014-21219-05-japanese",
     "file": "games/bof2/docs/story/journey.md",
@@ -156329,6 +157168,34 @@
     "subjects": [
       "リュウ",
       "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-05-5-japanese",
+    "file": "games/bof2/docs/story/journey.md",
+    "section": "22424",
+    "title": "ステンが仲間に",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/dd742a82b5b224cb2af7a73af74e5c31_8ae88e9c58ac5b469722caa4000b7cbc.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4143170",
+    "width": 1600,
+    "height": 900,
+    "alt": "ステン (Sten) joins リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) beside the windmill in front of ウインディア (Windia). The text: \"ステン has become a friend!\"",
+    "caption": "ステン (Sten) joins リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) beside the windmill in front of ウインディア (Windia). The text: \"ステン has become a friend!\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど５).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ステン",
+      "ウインディア"
     ],
     "language": "japanese"
   },
@@ -156475,6 +157342,34 @@
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-15-5-japanese",
+    "file": "games/bof2/docs/story/journey-3.md",
+    "section": "22447",
+    "title": "敵の残り",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/eeda894c35f9edeb66c1031d695ad039_7edd49bb4efdfb336a78c65757af9ab0.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4309944",
+    "width": 1600,
+    "height": 900,
+    "alt": "The menu inside the queen of 音楽の国 (Tunlan), on the floor called ひだりうえ (upper left). The small creature at the top shows that there are still enemies here. All of them have to be beaten.",
+    "caption": "The menu inside the queen of 音楽の国 (Tunlan), on the floor called ひだりうえ (upper left). The small creature at the top shows that there are still enemies here. All of them have to be beaten.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１５).",
+    "topics": [
+      "story",
+      "menus"
+    ],
+    "subjects": [
+      "メニュー",
+      "音楽の国"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "id": "bof2-pu2014-32983-03-japanese",
     "file": "games/bof2/docs/story/journey-4.md",
@@ -156502,6 +157397,34 @@
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-17-5-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22454",
+    "title": "父とよんでくれるのか",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/6ae72c0ded4d5b7fa5e4bace1a3e568a_c9fbbaa101a3ff0325a35c1fb2abf7a9.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4311267",
+    "width": 1600,
+    "height": 900,
+    "alt": "ニーナ (Nina) stands at the bed of her sick father, the king of ウインディア (Windia), with ランド (Rand), リュウ (Ryu) and アスパー (Spar). The text: \"Oh! ニーナ .. Do you still call me .. father!?\"",
+    "caption": "ニーナ (Nina) stands at the bed of her sick father, the king of ウインディア (Windia), with ランド (Rand), リュウ (Ryu) and アスパー (Spar). The text: \"Oh! ニーナ .. Do you still call me .. father!?\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１７).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ウインディア王"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "id": "bof2-pu2014-32983-04-japanese",
     "file": "games/bof2/docs/story/journey-4.md",
@@ -156521,6 +157444,34 @@
     ],
     "subjects": [
       "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-19-1-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22455",
+    "title": "ここからはキビシーぞ",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/284fc164143e3d3d3644e1ec9fac4f7e_40569856371d81395bb4e8157f745f13.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4350709",
+    "width": 1600,
+    "height": 900,
+    "alt": "ニーナ (Nina) is alone in the test under the castle of ウインディア (Windia). The text: \"It is quite something that you have come this far .. ...... but from here on it gets hard.\"",
+    "caption": "ニーナ (Nina) is alone in the test under the castle of ウインディア (Windia). The text: \"It is quite something that you have come this far .. ...... but from here on it gets hard.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１９).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ウインディア"
     ],
     "language": "japanese"
   },
@@ -156583,6 +157534,34 @@
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-18-4-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22456",
+    "title": "大鳥",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/8de18830acf80b7a4594d30e440377dd_f6a30bc31f63daf420a2a0d45091f931.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4350215",
+    "width": 1600,
+    "height": 900,
+    "alt": "The great bird flies over ウインディア (Windia). With ニーナ (Nina) in the lead the party can call it and fly over the whole world.",
+    "caption": "The great bird flies over ウインディア (Windia). With ニーナ (Nina) in the lead the party can call it and fly over the whole world.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１８).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "大鳥",
+      "ウインディア"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "id": "bof2-pu2014-70404-04-japanese",
     "file": "games/bof2/docs/story/journey-5.md",
@@ -156610,6 +157589,34 @@
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-20-4-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22465",
+    "title": "逃げるハバルク",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/cc51c1c58c8ce26d6703d38ef63ee5b9_753d9091f6e17eb02a1865126dc05e9f.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4351204",
+    "width": 1600,
+    "height": 900,
+    "alt": "ハバルク (Habaruku) gets away from ランド (Rand), ボッシュ (Bow), リュウ (Ryu) and ニーナ (Nina) in the 大教会. The text: \"That is, only if you can follow me .. Hu hu hu hu hu ..\"",
+    "caption": "ハバルク (Habaruku) gets away from ランド (Rand), ボッシュ (Bow), リュウ (Ryu) and ニーナ (Nina) in the 大教会. The text: \"That is, only if you can follow me .. Hu hu hu hu hu ..\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ハバルク",
+      "大教会"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "id": "bof2-pu2014-70404-06-japanese",
     "file": "games/bof2/docs/story/journey-5.md",
@@ -156628,6 +157635,36 @@
     ],
     "subjects": [
       "アルハメル"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-21-4-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22466",
+    "title": "魔法で脱出",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9e8292121d7be67dd7b6cdfaa798be20_5359c25df3dc23a99ddd1d34a7564b19.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4389966",
+    "width": 1600,
+    "height": 900,
+    "alt": "The party has freed ガナー (Ganer) without hitting him. He stands between ボッシュ (Bow), ランド (Rand), リュウ (Ryu) and ディース (Bleu). The text: \"I will get us out by magic .. Please hold on tight!\"",
+    "caption": "The party has freed ガナー (Ganer) without hitting him. He stands between ボッシュ (Bow), ランド (Rand), リュウ (Ryu) and ディース (Bleu). The text: \"I will get us out by magic .. Please hold on tight!\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２１).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ガナー",
+      "ランド",
+      "ディース",
+      "ボッシュ"
     ],
     "language": "japanese"
   },
@@ -156711,6 +157748,34 @@
     "subjects": [
       "リュウ",
       "バルバロイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-23-5-japanese",
+    "file": "games/bof2/docs/story/journey-6.md",
+    "section": "22474",
+    "title": "自分の心と戦って",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/2fcba61f397e747ff2b220c922465a1c_4b7b450e99b6d4b60f6fa74e92c7680e.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4390045",
+    "width": 1600,
+    "height": 900,
+    "alt": "リュウ (Ryu) has not given up any of his friends and has got アンフィニ (Anfini). ディース (Bleu), ランド (Rand) and ボッシュ (Bow) stand around him. An old man in red speaks: \"さけかん fought with his own heart to the very end .. and at last seems to have got it ......\" The player has named リュウ (Ryu) さけかん.",
+    "caption": "リュウ (Ryu) has not given up any of his friends and has got アンフィニ (Anfini). ディース (Bleu), ランド (Rand) and ボッシュ (Bow) stand around him. An old man in red speaks: \"さけかん fought with his own heart to the very end .. and at last seems to have got it ......\" The player has named リュウ (Ryu) さけかん.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "アンフィニ"
     ],
     "language": "japanese"
   },
@@ -157978,6 +159043,33 @@
     ],
     "subjects": [
       "パティ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-09-1-japanese",
+    "file": "games/bof2/docs/story/journey-2.md",
+    "section": "22433",
+    "title": "おけのリフト",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/84696848963a5dbd5a60ca4e7e0855c8_05a4fae06840ed74906b77113a620938.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4238014",
+    "width": 1600,
+    "height": 900,
+    "alt": "ニーナ (Nina) and リンプー (Katt) ride up in the buckets of a lift that is driven by water, and リュウ (Ryu) waits below. The key from タタ opens the way to it.",
+    "caption": "ニーナ (Nina) and リンプー (Katt) ride up in the buckets of a lift that is driven by water, and リュウ (Ryu) waits below. The key from タタ opens the way to it.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど９).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "スイマー城"
     ],
     "language": "japanese"
   },
@@ -159374,6 +160466,33 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-16-5-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22451",
+    "title": "残り時間",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/b3d2ac82e453d0049a81408cf9b5b8ca_8c0b64d100ea9923f85e343496b34d52.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4310362",
+    "width": 1600,
+    "height": 900,
+    "alt": "The party has only three minutes under water in the 天の塔, and the clock at the top left shows 02:57. The text: \"There are rooms with air here and there .. You have to catch your breath in them.\"",
+    "caption": "The party has only three minutes under water in the 天の塔, and the clock at the top left shows 02:57. The text: \"There are rooms with air here and there .. You have to catch your breath in them.\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１６).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "天の塔"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-kiroe-240929-10-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-4.md",
@@ -159482,6 +160601,35 @@
     "language": "japanese"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-18-5-japanese",
+    "file": "games/bof2/docs/story/journey-4.md",
+    "section": "22459",
+    "title": "なんでこっち来るんだよ",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/136900eeb0a6912dc1a5cb955c5edf24_b55bcb6ad37e5dc18aef3342f29fdd35.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4350215",
+    "width": 1600,
+    "height": 900,
+    "alt": "ティガ (Tiga) steps up to リンプー (Katt) in the コットの砦, beside リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: \"H-hey! Why are you coming over here!?\"",
+    "caption": "ティガ (Tiga) steps up to リンプー (Katt) in the コットの砦, beside リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: \"H-hey! Why are you coming over here!?\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１８).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リンプー",
+      "ティガ",
+      "コットの砦"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-kiroe-250721-14-japanese",
     "gameId": "bof2",
     "file": "games/bof2/docs/story/journey-5.md",
@@ -159505,6 +160653,33 @@
     ],
     "subjects": [
       "アスパー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-22-5-japanese",
+    "file": "games/bof2/docs/story/journey-5.md",
+    "section": "22469",
+    "title": "待つ を選ぶと",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/6c7277a4780de8ce98d3210c7715ca99_76c45c013879c7ccc4c31b905dbacf44.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4389999",
+    "width": 1600,
+    "height": 900,
+    "alt": "The demons come out of the gate if リュウ (Ryu) chooses 待つ (wait). The story ends here: the evil god wins, and the history of the world stands still.",
+    "caption": "The demons come out of the gate if リュウ (Ryu) chooses 待つ (wait). The story ends here: the evil god wins, and the history of the world stands still.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２２).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "邪神"
     ],
     "language": "japanese"
   },
@@ -161026,6 +162201,35 @@
       "Save point"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-13-5-japanese",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20985",
+    "title": "竜神のほこら",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/730d28604c5f3bb310c4b2ba2ef8ba42_eaf8c984102e0c8978d3d0f221a1b7a7.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4273325",
+    "width": 1600,
+    "height": 900,
+    "alt": "ステン (Sten), alone in ハイランド城 (Highfort), stands before a dragon statue, where the game is saved. The pool beside it heals. The text: \"Will you tell me about your journey? Yes / No\"",
+    "caption": "ステン (Sten), alone in ハイランド城 (Highfort), stands before a dragon statue, where the game is saved. The pool beside it heals. The text: \"Will you tell me about your journey? Yes / No\"",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１３).",
+    "topics": [
+      "locations",
+      "menus"
+    ],
+    "subjects": [
+      "竜神のほこら",
+      "ハイランド城",
+      "ステン"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-prologue-cave-in-22365-english",
@@ -167701,6 +168905,33 @@
     ],
     "subjects": [
       "World map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-12-1-japanese",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20991",
+    "title": "ゲームの中の世界地図",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/c4a15f660fc8b199c745c581fdbf5dc5_787754a4ba3ab1f077f233a498704d7c.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4243868",
+    "width": 1600,
+    "height": 900,
+    "alt": "The world map of Breath of Fire II as the game itself shows it, without names. The small dots are places.",
+    "caption": "The world map of Breath of Fire II as the game itself shows it, without names. The small dots are places.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど１２).",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "世界地図"
     ],
     "language": "japanese"
   },

@@ -268,6 +268,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-lightning -->
 
+<!-- illustration:bof1-sakekan-23-4-japanese -->
+![リュウ (Ryu) has learned his last dragon form in the shrine below the water. The text: "さけかん has gained the last power." The player has named リュウ (Ryu) さけかん.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/dc95d5c5afe77fedcc21f02795985396_747e88c193f5f7b23f889b7fe46b6016.png?width=1600)
+
+*リュウ (Ryu) has learned his last dragon form in the shrine below the water. The text: "さけかん has gained the last power." The player has named リュウ (Ryu) さけかん.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２３). [Source](https://sakekan.themedia.jp/posts/3682953).
+<!-- /illustration:bof1-sakekan-23-4-japanese -->
+
 There is no trial here. The power only works when all eight are together and ダンク (Karn) is not fused. The Japanese diary went here before the fight with ゾーゴン (Zog), and the English playthrough went here after it. [diary part 27](https://studiopoppo.jp/poppoblog/game-play/55038/), [diary part 31](https://studiopoppo.jp/poppoblog/game-play/55504/), [playthrough part 44](https://lparchive.org/Breath-of-Fire/Update%2044/).
 
 ## [12613] 帝都 (Scande)
@@ -386,6 +394,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2040/).
 <!-- /illustration:bof1-journey-zoggate -->
 
+<!-- illustration:bof1-sakekan-21-4-japanese -->
+![ギリアム (Bo), リュウ (Ryu), ニーナ (Nina) and ディース (Bleu) reach 帝都 (Scande) on foot. The tower of the emperor rises behind two rings of walls.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/a7700b89b9c76924831b92e8a04a40e5_4beabd6c859c8b4f277827092891d16f.png?width=1600)
+
+*ギリアム (Bo), リュウ (Ryu), ニーナ (Nina) and ディース (Bleu) reach 帝都 (Scande) on foot. The tower of the emperor rises behind two rings of walls.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２１). [Source](https://sakekan.themedia.jp/posts/3682847).
+<!-- /illustration:bof1-sakekan-21-4-japanese -->
+
 The man in 春の村 (Spring) who once climbed the tower has taken a part of the lift with him. It is broken, and the smith in ガンツ (Gant) mends it. Then the lift goes up to the castle of ゾーゴン (Zog). [diary part 32](https://studiopoppo.jp/poppoblog/game-play/55546/), [playthrough part 40](https://lparchive.org/Breath-of-Fire/Update%2040/).
 
 ## [12614] ゾーゴン (Zog)
@@ -487,6 +503,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2041/).
 <!-- /illustration:bof1-journey-castlebreaks -->
+
+<!-- illustration:bof1-sakekan-22-1-japanese -->
+![マニーロ (Gobi) hears the song of the dragon in a house in 音楽の国 (Tunlan). This is how the party gets ドラゴン・ソウル (D.Hrt). The text: "The soul of さけかん was shaken violently." The player has named リュウ (Ryu) さけかん.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9938ac15ef86c526aa2c20b99bdecacd_29e5c9d2a4488cb46fbf7b801f081245.png?width=1600)
+
+*マニーロ (Gobi) hears the song of the dragon in a house in 音楽の国 (Tunlan). This is how the party gets ドラゴン・ソウル (D.Hrt). The text: "The soul of さけかん was shaken violently." The player has named リュウ (Ryu) さけかん.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２２). [Source](https://sakekan.themedia.jp/posts/3682933).
+<!-- /illustration:bof1-sakekan-22-1-japanese -->
 
 The ドラゴン・ソウル (D.Hrt) is a song in a bottle. In the playthrough it leaves Ryu himself with 1 HP. For the fight see [Bosses](../combat/bosses.md). [diary part 32](https://studiopoppo.jp/poppoblog/game-play/55546/), [playthrough part 40](https://lparchive.org/Breath-of-Fire/Update%2040/), [playthrough part 41](https://lparchive.org/Breath-of-Fire/Update%2041/).
 

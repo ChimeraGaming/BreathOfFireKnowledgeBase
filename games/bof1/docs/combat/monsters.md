@@ -318,6 +318,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2012/).
 <!-- /illustration:bof1-monster-shadow -->
 
+<!-- illustration:bof1-sakekan-13-1-japanese -->
+![センシノボウレイ (G.Knight) takes 129 damage in a fight with ビルダー (Ox), リュウ (Ryu), ニーナ (Nina) and the fused シャイアン (Shin). The Japanese name means "ghost of a warrior".](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/dbc817132c22c217271f7f36c31375a8_7e256c38cd57d90ac4960c7a29993db8.png?width=1600)
+
+*センシノボウレイ (G.Knight) takes 129 damage in a fight with ビルダー (Ox), リュウ (Ryu), ニーナ (Nina) and the fused シャイアン (Shin). The Japanese name means "ghost of a warrior".*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１３). [Source](https://sakekan.themedia.jp/posts/3648461).
+<!-- /illustration:bof1-sakekan-13-1-japanese -->
+
 | Japanese | English | HP | Atk | Def | Agi | EXP | GP | Drops | Place | What it does |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | ゾンビ | Zombie | 25 | 42 | 15 | 21 | 35 | 18 |  | Around Tantar | Can turn a member into a zombie |

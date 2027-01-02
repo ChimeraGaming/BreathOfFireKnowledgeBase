@@ -3338,5 +3338,67 @@
     "evidence": [
       "https://note.com/origin_aura/n/n9647b320393c"
     ]
+  },
+  {
+    "id": "bof2-sakekan-diary",
+    "name": "やっとのことでワイルドにブレスオブをプレイするなど１ to ２４, ＦＩＮＡＬ",
+    "author": "酒缶",
+    "originalUrl": "https://sakekan.themedia.jp/posts/4112640",
+    "canonicalUrl": "https://sakekan.themedia.jp/posts/4112640",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Super Famicom version on Wii U"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A diary in 25 parts of a playthrough from 2018, with several pictures in each part, the levels of the party and the time played.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://sakekan.themedia.jp/posts/4112640",
+    "limitations": [
+      "In Japanese.",
+      "It tells what this player did and is not a full guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://sakekan.themedia.jp/posts/4112640"
+    ]
+  },
+  {
+    "id": "bof2-hmx9900-gba",
+    "name": "ブレス オブ ファイアII 使命の子 GBA版",
+    "author": "痴呆省",
+    "originalUrl": "https://hmx9900.wordpress.com/2010/10/17/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2ii-%e4%bd%bf%e5%91%bd%e3%81%ae%e5%ad%90%e3%80%80gba%e7%89%88/",
+    "canonicalUrl": "https://hmx9900.wordpress.com/2010/10/17/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2ii-%e4%bd%bf%e5%91%bd%e3%81%ae%e5%ad%90%e3%80%80gba%e7%89%88/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "Notes from 2010 on the Japanese Game Boy Advance version with 27 pictures, among them the whole cooking contest in スイマー城 (SimaFort), the formations and the last fight.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://hmx9900.wordpress.com/2010/10/17/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2ii-%e4%bd%bf%e5%91%bd%e3%81%ae%e5%ad%90%e3%80%80gba%e7%89%88/",
+    "limitations": [
+      "In Japanese.",
+      "A few lines about a play through the game, not a guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://hmx9900.wordpress.com/2010/10/17/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2ii-%e4%bd%bf%e5%91%bd%e3%81%ae%e5%ad%90%e3%80%80gba%e7%89%88/"
+    ]
   }
 ]

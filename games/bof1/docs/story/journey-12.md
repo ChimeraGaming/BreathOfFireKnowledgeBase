@@ -354,6 +354,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2043/).
 <!-- /illustration:bof1-journey-pagodablast -->
 
+<!-- illustration:bof1-sakekan-24-1-japanese -->
+![ジュダス (Jade) has been waiting for リュウ (Ryu) after the fight with セイラ (Sara), the sister of リュウ. The text: "You are late, さけかん. Did your big sister play with you?" The player has named リュウ (Ryu) さけかん.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/5d888c424f4f7f79115c877d4f37652e_47eff1bc0444090bc2acdf541407b6e0.png?width=1600)
+
+*ジュダス (Jade) has been waiting for リュウ (Ryu) after the fight with セイラ (Sara), the sister of リュウ. The text: "You are late, さけかん. Did your big sister play with you?" The player has named リュウ (Ryu) さけかん.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど２４). [Source](https://sakekan.themedia.jp/posts/3682982).
+<!-- /illustration:bof1-sakekan-24-1-japanese -->
+
 The barrier brings everybody down to 1 HP. The spell takes hold of セイラ again, and she fights as a dragon, see [Bosses](../combat/bosses.md). Further in, the switches hide and show the paths. [diary part 33](https://studiopoppo.jp/poppoblog/game-play/55590/), [playthrough part 43](https://lparchive.org/Breath-of-Fire/Update%2043/).
 
 ## [12624] 浮遊要塞 (Obelisk)

@@ -38,6 +38,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 <!-- /illustration:bof2-journey-gateprice -->
 
+<!-- illustration:bof2-sakekan-23-1-japanese -->
+![イーブルドラゴン (E.Dragon), one of the enemies behind the gate, fights リュウ (Ryu), ランド (Rand), ディース (Bleu) and ボッシュ (Bow).](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/4e66da74987b8c736b60c108700676be_baa2d2ba38ac8b0ad9109b81bd73660b.png?width=1600)
+
+*イーブルドラゴン (E.Dragon), one of the enemies behind the gate, fights リュウ (Ryu), ランド (Rand), ディース (Bleu) and ボッシュ (Bow).*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３). [Source](https://sakekan.themedia.jp/posts/4390045).
+<!-- /illustration:bof2-sakekan-23-1-japanese -->
+
 She is his mother バレリー. Only the death of one of the dragon people opens the gate, so she walks into it herself. [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 88](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 
 ## [22472] ドラグニール
@@ -75,6 +83,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2089/).
 <!-- /illustration:bof2-journey-couldonlywait -->
+
+<!-- illustration:bof2-sakekan-23-4-japanese -->
+![リュウ (Ryu) comes out of the door at the foot of the tower in ドラグニール and is greeted at once. The text: "Truly the 使命の子!!" 使命の子 (child of destiny) is also the subtitle of the game.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/14b1f6d78fd6f4d32894c6809a3b6ca3_f4ac44c1e1b4445629f2200c9c9da2e7.png?width=1600)
+
+*リュウ (Ryu) comes out of the door at the foot of the tower in ドラグニール and is greeted at once. The text: "Truly the 使命の子!!" 使命の子 (child of destiny) is also the subtitle of the game.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３). [Source](https://sakekan.themedia.jp/posts/4390045).
+<!-- /illustration:bof2-sakekan-23-4-japanese -->
 
 The elder tells that the goddess of the first game left something behind when she was beaten. It fed on the dark feelings of the people and grew. Its name is デスエバン (Deathevn), and nobody could fight it while it had no body. The playthrough notes that the town is called Dologany in the official English version. [diary entry of 2025-09-07](https://kiroe.hatenablog.com/entry/2025/09/07/155859), [playthrough part 88](https://lparchive.org/Breath-of-Fire-II/Update%2088/), [playthrough part 89](https://lparchive.org/Breath-of-Fire-II/Update%2089/).
 
@@ -191,6 +207,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
 <!-- /illustration:bof2-pu2014-73743-00-japanese -->
+
+<!-- illustration:bof2-sakekan-23-5-japanese -->
+![リュウ (Ryu) has not given up any of his friends and has got アンフィニ (Anfini). ディース (Bleu), ランド (Rand) and ボッシュ (Bow) stand around him. An old man in red speaks: "さけかん fought with his own heart to the very end .. and at last seems to have got it ......" The player has named リュウ (Ryu) さけかん.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/2fcba61f397e747ff2b220c922465a1c_4b7b450e99b6d4b60f6fa74e92c7680e.png?width=1600)
+
+*リュウ (Ryu) has not given up any of his friends and has got アンフィニ (Anfini). ディース (Bleu), ランド (Rand) and ボッシュ (Bow) stand around him. An old man in red speaks: "さけかん fought with his own heart to the very end .. and at last seems to have got it ......" The player has named リュウ (Ryu) さけかん.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３). [Source](https://sakekan.themedia.jp/posts/4390045).
+<!-- /illustration:bof2-sakekan-23-5-japanese -->
 
 It is a test. In the playthrough he refuses every time, and the power is his. At the end of the way waits バルバロイ, the demon from the cave in which リュウ cowered as a child. He can be fought by the whole party or by リュウ alone. For the fight see [Bosses](../playing/bosses.md). [diary entry of 2025-11-30](https://kiroe.hatenablog.com/entry/2025/11/30/215704), [playthrough part 92](https://lparchive.org/Breath-of-Fire-II/Update%2092/), [playthrough part 93](https://lparchive.org/Breath-of-Fire-II/Update%2093/).
 

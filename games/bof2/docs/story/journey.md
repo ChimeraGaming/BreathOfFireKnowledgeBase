@@ -257,6 +257,30 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第三話). [Source](https://eriomura.com/blog/3934).
 <!-- /illustration:bof2-erio-03-21-japanese -->
 
+<!-- illustration:bof2-sakekan-04-1-japanese -->
+![リュウ (Ryu) opens the toilet in the pub of コルセア (Coursair) and finds that a poor man lives in it. The text: "Do not mind me, go ahead. ...... I am just poor and have no money, so I live here."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/fabe5499f6ceeda77214219ed7ac2cfa_5bd1c5051f7aaf10cac7af0b4eff445c.png?width=1600)
+
+*リュウ (Ryu) opens the toilet in the pub of コルセア (Coursair) and finds that a poor man lives in it. The text: "Do not mind me, go ahead. ...... I am just poor and have no money, so I live here."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど４). [Source](https://sakekan.themedia.jp/posts/4143111).
+<!-- /illustration:bof2-sakekan-04-1-japanese -->
+
+<!-- illustration:bof2-sakekan-03-5-japanese -->
+![A man in front of the arena of コルセア (Coursair) tells リュウ (Ryu) about the fight in which リンプー (Katt) appears. The text: "A girl is going to be in the Battle Show."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/1412c9e083bef1b4be123419a90315c0_b0f6b3fd9a6e1b3686dd71352810056b.png?width=1600)
+
+*A man in front of the arena of コルセア (Coursair) tells リュウ (Ryu) about the fight in which リンプー (Katt) appears. The text: "A girl is going to be in the Battle Show."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど３). [Source](https://sakekan.themedia.jp/posts/4143037).
+<!-- /illustration:bof2-sakekan-03-5-japanese -->
+
+<!-- illustration:bof2-sakekan-05-1-japanese -->
+![リンプー (Katt) joins リュウ (Ryu) and ランド (Rand) in the inn of コルセア (Coursair) to look for the thief with wings. The text: "リンプー has come along!"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/cd603f38ac27c8e97cc3578b9cbb99c4_cd148c5bdf7c5a1e0fda32072c25c033.png?width=1600)
+
+*リンプー (Katt) joins リュウ (Ryu) and ランド (Rand) in the inn of コルセア (Coursair) to look for the thief with wings. The text: "リンプー has come along!"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど５). [Source](https://sakekan.themedia.jp/posts/4143170).
+<!-- /illustration:bof2-sakekan-05-1-japanese -->
+
 The new woman in the show could be the thief. ランド (Rand), who works there, says that the tickets are sold out, so リュウ takes the place of ババデル (Baba). アーガス (Augus) wants to have the woman in the show, リンプー (Katt), shot with poison darts. リュウ takes the dart for her. If リンプー is hit, she cannot help in the fight with アーガス. In the diary of eriomura.com, リンプー stands in the inn after the fight, and レイ (Ray) says that he brought her back to life. [diary entry of 2024-07-15](https://kiroe.hatenablog.com/entry/2024/07/15/165457), [playthrough part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/), [playthrough part 8](https://lparchive.org/Breath-of-Fire-II/Update%2008/), [playthrough part 9](https://lparchive.org/Breath-of-Fire-II/Update%2009/), [playthrough part 10](https://lparchive.org/Breath-of-Fire-II/Update%2010/).
 
 ## [22423] ニーナ (Nina) and ジョーカー (Joker)
@@ -413,6 +437,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記03\_ウインディアまで). [Source](https://ameblo.jp/pu2014/entry-11929121219.html).
 <!-- /illustration:bof2-pu2014-21219-05-japanese -->
 
+<!-- illustration:bof2-sakekan-05-5-japanese -->
+![ステン (Sten) joins リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) beside the windmill in front of ウインディア (Windia). The text: "ステン has become a friend!"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/dd742a82b5b224cb2af7a73af74e5c31_8ae88e9c58ac5b469722caa4000b7cbc.png?width=1600)
+
+*ステン (Sten) joins リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) beside the windmill in front of ウインディア (Windia). The text: "ステン has become a friend!"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど５). [Source](https://sakekan.themedia.jp/posts/4143170).
+<!-- /illustration:bof2-sakekan-05-5-japanese -->
+
 ニーナ (Nina) was exiled by her parents because of her black wings, and ミイナ has never been told. Outside the castle ステン shows a magic trick with a box. リュウ (Ryu) volunteers and ends up under the ground. ステン joins to make up for it. [diary entry of 2024-07-21](https://kiroe.hatenablog.com/entry/2024/07/21/165010), [playthrough part 14](https://lparchive.org/Breath-of-Fire-II/Update%2014/), [playthrough part 15](https://lparchive.org/Breath-of-Fire-II/Update%2015/).
 
 ## [22425] カペタン村 (Capitan), the new home and the first fusion
@@ -547,6 +579,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記04\_西の大陸へ). [Source](https://ameblo.jp/pu2014/entry-11929787544.html).
 <!-- /illustration:bof2-pu2014-87544-01-japanese -->
 
+<!-- illustration:bof2-sakekan-06-4-japanese -->
+![リュウ (Ryu) talks to a man in a house full of hunters, which the party finds on the way after ウインディア (Windia). The text: "I am a monster hunter."](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/05dc166354896f4518c0b4da825ea8b5_d7fd6da79a74efbf3c821cc5f2d39b87.png?width=1600)
+
+*リュウ (Ryu) talks to a man in a house full of hunters, which the party finds on the way after ウインディア (Windia). The text: "I am a monster hunter."*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど６). [Source](https://sakekan.themedia.jp/posts/4196351).
+<!-- /illustration:bof2-sakekan-06-4-japanese -->
+
 As thanks レイ teaches a spell to one of the party. In the playthrough it is Raise Dead if every villager was saved, and a healing spell if not. Later サナモ waits beside the inn. Her fusion with リュウ (Ryu) burns down the house of her grandmother オババ, so both move in with ボッシュ (Bow). Three carpenters live in カペタン村. The one that the party picks adds to the hideout, which grows into a town (共同体, TownShip). [diary entry of 2024-07-28](https://kiroe.hatenablog.com/entry/2024/07/28/174732), [playthrough part 17](https://lparchive.org/Breath-of-Fire-II/Update%2017/), [playthrough part 18](https://lparchive.org/Breath-of-Fire-II/Update%2018/), [playthrough part 20](https://lparchive.org/Breath-of-Fire-II/Update%2020/), [playthrough part 21](https://lparchive.org/Breath-of-Fire-II/Update%2021/).
 
 ## [22426] The prince who was a frog
@@ -657,6 +697,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2023/).
 <!-- /illustration:bof2-journey-prince -->
 
+<!-- illustration:bof2-sakekan-07-3-japanese -->
+![Flames burst out of the 魔女の塔 (Witch's Tower) in the middle of the forest.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/e45a3f7b345f5c2ee1c703fae453b492_74c821b003026e4a6238ee97fdf3bbb6.png?width=1600)
+
+*Flames burst out of the 魔女の塔 (Witch's Tower) in the middle of the forest.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど７). [Source](https://sakekan.themedia.jp/posts/4208902).
+<!-- /illustration:bof2-sakekan-07-3-japanese -->
+
 ニムフ (Nimufu) in 魔女の塔 (Witch's Tower) put the curse on the frog. After the fight she says that only the kiss of a maiden can break it. リンプー (Katt) or ニーナ (Nina) can do it. [diary entry of 2024-07-28](https://kiroe.hatenablog.com/entry/2024/07/28/174732), [diary entry of 2024-08-04](https://kiroe.hatenablog.com/entry/2024/08/04/164741), [playthrough part 21](https://lparchive.org/Breath-of-Fire-II/Update%2021/), [playthrough part 22](https://lparchive.org/Breath-of-Fire-II/Update%2022/), [playthrough part 23](https://lparchive.org/Breath-of-Fire-II/Update%2023/).
 
 ## [22427] やまねこレストラン (the Wildcat restaurant)
@@ -710,6 +758,14 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
 <!-- /illustration:bof2-journey-eaten -->
+
+<!-- illustration:bof2-sakekan-08-5-japanese -->
+![リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) have become the meal. They stand on the grill of the やまねこレストラン, with jets of fire on both sides. The text: "Well .. is it about done by now ..?"](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/49f00c9a6a69312100685fdc8c4a0889_eaace7a7cb93d7b0ef3924f829c41014.png?width=1600)
+
+*リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) have become the meal. They stand on the grill of the やまねこレストラン, with jets of fire on both sides. The text: "Well .. is it about done by now ..?"*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど８). [Source](https://sakekan.themedia.jp/posts/4209376).
+<!-- /illustration:bof2-sakekan-08-5-japanese -->
 
 At each sign the guests leave something behind or put something on, until they wear napkins and carry forks, and at last they salt themselves. The cook ヤマネコ (Wildcat) wants to eat them. In the playthrough the answer Rare at the last sign matters. Afterwards he teaches one of the party his skill せんぎり, called Slice in the translation. [diary entry of 2024-08-04](https://kiroe.hatenablog.com/entry/2024/08/04/164741), [diary entry of 2024-08-12](https://kiroe.hatenablog.com/entry/2024/08/12/141436), [playthrough part 25](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
 

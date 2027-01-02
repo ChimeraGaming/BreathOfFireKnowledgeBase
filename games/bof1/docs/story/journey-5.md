@@ -482,6 +482,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2022/).
 <!-- /illustration:bof1-journey-shipleaves -->
 
+<!-- illustration:bof1-sakekan-13-4-japanese -->
+![コカトリス (GrimFowl) stand all around the party at their nests, but the egg cannot be taken, because there is no room for it. The text: "You cannot carry any more." Keep one place free before the fight.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/bb4286590a0b9b910aab8e1d4ed2b1a2_48bedbfceb91e49adf3857701671b1b9.png?width=1600)
+
+*コカトリス (GrimFowl) stand all around the party at their nests, but the egg cannot be taken, because there is no room for it. The text: "You cannot carry any more." Keep one place free before the fight.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (遅ればせながらワイルドにブレスオブをプレイするなど１３). [Source](https://sakekan.themedia.jp/posts/3648461).
+<!-- /illustration:bof1-sakekan-13-4-japanese -->
+
 Carry the egg to the castle, and the birds follow and chase the guards away. The helpers of the しょうぐん (General) turn into three スライムデビル (SlimeX) that join into one. Behind them the wife of ビルダー (Ox) and the other prisoners are locked up. She says that the weapon is a bomb for use under water. The しょうぐん gets away by ship. [diary part 17](https://studiopoppo.jp/poppoblog/game-play/54320/), [playthrough part 22](https://lparchive.org/Breath-of-Fire/Update%2022/).
 
 ## [12454] 彷徨える町 (Wisdon) and ディース (Bleu)
