@@ -55,6 +55,8 @@ Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を
 | Garr | Physical attacks and fire abilities | Push large blocks |
 | Peco | HP, counterattacks and automatic recovery; low initial Agility | Headbutt objects; a run-up moves some objects farther |
 
+ティーポ (Teepo) has one too while he travels with Ryu: the [Japanese manual](#31110) shows him kicking.
+
 The field actions are summarized from [RRPG's character guide](https://rrpg.jp/breath_of_fire_3/character.html). Combat roles follow the [initial character records](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/menu/start/08/new_game_characters.c), rather than a fixed ranking of the party. Story events can require a particular character. Teepo is also playable during the childhood opening.
 
 A low-level character can gain more future levels under a chosen [master](../masters/index.md), but that does not make one build mandatory. Equipment weight and [combat formation](../combat/index.md#31202) affect the value of an Agility advantage. Ryu's [gene combinations](../dragons/index.md) add a separate transformation system.
@@ -279,6 +281,56 @@ Neither site lets other websites show its pictures, so please open the links to 
 | ガーランド (Garr) | 225 cm | 197.6 kg | Meditation | Alcohol | Running away |
 
 Sources: a Japanese guide site has a page for each of them ([リュウ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...ryuu.htm), [ニーナ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...ni-na.htm), [レイ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...rei.htm), [モモ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...momo.htm), [ペコロス](http://infinifyashsoft.web.fc2.com/buresu3...nakama...pekorosu.htm), [ガーランド](http://infinifyashsoft.web.fc2.com/buresu3...nakama...ga-ranndo.htm)). The line for ティーポ (Teepo) and the same heights and weights are in the [English guide of Fritz Fraundorf](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt). That guide names hard work as what リュウ (Ryu) dislikes, where the Japanese site has stray dogs.
+
+## [31110] What the Japanese manual says about them
+
+The manual of the Japanese PSP version calls them いっしょに旅をする仲間, "the friends who travel with you". In our own words, it tells this:
+
+<!-- illustration:bof3-manual-ryu-nina-japanese -->
+![Pages 32 and 33 of the Japanese manual: リュウ (Ryu) and ニーナ (Nina), each as an adult and as a child. The small pictures show their field actions: he cuts with his sword, she throws magic.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/13/fe/j/o1078144014962954824.jpg)
+
+*Pages 32 and 33 of the Japanese manual: リュウ (Ryu) and ニーナ (Nina), each as an adult and as a child. The small pictures show their field actions: he cuts with his sword, she throws magic.*
+
+Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-manual-ryu-nina-japanese -->
+
+<!-- illustration:bof3-manual-teepo-rei-japanese -->
+![Pages 34 and 35 of the Japanese manual: ティーポ (Teepo) and レイ (Rei). In the small pictures ティーポ kicks and レイ opens a lock.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/10/45/j/o1078144014962954828.jpg)
+
+*Pages 34 and 35 of the Japanese manual: ティーポ (Teepo) and レイ (Rei). In the small pictures ティーポ kicks and レイ opens a lock.*
+
+Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-manual-teepo-rei-japanese -->
+
+<!-- illustration:bof3-manual-peco-momo-japanese -->
+![Pages 36 and 37 of the Japanese manual: ペコロス (Peco) and モモ (Momo), with ハニー (Honey) below. In the small pictures ペコロス butts a rock with his head and モモ fires her bazooka.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/50/05/j/o1078144014962954832.jpg)
+
+*Pages 36 and 37 of the Japanese manual: ペコロス (Peco) and モモ (Momo), with ハニー (Honey) below. In the small pictures ペコロス butts a rock with his head and モモ fires her bazooka.*
+
+Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-manual-peco-momo-japanese -->
+
+<!-- illustration:bof3-manual-garr-japanese -->
+![The page of ガーランド (Garr) in the Japanese manual. It calls him the winner of the 大武会, the great tournament, strong with the spear and with fire magic.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/1c/40/j/o1078144014962954834.jpg)
+
+*The page of ガーランド (Garr) in the Japanese manual. It calls him the winner of the 大武会, the great tournament, strong with the spear and with fire magic.*
+
+Japanese PSP version; photo of the manual. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-manual-garr-japanese -->
+
+| Character | What the manual says | Field action |
+| --- | --- | --- |
+| リュウ (Ryu) | A descendant of the dragon clan with its immense power, and a survivor of the dragons that are said to be extinct. He can change into a dragon. As a child he mostly heals. As an adult his hidden power comes out | 剣で斬る, cut with the sword |
+| ニーナ (Nina) | The princess of ウインディア (Wyndia). She knows a lot and is good at all attack magic. A curious tomboy who sticks her nose into everything that happens | 魔力を投げる, throw magic |
+| ティーポ (Teepo) | An orphan. Nothing is known about his people or his birth. A lively, naughty boy who is good at both attack magic and the sword | 蹴る, kick |
+| レイ (Rei) | An orphan who looks after ティーポ and リュウ, like an older brother to both. He seems careless, but feels responsible. He is so quick that he avoids attacks, and enemies rarely surprise him | 鍵を開ける, open locks |
+| ペコロス (Peco) | One of the changed crops from the test farm. His words and his way of life are a complete riddle. High HP that comes back by itself each turn. He often hits back and can learn breath attacks | 頭突き, butt with the head |
+| モモ (Momo) | A scholar who studies how the old machines and ghost ore work. Outside of machines she is clumsy and no great help, but her good cheer and her luck carry the others. Her bazooka is strong, and she is good at support and healing magic | バズーカ, bazooka |
+| ガーランド (Garr) | The winner of the 大武会, the great tournament. His spear and his fire magic hit very hard. Loyal and true to his word, he travels with a goal of his own | The photo cuts off the label. The small picture shows him in front of a large rock |
+
+The page of モモ also has ハニー (Honey), a machine soldier that runs on ghost energy. モモ studies it. The manual adds that ハニー is not one of the party.
+
+Source: photos of the manual by the player [千早](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
 
 
 [Combat](../combat/index.md) | [Masters](../masters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

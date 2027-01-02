@@ -179890,6 +179890,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-sfc2020-village-built-japanese",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31858",
+    "title": "A built village",
+    "imageUrl": "https://stat.ameba.jp/user_images/20201010/16/sfc-2020/5f/71/j/o1080060814832712093.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12630542591.html",
+    "width": 1080,
+    "height": 608,
+    "alt": "The 共同体 (Faerie Village) with paved ground, houses and trees. An orange faerie flies beside リュウ (Ryu).",
+    "caption": "The 共同体 (Faerie Village) with paved ground, houses and trees. An orange faerie flies beside リュウ (Ryu).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半).",
+    "topics": [
+      "settlements",
+      "minigames"
+    ],
+    "subjects": [
+      "共同体",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-fv-inn-count",
     "gameId": "bof3",
     "file": "games/bof3/docs/fairy-village/running.md",
@@ -197695,6 +197723,173 @@
     ],
     "subjects": [
       "すず"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-manual-ryu-nina-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "リュウ and ニーナ in the manual",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/13/fe/j/o1078144014962954824.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1078,
+    "height": 1440,
+    "alt": "Pages 32 and 33 of the Japanese manual: リュウ (Ryu) and ニーナ (Nina), each as an adult and as a child. The small pictures show their field actions: he cuts with his sword, she throws magic.",
+    "caption": "Pages 32 and 33 of the Japanese manual: リュウ (Ryu) and ニーナ (Nina), each as an adult and as a child. The small pictures show their field actions: he cuts with his sword, she throws magic.",
+    "version": "Japanese PSP version; photo of the manual",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-manual-teepo-rei-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "ティーポ and レイ in the manual",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/10/45/j/o1078144014962954828.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1078,
+    "height": 1440,
+    "alt": "Pages 34 and 35 of the Japanese manual: ティーポ (Teepo) and レイ (Rei). In the small pictures ティーポ kicks and レイ opens a lock.",
+    "caption": "Pages 34 and 35 of the Japanese manual: ティーポ (Teepo) and レイ (Rei). In the small pictures ティーポ kicks and レイ opens a lock.",
+    "version": "Japanese PSP version; photo of the manual",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ティーポ",
+      "レイ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-manual-peco-momo-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "ペコロス and モモ in the manual",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/50/05/j/o1078144014962954832.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1078,
+    "height": 1440,
+    "alt": "Pages 36 and 37 of the Japanese manual: ペコロス (Peco) and モモ (Momo), with ハニー (Honey) below. In the small pictures ペコロス butts a rock with his head and モモ fires her bazooka.",
+    "caption": "Pages 36 and 37 of the Japanese manual: ペコロス (Peco) and モモ (Momo), with ハニー (Honey) below. In the small pictures ペコロス butts a rock with his head and モモ fires her bazooka.",
+    "version": "Japanese PSP version; photo of the manual",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ペコロス",
+      "モモ",
+      "ハニー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-manual-garr-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/index.md",
+    "section": "31110",
+    "title": "ガーランド in the manual",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/1c/40/j/o1078144014962954834.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1078,
+    "height": 1440,
+    "alt": "The page of ガーランド (Garr) in the Japanese manual. It calls him the winner of the 大武会, the great tournament, strong with the spear and with fire magic.",
+    "caption": "The page of ガーランド (Garr) in the Japanese manual. It calls him the winner of the 大武会, the great tournament, strong with the spear and with fire magic.",
+    "version": "Japanese PSP version; photo of the manual",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-capcolle-front-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/making-of.md",
+    "section": "30336",
+    "title": "Front of the カプコレ box",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210622/17/chihayafuru0402/0e/56/j/o1078144014961335377.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1078,
+    "height": 1440,
+    "alt": "The front of the カプコレ box, the cheaper Japanese PSP edition: リュウ (Ryu) with his sword and ニーナ (Nina) before a red dragon, in a gray frame. CERO rates it A, for all ages.",
+    "caption": "The front of the カプコレ box, the cheaper Japanese PSP edition: リュウ (Ryu) with his sword and ニーナ (Nina) before a red dragon, in a gray frame. CERO rates it A, for all ages.",
+    "version": "Japanese PSP version, カプコレ edition; photo of the box",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "technical",
+      "characters"
+    ],
+    "subjects": [
+      "カプコレ",
+      "リュウ",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-capcolle-back-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/making-of.md",
+    "section": "30336",
+    "title": "Back of the カプコレ box",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20210622/17/chihayafuru0402/9e/d3/j/o1078144014961335379.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12682154171.html",
+    "width": 1078,
+    "height": 1440,
+    "alt": "The back of the カプコレ box: リュウ (Ryu) as a child before a dark dragon, and below him リュウ fishing beside ティーポ (Teepo). The large line says that the time of the dragons begins to move again.",
+    "caption": "The back of the カプコレ box: リュウ (Ryu) as a child before a dark dragon, and below him リュウ fishing beside ティーポ (Teepo). The large line says that the time of the dragons begins to move again.",
+    "version": "Japanese PSP version, カプコレ edition; photo of the box",
+    "credit": "Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "technical",
+      "characters"
+    ],
+    "subjects": [
+      "カプコレ",
+      "リュウ",
+      "ティーポ",
+      "back of the box"
     ],
     "language": "japanese"
   }

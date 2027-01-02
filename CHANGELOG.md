@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.283 - 2027-01-02
+
+- Added what the Japanese PSP manual says about each hero of Breath of Fire III, with photos of its pages, and the box of the cheaper Japanese PSP edition.
+- Added a Japanese picture of a built Faerie Village.
+
 ## 0.3.282 - 2027-01-02
 
 - Added the first battle of the Japanese version to the journey of Breath of Fire IV, and a Japanese picture to four sections on dragons and dragon crystals that only had English ones.

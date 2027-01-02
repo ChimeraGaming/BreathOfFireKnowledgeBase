@@ -2,7 +2,7 @@
 
 This page tells how Breath of Fire III came about and how it reached other countries. The facts come from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire-iii/), which draws on the developer interviews of 1997.
 
-Contents: [the plan](#30331), [battles, genes and dashing](#30332), [drawings and music](#30333), [the way to the shops](#30334), [the voices](#30335).
+Contents: [the plan](#30331), [battles, genes and dashing](#30332), [drawings and music](#30333), [the way to the shops](#30334), [the voices](#30335), [the cheaper PSP box](#30336).
 
 ## [30331] The plan
 
@@ -155,6 +155,35 @@ Official artwork of the PlayStation version on Dragnier; the page does not say w
 山口勝平 and 氷上恭子 are リュウ and ニーナ again in [Breath of Fire IV](../../../bof4/docs/releases/making-of.md#40338) and in [Dragon Quarter](../../../bof5/docs/releases/making-of.md#50337). Who speaks on the radio play instead is under [the drama CD](books-and-music.md#30343).
 
 Source: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2III).
+
+## [30336] The box of the cheaper PSP edition
+
+カプコレ is the line of the cheaper Japanese PSP edition from January 25, 2007. Its box says:
+
+<!-- illustration:bof3-capcolle-front-japanese -->
+![The front of the カプコレ box, the cheaper Japanese PSP edition: リュウ (Ryu) with his sword and ニーナ (Nina) before a red dragon, in a gray frame. CERO rates it A, for all ages.](https://stat.ameba.jp/user_images/20210622/17/chihayafuru0402/0e/56/j/o1078144014961335377.jpg)
+
+*The front of the カプコレ box, the cheaper Japanese PSP edition: リュウ (Ryu) with his sword and ニーナ (Nina) before a red dragon, in a gray frame. CERO rates it A, for all ages.*
+
+Japanese PSP version, カプコレ edition; photo of the box. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-capcolle-front-japanese -->
+
+<!-- illustration:bof3-capcolle-back-japanese -->
+![The back of the カプコレ box: リュウ (Ryu) as a child before a dark dragon, and below him リュウ fishing beside ティーポ (Teepo). The large line says that the time of the dragons begins to move again.](https://stat.ameba.jp/user_images/20210622/17/chihayafuru0402/9e/d3/j/o1078144014961335379.jpg)
+
+*The back of the カプコレ box: リュウ (Ryu) as a child before a dark dragon, and below him リュウ fishing beside ティーポ (Teepo). The large line says that the time of the dragons begins to move again.*
+
+Japanese PSP version, カプコレ edition; photo of the box. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
+<!-- /illustration:bof3-capcolle-back-japanese -->
+
+- The content of the game is the same as in the earlier release.
+- New in the PSP version are a ギャラリーモード (gallery mode) with design drawings and a 釣りモード (fishing mode) that can be shared with a second player.
+- The game itself is for one player. A save needs at least 192 KB on the Memory Stick Duo.
+- The box praises battles without stress, strong dragons, and extras such as fishing and the 共同体 (Faerie Village).
+
+The pages about the heroes in the manual are under [Characters](../characters/index.md#31110).
+
+Source: photos of the box by the player [千早](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
 
 
 [Game versions](index.md) | [Release history](history.md) | [Characters](../characters/index.md) | [Master index](../master-index.md)

@@ -63,6 +63,14 @@ The village starts with three faeries and 10 food. It can hold 20 faeries and 99
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-fv-scholars -->
 
+<!-- illustration:bof3-sfc2020-village-built-japanese -->
+![The 共同体 (Faerie Village) with paved ground, houses and trees. An orange faerie flies beside リュウ (Ryu).](https://stat.ameba.jp/user_images/20201010/16/sfc-2020/5f/71/j/o1080060814832712093.jpg)
+
+*The 共同体 (Faerie Village) with paved ground, houses and trees. An orange faerie flies beside リュウ (Ryu).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略　クリア達成終わったあとにはじまるリュウ達の物語　前半). [Source](https://ameblo.jp/sfc-2020/entry-12630542591.html).
+<!-- /illustration:bof3-sfc2020-village-built-japanese -->
+
 1. **Food first.** Every 5 battles, each hunter brings 3 food plus the red bar, and each faerie eats 2. SLTE keeps about a third of the faeries hunting.
 2. **Births.** One faerie is born every 10 battles while there is more than four times as much food as there are faeries.
 3. **Hunger.** With no food at all, one faerie dies every 20 battles. The last one never dies.
