@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.205 - 2027-01-02
+
+- Add a walkthrough of Breath of Fire, from the burning village to the good ending.
+
 ## 0.3.204 - 2027-01-02
 
 - Add a walkthrough of Breath of Fire IV through all four chapters.

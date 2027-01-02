@@ -286,4 +286,7 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2017/).
 <!-- /illustration:bof1-memory-light-key-in-12308-english -->
 
+The way through the whole game in order is in the [walkthrough](walkthrough.md).
+
+
 [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Story scenes](../story/index.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

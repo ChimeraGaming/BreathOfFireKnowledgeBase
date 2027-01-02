@@ -108,6 +108,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Research](research/index.md) | Evidence and remaining gaps |
 | [Credits](credits/index.md) | Researchers, creators and rights |
 | [Playing the game](playing/index.md) | Menus, battle, ailments, field skills and characters |
+| [Walkthrough](playing/walkthrough.md) | The way through the whole game in order |
 | [The eight heroes](playing/heroes.md) | What each hero can do on the map and in battle, with the best equipment |
 | [Tips and secrets](playing/tips-and-secrets.md) | The rules of battle, useful tricks, Chun-Li in Bleak and other secrets |
 | [Items that run out](items/limited.md) | What exists only once or is sold only for a time |
