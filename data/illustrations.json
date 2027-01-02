@@ -158515,6 +158515,33 @@
     "language": "none"
   },
   {
+    "id": "bof1-gba-sketch-nina",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11019",
+    "title": "Nina",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-Ryuu-no-Senshi-GBA-Nina-Character-Portrait-759x1024.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 759,
+    "height": 1024,
+    "alt": "ニーナ (Nina) laughs, with green eyes, a light blue headband and a red ribbon.",
+    "caption": "ニーナ (Nina) laughs, with green eyes, a light blue headband and a red ribbon.",
+    "version": "Artwork of the Japanese Game Boy Advance version on Dragnier; original publication not stated there",
+    "credit": "Capcom (artwork); Kazuya Nuri (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof5-making-party",
     "gameId": "bof5",
     "file": "games/bof5/docs/releases/making-of.md",
@@ -161522,5 +161549,199 @@
       "Ryu"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-box-finished",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11020",
+    "title": "The finished picture of the American box",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Screenshots/Breath-of-Fire-SNES-Key-Art-Restoration-scaled-1024x780.jpg",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 1024,
+    "height": 780,
+    "alt": "The finished picture of the American box. The sky is now a sunset. Ryu reaches forward, with Ox and Gobi at the left, Bleu above them and Nina in the air at the right.",
+    "caption": "The finished picture of the American box. The sky is now a sunset. Ryu reaches forward, with Ox and Gobi at the left, Bleu above them and Nina in the air at the right.",
+    "version": "Restored picture from the American Super NES box of 1994",
+    "credit": "Square Soft and Capcom (rights); Dev Madan (artist, named by Dragnier); Pedro Soares (restoration); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Ox",
+      "Gobi",
+      "Bleu",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-ad-egm",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11021",
+    "title": "Advertisement of 1994",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-SNES-Advertisement-Electronic-Gaming-Monthly-No.-60-July-1994-p.-30-31-Retromags-1024x671.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 1024,
+    "height": 671,
+    "alt": "The American advertisement uses the box picture like a page of a comic. Ryu says YOU THINK THIS IS JUST A GAME?! and Ox growls beside Gobi.",
+    "caption": "The American advertisement uses the box picture like a page of a comic. Ryu says YOU THINK THIS IS JUST A GAME?! and Ox growls beside Gobi.",
+    "version": "Electronic Gaming Monthly no. 60, July 1994, pages 30 and 31",
+    "credit": "Square Soft (publisher); Dev Madan (artist, named by Dragnier); Retromags (scan); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Ox",
+      "Gobi",
+      "Bleu",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-ogopogo-1",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11021",
+    "title": "Square newsletter, first page",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/The-Ogopogo-Examiner-Squaresoft-Official-Newsletter-No.-4-Mid-1994-1-scaled-675x1024.jpg",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 675,
+    "height": 1024,
+    "alt": "Ryu reaches out of the page of the Squaresoft newsletter, between quotes from Die Hard Game Fan and Game Players.",
+    "caption": "Ryu reaches out of the page of the Squaresoft newsletter, between quotes from Die Hard Game Fan and Game Players.",
+    "version": "The Ogopogo Examiner, official newsletter of Squaresoft, no. 4, middle of 1994",
+    "credit": "Square Soft (publisher); Dev Madan (artist, named by Dragnier); kobunheat (scan); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-ogopogo-2",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11021",
+    "title": "Square newsletter, the story of the game",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/The-Ogopogo-Examiner-Squaresoft-Official-Newsletter-No.-4-Mid-1994-2-scaled-1024x1001.jpg",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 1024,
+    "height": 1001,
+    "alt": "The newsletter tells the story of the game beside a red dragon and the angry Ox. The small picture shows a battle with Nina, Bo, Karn and a hero named Jamz.",
+    "caption": "The newsletter tells the story of the game beside a red dragon and the angry Ox. The small picture shows a battle with Nina, Bo, Karn and a hero named Jamz.",
+    "version": "The Ogopogo Examiner, official newsletter of Squaresoft, no. 4, middle of 1994",
+    "credit": "Square Soft (publisher); Dev Madan and Tatsuya Yoshikawa (artists, named by Dragnier); kobunheat (scan); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ox",
+      "Nina",
+      "Bo",
+      "Karn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-sell-sheet-1",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11021",
+    "title": "Sales sheet, front",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-SNES-Sell-Sheet-1-779x1024.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 779,
+    "height": 1024,
+    "alt": "The front of the sales sheet: Role Playing With A Blast of TABASCO, above the American box.",
+    "caption": "The front of the sales sheet: Role Playing With A Blast of TABASCO, above the American box.",
+    "version": "Sell sheet of Square Soft for the American Super NES version",
+    "credit": "Square Soft (publisher); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "TABASCO"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-sell-sheet-2",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11021",
+    "title": "Sales sheet, back",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-SNES-Sell-Sheet-2-784x1024.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 784,
+    "height": 1024,
+    "alt": "The back of the sales sheet tells the story, with a drawing of Ryu who leaps with the sword.",
+    "caption": "The back of the sales sheet tells the story, with a drawing of Ryu who leaps with the sword.",
+    "version": "Sell sheet of Square Soft for the American Super NES version",
+    "credit": "Square Soft (publisher); Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-ad-gba",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11021",
+    "title": "Advertisement of 2002",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-I-II-GBA-Magazine-Ad-Pocket-Games-No.-9-Summer-2002-p.-29-774x1024.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 774,
+    "height": 1024,
+    "alt": "Nina flies between the American Game Boy Advance boxes of Breath of Fire and Breath of Fire II in an advertisement of Capcom.",
+    "caption": "Nina flies between the American Game Boy Advance boxes of Breath of Fire and Breath of Fire II in an advertisement of Capcom.",
+    "version": "Pocket Games no. 9, summer 2002, page 29",
+    "credit": "Capcom (publisher); Tatsuya Yoshikawa and Kazuya Nuri (artists, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Breath of Fire II"
+    ],
+    "language": "english"
   }
 ]

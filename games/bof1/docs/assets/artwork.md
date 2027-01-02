@@ -2,7 +2,7 @@
 
 Concept art comes first, then the finished drawings of the heroes, villains, monsters and keys of Breath of Fire. Most of the finished ones were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The pictures of bosses and the last shapes are story spoilers.
 
-Contents: [concept art from 1991](#11018), [concept art of the American box](#11020), [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [sketches for the Game Boy Advance version](#11019).
+Contents: [concept art from 1991](#11018), [concept art of the American box](#11020), [advertising and sales sheets](#11021), [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [sketches for the Game Boy Advance version](#11019).
 
 ## [11018] Concept art from 1991
 
@@ -112,7 +112,71 @@ Working drawings for the American Super NES box of 1994, on the site of the arti
 Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them. Dev Madan (artist, publication and host). [Source](https://www.devmadan.com/bof).
 <!-- /illustration:bof1-box-pencil-ink -->
 
+<!-- illustration:bof1-box-finished -->
+![The finished picture of the American box. The sky is now a sunset. Ryu reaches forward, with Ox and Gobi at the left, Bleu above them and Nina in the air at the right.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Screenshots/Breath-of-Fire-SNES-Key-Art-Restoration-scaled-1024x780.jpg)
+
+*The finished picture of the American box. The sky is now a sunset. Ryu reaches forward, with Ox and Gobi at the left, Bleu above them and Nina in the air at the right.*
+
+Restored picture from the American Super NES box of 1994. Square Soft and Capcom (rights); Dev Madan (artist, named by Dragnier); Pedro Soares (restoration); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-box-finished -->
+
 Madan writes that it was an early job for a big client, and that there was little money for it. So one picture had to serve for both the box and the advertising. More is in [The American box](../versions/making-of.md#10335).
+
+## [11021] Advertising and sales sheets
+
+Square sold the first game in America, and compared it with hot sauce.
+
+<!-- illustration:bof1-ad-egm -->
+![The American advertisement uses the box picture like a page of a comic. Ryu says YOU THINK THIS IS JUST A GAME?! and Ox growls beside Gobi.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-SNES-Advertisement-Electronic-Gaming-Monthly-No.-60-July-1994-p.-30-31-Retromags-1024x671.png)
+
+*The American advertisement uses the box picture like a page of a comic. Ryu says YOU THINK THIS IS JUST A GAME?! and Ox growls beside Gobi.*
+
+Electronic Gaming Monthly no. 60, July 1994, pages 30 and 31. Square Soft (publisher); Dev Madan (artist, named by Dragnier); Retromags (scan); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-ad-egm -->
+
+<!-- illustration:bof1-ogopogo-1 -->
+![Ryu reaches out of the page of the Squaresoft newsletter, between quotes from Die Hard Game Fan and Game Players.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/The-Ogopogo-Examiner-Squaresoft-Official-Newsletter-No.-4-Mid-1994-1-scaled-675x1024.jpg)
+
+*Ryu reaches out of the page of the Squaresoft newsletter, between quotes from Die Hard Game Fan and Game Players.*
+
+The Ogopogo Examiner, official newsletter of Squaresoft, no. 4, middle of 1994. Square Soft (publisher); Dev Madan (artist, named by Dragnier); kobunheat (scan); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-ogopogo-1 -->
+
+<!-- illustration:bof1-ogopogo-2 -->
+![The newsletter tells the story of the game beside a red dragon and the angry Ox. The small picture shows a battle with Nina, Bo, Karn and a hero named Jamz.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/The-Ogopogo-Examiner-Squaresoft-Official-Newsletter-No.-4-Mid-1994-2-scaled-1024x1001.jpg)
+
+*The newsletter tells the story of the game beside a red dragon and the angry Ox. The small picture shows a battle with Nina, Bo, Karn and a hero named Jamz.*
+
+The Ogopogo Examiner, official newsletter of Squaresoft, no. 4, middle of 1994. Square Soft (publisher); Dev Madan and Tatsuya Yoshikawa (artists, named by Dragnier); kobunheat (scan); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-ogopogo-2 -->
+
+<!-- illustration:bof1-sell-sheet-1 -->
+![The front of the sales sheet: Role Playing With A Blast of TABASCO, above the American box.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-SNES-Sell-Sheet-1-779x1024.png)
+
+*The front of the sales sheet: Role Playing With A Blast of TABASCO, above the American box.*
+
+Sell sheet of Square Soft for the American Super NES version. Square Soft (publisher); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-sell-sheet-1 -->
+
+<!-- illustration:bof1-sell-sheet-2 -->
+![The back of the sales sheet tells the story, with a drawing of Ryu who leaps with the sword.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-SNES-Sell-Sheet-2-784x1024.png)
+
+*The back of the sales sheet tells the story, with a drawing of Ryu who leaps with the sword.*
+
+Sell sheet of Square Soft for the American Super NES version. Square Soft (publisher); Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-sell-sheet-2 -->
+
+<!-- illustration:bof1-ad-gba -->
+![Nina flies between the American Game Boy Advance boxes of Breath of Fire and Breath of Fire II in an advertisement of Capcom.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Breath-of-Fire-I-II-GBA-Magazine-Ad-Pocket-Games-No.-9-Summer-2002-p.-29-774x1024.png)
+
+*Nina flies between the American Game Boy Advance boxes of Breath of Fire and Breath of Fire II in an advertisement of Capcom.*
+
+Pocket Games no. 9, summer 2002, page 29. Capcom (publisher); Tatsuya Yoshikawa and Kazuya Nuri (artists, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-ad-gba -->
+
+- The newsletter says that Capcom made the game for players in Japan. The game testers of Square liked it so much that Square decided to bring it to America. It names August 1994 as the date.
+- The sales sheet promises more than 65 hours of play, a 12-megabit cartridge and three saved games. It calls the 黒竜族 (Dark Dragons) Night Dragons.
+- Capcom itself advertised the two Game Boy Advance versions.
 
 ## [11011] The heroes
 
@@ -535,7 +599,7 @@ Covers and release dates are on [Game versions](../versions/index.md). [playthro
 
 ## [11019] Sketches for the Game Boy Advance version
 
-Seven heroes were drawn again for the Game Boy Advance version of 2001. The pencil lines and notes of the artist can still be seen.
+All eight heroes were drawn again for the Game Boy Advance version of 2001. The pencil lines and notes of the artist can still be seen in several of them. Dragnier names Kazuya Nuri as the artist. [Famitsu](https://www.famitsu.com/news/202112/31240379.html) writes that the pictures Nuri made for the Game Boy Advance versions were drawn to look like the work of Tatsuya Yoshikawa.
 
 <!-- illustration:bof1-gba-sketch-ryu -->
 ![Ryu laughs, with a red scarf and the mark on his forehead.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-GBA-art-02.jpg)
@@ -593,6 +657,14 @@ Artwork of the Game Boy Advance version from an RPGFan gallery; original publica
 Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
 <!-- /illustration:bof1-gba-sketch-mogu -->
 
-モグ (Mogu) wears a turban with a feather here, as in the [concept art from 1991](#11018). RPGFan's [gallery](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/) has no such sketch of ニーナ (Nina) and does not name the artist.
+<!-- illustration:bof1-gba-sketch-nina -->
+![ニーナ (Nina) laughs, with green eyes, a light blue headband and a red ribbon.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-Ryuu-no-Senshi-GBA-Nina-Character-Portrait-759x1024.png)
+
+*ニーナ (Nina) laughs, with green eyes, a light blue headband and a red ribbon.*
+
+Artwork of the Japanese Game Boy Advance version on Dragnier; original publication not stated there. Capcom (artwork); Kazuya Nuri (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-gba-sketch-nina -->
+
+モグ (Mogu) wears a turban with a feather here, as in the [concept art from 1991](#11018). The sketch of ニーナ (Nina) is on Dragnier, and the others are also in RPGFan's [gallery](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
 
 [Graphics and assets](index.md) | [Bosses](../combat/bosses.md) | [Fusions](../combat/fusions.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
