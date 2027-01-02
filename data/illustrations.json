@@ -189786,5 +189786,89 @@
     ],
     "language": "english",
     "scene": "bof3-journey-lift-leaves-in-31429-english"
+  },
+  {
+    "id": "bof4-journey-sailing-in-42331-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/minigames.md",
+    "section": "42331",
+    "title": "Sailing in the 北東の風",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jHtH4AFRVEN1rlb7BFqEdUOfhsVrWHW_J8ZDObWrGnyJloQ2-IXIq3rmaNig7NMLm7yUgrE3nzfxmIZ7TJOIHCHY0_OPCsfrR0gGIAWtexQjI38fJIonYpZUpV38Mq8DZfpX3toZ-GaM/s800/BoF4-113.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-20.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1. The menu at the lower left reads row, set the sail and search.",
+    "caption": "The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1. The menu at the lower left reads row, set the sail and search.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "story"
+    ],
+    "subjects": [
+      "名なし島"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-sailing-in-42331-english"
+  },
+  {
+    "id": "bof4-journey-sailing-in-42331-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/minigames.md",
+    "section": "42331",
+    "title": "Sailing with a northwest wind",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/42-Breath_of_Fire_IV_01968.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "The ship on the open sea. The wind comes from the northwest with a speed of 1.",
+    "caption": "The ship on the open sea. The wind comes from the northwest with a speed of 1.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "story"
+    ],
+    "subjects": [
+      "Ship"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-sailing-in-42331-english"
+  },
+  {
+    "id": "bof4-almar-sea-dragon-location-in-42331",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/minigames.md",
+    "section": "42331",
+    "title": "Sea Dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Sea%20Dragon%20Location.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/",
+    "width": 1277,
+    "height": 997,
+    "alt": "Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.",
+    "caption": "Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire IV guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "minigames"
+    ],
+    "subjects": [
+      "Hae Ryong",
+      "Boat"
+    ],
+    "language": "english"
   }
 ]

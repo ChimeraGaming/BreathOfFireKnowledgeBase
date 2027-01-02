@@ -73,6 +73,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | The dam, second water gate | Turn with full strength until the sweat shows, then press ○. When the dam breaks, tap ○ to lower the lift |
 | キリア村 (Kyria), the parrot | Talk with it. In the Japanese version, play しりとり (the word chain game) with it. It then says where the mayor is |
 | The woods near キリア村 (Kyria) | Put an apple on the stump and follow the tracks of the beast. マスター (Ershin) can knock more apples from the tree |
+| セネスタ (Synesta), catching チノ (Chino) | Chino runs away from whoever comes close. Do not follow directly. Stay in the upper part of the town, take another way and cut off the path ([English guide](https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html)) |
 | セネスタ (Synesta), hide and seek | Find seven children: see the list below. Each child that was found tells where another one is |
 | アジト (the hideout) | Let クレイ (Cray) push barrels into the two narrow places, so that ストル (Stoll) runs into a dead end |
 | さんばし (Sandflier Wharf), the storeroom | クレイ (Cray) pushes barrels and jars to their places. マスター (Ershin) can break old barrels for points, but an enemy may come out. One barrel and one vase in place are enough to pass |
@@ -206,6 +207,68 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Sources: [pu2014, chapter 3](https://ameblo.jp/pu2014/entry-12233816667.html), [chapter 4](https://ameblo.jp/pu2014/entry-12234159022.html), bof4.kouryaku.red, [chapter 3](https://bof4.kouryaku.red/entry4.html) and [chapter 4](https://bof4.kouryaku.red/entry5.html), and the playthrough, [part 37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/), [part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/), [part 42](https://lparchive.org/Breath-of-Fire-IV/Update%2042/) and [part 44](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
 
+## [42330] The chickens of パウク村 (Pauk)
+
+The old man of パウク村 (Pauk) knows the way to 帝都 (Chedo), but his chickens have run away and he does not answer. The ? on the plain west of the village starts the game.
+
+- **The goal:** chase the chickens into the pen in the middle. One of them is brown. It is the one that belongs to the old man, called コッコちゃん in Japanese and Tak in English.
+- **The order:** the English guide drives the others in first, because they give points, and the brown one last. bof4.kouryaku.red also says that it pays to catch many.
+- **Time:** there is no clock. The writer burle needed more than twice as long as for any mini-game before it.
+- **After that:** the old man tells of the way through 皇帝墓所 (the emperor's tomb) to アスタナ (Astana), because the checkpoint is closed.
+- **Again:** whoever comes back catches pigs instead. The game then ends when the brown parent pig is in the pen. The points are in the [table below](#42328).
+
+Sources: [English guide on dlh.net](https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html), [bof4.kouryaku.red, chapter 3](https://bof4.kouryaku.red/entry4.html) and [burle, diary 7](https://ameblo.jp/burle/entry-11125689745.html).
+
+## [42331] Sailing シオの海 (the sea)
+
+From リプ (Lyp) the ship can search the sea for islands. North is at the upper left of the screen.
+
+<!-- illustration:bof4-journey-sailing-in-42331-japanese -->
+![The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1. The menu at the lower left reads row, set the sail and search.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jHtH4AFRVEN1rlb7BFqEdUOfhsVrWHW_J8ZDObWrGnyJloQ2-IXIq3rmaNig7NMLm7yUgrE3nzfxmIZ7TJOIHCHY0_OPCsfrR0gGIAWtexQjI38fJIonYpZUpV38Mq8DZfpX3toZ-GaM/s800/BoF4-113.jpg)
+
+*The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1. The menu at the lower left reads row, set the sail and search.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-journey-sailing-in-42331-japanese -->
+
+<!-- illustration:bof4-journey-sailing-in-42331-english -->
+![The ship on the open sea. The wind comes from the northwest with a speed of 1.](https://lparchive.org/Breath-of-Fire-IV/Update%2037/42-Breath_of_Fire_IV_01968.jpg)
+
+*The ship on the open sea. The wind comes from the northwest with a speed of 1.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+<!-- /illustration:bof4-journey-sailing-in-42331-english -->
+
+<!-- illustration:bof4-almar-sea-dragon-location-in-42331 -->
+![Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire4/DragonLocations/Sea%20Dragon%20Location.png)
+
+*Hae Ryong, the Sea Dragon: the boat at the place among the rocks where Explore leads to the island.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/).
+<!-- /illustration:bof4-almar-sea-dragon-location-in-42331 -->
+
+| Button | What it does |
+| --- | --- |
+| × | Raises or lowers the sail |
+| ○ | Rows |
+| △ | Searches the place |
+
+Supplies run down all the time, and faster when rowing. When they are gone, the ship is back in the port, so an empty ship is also the quickest way home.
+
+| Mark | What is there |
+| --- | --- |
+| Blue flag north of リプ (Lyp) | 海の釣り場2 (Ocean Spot 2) |
+| Purple flag | The island without a name, where リュウ (Ryu) cuts the モズ草 (Mozweed) for the sick man in パブパブ (Pabpab). Take as much as you like |
+| Red flag north of リプ (Lyp) | 水のおまもり (Water Ward) ×3 |
+| Red flag south of リプ (Lyp) | みず玉 (Water Bomb) ×5 |
+| Red flag southeast of リプ (Lyp), between the rocks | ハーモニクス (HarmonicRing). Rocks block the way from シューク (Shikk) |
+| Red flag north of シューク (Shikk) | まがったネジ (Bent Screw) ×3 |
+| Red flag south of シューク (Shikk) | おとこのふく (ManlyClothes) |
+| No flag, rocks in the shape of a C | 海竜アビト (Hae Ryong), the Sea Dragon |
+| No flag, four rocks in a row | [ディバインヘルム (Divine Helm)](../items/treasure.md#41494) |
+
+Sources: [bof4.kouryaku.red, chapter 3](https://bof4.kouryaku.red/entry4.html), [English guide on dlh.net](https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html) and [そるらっぴー, part 20](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+
 ## [42315] What can be lost for good
 
 pu2014 kept a list of things that cannot be taken back. None of them stops the story.
@@ -237,7 +300,7 @@ The game adds up the points of all minigames, and the dragons of リュウ (Ryu)
 | さんばし (Sandflier Wharf), the crane | Yes | 100 points for a load on the blue part, 200 on the light blue part | Left and right move the crane, down makes it longer, up makes it shorter, and ○ lowers the arm |
 | ラフト山 (the raft mountain), the raft | No | More for each bag and for a ride without bumps | The other guide got about 480 points for a ride without a mistake |
 | The great desert, the sandflier race | No | More for a fast ride | Turn the directional buttons in the air for a bonus. ○ speeds up, × slows down |
-| The plain west of パウク (Pauk), catching wild pigs | No | More for each extra pig in the pen | The game ends when the brown parent pig is in, so drive the others in first |
+| The plain west of パウク (Pauk), catching wild pigs, after the [chickens](#42330) | No | More for each extra pig in the pen | The game ends when the brown parent pig is in, so drive the others in first |
 | The faerie village, ケチャ | No | More for each button pressed on the line | Press the button that matches the picture when it reaches the middle |
 | The faerie village, rock, paper, scissors | No | 300 zenny for a game. The points are traded for items | In the normal game you hold two cards of each kind, in the other one six random cards |
 

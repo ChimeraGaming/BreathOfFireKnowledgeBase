@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.253 - 2027-01-02
+
+- Added how to catch the chickens of パウク村 (Pauk), what each flag on the sea marks, and how to catch チノ (Chino), to the mini-games of Breath of Fire IV.
+
 ## 0.3.252 - 2027-01-02
 
 - Added 43 pictures to 27 sections that had none: the town shops of Breath of Fire IV, tips of Breath of Fire II, and item and enemy pages of Breath of Fire, II and III.

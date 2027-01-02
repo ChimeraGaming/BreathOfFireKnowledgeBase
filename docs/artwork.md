@@ -6591,6 +6591,9 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: Ruby Scepter | Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed | Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/) |
 | Breath of Fire III: The lift leaves | Japanese PlayStation version; photo of the screen | Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/) |
 | Breath of Fire III: The lift leaves | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/) |
+| Breath of Fire IV: Sailing in the 北東の風 | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html) |
+| Breath of Fire IV: Sailing with a northwest wind | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/) |
+| Breath of Fire IV: Sea Dragon | English version; region and revision not stated | Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragonlocations/) |
 <!-- illustrations:end -->
 
 ## Record details

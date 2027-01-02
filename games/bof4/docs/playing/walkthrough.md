@@ -387,7 +387,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 4. In シューク (Shikk) talk to ジグ (Zig) and go to 水竜のほこら (Fane of the Sea God). Find the さざなみの石 (Wave Stone), go into the water, and get the しおの玉 (Salt Stone) on the floor above. A みずふうせん (BlueBall) gives double experience when it is blind.
 5. ニーナ (Nina) then wins the ship in a mini-game. カーン (Kahn) fights a third time on board.
 6. The ship heals and saves at 火の山島 (Island of Fire). The boss there calls helpers. Beat each of them at once, and use all your AP from the start.
-7. リプ (Lyp) has a shop of Manillo. Give food to ポコ (Poko), who has collapsed on the way to パブパブ (Pabpab). For the sick man there, sail to the island without a name and cut the モズ草 (Mozweed) with リュウ (Ryu).
+7. リプ (Lyp) has a shop of Manillo. Give food to ポコ (Poko), who has collapsed on the way to パブパブ (Pabpab). For the sick man there, [sail](minigames.md#42331) to the island without a name and cut the モズ草 (Mozweed) with リュウ (Ryu).
 8. The shallows hold the ガイア (Earth) gem. Fish on サルディン島 (Saldine).
 9. In the last part of フォウル (Fou-Lu) leave the chests for リュウ (Ryu) again. カーボ (Kahbo) and カミュ (Kamyu) are weak to water. Keep AP for the fight after them, which only a dragon can win.
 
@@ -446,7 +446,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 1. Order a pot in コウシア村 (Koshka) early. It is ready after some fights, costs 500 zenny, and is the easiest of the rare things that チクア村 (Chiqua) asks for. Fish for シースー or the gem of エン・ジュ (En Jhou) work too, but do not give away the gem by mistake.
 2. エン・ジュ (En Jhou) has the エラー (Flawed) gem. リザードマン (LizardMn) leaves a フィランギ (Firangi) once in 128 times.
 3. In 運河 (the canal) a man knows where the last dragon is. Talk about dragons: yes, all kinds, grass, and then the way to the quarry. Coming back later is a long way.
-4. Catch the chickens of パウク村 (Pauk) for the way through the emperor's tomb.
+4. Catch the [chickens of パウク村 (Pauk)](minigames.md#42330) for the way through the emperor's tomb.
 5. オンクー (Won-Qu) at the entrance is the hardest boss so far, with 32,000 HP. The white breath is stronger the more HP he has, so attack with everything at the start. Armor of water on the first hero helps. The breath stops below a quarter of his HP. Steal the しずく (Croc Tear) and use a リッチマード (Ivory Dice).
 6. Inside, each red eye of a die that hits takes a tenth of the maximum HP of the first hero. At the end, シャイ (I) can only be hurt with weapons and ツゥ (II) only with magic. Beat シャイ (I) first.
 7. Let アースラ (Ursula) lead in アスタナ (Astana). The thing at the end cannot be cut yet. Get the 神鉄の剣 (Dragonslayer) at ダンの関 and come back. The enemies are now others, and some leave [rare equipment](../items/best-equipment.md).
