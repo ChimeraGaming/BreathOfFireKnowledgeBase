@@ -194688,5 +194688,117 @@
       "Egg Gang"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-journey-results-in-42332-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42332",
+    "title": "The results after the ending",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170103/18/pu2014/c6/89/j/o1080072013837003168.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12234159022.html",
+    "width": 800,
+    "height": 533,
+    "alt": "The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.",
+    "caption": "The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_08_第四章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "エンディング",
+      "Game points"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-results-in-42332-english"
+  },
+  {
+    "id": "bof4-journey-results-in-42332-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42332",
+    "title": "The results after the ending",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/81-Breath_of_Fire_IV_02836.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/",
+    "width": 642,
+    "height": 480,
+    "alt": "The results of this playthrough: 608 encounters, a combo of 71 hits, 21,717 damage at most, 9,176 fishing points, 20 faeries and 23,362 game points.",
+    "caption": "The results of this playthrough: 608 encounters, a combo of 71 hits, 21,717 damage at most, 9,176 fishing points, 20 faeries and 23,362 game points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ending",
+      "Game points"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-results-in-42332-english"
+  },
+  {
+    "id": "bof4-gear-scattershot-in-42332",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42332",
+    "title": "Scattershot",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/34-Breath_of_Fire_IV_01674.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/",
+    "width": 640,
+    "height": 480,
+    "alt": "アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.",
+    "caption": "アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "Ursula",
+      "Scattershot"
+    ],
+    "language": "english"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-02-in-42332",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42332",
+    "title": "Six モクヅン (Trunked) hit for over 12,000",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/21/pu2014/9c/69/j/o0620041313833748349.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 620,
+    "height": 413,
+    "alt": "アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.",
+    "caption": "アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "モクヅン"
+    ],
+    "language": "japanese"
   }
 ]

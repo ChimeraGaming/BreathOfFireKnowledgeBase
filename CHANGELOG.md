@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.272 - 2027-01-02
+
+- Added a section on how to do the harder tasks of the masters to Breath of Fire IV, and the English names of all the skills that they teach.
+
 ## 0.3.271 - 2027-01-02
 
 - Added a page on how enemies behave to Breath of Fire IV, with HP, resistances and tricks for more experience, and filled in the English names of 5 enemies and 7 combo spells.

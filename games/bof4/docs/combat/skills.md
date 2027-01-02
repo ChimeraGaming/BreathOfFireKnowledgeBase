@@ -146,7 +146,7 @@ Pictures from playthrough part [44](https://lparchive.org/Breath-of-Fire-IV/Upda
 | ダブルヒット | Double Blow | 3 | weapon | as the weapon | Two slightly weaker hits | ナッツファイター (NutTroop): Golden Plains; リザードマン (LizardMn): シヤン river, エン・ジュ |
 | みだれ撃ち | Multistrike | 5 | weapon | as the weapon | One to three weaker hits | ボルトアーチャー (BoltArch): canal |
 | 3連撃 | Triple Blow | 8 | weapon | as the weapon | Three much weaker hits | ガーディアン (Guardian): emperor's tomb |
-| オラクル |  | 2 |  | one enemy | Uses wisdom as attack. Double damage to DEMON | Master モモ (Momo) |
+| オラクル | Oracle | 2 |  | one enemy | Uses wisdom as attack. Double damage to DEMON | Master モモ (Momo) |
 | スプレー | Spray | 2 |  | one enemy | Uses defense as attack. Double damage to INSECT | Master モモ (Momo) |
 | 草むしり | Clip | 2 |  | one enemy | Uses speed as attack. Double damage to PLANT | Master モモ (Momo) |
 | くうき撃ち | Spirit Blast | 0 |  | one enemy | A quarter of the attack, but ignores defense | Master クランク (Kryrik); サイクロプス (Cyclops): shrine, highway; エリミネーター (DeathBot): emperor's tomb |

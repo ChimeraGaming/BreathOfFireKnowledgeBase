@@ -6758,6 +6758,10 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: BlackGoo in battle | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2027/) |
 | Breath of Fire IV: Chopam in battle | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/) |
 | Breath of Fire IV: GoldGang in battle | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/) |
+| Breath of Fire IV: The results after the ending | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html) |
+| Breath of Fire IV: The results after the ending | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2052/) |
+| Breath of Fire IV: Scattershot | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/) |
+| Breath of Fire IV: Six モクヅン (Trunked) hit for over 12,000 | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
 <!-- illustrations:end -->
 
 ## Record details

@@ -146,49 +146,109 @@ English text, Steam version of 2026. Capcom (game imagery); Serges (Steam commun
 | Master | Condition | Teaches |
 | --- | --- | --- |
 | Rwolf | A combo of 5 hits | つむじ風 (Eddy) |
-| Rwolf | A combo of 10 hits | お立ちだい |
+| Rwolf | A combo of 10 hits | お立ちだい (Plateau) |
 | Rwolf | A combo of 15 hits | マジックボール (Magic Ball) |
 | Rwolf | A combo of 20 hits | ほむらばしら (Flame Pillar) |
-| Stoll | [80 kinds of items held](#42317) | ぬすむ |
-| Stoll | 120 kinds of items held | チキンアタック |
+| Stoll | [80 kinds of items held](#42317) | ぬすむ (Steal) |
+| Stoll | 120 kinds of items held | チキンアタック (Coward's Way) |
 | Una | A combo with 1,500 damage | ぶんどり (Pilfer) |
-| Una | A combo with 3,000 damage | スーパーコンボ |
+| Una | A combo with 3,000 damage | スーパーコンボ (Super Combo) |
 | Una | A combo with 10,000 damage | あばれる (Blitz) |
 | Njomo | 8 faeries | ばくげき (FaerieAttack) |
-| Njomo | 12 faeries | みんなげんき |
-| Njomo | 16 faeries | バトルソング |
-| Njomo | 20 faeries | ダンスマカブル |
-| Momo | 25 hours of play | スプレー |
-| Momo | 30 hours of play | 草むしり |
-| Momo | 40 hours of play | オラクル |
-| Momo | 50 hours of play | からにこもる |
+| Njomo | 12 faeries | みんなげんき (FaerieBreath) |
+| Njomo | 16 faeries | バトルソング (War Shout) |
+| Njomo | 20 faeries | ダンスマカブル (FaerieCharge) |
+| Momo | 25 hours of play | スプレー (Spray) |
+| Momo | 30 hours of play | 草むしり (Clip) |
+| Momo | 40 hours of play | オラクル (Oracle) |
+| Momo | 50 hours of play | からにこもる (Egghead) |
 | Abbess | 70 kinds of enemies beaten | 魔法ため (Concentrate) |
 | Abbess | 85 kinds of enemies beaten | 結界 (Sanctuary) |
-| Abbess | 100 kinds of enemies beaten | セブンスセンス |
+| Abbess | 100 kinds of enemies beaten | セブンスセンス (Celerity) |
 | Marlok | A treasure of the grade フダつきのお宝 or better | おまじない (Charm) |
-| Marlok | A treasure of the grade 生え抜きのお宝 or better | ひとりじめ |
+| Marlok | A treasure of the grade 生え抜きのお宝 or better | ひとりじめ (Monopolize) |
 | Marlok | A treasure of the grade お宝の中のお宝 or better | ルーレット (Roulette) |
-| Kryrik | A combo of 30 hits | メガホン |
-| Kryrik | A combo of 40 hits | くうき撃ち |
-| Kryrik | A combo of 50 hits | せんぎり |
-| Kryrik | A combo of 70 hits | 滅殺 |
-| Gyosil | 4,000 fishing points | 水のゆびわ |
+| Kryrik | A combo of 30 hits | メガホン (Megaphone) |
+| Kryrik | A combo of 40 hits | くうき撃ち (Spirit Blast) |
+| Kryrik | A combo of 50 hits | せんぎり (Cleave) |
+| Kryrik | A combo of 70 hits | 滅殺 (Disembowel) |
+| Gyosil | 4,000 fishing points | 水のゆびわ (Ring of Ice) |
 | Gyosil | 6,000 fishing points | たくみのさお (Spanner) |
 | Gyosil | 9,500 fishing points ([9,000 in the Japanese guide](../fishing/rods-and-lures.md#41724)) | きわめのさお (Master's Rod) |
 | Lyta | Ryu at level 20 | おいのり (Supplication) |
-| Lyta | Ryu at level 25 | 神撃 |
-| Lyta | Ryu at level 30 | 大防御 |
+| Lyta | Ryu at level 25 | 神撃 (Holy Strike) |
+| Lyta | Ryu at level 30 | 大防御 (Resist) |
 | Lyta | Ryu at level 35 | ベネディクション (Benediction) |
 | Kahn | 300 battles | 気合ため (Focus) |
 | Kahn | 400 battles | おたけび (Shout) |
-| Kahn | 500 battles | 散烈拳 |
-| Kahn | 600 battles | りきむ |
-| Bunyan | One hit with 3,000 damage | みねうち |
-| Bunyan | One hit with 5,000 damage | カウンター |
-| Bunyan | One hit with 8,000 damage | シャドウウォーク |
+| Kahn | 500 battles | 散烈拳 (Tiger Fist) |
+| Kahn | 600 battles | りきむ (Flex) |
+| Bunyan | One hit with 3,000 damage | みねうち (Backhand) |
+| Bunyan | One hit with 5,000 damage | カウンター (Counter) |
+| Bunyan | One hit with 8,000 damage | シャドウウォーク (Shadowwalk) |
 | Bunyan | One hit with 12,000 damage | カクゴ (Final Hope) |
 
-Gyosil gives items, not skills. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry14.html).
+How to do the harder ones is [below](#42332). Gyosil gives items, not skills. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry14.html).
+
+## [42332] How to do the harder tasks
+
+Matt Hobbs and Dragon Fogel tried these ways for their [Treasure Hunter's Guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_6.txt). They played the English PlayStation version. We have not tried them.
+
+<!-- illustration:bof4-journey-results-in-42332-japanese -->
+![The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.](https://stat.ameba.jp/user_images/20170103/18/pu2014/c6/89/j/o1080072013837003168.jpg?caw=800)
+
+*The results of pu2014: 359 encounters, a combo of 72 hits, 18,852 damage at most, 6,742 fishing points, 20 faeries and 38,350 game points.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
+<!-- /illustration:bof4-journey-results-in-42332-japanese -->
+
+<!-- illustration:bof4-journey-results-in-42332-english -->
+![The results of this playthrough: 608 encounters, a combo of 71 hits, 21,717 damage at most, 9,176 fishing points, 20 faeries and 23,362 game points.](https://lparchive.org/Breath-of-Fire-IV/Update%2052/81-Breath_of_Fire_IV_02836.jpg)
+
+*The results of this playthrough: 608 encounters, a combo of 71 hits, 21,717 damage at most, 9,176 fishing points, 20 faeries and 23,362 game points.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2052/).
+<!-- /illustration:bof4-journey-results-in-42332-english -->
+
+<!-- illustration:bof4-gear-scattershot-in-42332 -->
+![アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/34-Breath_of_Fire_IV_01674.jpg)
+
+*アースラ (Ursula) starts with 散弾銃 (Scattershot). It has attack 35 and hits all enemies.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
+<!-- /illustration:bof4-gear-scattershot-in-42332 -->
+
+<!-- illustration:bof4-pu2014-94115-02-in-42332 -->
+![アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.](https://stat.ameba.jp/user_images/20161230/21/pu2014/9c/69/j/o0620041313833748349.jpg)
+
+*アースラ (Ursula) has 1 HP and hits six モクヅン (Trunked) for more than 12,000 each. That is what ババデル (Bunyan) asks of a pupil.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-02-in-42332 -->
+
+**Long combos for Rwolf and クランク (Kryrik)**
+
+| Hits | How |
+| --- | --- |
+| 10 | Five キャップ (Cap) and a レッドキャップ (Red Cap): ブーレイ (Rock Blast), then パム (Burn) or a fire spell of a dragon. That makes 12 |
+| 15 | The same, but begin with a blow that can cause a status problem, such as ツキツキ (Blind) or 毒撃 (Chlorine) |
+| 20 | おやすみなさい (Snooze), やすむ (Rest) and リフラル (Vitalize): 37 hits, and it cannot fail. ニーナ (Nina) learns リフラル only at level 23, and the two writers found no sure way before that |
+| 40 | アースラ (Ursula) uses ダブルヒット (Double Blow) with a gun that hits everybody, as the third blow of a combo on six モクジン (Trean) or モクヅン (Trunked): 36 hits from that alone |
+| 50 | メガホン (Megaphone), any blow, then ダブルヒット in the same way: 54 hits and more |
+| 70 | メガホン (Megaphone), せんぎり (Cleave), then ダブルヒット: 72 hits. せんぎり is what クランク teaches for 50 |
+
+A ジゲンハット (Artemis' Cap) helps, because these numbers need every blow to land. More ways are under [Combos](../combat/combos.md#41289).
+
+**Damage for ウナ (Una).** ドメガ (Simoon), which is パム (Burn) followed by シェーザ (Cyclone), does about 3,600 to five キャップ and a レッドキャップ. Healing counts too: リリフ (Heal) and two アプリフ (Rejuvenate) make about 3,000. For 10,000, use ドギガ (Gigaflare) on six enemies once アースラ (Ursula) is there.
+
+**One big hit for ババデル (Bunyan).** For 5,000, hit a ビルボア (Bilboa) that has used はいすいの陣 (Last Resort), because its defense is gone then. For 12,000, take a モクヅン (Trunked) and prepare it:
+
+1. Raise the attack of リュウ (Ryu) as far as it goes with 特攻薬 (Ginseng), ギガート (Might) or バトルソング (War Shout).
+2. Meanwhile use メガホン (Megaphone) twice and あぶら (Douse) once on the enemy, so that it has hardly any defense and is weak to fire.
+3. リュウ becomes the ワイバーン (Wyvern), then uses はいすいの陣 (Last Resort) and 気合ため (Focus).
+4. He strikes with 烈火撃 (Flame Strike), holding a sword that hits twice. Each of the two hits did 15,000 to 18,000.
+
+**The money for ストル (Stoll).** He takes everything you have, so spend it first and keep 1 zenny. If nothing is needed, buy スクラマサクス (Scramasax) and sell them afterwards. That saves half of the money.
 
 ## [42307] Masters on the world map
 
