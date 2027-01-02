@@ -255,7 +255,15 @@ Source: [裏技・小ネタ](https://gesato.com/sfc/bof/koneta.html).
 
 ## [12329] Where to go on the world map
 
-These pictures of Almar's Guides show the places of the first part of the game in the English Game Boy Advance version. They are in the order of the story.
+These pictures of Almar's Guides show the places of the first part of the game in the English Game Boy Advance version. With Japanese pictures chosen at the top, four of them change to the same place in the Super Famicom version. They are in the order of the story.
+
+<!-- illustration:bof1-journey-camlonmap-in-12329-japanese -->
+![カンタベル (Camlon) on the world map.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/439056c8815e943ad554abd8b495a314.png)
+
+*カンタベル (Camlon) on the world map.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-journey-camlonmap-in-12329-japanese -->
 
 <!-- illustration:bof1-almar-camlon-town-on-overworld -->
 ![Ryu beside Camlon on the world map.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/camlon-town-on-overworld.png)
@@ -272,6 +280,14 @@ English Game Boy Advance version, as the guide states; revision not stated. Capc
 
 English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
 <!-- /illustration:bof1-almar-winlan-town-on-overworld -->
+
+<!-- illustration:bof1-journey-karma-in-12329-japanese -->
+![カーマの塔 (Karma) stands in a lake in the forest.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cf9ebcf956c2bc985454a863c856eac7.png)
+
+*カーマの塔 (Karma) stands in a lake in the forest.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-journey-karma-in-12329-japanese -->
 
 <!-- illustration:bof1-almar-karma-tower-on-world-map -->
 ![Nina and her two guards at the mossy tower of Karma, in a lake in the woods.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/karma-tower-on-world-map.png)
@@ -305,6 +321,14 @@ English Game Boy Advance version, as the guide states; revision not stated. Capc
 English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
 <!-- /illustration:bof1-almar-bo-walking-through-forests -->
 
+<!-- illustration:bof1-journey-easecave-in-12329-japanese -->
+![やすらぎの洞窟 (Ease Cave) on its small island, southwest of ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/7823edcd33a30455bf212fe0e32e24ae.png)
+
+*やすらぎの洞窟 (Ease Cave) on its small island, southwest of ロメロ村 (Romero).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
+<!-- /illustration:bof1-journey-easecave-in-12329-japanese -->
+
 <!-- illustration:bof1-almar-ease-cave-on-world-map -->
 ![Bo, Ryu and Nina at Ease Cave, on a small island in the river.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/ease-cave-on-world-map.png)
 
@@ -320,6 +344,14 @@ English Game Boy Advance version, as the guide states; revision not stated. Capc
 
 English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
 <!-- /illustration:bof1-almar-agua-tower-on-world-map -->
+
+<!-- illustration:bof1-journey-robot-in-12329-japanese -->
+![The 巨人 (Stone Robot) stands in a valley north of the two villages.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/bda1734c8bd2a440d0cf320d82067807.png)
+
+*The 巨人 (Stone Robot) stands in a valley north of the two villages.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
+<!-- /illustration:bof1-journey-robot-in-12329-japanese -->
 
 <!-- illustration:bof1-almar-stone-robot-on-world-map -->
 ![Ryu, Nina and Bo in front of the Stone Robot, which stands in a valley.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/stone-robot-on-world-map.png)

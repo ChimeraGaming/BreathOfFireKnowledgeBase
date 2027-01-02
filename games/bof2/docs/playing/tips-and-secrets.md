@@ -752,6 +752,14 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
 <!-- /illustration:bof2-almar-c-sludge-fight -->
 
+<!-- illustration:bof2-journey-dragontown-in-22372-japanese -->
+![リュウ (Ryu) comes out at the foot of the tower in ドラグニール (Dologany), the town of the dragon people.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154710.jpg)
+
+*リュウ (Ryu) comes out at the foot of the tower in ドラグニール (Dologany), the town of the dragon people.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
+<!-- /illustration:bof2-journey-dragontown-in-22372-japanese -->
+
 <!-- illustration:bof2-almar-dologany-final-dungeon -->
 ![Dologany, the town of the dragon clan, halfway through the last dungeon.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Dologany%20Final%20Dungeon.png)
 
@@ -785,6 +793,14 @@ The numbers of グミチャンピオン are from our [list of monsters](monsters
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/).
 <!-- /illustration:bof2-almar-villagers-in-well -->
+
+<!-- illustration:bof2-kiroe-boss-chiroru-in-22373-japanese -->
+![A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg)
+
+*A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
+<!-- /illustration:bof2-kiroe-boss-chiroru-in-22373-japanese -->
 
 <!-- illustration:bof2-almar-save-villagers-in-well-chiroru -->
 ![A villager and the Chiroru on his head in the well of Capitan, against Ryu, Katt, Sten and Nina. The mark is on the Chiroru.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Save%20Villagers%20in%20Well%20Chiroru.png)

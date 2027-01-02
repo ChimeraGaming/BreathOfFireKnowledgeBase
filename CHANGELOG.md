@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.189 - 2027-01-02
+
+- Breath of Fire I, II and III: 18 Japanese pictures beside the English ones of the same place, in ten sections that had no Japanese picture.
+
 ## 0.3.188 - 2027-01-02
 
 - Breath of Fire I and II: names for 18 drawings of items in I and for three in II, with the reason for each.

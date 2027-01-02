@@ -45592,6 +45592,35 @@
     "language": "english"
   },
   {
+    "id": "bof1-journey-camlonmap-in-12329-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "カンタベル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/439056c8815e943ad554abd8b495a314.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54412/",
+    "width": 256,
+    "height": 224,
+    "alt": "カンタベル (Camlon) on the world map.",
+    "caption": "カンタベル (Camlon) on the world map.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "カンタベル",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-camlonmap-in-12329"
+  },
+  {
     "id": "bof1-almar-camlon-town-on-overworld",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/tips-and-secrets.md",
@@ -45617,7 +45646,8 @@
       "Ryu",
       "Camlon"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-journey-camlonmap-in-12329"
   },
   {
     "id": "bof1-almar-winlan-town-on-overworld",
@@ -45648,6 +45678,35 @@
     "language": "english"
   },
   {
+    "id": "bof1-journey-karma-in-12329-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "カーマの塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cf9ebcf956c2bc985454a863c856eac7.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53241/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーマの塔 (Karma) stands in a lake in the forest.",
+    "caption": "カーマの塔 (Karma) stands in a lake in the forest.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "カーマの塔",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-karma-in-12329"
+  },
+  {
     "id": "bof1-almar-karma-tower-on-world-map",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/tips-and-secrets.md",
@@ -45673,7 +45732,8 @@
       "Nina",
       "Karma"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-journey-karma-in-12329"
   },
   {
     "id": "bof1-almar-tantar-on-the-world-map",
@@ -45764,6 +45824,34 @@
     "language": "english"
   },
   {
+    "id": "bof1-journey-easecave-in-12329-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "やすらぎの水の祠",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/7823edcd33a30455bf212fe0e32e24ae.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "やすらぎの洞窟 (Ease Cave) on its small island, southwest of ロメロ村 (Romero).",
+    "caption": "やすらぎの洞窟 (Ease Cave) on its small island, southwest of ロメロ村 (Romero).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "ロメロ村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-easecave-in-12329"
+  },
+  {
     "id": "bof1-almar-ease-cave-on-world-map",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/tips-and-secrets.md",
@@ -45791,7 +45879,8 @@
       "Nina",
       "Ease Cave"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-journey-easecave-in-12329"
   },
   {
     "id": "bof1-almar-agua-tower-on-world-map",
@@ -45824,6 +45913,34 @@
     "language": "english"
   },
   {
+    "id": "bof1-journey-robot-in-12329-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12329",
+    "title": "巨人",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/bda1734c8bd2a440d0cf320d82067807.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53528/",
+    "width": 256,
+    "height": 224,
+    "alt": "The 巨人 (Stone Robot) stands in a valley north of the two villages.",
+    "caption": "The 巨人 (Stone Robot) stands in a valley north of the two villages.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "巨人"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-robot-in-12329"
+  },
+  {
     "id": "bof1-almar-stone-robot-on-world-map",
     "gameId": "bof1",
     "file": "games/bof1/docs/playing/tips-and-secrets.md",
@@ -45851,7 +45968,8 @@
       "Bo",
       "Stone Robot"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-journey-robot-in-12329"
   },
   {
     "id": "bof1-almar-first-dragon-shrine",
@@ -80274,6 +80392,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-workbot-in-32563-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "The robot in ファクトリー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504778",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.",
+    "caption": "リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "minigames"
+    ],
+    "subjects": [
+      "リュウ",
+      "ファクトリー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-workbot-in-32563"
+  },
+  {
     "id": "bof3-almar-factory-workbot-puzzle",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -80300,7 +80447,37 @@
       "Workbot",
       "Factory"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-journey-workbot-in-32563"
+  },
+  {
+    "id": "bof3-journey-night-walk-in-32563-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "The walk by night",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504802",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) walks through the 死せる砂漠 (Desert of Death) at night, when the stars are out.",
+    "caption": "リュウ (Ryu) walks through the 死せる砂漠 (Desert of Death) at night, when the stars are out.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "リュウ",
+      "死せる砂漠"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-night-walk-in-32563"
   },
   {
     "id": "bof3-almar-desert-navigation",
@@ -80328,7 +80505,8 @@
       "Ryu",
       "Desert of Death"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-journey-night-walk-in-32563"
   },
   {
     "id": "bof3-almar-caer-xhan-emergency-mode",
@@ -80391,6 +80569,36 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-level-a-in-32563-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32563",
+    "title": "The last locked door",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181333",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/848/",
+    "width": 640,
+    "height": 480,
+    "alt": "At the 高空ステーション・ミリア (Orbital Station Myria), リュウ (Ryu), レイ (Rei) and モモ (Momo) stand at the door with level A, which asks for the card key.",
+    "caption": "At the 高空ステーション・ミリア (Orbital Station Myria), リュウ (Ryu), レイ (Rei) and モモ (Momo) stand at the door with level A, which asks for the card key.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ",
+      "モモ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-level-a-in-32563"
+  },
+  {
     "id": "bof3-almar-myria-orbital-station-door-to-final-boss",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -80417,7 +80625,8 @@
       "Rei",
       "Station Myria"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-journey-level-a-in-32563"
   },
   {
     "id": "bof3-almar-path-to-mt-glaus",
@@ -80654,6 +80863,36 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-furnace-in-32562-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32562",
+    "title": "The open furnace",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312042",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 632,
+    "height": 420,
+    "alt": "モモ (Momo) wants to look inside the furnace of プラント (Plant). ペコロス (Peco) is with her.",
+    "caption": "モモ (Momo) wants to look inside the furnace of プラント (Plant). ペコロス (Peco) is with her.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "モモ",
+      "ペコロス",
+      "プラント"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-furnace-in-32562"
+  },
+  {
     "id": "bof3-almar-underground-lab-entrance",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -80680,7 +80919,8 @@
       "Garr",
       "Plant"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-journey-furnace-in-32562"
   },
   {
     "id": "bof3-almar-computer-3-password",
@@ -81264,6 +81504,35 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-colony-map-in-32439-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32439",
+    "title": "コロニー",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895397",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) at コロニー (Colony) on the map, an old town buried under scrap with nobody left in it.",
+    "caption": "リュウ (Ryu) at コロニー (Colony) on the map, an old town buried under scrap with nobody left in it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "コロニー",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-colony-map-in-32439"
+  },
+  {
     "id": "bof3-almar-failure-gene-map-location-for-colony",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -81291,7 +81560,8 @@
       "Colony",
       "Lost Shore"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-journey-colony-map-in-32439"
   },
   {
     "id": "bof3-almar-mygas-master-location",
@@ -81353,6 +81623,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof3",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof3-labyrinth-l12-5-in-32438-japanese",
+    "file": "games/bof3/docs/walkthroughs/playing.md",
+    "section": "32438",
+    "title": "The woods of the 賢樹 on the map",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312034",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/784/",
+    "width": 640,
+    "height": 442,
+    "alt": "The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.",
+    "caption": "The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」).",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "賢樹"
+    ],
+    "language": "japanese",
+    "scene": "bof3-labyrinth-l12-5-in-32438"
+  },
+  {
     "id": "bof3-almar-yggdrasil-master-map-location",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/playing.md",
@@ -81379,7 +81677,8 @@
       "Ryu",
       "Eastern Wyndia"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof3-labyrinth-l12-5-in-32438"
   },
   {
     "id": "bof3-almar-durandal-master-map-location",
@@ -152395,6 +152694,34 @@
     "language": "english"
   },
   {
+    "id": "bof2-gap-i46-in-22345-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22345",
+    "title": "The giant frog at the waterfall",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140926/21/pu2014/17/11/p/o0360024013079143790.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930671062.html",
+    "width": 360,
+    "height": 240,
+    "alt": "タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map. The cave is behind the water.",
+    "caption": "タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map. The cave is behind the water.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記06_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "transformations"
+    ],
+    "subjects": [
+      "タペタ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-gap-i46-in-22345"
+  },
+  {
     "id": "bof2-almar-waterfall-secret-cave-with-dragon-powers",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -152420,7 +152747,8 @@
       "Jean",
       "Waterfall"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-gap-i46-in-22345"
   },
   {
     "id": "bof2-almar-wise-dragon-man-breath-of-fire-2",
@@ -152507,6 +152835,34 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-92182-02-in-22344-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "The place of the hideout of ディース (Bleu)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "caption": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "topics": [
+      "world-maps",
+      "characters"
+    ],
+    "subjects": [
+      "ディース"
+    ],
+    "language": "japanese",
+    "scene": "bof2-pu2014-92182-02-in-22344"
+  },
+  {
     "id": "bof2-almar-bleu-desert-location",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -152532,7 +152888,8 @@
       "Bleu",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-pu2014-92182-02-in-22344"
   },
   {
     "id": "bof2-almar-hometown-magic-school",
@@ -152563,6 +152920,35 @@
     "language": "english"
   },
   {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-92182-04-in-22344-japanese",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22344",
+    "title": "ディース (Bleu) in the magic school",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/fa/e3/p/o0360024013087348971.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.",
+    "caption": "ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ディース"
+    ],
+    "language": "japanese",
+    "scene": "bof2-pu2014-92182-04-in-22344"
+  },
+  {
     "id": "bof2-almar-bleu-location",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -152589,7 +152975,8 @@
       "Ryu",
       "HomeTown"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-pu2014-92182-04-in-22344"
   },
   {
     "id": "bof2-almar-bleu-breath-of-fire-2",
@@ -152648,6 +153035,36 @@
     "language": "english"
   },
   {
+    "id": "bof2-journey-spoona-in-22339-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "キリをとめに来たの？",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929174127.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/29/184401",
+    "width": 1024,
+    "height": 768,
+    "alt": "スプーナ (Spoor), the wind shaman, laughs and says sorry in the 天の塔 (Sky Tower). She made the fog.",
+    "caption": "スプーナ (Spoor), the wind shaman, laughs and says sorry in the 天の塔 (Sky Tower). She made the fog.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "スプーナ",
+      "リュウ",
+      "天の塔"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-spoona-in-22339"
+  },
+  {
     "id": "bof2-almar-spoor-wind-shaman",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -152673,7 +153090,8 @@
       "Spoor",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-journey-spoona-in-22339"
   },
   {
     "id": "bof2-almar-namada-shrine-for-earth-shaman",
@@ -152704,6 +153122,36 @@
     "language": "english"
   },
   {
+    "id": "bof2-journey-sollo-in-22339-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "土のシャーマン ソロ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172630.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/02/11/190153",
+    "width": 1024,
+    "height": 768,
+    "alt": "ソロ (Solo), the earth shaman, stands in the field of デイジイ (Daisy) in ファマ村 (FarmTown) and praises the soil.",
+    "caption": "ソロ (Solo), the earth shaman, stands in the field of デイジイ (Daisy) in ファマ村 (FarmTown) and praises the soil.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "ソロ",
+      "リュウ",
+      "ファマ村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-sollo-in-22339"
+  },
+  {
     "id": "bof2-almar-solo-the-earth-shaman",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -152730,7 +153178,8 @@
       "Ryu",
       "FarmTown"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-journey-sollo-in-22339"
   },
   {
     "id": "bof2-almar-in-route-to-holy-shaman",
@@ -152761,6 +153210,36 @@
     "language": "english"
   },
   {
+    "id": "bof2-journey-saynie-in-22339-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22339",
+    "title": "聖なるシャーマン セイニィ",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/01/12/175717",
+    "width": 1024,
+    "height": 768,
+    "alt": "セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.",
+    "caption": "セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "セイニィ",
+      "リュウ",
+      "バンドオ教会"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-saynie-in-22339"
+  },
+  {
     "id": "bof2-almar-seny-the-holy-shaman",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/side-trips.md",
@@ -152787,7 +153266,8 @@
       "Ryu",
       "Bando"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-journey-saynie-in-22339"
   },
   {
     "id": "bof2-almar-shin-the-devil-shaman-bushlnd-location",
@@ -154713,6 +155193,39 @@
     "language": "english"
   },
   {
+    "id": "bof2-kiroe-boss-chiroru-in-22373-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22373",
+    "title": "チロル",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/28/174732",
+    "width": 1024,
+    "height": 768,
+    "alt": "A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.",
+    "caption": "A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "チロル",
+      "リュウ",
+      "リンプー",
+      "ステン",
+      "ニーナ",
+      "カペタン村"
+    ],
+    "language": "japanese",
+    "scene": "bof2-kiroe-boss-chiroru-in-22373"
+  },
+  {
     "id": "bof2-almar-save-villagers-in-well-chiroru",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/tips-and-secrets.md",
@@ -154741,7 +155254,8 @@
       "Sten",
       "Nina"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-kiroe-boss-chiroru-in-22373"
   },
   {
     "id": "bof2-almar-c-sludge-fight",
@@ -154773,6 +155287,35 @@
     "language": "english"
   },
   {
+    "id": "bof2-journey-dragontown-in-22372-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22372",
+    "title": "ドラグニール",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154710.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2025/09/07/155859",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) comes out at the foot of the tower in ドラグニール (Dologany), the town of the dragon people.",
+    "caption": "リュウ (Ryu) comes out at the foot of the tower in ドラグニール (Dologany), the town of the dragon people.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-dragontown-in-22372"
+  },
+  {
     "id": "bof2-almar-dologany-final-dungeon",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/tips-and-secrets.md",
@@ -154798,7 +155341,8 @@
       "Dologany",
       "Ryu"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof2-journey-dragontown-in-22372"
   },
   {
     "id": "bof2-almar-infinity-fountain-location",

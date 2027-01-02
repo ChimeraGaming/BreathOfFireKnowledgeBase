@@ -234,6 +234,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/).
 <!-- /illustration:bof3-almar-dlonzo-master-map-location -->
 
+<!-- illustration:bof3-labyrinth-l12-5-in-32438-japanese -->
+![The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312034)
+
+*The map marks these woods only with a question mark and says that the 賢樹 (Yggdrasil), a tree of strange legends, stands here in silence.*
+
+Japanese version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-labyrinth-l12-5-in-32438-japanese -->
+
 <!-- illustration:bof3-almar-yggdrasil-master-map-location -->
 ![Ryu at the ? mark in the forest of Eastern Wyndia that leads to the great tree Yggdrasil.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Masters/Yggdrasil%20Master%20Map%20Location.png)
 
@@ -655,6 +663,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragongenelocations/).
 <!-- /illustration:bof3-almar-trance-dragon-gene-map-location -->
+
+<!-- illustration:bof3-journey-colony-map-in-32439-japanese -->
+![リュウ (Ryu) at コロニー (Colony) on the map, an old town buried under scrap with nobody left in it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895397)
+
+*リュウ (Ryu) at コロニー (Colony) on the map, an old town buried under scrap with nobody left in it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-journey-colony-map-in-32439-japanese -->
 
 <!-- illustration:bof3-almar-failure-gene-map-location-for-colony -->
 ![The Failure Gene: Ryu at the Colony on the Lost Shore.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/Genes/Failure%20Gene%20Map%20Location%20for%20Colony.png)

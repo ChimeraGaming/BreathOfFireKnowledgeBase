@@ -364,6 +364,14 @@ Almar's Guides shows where each シャーマン is found in the English Super NE
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
 <!-- /illustration:bof2-almar-seso-the-water-shaman-1 -->
 
+<!-- illustration:bof2-journey-spoona-in-22339-japanese -->
+![スプーナ (Spoor), the wind shaman, laughs and says sorry in the 天の塔 (Sky Tower). She made the fog.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929174127.jpg)
+
+*スプーナ (Spoor), the wind shaman, laughs and says sorry in the 天の塔 (Sky Tower). She made the fog.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
+<!-- /illustration:bof2-journey-spoona-in-22339-japanese -->
+
 <!-- illustration:bof2-almar-spoor-wind-shaman -->
 ![Spoor, the Wind Shaman, is surprised to see the party.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Spoor%20Wind%20Shaman.png)
 
@@ -380,6 +388,14 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
 <!-- /illustration:bof2-almar-namada-shrine-for-earth-shaman -->
 
+<!-- illustration:bof2-journey-sollo-in-22339-japanese -->
+![ソロ (Solo), the earth shaman, stands in the field of デイジイ (Daisy) in ファマ村 (FarmTown) and praises the soil.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172630.jpg)
+
+*ソロ (Solo), the earth shaman, stands in the field of デイジイ (Daisy) in ファマ村 (FarmTown) and praises the soil.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/02/11/190153).
+<!-- /illustration:bof2-journey-sollo-in-22339-japanese -->
+
 <!-- illustration:bof2-almar-solo-the-earth-shaman -->
 ![Solo, the Earth Shaman, stands in the field at FarmTown.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Solo%20the%20earth%20shaman.png)
 
@@ -395,6 +411,14 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
 <!-- /illustration:bof2-almar-in-route-to-holy-shaman -->
+
+<!-- illustration:bof2-journey-saynie-in-22339-japanese -->
+![セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg)
+
+*セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
+<!-- /illustration:bof2-journey-saynie-in-22339-japanese -->
 
 <!-- illustration:bof2-almar-seny-the-holy-shaman -->
 ![Seny, the Holy Shaman, gives her name in the small room under Bando.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Seny%20the%20Holy%20Shaman.png)
@@ -445,6 +469,14 @@ Bleu can be asked any time after the whale carries the party.
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
 <!-- /illustration:bof2-almar-bleu-location-on-map -->
 
+<!-- illustration:bof2-pu2014-92182-02-in-22344-japanese -->
+![The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png)
+
+*The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
+<!-- /illustration:bof2-pu2014-92182-02-in-22344-japanese -->
+
 <!-- illustration:bof2-almar-bleu-desert-location -->
 ![Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Desert%20Location.png)
 
@@ -460,6 +492,14 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
 <!-- /illustration:bof2-almar-hometown-magic-school -->
+
+<!-- illustration:bof2-pu2014-92182-04-in-22344-japanese -->
+![ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.](https://stat.ameba.jp/user_images/20141004/18/pu2014/fa/e3/p/o0360024013087348971.png)
+
+*ディース (Bleu) says in the magic school of モトの町 (HomeTown) that being taught by others does not suit her. リュウ (Ryu) stands beside her.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
+<!-- /illustration:bof2-pu2014-92182-04-in-22344-japanese -->
 
 <!-- illustration:bof2-almar-bleu-location -->
 ![Bleu gives her name in the classroom of the magic school in HomeTown.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Location.png)
@@ -497,6 +537,14 @@ After タペタ (Jean) has joined, リュウ (Ryu) can learn dragon powers in a 
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/).
 <!-- /illustration:bof2-almar-waterfall-location-with-hidden-dragon-powers -->
+
+<!-- illustration:bof2-gap-i46-in-22345-japanese -->
+![タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map. The cave is behind the water.](https://stat.ameba.jp/user_images/20140926/21/pu2014/17/11/p/o0360024013079143790.png)
+
+*タペタ (Jean) as a giant frog swims at the top of the waterfall on the world map. The cave is behind the water.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
+<!-- /illustration:bof2-gap-i46-in-22345-japanese -->
 
 <!-- illustration:bof2-almar-waterfall-secret-cave-with-dragon-powers -->
 ![Jean as a giant frog at the top of the waterfall. The cave is behind the water.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/DragonPowers/Waterfall%20Secret%20Cave%20with%20Dragon%20Powers.png)

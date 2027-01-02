@@ -106,6 +106,14 @@ These puzzles come after リュウ (Ryu) wakes in ダウナ鉱山 (Dauna Mine), 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter2/).
 <!-- /illustration:bof3-almar-dauna-mine-switches -->
 
+<!-- illustration:bof3-journey-furnace-in-32562-japanese -->
+![モモ (Momo) wants to look inside the furnace of プラント (Plant). ペコロス (Peco) is with her.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362312042)
+
+*モモ (Momo) wants to look inside the furnace of プラント (Plant). ペコロス (Peco) is with her.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 13日目 「バイオプラントの闇」). [Source](https://labyrinthwalk.no-mania.com/Entry/784/).
+<!-- /illustration:bof3-journey-furnace-in-32562-japanese -->
+
 <!-- illustration:bof3-almar-underground-lab-entrance -->
 ![The furnace of the Plant with the hole that Momo has shot into it. She wants to look inside.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Underground%20Lab%20Entrance.png)
 
@@ -197,6 +205,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/).
 <!-- /illustration:bof3-almar-factory-3-switchs-room -->
 
+<!-- illustration:bof3-journey-workbot-in-32563-japanese -->
+![リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504778)
+
+*リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-journey-workbot-in-32563-japanese -->
+
 <!-- illustration:bof3-almar-factory-workbot-puzzle -->
 ![Ryu at the control panel in the Factory. The round Workbot at the top left moves with him.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Factory%20Workbot%20Puzzle.png)
 
@@ -204,6 +220,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/).
 <!-- /illustration:bof3-almar-factory-workbot-puzzle -->
+
+<!-- illustration:bof3-journey-night-walk-in-32563-japanese -->
+![リュウ (Ryu) walks through the 死せる砂漠 (Desert of Death) at night, when the stars are out.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504802)
+
+*リュウ (Ryu) walks through the 死せる砂漠 (Desert of Death) at night, when the stars are out.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-journey-night-walk-in-32563-japanese -->
 
 <!-- illustration:bof3-almar-desert-navigation -->
 ![Ryu in the Desert of Death at night, between the North Star on the left and the Fake North Star on the right.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Desert%20Navigation.png)
@@ -228,6 +252,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/fullplaythrough/chapter4/).
 <!-- /illustration:bof3-almar-myria-station-laboratory -->
+
+<!-- illustration:bof3-journey-level-a-in-32563-japanese -->
+![At the 高空ステーション・ミリア (Orbital Station Myria), リュウ (Ryu), レイ (Rei) and モモ (Momo) stand at the door with level A, which asks for the card key.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181333)
+
+*At the 高空ステーション・ミリア (Orbital Station Myria), リュウ (Ryu), レイ (Rei) and モモ (Momo) stand at the door with level A, which asks for the card key.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
+<!-- /illustration:bof3-journey-level-a-in-32563-japanese -->
 
 <!-- illustration:bof3-almar-myria-orbital-station-door-to-final-boss -->
 ![Ryu and Rei at the door with security level A in Station Myria. It opens with Card Key A.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Myria%20Orbital%20Station%20Door%20To%20Final%20Boss.png)
