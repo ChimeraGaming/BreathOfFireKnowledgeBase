@@ -69,6 +69,14 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26�
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b3-japanese -->
 
+<!-- illustration:bof3-psp-battle-english -->
+![The same kind of battle in the European PSP version, on Yraall Road. レイ (Rei) chooses what to do against an Eye Goo, a BossGbln and a Goblin. リュウ (Ryu) and ティーポ (Teepo) wait beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkdrdIMfPELhL5bU8a2DFyNqkY2jx6WpyBI4uReXor0SL17xoJQVymTcYtg9GhGDUPffmU97EN51VSc33tNt2yd8YIpL7CU7EWKkAqAoQQf2fPVX4rWvOmLpB4HJLA_ut1aJCpsl8vpoqp3n2fjc4dtOdcI1rxLwN4qRkr56Gi5TN4N77SDAxlcuaA/s1440/ULES00193_00041.jpg)
+
+*The same kind of battle in the European PSP version, on Yraall Road. レイ (Rei) chooses what to do against an Eye Goo, a BossGbln and a Goblin. リュウ (Ryu) and ティーポ (Teepo) wait beside him.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
+<!-- /illustration:bof3-psp-battle-english -->
+
 | Change | Source |
 | --- | --- |
 | Widescreen support | Capcom |

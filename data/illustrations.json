@@ -180126,5 +180126,616 @@
       "Item shop"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-tower-crystal",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The crystal inside the tower",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi13ecVpZciFPYMb0PawfrSYGORK4h90tdUPY0Zpzd-Lo6IBaJelz_aYpQ4w-4ukA1qN1H0Gc7Kk5jQgKJNnPLkGbUYdbmujSVnfu77-E7bzJonK4HOxE3eFgEbk5KhS7NYiG6ITm_3Xf0orha-ARuP0Jq64ZEcUThlkBxEiOMMk70H9UF4C4de-eW1/s1440/ULES00193_00282.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "In the basement of モモの塔 (Momo's Tower), ニーナ (Nina) hits the crystal with her magic. The clock starts at 30 seconds, and a red beam now blocks the way out through the water. リュウ (Ryu) stands beside her.",
+    "caption": "In the basement of モモの塔 (Momo's Tower), ニーナ (Nina) hits the crystal with her magic. The clock starts at 30 seconds, and a red beam now blocks the way out through the water. リュウ (Ryu) stands beside her.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "abilities"
+    ],
+    "subjects": [
+      "Tower",
+      "Nina",
+      "Ryu",
+      "crystal"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-tower-fountain",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The four crystals at the water",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOFmU0mDS9oJR7w2llmoAdL4JybHpuCTPtDrJlRp_pCTYOEMxG3HALbvNW9XTIGo3oVwAJkrl9Pp2g_KAfKv9BT5YBskEOMPnFylsSptsiuZf9LjmD6TNjRhBjn8sHyggP0ylGFkBFGDFpRBdUBicSrAD-fADMIDEMbAbQghkjdHtnu0bigWTceiBV/s1440/ULES00193_00284.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Outside モモの塔 (Momo's Tower): the four purple crystals around the basin, and the chest in the water. リュウ (Ryu) and ニーナ (Nina) stand at the crystal at the top.",
+    "caption": "Outside モモの塔 (Momo's Tower): the four purple crystals around the basin, and the chest in the water. リュウ (Ryu) and ニーナ (Nina) stand at the crystal at the top.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Tower",
+      "Ryu",
+      "Nina",
+      "crystal",
+      "chest"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-tower-panels",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The floor panels",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz9H4dgVrK1n8xCvIQJwLC0BLrcfFAvBAIW9mg_L1ubZ_TRyBqOZqpjZAwuAmQP6s5pkMmY3hsk2P57DEz6TKSn6yJjzqVol9AHHZm8Wjg88CyW5UDV71jz2zo2ZUIxoEGVfhTVOGOU9-rWvLipyVsgVWecUMfl2LstrDsGbbznfXLDMhnkcqfgBqA/s1440/ULES00193_00292.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The 16 panels in モモの塔 (Momo's Tower). ニーナ (Nina) has turned four of them from bronze to silver. All of them have to become silver.",
+    "caption": "The 16 panels in モモの塔 (Momo's Tower). ニーナ (Nina) has turned four of them from bronze to silver. All of them have to become silver.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Tower",
+      "Nina",
+      "floor panels"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-tower-beams",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The beams near the top",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjenOycOFAytdH02cWm1rltDTRheV4jzX1Eh58iS-S6bZsgfFNbjeWDSSd1lFSkU1hgLKE7ULSQ0CfzcRP5IXySda5-86uG-uFOd6C9ixI-j0sR-8NFeSi1qC5rcBvqiLO_rCHhUNmgMjpLO5UmxfgPIIiaVT9U3QtzVm__zQ7sflWUsn6Sul-7jyAq/s1440/ULES00193_00297.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "A red beam crosses the corridor near the top of モモの塔 (Momo's Tower), beside the crystal that moves it. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) wait in front of it, and a blue beam lies further on.",
+    "caption": "A red beam crosses the corridor near the top of モモの塔 (Momo's Tower), beside the crystal that moves it. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) wait in front of it, and a blue beam lies further on.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Tower",
+      "Momo",
+      "Ryu",
+      "Nina",
+      "beam"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-tower-desk",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32565",
+    "title": "The switch under the desk",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiTfyVHDOA44QGbK-i1lM6IBYN6pudPSEeeB15ah0nSnJFwJkUuAT-JH09rBmAgkTWXaCYApPvIr4droz94rIO_ygFAbo2zweFmBI7dM1PoLsYzQOW2RRFqncx5kf3vlcc6lxwzmzMfgwJXY8wUvOrtIQl8TcaW_RvR4DG8m1tO3P7GDKl1P0Rl5WD/s1440/ULES00193_00302.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "In the study of Repsol at the top of モモの塔 (Momo's Tower), モモ (Momo) feels a switch under the desk and can push it. ニーナ (Nina) and リュウ (Ryu) stand beside her.",
+    "caption": "In the study of Repsol at the top of モモの塔 (Momo's Tower), モモ (Momo) feels a switch under the desk and can push it. ニーナ (Nina) and リュウ (Ryu) stand beside her.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Tower",
+      "Momo",
+      "Nina",
+      "Ryu",
+      "Repsol"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-beyd-results",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32566",
+    "title": "The results of one training",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA5iyJ00isgte4AcRdMSI50OSrm3R6xG67t2XHWy06DNbj0NLofLPCDBGVAv4Y9ilHmq0s21K1rLStydOaBR3mtGEa7uhRxQ_8hAnwjOsCgWB5vwgI0RceIjvfEQhA_r5_Z1_bXEI5ingzBTuTrFFhLrsOK0auRn0EgvbStOzEBWgvFgJ7hm9VVrZa/s1440/ULES00193_00438.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-18.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The results after one training with ベイト (Beyd): 12 blocks gave 12 defense, 653 points of damage received gave 32 HP, and 62 points of damage dealt gave 4 power.",
+    "caption": "The results after one training with ベイト (Beyd): 12 blocks gave 12 defense, 653 points of damage received gave 32 HP, and 62 points of damage dealt gave 4 power.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Beyd",
+      "training",
+      "results"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-shisu-kimiko",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32566",
+    "title": "Asking how Shisu is made",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvZK10DtorIkCDmmodMO_whHiV6GcJHTTGynoUH3lK3EIEYNBQdptnJmx7y_ThKZjkuxyF52GG1w5Q9v7wirJcLnxSMDyOR6FU4u2MiGlRcC9RFukrvhtFcG44_gSTvqm7BojUXIldImDTIKw8z6pBFGZsHPwSlq5fvsF45nKEL77GwcLkgIqjkjv4/s1440/ULES00193_00752.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "In the house under the bridge of メーカース峡谷 (Maekyss Gorge), リュウ (Ryu) asks Kimiko how シースー (Shisu) is made. She wants to know what for. モモ (Momo), ニーナ (Nina) and her little daughter stand by the table.",
+    "caption": "In the house under the bridge of メーカース峡谷 (Maekyss Gorge), リュウ (Ryu) asks Kimiko how シースー (Shisu) is made. She wants to know what for. モモ (Momo), ニーナ (Nina) and her little daughter stand by the table.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Maekyss Gorge",
+      "Kimiko",
+      "Ryu",
+      "Momo",
+      "Nina",
+      "Shisu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-shisu-tree",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32566",
+    "title": "The tree with the Shaly Seeds",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii3ooFVcmQeNNbWl26BqkQfcapn6PYJqOvYAoLgdYRdtLD0zu6y6IB52Hp85-KZtvlY1vpDBKWR_3OsA_g-d_p4ishdNS-aSRH9SfAataJMug5ZdKi-0fQAv08Fv_A9FljLliiBYbGetW8xyChp45HII7ZUnlekztdBP2DQ6h6UunpVsXntlzaa7zr/s1440/ULES00193_00753.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The tree near the house in メーカース峡谷 (Maekyss Gorge). ペコロス (Peco) hits it with his head, and シャーリィの実 (Shaly Seeds) fall down. リュウ (Ryu) and モモ (Momo) stand behind him.",
+    "caption": "The tree near the house in メーカース峡谷 (Maekyss Gorge). ペコロス (Peco) hits it with his head, and シャーリィの実 (Shaly Seeds) fall down. リュウ (Ryu) and モモ (Momo) stand behind him.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Maekyss Gorge",
+      "Peco",
+      "Ryu",
+      "Momo",
+      "Shaly Seed"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-factory-first-levers",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32567",
+    "title": "The first electric floor",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD9U9SjjaMVsTt6iq15N0RgGcRYBNvTUbfXPT8wJ0u9OPHts-UxpRh8Tc2nzVKuN6ht9lZ-MvVQ7YWUtdIYjhJxykpfY3a0YZ_SWhrLMHdyRsP5jOCeESoSIwhoPelo8XhFkkb8_TBM1ZxJBeh60llIHhdcYmD-d91AMjHMt0Y4jIJVoU7AgnO9P8o/s1440/ULES00193_00872.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-37.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The first electric floor of ファクトリー (Factory). モモ (Momo), ペコロス (Peco) and リュウ (Ryu) stand at the first lever. The second lever is at the top, in front of the stairs.",
+    "caption": "The first electric floor of ファクトリー (Factory). モモ (Momo), ペコロス (Peco) and リュウ (Ryu) stand at the first lever. The second lever is at the top, in front of the stairs.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Factory",
+      "Momo",
+      "Peco",
+      "Ryu",
+      "lever"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-desert-rakda",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32567",
+    "title": "The camp at the edge of the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl6Wga343_-f0_hsKk6a0SvNpcsrVz-fzFd1PxzmxO0inU7pURMVP1QADrKHzwI5hgtXQ1Fa4OCuEFuP8QL3CQM3CfzHxv291rinmYZp0Eihia6A2SgyXtAsIFWkYT4s_IpxotJoLiS3SbS3WKo5zqXPNYP9SwEvusZKbJGuvUL_lomsXZPqPrKQIl/s1440/ULES00193_00880.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "In the camp at the edge of the 死せる砂漠 (Desert of Death), ホイス (Horis) calls the 砂ブタ (rakda) the best friend in the desert. リュウ (Ryu) stands beside the animal, with ニーナ (Nina) and レイ (Rei).",
+    "caption": "In the camp at the edge of the 死せる砂漠 (Desert of Death), ホイス (Horis) calls the 砂ブタ (rakda) the best friend in the desert. リュウ (Ryu) stands beside the animal, with ニーナ (Nina) and レイ (Rei).",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "Desert of Death",
+      "Horis",
+      "rakda",
+      "Ryu",
+      "Nina",
+      "Rei"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-laboratory-panels",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32568",
+    "title": "The three shock panels",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyoIPiWVjILdnOtDPU1WW4pU6Y9rTP-Q4e7CwCEfLRzvJwqjlqg-OscmBx92ScbWgtgIxdEIXv0ytTM4FFT2g5pP2-WxPKFFEKNJ4NPe6B0u2cfjlfeZlahG8N2HfMf_9keUpPc8p28UxLpYb-ktkVHaDHf-7ZXthfbqRtOvXOh6ya52SMYZu5HpVS/s1440/ULES00193_00927.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "リュウ (Ryu) works the three panels in the Laboratory of ミリア (Station Myria). Each square shows a red plus, a blue minus or nothing. レイ (Rei) and ニーナ (Nina) stand beside him.",
+    "caption": "リュウ (Ryu) works the three panels in the Laboratory of ミリア (Station Myria). Each square shows a red plus, a blue minus or nothing. レイ (Rei) and ニーナ (Nina) stand beside him.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "menus"
+    ],
+    "subjects": [
+      "Station Myria",
+      "Laboratory",
+      "Ryu",
+      "Rei",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-mind-start",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32568",
+    "title": "The start of the way through the mind",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmHN2BK2wa0L09Qja9f0MVFMAPY7ZB-aJhO40h1N-hsG7NL6uAS0wuBaAFKCH7YbkkXjl2THuRXjpiCYINd9G1lqNQcbntZ5KZij8tGy3NfmsuS_82geJTKKYH1OmEGLAbu1Wudlf6bWuwQJ6veQKX2Z43J_OO0a0-8qhUb-h3tUMw2zN9hEUfQ6Ym/s1440/ULES00193_00964.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "リュウ (Ryu) stands alone in his own mind, in a circle of light between four purple blocks.",
+    "caption": "リュウ (Ryu) stands alone in his own mind, in a circle of light between four purple blocks.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "dream",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-myria-last-diary",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32568",
+    "title": "The last diary",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgndRPDy9p5sNdhQDXrPw4Yb-32l9S9cDT5s5FMCczQPw_10hssdplEiWR2aXk2vMTafRXqvmdPPIrXl9GGC7x16GSEXDd104xkCcfYlFvl8XzoUg348Ky9hNX1e8KDsntZSrrbzxVp3NxlECg_WumsCpbzXngoH2YWFBP_vhD9Hf_HXs0pbIyHLfDN/s1440/ULES00193_01005.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The room with the last diary in ミリア (Station Myria), behind the way with the samples. リュウ (Ryu), モモ (Momo) and ガーランド (Garr) stand at the ladder.",
+    "caption": "The room with the last diary in ミリア (Station Myria), behind the way with the samples. リュウ (Ryu), モモ (Momo) and ガーランド (Garr) stand at the ladder.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "Station Myria",
+      "diary",
+      "Ryu",
+      "Momo",
+      "Garr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-freighter-beams",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32569",
+    "title": "The beams in the freighter",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgincHve49eFyP6tkWHmiUbnso4EXbAqmhtF1hxu-Ez8iSoLcCPeN85COnAcVZ-hFTgppGPpFFECZ-Hc4mPbk-XHpFxzIP7zRS7FMNgtsKdgoJaFax1_EyHJdnnMVJb2UG3hOXmo72HPaYSIskfOca-bhwPghZbiSvmFO1v-mfydj66-ICHEqaLRk18/s1440/ULES00193_00736.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-30.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "In the freighter at 機械浜 (Steel Beach), the yellow and black beams go up and down with the levers. リュウ (Ryu) and ペコロス (Peco) stand on the crates beside a ring, and ニーナ (Nina) comes down a beam. We take the ring to be one of the parts.",
+    "caption": "In the freighter at 機械浜 (Steel Beach), the yellow and black beams go up and down with the levers. リュウ (Ryu) and ペコロス (Peco) stand on the crates beside a ring, and ニーナ (Nina) comes down a beam. We take the ring to be one of the parts.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "items"
+    ],
+    "subjects": [
+      "Steel Beach",
+      "freighter",
+      "Ryu",
+      "Peco",
+      "Nina"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-psp-battle-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/history.md",
+    "section": "30325",
+    "title": "A battle on the wide screen in English",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkdrdIMfPELhL5bU8a2DFyNqkY2jx6WpyBI4uReXor0SL17xoJQVymTcYtg9GhGDUPffmU97EN51VSc33tNt2yd8YIpL7CU7EWKkAqAoQQf2fPVX4rWvOmLpB4HJLA_ut1aJCpsl8vpoqp3n2fjc4dtOdcI1rxLwN4qRkr56Gi5TN4N77SDAxlcuaA/s1440/ULES00193_00041.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The same kind of battle in the European PSP version, on Yraall Road. レイ (Rei) chooses what to do against an Eye Goo, a BossGbln and a Goblin. リュウ (Ryu) and ティーポ (Teepo) wait beside him.",
+    "caption": "The same kind of battle in the European PSP version, on Yraall Road. レイ (Rei) chooses what to do against an Eye Goo, a BossGbln and a Goblin. リュウ (Ryu) and ティーポ (Teepo) wait beside him.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "PSP",
+      "Yraall Road",
+      "Rei",
+      "Ryu",
+      "Teepo",
+      "Eye Goo",
+      "BossGbln",
+      "Goblin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-camp-tip",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/characters/field-recovery.md",
+    "section": "31121",
+    "title": "At the campfire",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiW8oo0bSONuEW9B3zrChJQZBmncPSqelTtSoYl4ZsiNzDAYSKBLUvNuuFiE3mReBaz0bSVNFNAgzbEhUuqF_JwHHHHv7Mg4SmFXSkako3G8pe33vWRwTIRkXspcyuSQtVkTMBQG0Jd1vL2z7a_9jgoS0BbmyncZUMAc9mtaKWmzCr8C95JMkmRU8H/s1440/ULES00193_00049.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "リュウ (Ryu) talks to ティーポ (Teepo) at the campfire in front of the tent, and is asked if he knows what can be done in camp.",
+    "caption": "リュウ (Ryu) talks to ティーポ (Teepo) at the campfire in front of the tent, and is asked if he knows what can be done in camp.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "camp",
+      "Ryu",
+      "Teepo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-apprentice-choice",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32551",
+    "title": "Choosing who learns",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyA5d2gLcU44YbRGzL-c1W_VTgCakXKv--99aa3qTSXsOuxn429BPgWArt_u24mi8f-UFLzdQktNADAjfM77JzJN5xlQq6KShQ5BhGdLWt8vSSsFw3kq7bQg6r6RfnWKAPnPZalRLBtMIR9l3anFW3GWuPQJmLW_IYkC_FsGxsy_jKiLJ5een4tzOj/s1440/ULES00193_00101.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-5.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "メイガス (Mygas) takes his first pupils, and the game asks who shall learn: ティーポ (Teepo) at level 8, レイ (Rei) at 7 or リュウ (Ryu) at 8. Mygas gives intelligence and AP and takes power and defense, so the values shown help to choose.",
+    "caption": "メイガス (Mygas) takes his first pupils, and the game asks who shall learn: ティーポ (Teepo) at level 8, レイ (Rei) at 7 or リュウ (Ryu) at 8. Mygas gives intelligence and AP and takes power and defense, so the values shown help to choose.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "masters",
+      "menus"
+    ],
+    "subjects": [
+      "Mygas",
+      "Teepo",
+      "Rei",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-master-list-late",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32552",
+    "title": "The masters late in the game",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbmFG-rXCYVduljXrZbJE2zObWXDkEHP1BsI3KWyXKTA_W1gdJcMm0jHc9DWQU0ADYNru2sYhugDs5esDWnIWr3dlrYw4HHDlgSr031h-WwRomzRLk-OgCwCqpXtXyXDk1CwCdwYEm4KcBuDybgWJOoCky7sg1xhetyCeNrkhVaVTn2tArPyKXxuX_/s1440/ULES00193_01071.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-masters.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The list of masters in the tent late in the game. A star stands before those who have nothing more to teach, here all but Mygas and Emitai. ガーランド (Garr) stands behind it.",
+    "caption": "The list of masters in the tent late in the game. A star stands before those who have nothing more to teach, here all but Mygas and Emitai. ガーランド (Garr) stands behind it.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "masters",
+      "menus"
+    ],
+    "subjects": [
+      "Bunyan",
+      "Mygas",
+      "Yggdrasil",
+      "D'lonzo",
+      "Fahl",
+      "Durandal",
+      "Giotto",
+      "Hondara",
+      "Emitai"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-rank-novice-plus",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31702",
+    "title": "A first fish and the rank Novice +",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5oGKoqzbRbN-UaB1xiGPWM_88uBjJsmx91ivuDn8cBoI8Qg9Qo21LNttqRCL5wCQw49raJO35UTEimlWsHjwxI0jYO1G7WiOl_Ah6xby33Q1bmjio8gXbYre8jGOrpr9dWH-Q0Cwof_UCTfMDek4VSrAOUl3yiQ0DRik2skFo1qf26iXCQ8lB1ZFn/s1440/ULES00193_00106.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-5.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "リュウ (Ryu) catches a ピラニー (Pirana) of 28 cm at the fishing spot southeast of メイガス (Mygas). With its 105 points the rank rises to Novice +.",
+    "caption": "リュウ (Ryu) catches a ピラニー (Pirana) of 28 cm at the fishing spot southeast of メイガス (Mygas). With its 105 points the rank rises to Novice +.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Pirana",
+      "Novice +",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-manillo-trade-first",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/armor.md",
+    "section": "31365",
+    "title": "Trading fish for lures",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRTlnKyu2t_uz6SOZoTpGvoZNWxhr-k-mfejxXxf8F7j4zdU0vnSoSG1TvUzjdU3ouEGTk3XC6eMeV-jOOFp4CpX-ZXV4xwQFQtAxN7opg9wKFmlEwb17VMYvp28COzrdEIsaT2LZeHo_AvwPalfz4mX2M05Xj6ZThyW0LivFhH-y5x2Z32PFCA5nt/s1440/ULES00193_00112.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-5.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The list of a マニーロ (Manillo): a Silver Knife costs two RainbowTrout and two Trout. Further down are the lures Baby Frog, Popper and Float.",
+    "caption": "The list of a マニーロ (Manillo): a Silver Knife costs two RainbowTrout and two Trout. Further down are the lures Baby Frog, Popper and Float.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "shops",
+      "fishing"
+    ],
+    "subjects": [
+      "Manillo",
+      "Silver Knife",
+      "Baby Frog",
+      "Popper",
+      "Float"
+    ],
+    "language": "english"
   }
 ]

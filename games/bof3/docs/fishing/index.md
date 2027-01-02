@@ -102,6 +102,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-fishing.html).
 <!-- /illustration:bof3-fish-record-in-31702-english -->
 
+<!-- illustration:bof3-rank-novice-plus -->
+![リュウ (Ryu) catches a ピラニー (Pirana) of 28 cm at the fishing spot southeast of メイガス (Mygas). With its 105 points the rank rises to Novice +.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5oGKoqzbRbN-UaB1xiGPWM_88uBjJsmx91ivuDn8cBoI8Qg9Qo21LNttqRCL5wCQw49raJO35UTEimlWsHjwxI0jYO1G7WiOl_Ah6xby33Q1bmjio8gXbYre8jGOrpr9dWH-Q0Cwof_UCTfMDek4VSrAOUl3yiQ0DRik2skFo1qf26iXCQ8lB1ZFn/s1440/ULES00193_00106.jpg)
+
+*リュウ (Ryu) catches a ピラニー (Pirana) of 28 cm at the fishing spot southeast of メイガス (Mygas). With its 105 points the rank rises to Novice +.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-5.html).
+<!-- /illustration:bof3-rank-novice-plus -->
+
 | Minimum score | Rank |
 | ---: | --- |
 | 0 | Novice |

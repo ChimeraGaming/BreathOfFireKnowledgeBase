@@ -22,6 +22,14 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつ�
 Capcom USA article image; platform and revision not stated. Capcom (game imagery); Patrick Kulikowski, Capcom USA (article and host). Capturer not named. [Source](https://news.capcomusa.com/2018/04/03/breath-of-fire-looking-back-at-25-years).
 <!-- /illustration:bof3-capcom25-camp -->
 
+<!-- illustration:bof3-camp-tip -->
+![リュウ (Ryu) talks to ティーポ (Teepo) at the campfire in front of the tent, and is asked if he knows what can be done in camp.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiW8oo0bSONuEW9B3zrChJQZBmncPSqelTtSoYl4ZsiNzDAYSKBLUvNuuFiE3mReBaz0bSVNFNAgzbEhUuqF_JwHHHHv7Mg4SmFXSkako3G8pe33vWRwTIRkXspcyuSQtVkTMBQG0Jd1vL2z7a_9jgoS0BbmyncZUMAc9mtaKWmzCr8C95JMkmRU8H/s1440/ULES00193_00049.jpg)
+
+*リュウ (Ryu) talks to ティーポ (Teepo) at the campfire in front of the tent, and is asked if he knows what can be done in camp.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
+<!-- /illustration:bof3-camp-tip -->
+
 | Inspected helper | Camp `Shop_RestoreParty(0)` | Inn `Shop_RestoreParty(1)` | `Char_RebuildPartyStats` |
 | --- | --- | --- | --- |
 | Persistent records visited | Eight slots, no joined test | Eight slots, no joined test | Eight slots, only records with party flag bit 0 |

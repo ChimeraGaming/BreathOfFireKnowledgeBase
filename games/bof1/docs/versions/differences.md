@@ -160,6 +160,7 @@ European Game Boy Advance version with three languages, named by Dragnier. Capco
 | Walking | One speed | B runs. An option makes it automatic |
 | Trading | None | EXCHANGE, with a link cable. Now and then a trade brings an extra item ([list](../items/list.md#11334)) |
 | Equipment | | Four new pieces that come only from trading: ソウルアームズ, ソウルクロス, ソウルシールド and ソウルヘルム ([攻略大作戦](https://way78.com/gba/2001/bof1/compare.html)) |
+| Values of weapons and armor | | The same. We compared the lists of 攻略大作戦 for both versions ([weapons](https://way78.com/gba/2001/bof1/item01.html), [armor](https://way78.com/gba/2001/bof1/item02.html)) |
 | Enemies | | Less health, for ordinary enemies and bosses. Their other values and their behavior stay the same ([攻略大作戦](https://way78.com/gba/2001/bof1/compare.html)) |
 | Items dropped by enemies | パラクーダ can leave an うに (Urchin) | Only healing items, so the うに from パラクーダ is gone ([攻略大作戦](https://way78.com/gba/2001/bof1/compare.html)) |
 | Sound | | Lower quality, and some instruments differ |

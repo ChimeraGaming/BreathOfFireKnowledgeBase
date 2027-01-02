@@ -18,6 +18,14 @@ Each [master](../masters/index.md#31602) adds to some values and takes from othe
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記17\_まさかの2周目). [Source](https://ameblo.jp/pu2014/entry-11952062531.html).
 <!-- /illustration:bof3-training-62531-4 -->
 
+<!-- illustration:bof3-apprentice-choice -->
+![メイガス (Mygas) takes his first pupils, and the game asks who shall learn: ティーポ (Teepo) at level 8, レイ (Rei) at 7 or リュウ (Ryu) at 8. Mygas gives intelligence and AP and takes power and defense, so the values shown help to choose.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyA5d2gLcU44YbRGzL-c1W_VTgCakXKv--99aa3qTSXsOuxn429BPgWArt_u24mi8f-UFLzdQktNADAjfM77JzJN5xlQq6KShQ5BhGdLWt8vSSsFw3kq7bQg6r6RfnWKAPnPZalRLBtMIR9l3anFW3GWuPQJmLW_IYkC_FsGxsy_jKiLJ5een4tzOj/s1440/ULES00193_00101.jpg)
+
+*メイガス (Mygas) takes his first pupils, and the game asks who shall learn: ティーポ (Teepo) at level 8, レイ (Rei) at 7 or リュウ (Ryu) at 8. Mygas gives intelligence and AP and takes power and defense, so the values shown help to choose.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-5.html).
+<!-- /illustration:bof3-apprentice-choice -->
+
 - **Start early.** The bonus comes with each level, so a low level at the first lesson is worth more. In the second game Ryu stayed at level 1 until he could learn from ファール (Fahl).
 - **One level at a time.** A loss cannot push a gain below zero. If two levels come at once, the gains are added up first and the loss counts twice against the sum. Gains of 1 and 3 AP with a loss of 2 per level give 1 AP when taken one by one, and nothing when taken together.
 - **Hard masters late.** After level 50 the heroes grow little by themselves, so losses hurt less. ディース (Deis) and 竜の神 (Ladon) take a lot of HP. In the first game モモ (Momo) went to Ladon before level 50 and stayed weak for the rest of it.
@@ -54,6 +62,14 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_�
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
 <!-- /illustration:bof3-training-58528-6 -->
+
+<!-- illustration:bof3-master-list-late -->
+![The list of masters in the tent late in the game. A star stands before those who have nothing more to teach, here all but Mygas and Emitai. ガーランド (Garr) stands behind it.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbmFG-rXCYVduljXrZbJE2zObWXDkEHP1BsI3KWyXKTA_W1gdJcMm0jHc9DWQU0ADYNru2sYhugDs5esDWnIWr3dlrYw4HHDlgSr031h-WwRomzRLk-OgCwCqpXtXyXDk1CwCdwYEm4KcBuDybgWJOoCky7sg1xhetyCeNrkhVaVTn2tArPyKXxuX_/s1440/ULES00193_01071.jpg)
+
+*The list of masters in the tent late in the game. A star stands before those who have nothing more to teach, here all but Mygas and Emitai. ガーランド (Garr) stands behind it.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-masters.html).
+<!-- /illustration:bof3-master-list-late -->
 
 | Hero | Masters and levels | Idea |
 | --- | --- | --- |

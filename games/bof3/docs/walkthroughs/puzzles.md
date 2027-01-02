@@ -404,6 +404,46 @@ Sources: [chapter 1](https://almarsguides.com/retro/walkthroughs/ps1/games/breat
 
 **The chest under water outside.** Hit the crystal inside the tower with the magic of ニーナ (Nina). From then on there are 30 seconds to hit the four crystals around the chest. The water goes down, and the time that is left decides what the chest holds:
 
+<!-- illustration:bof3-tower-crystal -->
+![In the basement of モモの塔 (Momo's Tower), ニーナ (Nina) hits the crystal with her magic. The clock starts at 30 seconds, and a red beam now blocks the way out through the water. リュウ (Ryu) stands beside her.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi13ecVpZciFPYMb0PawfrSYGORK4h90tdUPY0Zpzd-Lo6IBaJelz_aYpQ4w-4ukA1qN1H0Gc7Kk5jQgKJNnPLkGbUYdbmujSVnfu77-E7bzJonK4HOxE3eFgEbk5KhS7NYiG6ITm_3Xf0orha-ARuP0Jq64ZEcUThlkBxEiOMMk70H9UF4C4de-eW1/s1440/ULES00193_00282.jpg)
+
+*In the basement of モモの塔 (Momo's Tower), ニーナ (Nina) hits the crystal with her magic. The clock starts at 30 seconds, and a red beam now blocks the way out through the water. リュウ (Ryu) stands beside her.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html).
+<!-- /illustration:bof3-tower-crystal -->
+
+<!-- illustration:bof3-tower-fountain -->
+![Outside モモの塔 (Momo's Tower): the four purple crystals around the basin, and the chest in the water. リュウ (Ryu) and ニーナ (Nina) stand at the crystal at the top.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOFmU0mDS9oJR7w2llmoAdL4JybHpuCTPtDrJlRp_pCTYOEMxG3HALbvNW9XTIGo3oVwAJkrl9Pp2g_KAfKv9BT5YBskEOMPnFylsSptsiuZf9LjmD6TNjRhBjn8sHyggP0ylGFkBFGDFpRBdUBicSrAD-fADMIDEMbAbQghkjdHtnu0bigWTceiBV/s1440/ULES00193_00284.jpg)
+
+*Outside モモの塔 (Momo's Tower): the four purple crystals around the basin, and the chest in the water. リュウ (Ryu) and ニーナ (Nina) stand at the crystal at the top.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html).
+<!-- /illustration:bof3-tower-fountain -->
+
+<!-- illustration:bof3-tower-panels -->
+![The 16 panels in モモの塔 (Momo's Tower). ニーナ (Nina) has turned four of them from bronze to silver. All of them have to become silver.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz9H4dgVrK1n8xCvIQJwLC0BLrcfFAvBAIW9mg_L1ubZ_TRyBqOZqpjZAwuAmQP6s5pkMmY3hsk2P57DEz6TKSn6yJjzqVol9AHHZm8Wjg88CyW5UDV71jz2zo2ZUIxoEGVfhTVOGOU9-rWvLipyVsgVWecUMfl2LstrDsGbbznfXLDMhnkcqfgBqA/s1440/ULES00193_00292.jpg)
+
+*The 16 panels in モモの塔 (Momo's Tower). ニーナ (Nina) has turned four of them from bronze to silver. All of them have to become silver.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html).
+<!-- /illustration:bof3-tower-panels -->
+
+<!-- illustration:bof3-tower-beams -->
+![A red beam crosses the corridor near the top of モモの塔 (Momo's Tower), beside the crystal that moves it. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) wait in front of it, and a blue beam lies further on.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjenOycOFAytdH02cWm1rltDTRheV4jzX1Eh58iS-S6bZsgfFNbjeWDSSd1lFSkU1hgLKE7ULSQ0CfzcRP5IXySda5-86uG-uFOd6C9ixI-j0sR-8NFeSi1qC5rcBvqiLO_rCHhUNmgMjpLO5UmxfgPIIiaVT9U3QtzVm__zQ7sflWUsn6Sul-7jyAq/s1440/ULES00193_00297.jpg)
+
+*A red beam crosses the corridor near the top of モモの塔 (Momo's Tower), beside the crystal that moves it. モモ (Momo), リュウ (Ryu) and ニーナ (Nina) wait in front of it, and a blue beam lies further on.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html).
+<!-- /illustration:bof3-tower-beams -->
+
+<!-- illustration:bof3-tower-desk -->
+![In the study of Repsol at the top of モモの塔 (Momo's Tower), モモ (Momo) feels a switch under the desk and can push it. ニーナ (Nina) and リュウ (Ryu) stand beside her.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiTfyVHDOA44QGbK-i1lM6IBYN6pudPSEeeB15ah0nSnJFwJkUuAT-JH09rBmAgkTWXaCYApPvIr4droz94rIO_ygFAbo2zweFmBI7dM1PoLsYzQOW2RRFqncx5kf3vlcc6lxwzmzMfgwJXY8wUvOrtIQl8TcaW_RvR4DG8m1tO3P7GDKl1P0Rl5WD/s1440/ULES00193_00302.jpg)
+
+*In the study of Repsol at the top of モモの塔 (Momo's Tower), モモ (Momo) feels a switch under the desk and can push it. ニーナ (Nina) and リュウ (Ryu) stand beside her.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html).
+<!-- /illustration:bof3-tower-desk -->
+
 | Seconds left | Chest |
 | --- | --- |
 | 6 or more | ひょうがのゆびわ (Ring of Ice) |
@@ -423,9 +463,35 @@ Each of the three can be had once. Leave the tower, come back and finish with an
 
 **The beams.** The magic of Nina on the crystal moves them. Red takes HP, blue takes AP and purple poisons. Watch that the beams do not hit リュウ (Ryu) and モモ (Momo). ([RRPG, chapter 2](https://rrpg.jp/breath_of_fire_3/chart_2.html))
 
+**The way out.** In the study behind the beams, go to the far side of the desk and search it. There is a switch under it. It uncovers the rocket that carries everyone out of the tower. ([Part 13](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-13.html) of the walkthrough by SLTE)
+
 ## [32566] Training ベイト (Beyd), and making シースー (Shisu)
 
 **Training.** A practice fight lasts up to 20 turns. What happens in it decides what ベイト (Beyd) gains:
+
+<!-- illustration:bof3-beyd-results -->
+![The results after one training with ベイト (Beyd): 12 blocks gave 12 defense, 653 points of damage received gave 32 HP, and 62 points of damage dealt gave 4 power.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA5iyJ00isgte4AcRdMSI50OSrm3R6xG67t2XHWy06DNbj0NLofLPCDBGVAv4Y9ilHmq0s21K1rLStydOaBR3mtGEa7uhRxQ_8hAnwjOsCgWB5vwgI0RceIjvfEQhA_r5_Z1_bXEI5ingzBTuTrFFhLrsOK0auRn0EgvbStOzEBWgvFgJ7hm9VVrZa/s1440/ULES00193_00438.jpg)
+
+*The results after one training with ベイト (Beyd): 12 blocks gave 12 defense, 653 points of damage received gave 32 HP, and 62 points of damage dealt gave 4 power.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-18.html).
+<!-- /illustration:bof3-beyd-results -->
+
+<!-- illustration:bof3-shisu-kimiko -->
+![In the house under the bridge of メーカース峡谷 (Maekyss Gorge), リュウ (Ryu) asks Kimiko how シースー (Shisu) is made. She wants to know what for. モモ (Momo), ニーナ (Nina) and her little daughter stand by the table.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvZK10DtorIkCDmmodMO_whHiV6GcJHTTGynoUH3lK3EIEYNBQdptnJmx7y_ThKZjkuxyF52GG1w5Q9v7wirJcLnxSMDyOR6FU4u2MiGlRcC9RFukrvhtFcG44_gSTvqm7BojUXIldImDTIKw8z6pBFGZsHPwSlq5fvsF45nKEL77GwcLkgIqjkjv4/s1440/ULES00193_00752.jpg)
+
+*In the house under the bridge of メーカース峡谷 (Maekyss Gorge), リュウ (Ryu) asks Kimiko how シースー (Shisu) is made. She wants to know what for. モモ (Momo), ニーナ (Nina) and her little daughter stand by the table.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html).
+<!-- /illustration:bof3-shisu-kimiko -->
+
+<!-- illustration:bof3-shisu-tree -->
+![The tree near the house in メーカース峡谷 (Maekyss Gorge). ペコロス (Peco) hits it with his head, and シャーリィの実 (Shaly Seeds) fall down. リュウ (Ryu) and モモ (Momo) stand behind him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii3ooFVcmQeNNbWl26BqkQfcapn6PYJqOvYAoLgdYRdtLD0zu6y6IB52Hp85-KZtvlY1vpDBKWR_3OsA_g-d_p4ishdNS-aSRH9SfAataJMug5ZdKi-0fQAv08Fv_A9FljLliiBYbGetW8xyChp45HII7ZUnlekztdBP2DQ6h6UunpVsXntlzaa7zr/s1440/ULES00193_00753.jpg)
+
+*The tree near the house in メーカース峡谷 (Maekyss Gorge). ペコロス (Peco) hits it with his head, and シャーリィの実 (Shaly Seeds) fall down. リュウ (Ryu) and モモ (Momo) stand behind him.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html).
+<!-- /illustration:bof3-shisu-tree -->
 
 | In the fight | Gain |
 | --- | --- |
@@ -437,9 +503,27 @@ RRPG gives him weak armor first and beats him at once with the strongest attack,
 
 **Shisu.** The best mix is 10 parts fish, 8 parts rice, 2 parts water and 4 parts サビ草 (Horseradish). The size of the slice follows the largest シオタ (Mackerel) you have caught. Each squeeze makes the rice smaller, and two squeezes are best. With a Mackerel of size 70, RRPG used 15 rice, 3 water and 7 Horseradish and got the best thanks, a シャーマンリング (Shaman'sRing). ([RRPG, chapter 5](https://rrpg.jp/breath_of_fire_3/chart_5.html))
 
+The シャーリィの実 (Shaly Seeds) are the easiest part. Their tree stands near the house under the bridge in メーカース峡谷 (Maekyss Gorge), down a side path. Put ペコロス (Peco) in front and let him hit it until you can carry no more. ([Part 31](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html) of the walkthrough by SLTE)
+
 ## [32567] 鉄塔 (Antenna Tower), ファクトリー (Factory) and the desert
 
 **The three switches of the tower.** Each one opens another way:
+
+<!-- illustration:bof3-factory-first-levers -->
+![The first electric floor of ファクトリー (Factory). モモ (Momo), ペコロス (Peco) and リュウ (Ryu) stand at the first lever. The second lever is at the top, in front of the stairs.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD9U9SjjaMVsTt6iq15N0RgGcRYBNvTUbfXPT8wJ0u9OPHts-UxpRh8Tc2nzVKuN6ht9lZ-MvVQ7YWUtdIYjhJxykpfY3a0YZ_SWhrLMHdyRsP5jOCeESoSIwhoPelo8XhFkkb8_TBM1ZxJBeh60llIHhdcYmD-d91AMjHMt0Y4jIJVoU7AgnO9P8o/s1440/ULES00193_00872.jpg)
+
+*The first electric floor of ファクトリー (Factory). モモ (Momo), ペコロス (Peco) and リュウ (Ryu) stand at the first lever. The second lever is at the top, in front of the stairs.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-37.html).
+<!-- /illustration:bof3-factory-first-levers -->
+
+<!-- illustration:bof3-desert-rakda -->
+![In the camp at the edge of the 死せる砂漠 (Desert of Death), ホイス (Horis) calls the 砂ブタ (rakda) the best friend in the desert. リュウ (Ryu) stands beside the animal, with ニーナ (Nina) and レイ (Rei).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl6Wga343_-f0_hsKk6a0SvNpcsrVz-fzFd1PxzmxO0inU7pURMVP1QADrKHzwI5hgtXQ1Fa4OCuEFuP8QL3CQM3CfzHxv291rinmYZp0Eihia6A2SgyXtAsIFWkYT4s_IpxotJoLiS3SbS3WKo5zqXPNYP9SwEvusZKbJGuvUL_lomsXZPqPrKQIl/s1440/ULES00193_00880.jpg)
+
+*In the camp at the edge of the 死せる砂漠 (Desert of Death), ホイス (Horis) calls the 砂ブタ (rakda) the best friend in the desert. リュウ (Ryu) stands beside the animal, with ニーナ (Nina) and レイ (Rei).*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html).
+<!-- /illustration:bof3-desert-rakda -->
 
 1. East switch: 時の砂 (Hourglass) behind the east door.
 2. South switch: しっこくのつえ (LacquerStaff) behind the south door.
@@ -459,9 +543,35 @@ RRPG gives him weak armor first and beats him at once with the strongest attack,
 
 **死せる砂漠 (Desert of Death).** RRPG finds this way the simplest: walk northeast for four nights, toward the star called にせの北星 (false north star). Then walk north, toward 北の大星 (great star of the north). Within one night the party climbs a dune and meets マンモ (Manmo). After a fight or a camp the party may face another way, so check both stars again. ([RRPG, chapter 6](https://rrpg.jp/breath_of_fire_3/chart_6.html))
 
+The 砂ブタ (rakda) waits at every camp on the way. Whoever is lost can talk to it and go straight back to ファクトリー (Factory). ([Part 38](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html) of the walkthrough by SLTE)
+
 ## [32568] ミリア (Station Myria), and the way through the mind
 
 **The shock panels of ラボラトリー (Laboratory).** A square is safe if it shows neither plus nor minus, or one of each on top of each other. RRPG sets the three panels like this:
+
+<!-- illustration:bof3-laboratory-panels -->
+![リュウ (Ryu) works the three panels in the Laboratory of ミリア (Station Myria). Each square shows a red plus, a blue minus or nothing. レイ (Rei) and ニーナ (Nina) stand beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyoIPiWVjILdnOtDPU1WW4pU6Y9rTP-Q4e7CwCEfLRzvJwqjlqg-OscmBx92ScbWgtgIxdEIXv0ytTM4FFT2g5pP2-WxPKFFEKNJ4NPe6B0u2cfjlfeZlahG8N2HfMf_9keUpPc8p28UxLpYb-ktkVHaDHf-7ZXthfbqRtOvXOh6ya52SMYZu5HpVS/s1440/ULES00193_00927.jpg)
+
+*リュウ (Ryu) works the three panels in the Laboratory of ミリア (Station Myria). Each square shows a red plus, a blue minus or nothing. レイ (Rei) and ニーナ (Nina) stand beside him.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html).
+<!-- /illustration:bof3-laboratory-panels -->
+
+<!-- illustration:bof3-mind-start -->
+![リュウ (Ryu) stands alone in his own mind, in a circle of light between four purple blocks.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmHN2BK2wa0L09Qja9f0MVFMAPY7ZB-aJhO40h1N-hsG7NL6uAS0wuBaAFKCH7YbkkXjl2THuRXjpiCYINd9G1lqNQcbntZ5KZij8tGy3NfmsuS_82geJTKKYH1OmEGLAbu1Wudlf6bWuwQJ6veQKX2Z43J_OO0a0-8qhUb-h3tUMw2zN9hEUfQ6Ym/s1440/ULES00193_00964.jpg)
+
+*リュウ (Ryu) stands alone in his own mind, in a circle of light between four purple blocks.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html).
+<!-- /illustration:bof3-mind-start -->
+
+<!-- illustration:bof3-myria-last-diary -->
+![The room with the last diary in ミリア (Station Myria), behind the way with the samples. リュウ (Ryu), モモ (Momo) and ガーランド (Garr) stand at the ladder.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgndRPDy9p5sNdhQDXrPw4Yb-32l9S9cDT5s5FMCczQPw_10hssdplEiWR2aXk2vMTafRXqvmdPPIrXl9GGC7x16GSEXDd104xkCcfYlFvl8XzoUg348Ky9hNX1e8KDsntZSrrbzxVp3NxlECg_WumsCpbzXngoH2YWFBP_vhD9Hf_HXs0pbIyHLfDN/s1440/ULES00193_01005.jpg)
+
+*The room with the last diary in ミリア (Station Myria), behind the way with the samples. リュウ (Ryu), モモ (Momo) and ガーランド (Garr) stand at the ladder.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html).
+<!-- /illustration:bof3-myria-last-diary -->
 
 | Panel | Setting |
 | --- | --- |
@@ -499,6 +609,14 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
 <!-- /illustration:bof3-journey-a-part-in-32569-english -->
+
+<!-- illustration:bof3-freighter-beams -->
+![In the freighter at 機械浜 (Steel Beach), the yellow and black beams go up and down with the levers. リュウ (Ryu) and ペコロス (Peco) stand on the crates beside a ring, and ニーナ (Nina) comes down a beam. We take the ring to be one of the parts.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgincHve49eFyP6tkWHmiUbnso4EXbAqmhtF1hxu-Ez8iSoLcCPeN85COnAcVZ-hFTgppGPpFFECZ-Hc4mPbk-XHpFxzIP7zRS7FMNgtsKdgoJaFax1_EyHJdnnMVJb2UG3hOXmo72HPaYSIskfOca-bhwPghZbiSvmFO1v-mfydj66-ICHEqaLRk18/s1440/ULES00193_00736.jpg)
+
+*In the freighter at 機械浜 (Steel Beach), the yellow and black beams go up and down with the levers. リュウ (Ryu) and ペコロス (Peco) stand on the crates beside a ring, and ニーナ (Nina) comes down a beam. We take the ring to be one of the parts.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-30.html).
+<!-- /illustration:bof3-freighter-beams -->
 
 | Part | Where |
 | --- | --- |

@@ -341,6 +341,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
 <!-- /illustration:bof3-pu2014-92937-03-japanese -->
 
+<!-- illustration:bof3-manillo-trade-first -->
+![The list of a マニーロ (Manillo): a Silver Knife costs two RainbowTrout and two Trout. Further down are the lures Baby Frog, Popper and Float.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRTlnKyu2t_uz6SOZoTpGvoZNWxhr-k-mfejxXxf8F7j4zdU0vnSoSG1TvUzjdU3ouEGTk3XC6eMeV-jOOFp4CpX-ZXV4xwQFQtAxN7opg9wKFmlEwb17VMYvp28COzrdEIsaT2LZeHo_AvwPalfz4mX2M05Xj6ZThyW0LivFhH-y5x2Z32PFCA5nt/s1440/ULES00193_00112.jpg)
+
+*The list of a マニーロ (Manillo): a Silver Knife costs two RainbowTrout and two Trout. Further down are the lures Baby Frog, Popper and Float.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-5.html).
+<!-- /illustration:bof3-manillo-trade-first -->
+
 | Japanese | English | Buy | Sell | Use | Where |
 | --- | --- | --- | --- | --- | --- |
 | きのさお | Wooden Rod | 40 |  | rod, casts up to 27 m | Shops: McNeil, Coffee Shop |

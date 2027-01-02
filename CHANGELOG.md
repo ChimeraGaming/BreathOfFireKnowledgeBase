@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.249 - 2027-01-02
+
+- Added 20 English screenshots to Breath of Fire III. Four parts of the page on puzzles had no picture at all: モモの塔 (Momo's Tower), the training of ベイト (Beyd) and making Shisu, ファクトリー (Factory) and the desert, and ミリア (Station Myria).
+- Added the way out of モモの塔 (Momo's Tower), where the シャーリィの実 (Shaly Seed) grows, and how the rakda brings you back out of the desert.
+- Added that weapons and armor have the same values in both versions of Breath of Fire.
+
 ## 0.3.248 - 2027-01-02
 
 - Added the four Soul pieces of Breath of Fire, which exist only on the Game Boy Advance and come only from trading, with the other items that a trade can bring.
