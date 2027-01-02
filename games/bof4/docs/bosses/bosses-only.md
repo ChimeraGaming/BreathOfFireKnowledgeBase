@@ -161,8 +161,8 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 | Move | What it is |
 | --- | --- |
 | パワーフラックス | Magic without an element, on everybody |
-| テラブレイク | Fire and wind on everybody, and may stun |
-| カタストロフ | Water and earth on everybody, and poisons |
+| テラブレイク (Earthbreaker) | Fire and wind on everybody, and may stun |
+| カタストロフ (Catastrophe) | Water and earth on everybody, and poisons |
 | ダイアボリカル | Poisons and blinds |
 | Plain attack | |
 

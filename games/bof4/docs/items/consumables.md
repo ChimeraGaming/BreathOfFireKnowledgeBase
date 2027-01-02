@@ -116,7 +116,7 @@ GAME大宝庫 names one place for every seed and drink, except for the 水の果
 | Seed or drink | Where to get it |
 | --- | --- |
 | 聖なる (Holy), 不死の (Phoenix), けんこうの (Vigor), 精神の (Spirit), 土の (Earth), 風の (Wind), 火の (Fire) | The メタル屋 (Aurum) in the faerie village |
-| 力の果実 (StrengthSeed) | アームストロング, below 皇城 (the Imperial Castle) |
+| 力の果実 (StrengthSeed) | アームストロング (Titan), below 皇城 (the Imperial Castle) |
 | まもりの果実 (Hard Seed) | ソリッドシールド (Mask), forest of Pabpab |
 | 賢者の果実 (Sage Seed) | マジックシールド (Mirror), forest of Pabpab |
 | 必殺の果実 (Strike Seed) | キンバエ (Gold Fly), on the highway |

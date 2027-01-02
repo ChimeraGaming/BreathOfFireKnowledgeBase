@@ -4,7 +4,7 @@ The ordinary monsters of Breath of Fire IV, in the order the story of リュウ 
 
 The values come from the Japanese guide [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm). Its writer warns that there may be mistakes. Monsters from the chapters of フォウル (Fou-Lu) stand where リュウ (Ryu) meets them later. Bosses are on [Bosses](../bosses/index.md).
 
-An English name without a mark has the same experience and zenny in [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/) ([second part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-2/)). Where two monsters share the same numbers, the place, the skills or the meaning of the name decided. A name with * has slightly different numbers in the two sources and was matched by its skill or by the meaning of the name. Where nothing proved a match, the English name is left empty. English place names in small letters are plain translations, not names from the game.
+An English name without a mark has the same experience and zenny in [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/) ([second part](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-2/)). Where two monsters share the same numbers, the place, the skills or the meaning of the name decided. A name with * has slightly different numbers in the two sources and was matched by its skill or by the meaning of the name. Warlok, Lavoid, Cairn, Shade and Titan were matched by their items and skills with the [enemy guide of ZC Liu](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_7.txt), which also gives HP and resistances: see [How enemies behave](enemy-behavior.md). Where nothing proved a match, the English name is left empty. English place names in small letters are plain translations, not names from the game.
 
 Contents: [From the cliff to Synesta](#41271), [From the Causeway to Tarhn](#41272), [From the Ahm Fen to the abandoned village](#41273), [From the temple to the Island of Fire](#41274), [Pabpab, Saldine and the river](#41275), [The canal, the emperor's tomb and the sea cliff](#41276), [Astana, Mt. Yogy and the imperial castle](#41277).
 
@@ -564,9 +564,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-monster-shadow -->
 
 <!-- illustration:bof4-pu2014-16686-00-in-41277-japanese -->
-![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+![ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
 
-*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"*
+*ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
 <!-- /illustration:bof4-pu2014-16686-00-in-41277-japanese -->
@@ -615,7 +615,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ネクロマンサー |  | 3,800 | 650 |  | デスサイズ, ファントムドレス |  | アスタナ丘の上の基地 (base on the hill in Astana) |
+| ネクロマンサー | Warlok | 3,800 | 650 |  | デスサイズ, ファントムドレス |  | アスタナ丘の上の基地 (base on the hill in Astana) |
 | ガンガンヘッド | Gonger | 1,100 | 130 | wind | 不死の果実, 命のかけら | あいうち | アスタナ丘の上の基地 (base on the hill in Astana) |
 | ギデオンアーマー | BttlSuit | 1,800 | 280 |  | ブレインスタン, ギデオンスーツ | 気合ため (Focus), ワイルドスイング (Wild Swing) | アスタナ丘の上の基地 (base on the hill in Astana) |
 | キンバエ | Gold Fly | 400 | 1,200 |  | 必殺の果実, 毒消し | かみつき (Snap), 毒撃 (Chlorine) | アスタナ丘の上の基地 (base on the hill in Astana) |
@@ -623,8 +623,8 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | ボルトシャーマン | BoltMage | 900 | 230 |  | まがったネジ, さんかくぼうし |  | ダンの関南の? (? south of the checkpoint) |
 | ディムキン | Poppy | 1,600 | 300 |  | けんこうの果実, 知力の種 | 呪縛 | ババデルのいる山小屋への分疑点の？ (? on the way to the mountain hut of Bunyan) |
 | ビルバオ | Bilbao | 2,800 | 230 |  | マンモにく, プロテイン | あばれる (Blitz) | ヨギ火山 (Mt. Yogy) |
-| マントル |  | changes | changes | water | マグマのよろい, 必殺の炎 | パム (Burn) | ヨギ火山 (Mt. Yogy) |
-| カイン |  | changes | changes |  | 地雷玉, 純元気玉 | マジックボール (Magic Ball) | ヨギ火山 (Mt. Yogy) |
+| マントル | Lavoid | changes | changes | water | マグマのよろい, 必殺の炎 | パム (Burn) | ヨギ火山 (Mt. Yogy) |
+| カイン | Cairn | changes | changes |  | 地雷玉, 純元気玉 | マジックボール (Magic Ball) | ヨギ火山 (Mt. Yogy) |
 | ブラックグミ | BlackGoo * | 3,200 | 500 |  | シャドウミックス, デスおじや | 黒の炎 | ヨギ火山 (Mt. Yogy) |
 | シャドウ | Shadow | 1,500 | 400 |  | パリ‐の果実, しこみドス | ねらいうち (Target), 滅殺 (Disembowel) | ほこら (shrine) |
 | スカベンジャー | Scavengr | 2,500 | 220 | earth | 元気玉, 純元気玉 |  | 帝都中心部 (middle of Chedo) |
@@ -633,7 +633,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | カゲバシリ | Chingol | 2,300 | 380 |  | つまようじ, スニークシューズ | シャドウウォーク | 皇城 (imperial castle) |
 | ホシヨミ | StarGazr | 2,200 | 800 |  | 知力の種, シャーマンリング | 魔法ため (Concentrate) | 皇城 (imperial castle) |
 | カロン | Karon | 3,000 | 800 |  | デスサイズ, スターライト | 呪縛, みだれうち | 皇城 (imperial castle) |
-| アクィ |  | 4,500 | 20 | wind, holy | パワーフード, プロテイン | ネバネバ (Molasses), かみつき (Snap), ソードブレイカー (Swordbreaker) | 皇城 (imperial castle) |
+| アクィ | Shade | 4,500 | 20 | wind, holy | パワーフード, プロテイン | ネバネバ (Molasses), かみつき (Snap), ソードブレイカー (Swordbreaker) | 皇城 (imperial castle) |
 | オロチ | Orochi | 2,500 | 380 |  | 純元気玉, イノチノバングル |  | 皇城 (imperial castle) |
 | バシュラ | Horseman | 3,500 | 400 |  | 斬馬刀, ミストアーマー | 3連撃 (Triple Blow) | 皇城 (imperial castle) |
 | こどもグミ | Baby Goo | 1,700 | 300 |  | リンゴ, とがったえだ | パム (Burn) | 皇城 (imperial castle) |
@@ -645,7 +645,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | タクヒ | Quisit | 1,200 | 90 | wind | ストロー, まどわずのかぶと |  | 皇城地下 (below the imperial castle) |
 | フウインシ | Warder | 3,000 | 400 |  | 天使のむねあて, スピリットリング | 魔法ため (Concentrate) | 皇城地下 (below the imperial castle) |
 | ミズチ | FireWing | 1,800 | 150 | fire, wind | ひょうがのかけら, ガラスのくつ |  | 皇城地下 (below the imperial castle) |
-| アームストロング |  | 12,000 |  |  | 力の果実, 方天ガゲキ | マスイ (Knock Out), くうきうち (Spirit Blast) | 皇城地下 (below the imperial castle) |
+| アームストロング | Titan | 12,000 |  |  | 力の果実, 方天ガゲキ | マスイ (Knock Out), くうきうち (Spirit Blast) | 皇城地下 (below the imperial castle) |
 
 The source gives the numbers 50 and 30 in the item fields of カウントグミ (GooCount), which is the same as its experience and zenny, so its items are left out here. The two lists differ in five places: the Mage Goo has 12 experience and 11 zenny in the English list, the MaskCrab 160 zenny, the MorphGoo 300 zenny, the BlackGoo 550 zenny and the Mimic 1,000 experience and 500 zenny.
 
@@ -690,7 +690,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | リビングアーマー (Armor), ギデオンアーマー (BttlSuit) | The thick armor lets almost no damage through until it cracks |
 | サンドスクラッチ (Sandclaw), スイミングラブ (Krabby), しをまねき (SaltClaw) | The big claw stops the damage until it is gone |
 | ハチ (BeeTroop), ファイアクイーン (FireAnt) | The shield stops the damage until it breaks |
-| サイクロプス (Cyclops), アームストロング | The huge club stops the damage. When it breaks, the attacks, the values and the experience change |
+| サイクロプス (Cyclops), アームストロング (Titan) | The huge club stops the damage. When it breaks, the attacks, the values and the experience change |
 | The nut soldiers of 黄金平野 (Golden Plains), the bolt soldiers of 運河 (the canal) | They dodge almost every physical attack. Magic hits |
 | バンデット (Bandit), シャドウ (Shadow) | They dodge almost everything too. シャドウ soon runs away |
 | ウド (Wyd) | A fire attack turns it into a ファイアウド (Firewyd). A ファイアウド does the same to ウド on its own side, with パダーマ (Fireblast) |

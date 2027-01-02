@@ -268,6 +268,8 @@ These are the results of players, not limits read from the game. We have not tri
 | 137 hits, and 144 when アースラ (Ursula) and リュウ (Ryu) attack again after the combo | bof4.kouryaku.red |
 | 147 hits | What GAME大宝庫 takes to be the limit, with every possible extra hit after the combo |
 
+**An early one.** セブンスセンス (Celerity), then two spells that heal or help the whole party, such as two of リフラル (Vitalize). The [enemy guide of ZC Liu](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_7.txt) and a [combo guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_16.txt) both get up to 70 hits from it, as many as クランク (Kryrik) asks for. セブンスセンス (Celerity) works only once in three hours.
+
 **Damage.** The author of GAME大宝庫 reached 890,603 in one combo. It ends with 散烈拳 and then 逆転撃 (Reversal) from アースラ (Ursula), who has 1 HP and the 神火飛矢 (Mortar). Before that, ニーナ (Nina) uses あぶら (Douse) on all six モクジン (Trean), one in each turn. They cure status problems each turn, but the weakness to fire from あぶら stays. Used on all of them in one combo, あぶら did nothing.
 
 **For one big hit** the same site uses リュウ (Ryu) with the ドラゴンブレード (Dragon Blade) on a めだまグミ (Eye Goo):

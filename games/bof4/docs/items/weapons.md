@@ -105,9 +105,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-gear-sages-staff -->
 
 <!-- illustration:bof4-pu2014-16686-00-in-41432-japanese -->
-![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+![ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
 
-*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"*
+*ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
 <!-- /illustration:bof4-pu2014-16686-00-in-41432-japanese -->
@@ -148,7 +148,7 @@ Clubs are for クレイ (Cray).
 | ボーンスパッド | Crusher | 86 | 8 |  | Shop in コウシア村 (Koshka) |
 | ギガンテス | Giant Club | 99 | 16 | Can stun | Fish trade in チクア村 (Chiqua) |
 | デスペラード | Cudgel | 115 | 10 |  | Shop in 帝都 (Chedo) |
-| 方天ガゲキ | Earthbreaker | 126 | 12 | Earth. Used as an item it casts ブレダ (Stone Pillar) | Left by アームストロング |
+| 方天ガゲキ | Earthbreaker | 126 | 12 | Earth. Used as an item it casts ブレダ (Stone Pillar) | Left by アームストロング (Titan) |
 | にゃんにゃんぼう | Linked Pole | 133 | 8 | Stronger against stronger enemies | Stamp cards at a マニーロ屋 (Manillo shop) |
 | あばれんぼう | Nunchaku | 145 | 8 | Hits 10% less often, critical hits +5% | Left by モクジン (Trean) |
 
@@ -241,7 +241,7 @@ The game says that this pole is stronger against stronger enemies. pu2014 measur
 | めだまグミ (Eye Goo) | 0.7 times |
 | モクジン (Trean) | 0.76 times |
 | ペイルライダー (the Rider) | 1.18 times |
-| アームストロング | 1.2 times |
+| アームストロング (Titan) | 1.2 times |
 | サイクロプス (Cyclops) | 1.24 times |
 
 Each figure is the average of about ten hits; only めだまグミ (Eye Goo) was tried once. pu2014 concludes that the pole stays far behind weapons that hit twice. Source: [pu2014](https://ameblo.jp/pu2014/entry-12232816686.html).

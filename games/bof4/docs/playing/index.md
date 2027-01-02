@@ -728,13 +728,15 @@ These orders of skills give special combos:
 
 | Order | Result | Hits | Added effect |
 | --- | --- | --- | --- |
-| Any skill, earth magic, 火炎 | スーパーノヴァ | All enemies | Confusion |
-| Any skill, water magic, 波土破 | カタストロフ | All enemies | Poison |
-| Any skill, fire magic, 牙流風 | テラブレイク | All enemies | Stun |
-| Fire, wind, physical skill of Nina | 火の鳥 | One enemy | |
-| Water, earth, physical skill of Cray | ワータイガー | One enemy | |
-| Earth, fire, physical skill of Ursula | 反射打ち | All enemies | |
-| Wind, water, physical skill of Scias | 夢氷絶命剣 | One enemy | Death |
+| Any skill, earth magic, 火炎 | スーパーノヴァ (Supernova) | All enemies | Confusion |
+| Any skill, water magic, 波土破 | カタストロフ (Catastrophe) | All enemies | Poison |
+| Any skill, fire magic, 牙流風 | テラブレイク (Earthbreaker) | All enemies | Stun |
+| Fire, wind, physical skill of Nina | 火の鳥 (Phoenix) | One enemy | |
+| Water, earth, physical skill of Cray | ワータイガー (Mudslide) | One enemy | |
+| Earth, fire, physical skill of Ursula | 反射打ち (Reflect) | All enemies | |
+| Wind, water, physical skill of Scias | 夢氷絶命剣 (Ice Sword) | One enemy | Death |
+
+The English names are matched by the order and the added effect with an [English guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_19.txt). That guide has one more: Mjollnir, from wind, water and the strongest water spell of a dragon. It cannot be made in a normal game. No dragon form of リュウ (Ryu) has that spell, and フォウル (Fou-Lu) has nobody to begin the combo. Another writer [made it with a cheat device](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_18.txt): one hit, no added effect and about half the damage of バルハラー (Thunderstorm).
 
 Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry27.html).
 

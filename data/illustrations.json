@@ -155677,8 +155677,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
     "width": 620,
     "height": 413,
-    "alt": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
-    "caption": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
+    "alt": "ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
+    "caption": "ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
     "topics": [
@@ -162618,8 +162618,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
     "width": 620,
     "height": 413,
-    "alt": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
-    "caption": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
+    "alt": "ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
+    "caption": "ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
     "topics": [
@@ -162824,8 +162824,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-12232816686.html",
     "width": 620,
     "height": 413,
-    "alt": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
-    "caption": "ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
+    "alt": "ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
+    "caption": "ネクロマンサー (Warlok), an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: \"You got 2,130 zenny and items!\"",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); pu2014 (BOF4_10_クリア後_にゃんにゃんぼう).",
     "topics": [
@@ -194432,6 +194432,260 @@
     "subjects": [
       "Tracker",
       "Kokon Horay"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rpgfan-enemy-data-in-41246-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41246",
+    "title": "Enemy data display",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0223.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 181,
+    "height": 131,
+    "alt": "The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure. The text: \"It belongs to the goo family and has cute eyes. It has no grit, and it rests if you leave it alone.\"",
+    "caption": "The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure. The text: \"It belongs to the goo family and has cute eyes. It has no grit, and it rests if you leave it alone.\"",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "enemies",
+      "menus"
+    ],
+    "subjects": [
+      "めだまグミ",
+      "Treasure"
+    ],
+    "language": "japanese",
+    "scene": "bof4-rpgfan-enemy-data-in-41246-english"
+  },
+  {
+    "id": "bof4-rpgfan-enemy-data-in-41246-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41246",
+    "title": "Eye Goo data",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/3-Breath_of_Fire_IV_00134.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2003/",
+    "width": 640,
+    "height": 480,
+    "alt": "The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.",
+    "caption": "The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "menus"
+    ],
+    "subjects": [
+      "Eye Goo",
+      "Rest"
+    ],
+    "language": "english",
+    "scene": "bof4-rpgfan-enemy-data-in-41246-english"
+  },
+  {
+    "id": "bof4-monster-cyclops-in-41247",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41247",
+    "title": "Cyclops in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/18-Breath_of_Fire_IV_01610.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2031/",
+    "width": 640,
+    "height": 480,
+    "alt": "A サイクロプス (Cyclops) with its club faces フォウル (Fou-Lu) alone.",
+    "caption": "A サイクロプス (Cyclops) with its club faces フォウル (Fou-Lu) alone.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Cyclops"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-learn-goocount-in-41247",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41247",
+    "title": "カウントグミ counts the hits",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/16-Breath_of_Fire_IV_00853.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
+    "width": 640,
+    "height": 480,
+    "alt": "カウントグミ (GooCount) has counted something at 水道橋 (the aqueduct), before リュウ (Ryu), クレイ (Cray) and マスター (Ershin). A long combo in the first turn makes it stronger.",
+    "caption": "カウントグミ (GooCount) has counted something at 水道橋 (the aqueduct), before リュウ (Ryu), クレイ (Cray) and マスター (Ershin). A long combo in the first turn makes it stronger.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "カウントグミ",
+      "GooCount",
+      "水道橋",
+      "Aqueduct",
+      "リュウ",
+      "クレイ",
+      "マスター"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-mage-goo-in-41247",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41247",
+    "title": "Mage Goo in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/7-Breath_of_Fire_IV_00286.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "A メイジグミ (Mage Goo) between two darker Goos in the 砂船の谷 (Sandflier Valley). Its skill Burn can be learned.",
+    "caption": "A メイジグミ (Mage Goo) between two darker Goos in the 砂船の谷 (Sandflier Valley). Its skill Burn can be learned.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Mage Goo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steam-titan-in-41248",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41248",
+    "title": "Titan and Shade",
+    "kind": "screenshot",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/0cc2c1d9b92057f5cb08b0f2f3890d562c9aa25f/ss_0cc2c1d9b92057f5cb08b0f2f3890d562c9aa25f.1920x1080.jpg",
+    "sourcePage": "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Ryu, Nina and Cray fight a Titan and a Shade on the lower floors of the castle near the end of the game.",
+    "caption": "Ryu, Nina and Cray fight a Titan and a Shade on the lower floors of the castle near the end of the game.",
+    "version": "Official Windows version on Steam",
+    "credit": "Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Titan",
+      "Shade",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-blackgoo-in-41248",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41248",
+    "title": "BlackGoo in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2027/38-Breath_of_Fire_IV_01461.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2027/",
+    "width": 640,
+    "height": 480,
+    "alt": "Two ブラックグミ (BlackGoo). They choose their spells by the weak point of the opponent.",
+    "caption": "Two ブラックグミ (BlackGoo). They choose their spells by the weak point of the opponent.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "BlackGoo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-chopam-in-41248",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41248",
+    "title": "Chopam in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/4-Breath_of_Fire_IV_02331.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "caption": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Chopam"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-goldgang-in-41248",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/enemy-behavior.md",
+    "section": "41248",
+    "title": "GoldGang in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/7-Breath_of_Fire_IV_02278.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "The きんのたまご (GoldGang) hide in the crowd of the Egg Gang. A physical attack halves the money.",
+    "caption": "The きんのたまご (GoldGang) hide in the crowd of the Egg Gang. A physical attack halves the money.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "GoldGang",
+      "Egg Gang"
     ],
     "language": "english"
   }

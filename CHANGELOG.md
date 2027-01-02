@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.271 - 2027-01-02
+
+- Added a page on how enemies behave to Breath of Fire IV, with HP, resistances and tricks for more experience, and filled in the English names of 5 enemies and 7 combo spells.
+
 ## 0.3.270 - 2027-01-02
 
 - Added a page on repeat runs for experience and items to Breath of Fire V, and filled in missing English names of 8 items and of the enemies on the floors of Kokon Horay.

@@ -89,6 +89,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Keys, stones, charms and treasures, with their Japanese names | [Key items](items/key-items.md) |
 | What every town sells and for how much | [Shops](items/shops.md) |
 | Ordinary monsters with experience, zenny, weak points, items and skills | [Monsters](combat/monsters.md) |
+| HP and resistances of enemies, tricks for more experience and how to fight them | [How enemies behave](combat/enemy-behavior.md) |
 | Bosses in story order, with places and pictures | [Bosses](bosses/index.md) |
 | A plan for every boss at a low level, with what the last bosses do in each turn | [Beating only the bosses](bosses/bosses-only.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |

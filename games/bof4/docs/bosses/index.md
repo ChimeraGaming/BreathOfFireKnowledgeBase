@@ -588,7 +588,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | Enemy | HP | Place | What to know |
 | --- | --- | --- | --- |
 | チョパムプレート (Chopam) | 10,000 | 皇帝墓所 | Nothing hurts it on turns 1 and 2. It can be hurt on turn 3 and flees on turn 4. マスドライバー can be stolen, and it drops チョパムプレート. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry10.html). |
-| マントル | 3,200 | ヨギ火山 | Each fire attack raises its maximum HP by 20% and its EXP by 50%. Half of its HP comes back each turn. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry12.html). |
+| マントル (Lavoid) | 3,200 | ヨギ火山 | Each fire attack raises its maximum HP by 20% and its EXP by 50%. Half of its HP comes back each turn. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry12.html). |
 | モクヅン | 30,000 | 捨てられた町 | It gets 15,000 HP back each turn. The page lists no skills for it. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry13.html). |
 | モクジン | 60,000 | 捨てられた町 | It gets 30,000 HP back each turn and strikes back at normal attacks. It drops あばれんぼう. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry13.html). |
 | グミオウ (Goo King) | 15,000 | 皇城, first floor | It normally flees. If its リンゴ is stolen it gets angry, stays and uses strong magic. It drops グミ王の剣. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry8.html). |
