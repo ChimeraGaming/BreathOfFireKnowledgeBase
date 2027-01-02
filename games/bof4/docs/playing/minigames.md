@@ -314,8 +314,12 @@ Official Windows version on Steam. Capcom (game imagery); Steam (store page and 
 
 **The bonus in the storeroom.** Put the things at the four corners around the sign, as in the drawing of GAME大宝庫, for another 1,000 points. Until all of them are in place you can walk out and start again.
 
+**Points on the sandflier.** Each of the six courses pays 4,000 points, 24,000 in all, and 6,000 for a ride of 30 seconds or less, writes Billy Lee. Take every jump, turn the directional buttons in the air, and brake just before a bend.
+
+**Points on the raft.** A bag is worth 20 points, a large one 100, and each part of the raft that is left at the end 20 more.
+
 **Growing the dragons fast.** bof4.kouryaku.red names two more ways. The place where the chickens were caught pays up to 690 points each time. The sandflier race alone is good for about 20,000 points, but a ride counts only when both its time and its score are new records. Fights add a few points too.
 
-Sources: [GAME大宝庫, minigames](https://game.daihouko.com/bof/4/bof4.minigame.htm) and [bof4.kouryaku.red](https://bof4.kouryaku.red/entry37.html).
+Sources: [GAME大宝庫, minigames](https://game.daihouko.com/bof/4/bof4.minigame.htm), [bof4.kouryaku.red](https://bof4.kouryaku.red/entry37.html) and the [guide of Billy Lee](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_17.txt).
 
 [Playing the Game](index.md) | [Fishing](../fishing/index.md) | [Key items](../items/key-items.md) | [Master index](../master-index.md)

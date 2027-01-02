@@ -6785,6 +6785,12 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: Punk | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/) |
 | Breath of Fire IV: The Nameless One | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/) |
 | Breath of Fire IV: Sa Ryong | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/) |
+| Breath of Fire IV: 千人斬り (Slayer) in the weapon list | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html) |
+| Breath of Fire IV: タイラント | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html) |
+| Breath of Fire IV: Tyrant | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2052/) |
+| Breath of Fire IV: セント | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html) |
+| Breath of Fire IV: Marl Glebe | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/) |
+| Breath of Fire IV: The fight with セント | Japanese version; release not stated | Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは). [Source](https://www.asa-mushi.net/entry/2019/01/25/170544) |
 <!-- illustrations:end -->
 
 ## Record details

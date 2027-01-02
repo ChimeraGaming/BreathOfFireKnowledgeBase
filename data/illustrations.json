@@ -195501,5 +195501,196 @@
       "Cray"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-22389-02-in-41477",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41477",
+    "title": "千人斬り (Slayer) in the weapon list",
+    "imageUrl": "https://stat.ameba.jp/user_images/20170108/00/pu2014/e1/68/j/o0620041313840399906.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12236022389.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.",
+    "caption": "The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_12_クリア後_千人斬り).",
+    "topics": [
+      "equipment",
+      "menus"
+    ],
+    "subjects": [
+      "千人斬り"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-boss-tyrant-in-41318-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41318",
+    "title": "タイラント",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm3_8yJEm-8UJDk4Ahh9ujV8KkUBuWulydEjAAKafdjBFtXcxsPF2MFOTXUDy-rXMNEp293sgC99pSmymWeK8LCDVKxXj7cDGe_E2ly_zNF5OxE0dzZGTuE5cLZeJu3gVYz4-pDoghoOAj/s800/BoF4-149.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-26.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "caption": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "タイラント"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-tyrant-in-41318-english"
+  },
+  {
+    "id": "bof4-boss-tyrant-in-41318-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41318",
+    "title": "Tyrant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/28-Breath_of_Fire_IV_02789.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.",
+    "caption": "Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Tyrant",
+      "Fou-Lu",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Ershin",
+      "Ursula",
+      "Scias",
+      "タイラント"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-tyrant-in-41318-english"
+  },
+  {
+    "id": "bof4-boss-marl-glebe-in-41318-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41318",
+    "title": "セント",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2gmInoSBytFDkQVgV4I-FQlxEFolmEHZ9Bymn4S6Xhi1nx2kWfG3SVXuGx6w-IiBida96X-mK5aajQTM2uHaO-1ibJc7MD3zqWZlzjVhnLTfnjtpLfzhtGNK8EcpQxc4PxeM6g50ENxuO/s800/BoF4-110.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-20.html",
+    "width": 800,
+    "height": 600,
+    "alt": "セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).",
+    "caption": "セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "セント",
+      "リュウ",
+      "ニーナ",
+      "マスター",
+      "火の山島"
+    ],
+    "language": "japanese",
+    "scene": "bof4-boss-marl-glebe-in-41318-english"
+  },
+  {
+    "id": "bof4-boss-marl-glebe-in-41318-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41318",
+    "title": "Marl Glebe",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/19-Breath_of_Fire_IV_01955.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2037/",
+    "width": 640,
+    "height": 480,
+    "alt": "Marl Glebe asks Ryu, Nina and Ershin for a sacrifice, in the cave on the Island of Fire.",
+    "caption": "Marl Glebe asks Ryu, Nina and Ershin for a sacrifice, in the cave on the Island of Fire.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Marl Glebe",
+      "Island of Fire",
+      "Ryu",
+      "Nina",
+      "Ershin",
+      "セント"
+    ],
+    "language": "english",
+    "scene": "bof4-boss-marl-glebe-in-41318-english"
+  },
+  {
+    "id": "bof4-asamushi-marl-glebe-fight-in-41318",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41318",
+    "title": "The fight with セント",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190124/20190124195718.jpg",
+    "sourcePage": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "width": 1023,
+    "height": 587,
+    "alt": "The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.",
+    "caption": "The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "セント",
+      "Marl Glebe",
+      "エルモ",
+      "リュウ",
+      "Ryu",
+      "クレイ",
+      "Cray",
+      "マスター",
+      "Ershin"
+    ],
+    "language": "japanese"
   }
 ]

@@ -195,6 +195,79 @@ Two いさな (Whale) make 128 points. That is the most fruits, eight, and nothi
 
 The points, groups and steps of Desmond Xie agree with [the rules read from the program](index.md#41803).
 
+## [41850] What the musicians play
+
+These are the names of the pieces in the English version, as [an English guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_2.txt) lists them. Not all are there from the start: a higher culture level and a faerie with more style bring more of them, writes [Dalez](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_19.txt).
+
+| Piece | Where it is heard |
+| --- | --- |
+| Walkabout | World map |
+| By The Numbers, Bastard Sword | Battles and bosses on the eastern continent |
+| Fighters, Battling Gods | Battles and bosses on the western continent |
+| Bring Home A Win, Take The Money And Run | After a battle is won |
+| Desert Town | サライの町 (Sarai) |
+| The Sound Of Money | マーロック (Marlok) |
+| Macho Man | カーン (Kahn) |
+| Seeing Is Believing | The dragons |
+| Turismo | The sandflier |
+| 1-2-3 1-2-3 | Fishing |
+| Samba | While a fish is being reeled in |
+| Today's Catch | After a fish is caught |
+| A Whopper Of A Tale | After a fish of record size |
+| Faeries | The faerie village |
+| Seagulls | シューク (Shikk) |
+| Sailing The Seven Seas | The voyage by ship |
+| Pabupabu, Pukapuka | パブパブ (Pabpab) |
+| Game Over | The party has fallen |
+
+The guide does not say where these are heard: Starlight Run, Slow Tension, Endings and Beginnings, Trouble Ahead, Ephemeral, The First Emperor, Round And Round, Under Pressure, Another Working Day, All Mixed Up, Poisoned Air, Truth And Fiction, Watch Your Step, Darkness, Traveling Merchant, Brave Heart, Requiem, Shepherds, Free Fall, Neverending Rain, Tree Spirits, Song Of The Plains, Thousand Winds, A Distant Land, Hills And Streams, The Sun And The Moon, Prayer, Unwavering Courage, The Curse, Replay, For the Princess, Divine Danger.
+
+A second musician sings the four songs from 夕焼けの崖 (the cliff at sunset): Whirlpool, Islands Everywhere, Floating and The Endless. See [The songs at 夕焼けの崖](../story/journey.md#42419).
+
+The names of the battle pieces and of the dragon piece come from the [Dragon Handbook](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_18.txt).
+
+## [41851] What the painters show
+
+The painters have 23 pictures by the artists of Capcom. This list joins what [two](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_2.txt) [guides](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_17.txt) see in them, and both are unsure about some.
+
+| No. | Picture |
+| ---: | --- |
+| 1 | リュウ (Ryu) sitting on a tree stump |
+| 2 | ニーナ (Nina), with the crest of ウインディア (Wyndia) behind her |
+| 3 | 砂竜 (Sa Ryong, the Sand Dragon) jumps out of the sand beside a sandflier |
+| 4 | クレイ (Cray) and some フーレン (Woren) |
+| 5 | The party, the singer at the cliff and 泥竜 (Ni Ryong, the Mud Dragon) |
+| 6 | マスター (Ershin) and the others who clear the Hex |
+| 7 | The party in the gondola, with 風竜 (P'ung Ryong, the Wind Dragon) |
+| 8 | サイアス (Scias) in front of the Tower of Wind |
+| 9 | リュウ (Ryu) and sketches of his sword |
+| 10 | Sketches of ちゅんサン (Sparrow) |
+| 11 | Sketches of townspeople |
+| 12 | Sketches of サイアス (Scias) |
+| 13 | Sketches of a boss. One guide thinks of イメカフ (Ymechaf), the other of the one in armor at the end of chapter 2 |
+| 14 | Sketches of a large monster |
+| 15 | Townspeople. One guide asks if ニーナ (Nina) is among them |
+| 16 | A man with a big sword. The other guide sees ウォリア or ナイト, a dragon form, in it |
+| 17 | A woman of the フーレン |
+| 18 | A マニーロ (Manillo) |
+| 19 | A whale |
+| 20, 21 | The child in whose body ディース (Deis) was called |
+| 22 | The dragons together |
+| 23 | A large monster, one of the bosses |
+
+## [41852] Extras of the insurance
+
+The contract takes 8% of the zenny and lasts about three hours, writes [Billy Lee](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_17.txt). When all six have fallen, the game asks whether to use it. Then the battle starts again with everybody up, but all except the last one standing have a lower maximum of HP. Each use raises the level of the shop and opens an extra:
+
+| Level | Extra | What it adds | More zenny taken |
+| ---: | --- | --- | ---: |
+| 1 | Health | A 元気玉 (Vitamin) for the party | 1% |
+| 2 | Retreat | The party leaves the battle | 2% |
+| 5 | AP | All AP | 3% |
+| 8 | Dragon | The dragons are restored | 3% |
+
+Whoever has little zenny loses little. The writer buys costly arms first and sells them again when money is needed.
+
 ## [41849] Sources
 
 - [Breath of Fire IV walkthrough by Desmond Xie](https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html) at DLH: births, houses, hunting and crops.

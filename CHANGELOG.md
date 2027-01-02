@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.276 - 2027-01-02
+
+- Added to Breath of Fire IV: weapons with a hidden strength, the music and the pictures of the faerie village, the extras of the insurance, more tips for the bosses, and the points of the sandflier and the raft.
+
 ## 0.3.275 - 2027-01-02
 
 - Added how strong each dragon form is, how to use the dragons, and what the seven called dragons look like, to Breath of Fire IV.

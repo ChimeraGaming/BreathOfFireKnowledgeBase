@@ -6,7 +6,7 @@ The tables follow GAME大宝庫 ([swords](http://game.daihouko.com/bof/4/bof4.bu
 
 The two lists give another attack for スクラマサクス (Scramasax: 113 in the Japanese list, 13 in the English one), クレイモア (Claymore: 58 in the Japanese list, 56 in the English one), 皇帝の剣 (Royal Sword: 86 in the Japanese list, 96 in the English one). The tables use the English numbers there. The Japanese guide writes 刹那覇王剣 for 羅刹覇王剣. The name here is the one the game shows.
 
-Contents: [swords](#41431), [staffs](#41432), [clubs](#41433), [guns](#41434), [fists and others](#41435).
+Contents: [swords](#41431), [staffs](#41432), [clubs](#41433), [guns](#41434), [fists and others](#41435), [weapons with a hidden strength](#41477).
 
 ## [41431] Swords
 
@@ -83,7 +83,7 @@ Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Upda
 | フェザーソード | FeatherSword | 88 | 1 |  | Ryu, Scias | Shop in コウシア村 (Koshka) |
 | 邪剣ティルヴィング | Cursed Sword | 90 | 16 | Damage depends on the HP left. HP fall at the end of each turn | Ryu | Left by ペイルライダー (Rider) |
 | アセンシオン | Ascension | 95 | 6 | Holy, critical hits +5% | Ryu, Scias | Chest in 皇城 (imperial castle) |
-| 皇帝の剣 | Royal Sword | 96 | 6 | Holy, +1 hit. Used as an item it casts レクタ (Drain) | Ryu | Stolen from an enemy the guide does not name |
+| 皇帝の剣 | Royal Sword | 96 | 6 | Holy, +1 hit. Used as an item it casts レクタ (Drain) | Ryu | Stolen from スピリチュアル (Astral) in the last fight |
 | ダマスカスソード | DamascusSwd | 104 | 5 |  | Ryu, Scias | Shop in アスタナ (Astana) in the last chapter |
 | バルバロッサ | Barbarossa | 112 | 8 |  | Ryu, Scias | Shop in 帝都 (Chedo) |
 | 斬馬刀 | Cleaver | 119 | 10 | More damage to dragons | Scias | Left by バシュラ (Horseman) |
@@ -245,5 +245,26 @@ The game says that this pole is stronger against stronger enemies. pu2014 measur
 | サイクロプス (Cyclops) | 1.24 times |
 
 Each figure is the average of about ten hits; only めだまグミ (Eye Goo) was tried once. pu2014 concludes that the pole stays far behind weapons that hit twice. Source: [pu2014](https://ameblo.jp/pu2014/entry-12232816686.html).
+## [41477] Weapons with a hidden strength
+
+Some weapons do more than the equipment screen shows. Billy Lee explains how in an [English guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_17.txt) of 2001. We have not checked the numbers in the program.
+
+<!-- illustration:bof4-pu2014-22389-02-in-41477 -->
+![The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.](https://stat.ameba.jp/user_images/20170108/00/pu2014/e1/68/j/o0620041313840399906.jpg)
+
+*The weapon list of サイアス (Scias) at level 51. 千人斬り (Slayer) has attack 80 and weight 4, hits once more and sometimes strikes a friend.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
+<!-- /illustration:bof4-pu2014-22389-02-in-41477 -->
+
+- **羅刹覇王剣 (Render):** the real attack is 50 plus one twentieth of the number of battles fought. After 3,360 battles that makes 218. Against enemies that absorb water, give サイアス (Scias) a skill of another element, such as 烈火撃 (Flame Strike). [pu2014 measured](../combat/combos.md#41287) a smaller bonus after 800 battles.
+- **邪剣ティルヴィング (Cursed Sword):** it takes 6% of the HP that リュウ (Ryu) has left at the end of each turn. It also adds a part of his attack once more, as large as the part of his HP that is left. With 867 of 1,000 HP and 300 attack, that adds 260 and makes 560. With full HP the attack doubles, and it can pass the limit of 999.
+- **スライサー (Slicer):** ignores the defense of the enemy, so it hurts the last boss as much as a キャップ (Cap).
+- **千人斬り (Slayer):** gives back a tenth of the damage it does as HP. A skill such as シャドウウォーク (Shadowwalk) keeps it from hitting a friend.
+- **サビた刀 (Rusted Sword):** becomes the 千人斬り fastest with 散烈拳 (Tiger Fist) and ババデル (Bunyan) as master, against the groups of six キャップ in the desert near the dam. レイ and ティーポ give another one afterwards, so this can be repeated.
+- **Two hits** are worth more than they look. By the writer's example, スクラマサクス (Scramasax) with attack 13 does 500 to 600 damage in its two hits, where a sword with attack 28 does 350 to 400.
+
+**Strong and weak elements.** A weapon does about two and a half times the damage to an enemy that is weak to its element, and about a quarter to one that is strong against it.
+
 
 [Body armor](armor.md) | [Helmets, boots and accessories](accessories.md) | [Shops](shops.md) | [Items and crafting](index.md) | [Master index](../master-index.md)

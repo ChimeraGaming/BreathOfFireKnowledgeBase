@@ -194,5 +194,64 @@ This list is from the same days, and is meant for the last bosses.
 Two other ideas on the blog were not carried out there: [ニーナ (Nina) alone against every boss](https://aaaar.hatenadiary.org/entry/20090329/p1), and a party without ニーナ (Nina) and アースラ (Ursula).
 
 Source: [how to raise the heroes, and items](https://aaaar.hatenadiary.org/entry/20080722/p1).
+## [41318] Tips from an English boss guide
+
+Jeroen Broks wrote down what worked, in a [boss guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_14.txt) of 2001. These tips are not in the tables above.
+
+<!-- illustration:bof4-boss-tyrant-in-41318-japanese -->
+![The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm3_8yJEm-8UJDk4Ahh9ujV8KkUBuWulydEjAAKafdjBFtXcxsPF2MFOTXUDy-rXMNEp293sgC99pSmymWeK8LCDVKxXj7cDGe_E2ly_zNF5OxE0dzZGTuE5cLZeJu3gVYz4-pDoghoOAj/s800/BoF4-149.jpg)
+
+*The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html).
+<!-- /illustration:bof4-boss-tyrant-in-41318-japanese -->
+
+<!-- illustration:bof4-boss-tyrant-in-41318-english -->
+![Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.](https://lparchive.org/Breath-of-Fire-IV/Update%2052/28-Breath_of_Fire_IV_02789.jpg)
+
+*Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2052/).
+<!-- /illustration:bof4-boss-tyrant-in-41318-english -->
+
+<!-- illustration:bof4-boss-marl-glebe-in-41318-japanese -->
+![セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2gmInoSBytFDkQVgV4I-FQlxEFolmEHZ9Bymn4S6Xhi1nx2kWfG3SVXuGx6w-IiBida96X-mK5aajQTM2uHaO-1ibJc7MD3zqWZlzjVhnLTfnjtpLfzhtGNK8EcpQxc4PxeM6g50ENxuO/s800/BoF4-110.jpg)
+
+*セント (Marl Glebe) asks リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) if they have brought an offering to the god, in the cave on 火の山島 (Island of Fire).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
+<!-- /illustration:bof4-boss-marl-glebe-in-41318-japanese -->
+
+<!-- illustration:bof4-boss-marl-glebe-in-41318-english -->
+![Marl Glebe asks Ryu, Nina and Ershin for a sacrifice, in the cave on the Island of Fire.](https://lparchive.org/Breath-of-Fire-IV/Update%2037/19-Breath_of_Fire_IV_01955.jpg)
+
+*Marl Glebe asks Ryu, Nina and Ershin for a sacrifice, in the cave on the Island of Fire.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/).
+<!-- /illustration:bof4-boss-marl-glebe-in-41318-english -->
+
+<!-- illustration:bof4-asamushi-marl-glebe-fight-in-41318 -->
+![The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.](https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190124/20190124195718.jpg)
+
+*The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.*
+
+Japanese version; release not stated. Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは). [Source](https://www.asa-mushi.net/entry/2019/01/25/170544).
+<!-- /illustration:bof4-asamushi-marl-glebe-fight-in-41318 -->
+
+| Boss | Tip |
+| --- | --- |
+| The guards of ルディア (Ludia) castle | They have to fall in one turn. パム (Burn) from anybody but ニーナ (Nina), then シェーザ (Cyclone) from ニーナ (Nina), becomes ドメガ (Simoon) and is enough |
+| ゴロスキー (Grunt) A, B and C at the top of 風の塔 (the Tower of Wind), second fight | サイアス (Scias) helps, but the game moves him. Attacks on all targets hit him too, so use plain attacks, one man after the other |
+| Umadap, Azeus, Agiel and Yeleb, in the mind of マスター (Ershin) | Each gets 300 HP back in a turn. When one falls, the next one clockwise stops healing. Begin with the blue one, Agiel, then the brown, the red and the green one |
+| アイトー (Ight) in 捨てられた村 (the abandoned village) | Nothing can hurt it. The fight ends by itself once リュウ (Ryu) has fallen |
+| セント (Marl Glebe) | It calls two helpers whenever it is alone. Act after it: put the slowest hero in front and use magic on all enemies. The helpers are gone before their turn |
+| オンクー (Won-Qu) | Weak to fire. Keep ニーナ (Nina) and サイアス (Scias) behind, and bring only one of them forward to heal. Help only with skills for the whole party, as it takes all help away in one turn |
+| ドラゴニュート (Dragonne) | It heals faster than it can be hurt. The breath of any dragon form, used for some turns, stops that. Until then the others guard |
+| フォウル (Fou-Lu) alone against リュウ (Ryu) | Guard until he speaks of those who stand behind リュウ (Ryu). Then have all HP, as エバーホワイト (Whiteout) follows |
+| タイラント (Tyrant) | ダークパニッシュ (Dark Wave) gets weaker with the HP he loses. Call 樹竜 (Su Ryong) in the first turn, if リュウ (Ryu) is fast enough to act before it |
+| スピリチュアル (Astral) | Change into a dragon only in the second turn, as the first move leaves the front row with 1 HP. Weak to fire |
+
+**ヘテロアングラ (Angler)** in North Chamba has 19,000 HP by the [guide of Billy Lee](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_17.txt). A hero who guards can learn うそツキ (Feint), 毒撃 (Chlorine) and 呪爆 (Curse) from it. It is slow, so ニーナ (Nina) has time to heal.
+
 
 [Bosses](index.md) | [A plan for raising each hero](../playing/index.md#42316) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)
