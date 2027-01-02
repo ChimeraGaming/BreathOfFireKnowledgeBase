@@ -846,7 +846,24 @@ pu2014 made this plan. It is the view of one player, who writes that everybody h
 
 pu2014 beat ペイルライダー (the Rider) with five heroes at level 32 or 33 and クレイ (Cray) at level 23.
 
-Sources: pu2014, [how to raise the heroes](https://ameblo.jp/pu2014/entry-12232298809.html), [how to play](https://ameblo.jp/pu2014/entry-12232690031.html) and [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html).
+たくよ played it another way, for attack alone and almost without the dragon forms. リュウ (Ryu), ニーナ (Nina) and アースラ (Ursula) were the main party, and サイアス (Scias) came in later:
+
+| Hero | Masters | Skills |
+| --- | --- | --- |
+| リュウ (Ryu) | ウナ (Una), then カーン (Kahn) | おまじない (Charm), ダブルヒット (Double Blow), タクレマ (Transfer), シャドウウォーク (Shadowwalk) |
+| ニーナ (Nina) | ラウルフ (Rwolf) | 盗む (Steal), やすむ (Rest), 魔法ため (Concentrate) |
+| クレイ (Cray) | ウナ (Una), then カーン (Kahn) | ワイルドスイング (Wild Swing) |
+| マスター (Ershin) | ストル (Stoll) | 大防御 (Resist) |
+| サイアス (Scias) | ウナ (Una), then カーン (Kahn) | はいすいの陣 (Last Resort), 気合ため (Focus), オーガー斬り (Risky Blow) |
+| アースラ (Ursula) | ウナ (Una), then カーン (Kahn) | ぶんどり (Pilfer), おやすみなさい (Snooze), バトルソング (War Shout) |
+
+- **Money.** Do not worry when there is too little in サライの町 (Sarai). ストル (Stoll) wants all your money, so go to him right after buying the equipment in ウインディア (Wyndia).
+- **Stealing in a combo.** おまじない (Charm), ぬすむ (Steal) and ぶんどり (Pilfer) work more often when they are part of a combo.
+- **シャドウウォーク (Shadowwalk).** Learn it from ぐんたいコウモリ (Army Bat) in アジト (the hideout) instead of from ババデル (Bunyan). It takes 毒撃 (Chlorine), early in the story only, or 滅殺 (Disembowel).
+- **Equipment.** From 火の山島 (the Island of Fire) on, steal it or wait for drops instead of buying it.
+- **The Rider.** ギガート (Might) and バトルソング (War Shout) brought the attack to the limit. サイアス (Scias) used はいすいの陣 (Last Resort), and リュウ (Ryu) followed 気合ため (Focus) with シャドウウォーク and 斬光剣 (ShiningBlade). It was just enough. Stealing the 覇王のよろい (King's Armor) was fairly easy.
+
+Sources: [たくよ, ブレス オブ ファイアIV うつろわざるものをクリア](https://takuyo.blog.jp/archives/32345892.html); pu2014, [how to raise the heroes](https://ameblo.jp/pu2014/entry-12232298809.html), [how to play](https://ameblo.jp/pu2014/entry-12232690031.html) and [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html).
 
 
 ## [42317] Eighty kinds of items for ストル (Stoll)

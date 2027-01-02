@@ -268,6 +268,21 @@ These casts worked for the writers of bof4.kouryaku.red, nearly always with Tec.
 | バラムンディ (Barandy) | Lake spot 3 | かえるどの (Fat Frog), at the rock about 19 m in front of the pier |
 | ホーンドマリーナ (Spearfish) | Ocean spot 2 | Platinum Top or Dancer, as far as possible. Near the surface, because いさな (Whale) bites deeper down |
 
+たくよ, who cleared the game in 2025, names places for some more:
+
+| Fish | Place | Lure and cast |
+| --- | --- | --- |
+| あゆ (Sweetfish) | River spot 1 | The side away from the waterfall, easy |
+| ジャケ (Salmon) | River spot 2 | Around the pool below the waterfall |
+| ブルキャット (Bullcat) | River spot 3 | グラブ (Crab). By the water plants away from the waterfall, or better near the waterfall |
+| スタージョン (Sturgeon) | River spot 3 | グラブ (Crab), by the water plants away from the waterfall |
+| 火星だこ (MartianSquid) and ドラード (Dorado) | Lake spot 2 | A lure of the kind ワーム (Worm), from the middle of the pier to the water around the rock, at middle depth. The たけざお (Bamboo Rod) is enough |
+| バラムンディ (Barandy) | Lake spot 3 | かえるどの (Fat Frog), at the water plants behind the nearest rock, quite easy |
+| いさな (Whale) | Ocean spot 2 | Near the rocks on the left, with a level 3 lure of the kind スプン (Winder) |
+| ホーンドマリーナ (Spearfish) | Ocean spot 2 | Near the rocks on the left, with a lure of the kind スピナ (Spinner). Quite hard |
+
+On the first visit to river spot 1, たくよ would catch two レインボー (RainbowTrout), five ヤマメ (Trout) and two あゆ (Sweetfish) at once, because they are worth trading later. [たくよ, ブレス オブ ファイアIV うつろわざるものをクリア](https://takuyo.blog.jp/archives/32345892.html).
+
 Which lures each fish takes is on [All fish and fishing places](fish.md).
 
 Sources: bof4.kouryaku.red, [catching the fish](https://bof4.kouryaku.red/entry18.html), [fishing tips](https://bof4.kouryaku.red/entry20.html), [Deis V](https://ryuninadeis.blogspot.com/2013/04/breath-of-fire-iv-fishing.html), and [part 5](https://lparchive.org/Breath-of-Fire-IV/Update%2005/) of the playthrough.

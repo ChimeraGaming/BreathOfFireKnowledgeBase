@@ -438,6 +438,19 @@ Only the explorers of the faerie village bring these, says YU: 女神のぞう (
 - Steal the 皮のこしまき (Waistcloth) from the ゴブリンエリート (BossGbln) at the start, and パワーフード (Power Food) from every ホブゴブリン (Hobgobln).
 - Have a まどわずのゆびわ (Balance Ring) for the last boss. ホッパ (Hopper) can leave one.
 - After each catch, leave the fishing spot so that the fish are placed anew. In the end that brought more fish.
+- Buy the クレイモア (Claymore) in ウインディア (Wyndia) for 2,500 zenny, if needed by selling a 精霊石.
+- Give モモ (Momo) 目つぶし (Blind) before the ゴミ捨て場 (Dump).
+- Money and rare goods from 遊び屋 (the games) in the faerie village, such as the 愛の腕輪, come easily when one can save and load at any moment, as on an emulator.
+
+The writer of GAME大宝庫 kept a [diary of testing](https://game.daihouko.com/bof/3/bof3.playmemo.htm) in the summer of 2005, while playing the PlayStation version for a fourth time:
+
+- From level 52 on, each level of リュウ (Ryu) needs the same 65,535 EXP. Before that the need grows with every level.
+- Around level 83 the あおりんご (Green Apple) of グミオウ (Goo King) could no longer be stolen, by リュウ (Ryu) or by others, although it had always worked before. The writer supposes that this depends on the level.
+- グミオウ (Goo King) was beaten 142 times and left two グミオウの剣 (GooKingSword).
+- The place where リュウ (Ryu) falls from the train at the start can be reached. Two あおりんご (Green Apple) lie there.
+- While looking around there, the writer also found a spring that gives しずく (Croc Tear) as often as you like, and a scarecrow that talks, by the field of the first village.
+- ミクバ (Mikba) is the hardest boss for this writer too, who learned 気合ため (Focus) in the fight with レイ (Rei) on オウガー街道 (Ogre Road) just for him.
+
 ## [32557] What a fast run shows
 
 みるきぃ finished the Japanese PlayStation version with the good ending in 7:06:54 on June 23 and 24, 2021, and wrote a [log](https://github.com/gagamilky-hub/BOF3/blob/main/rta-20210624-7h06m54s.md) and a [chart](https://github.com/gagamilky-hub/BOF3/blob/main/gagamilky-bof3-chart.txt). The times show how long each part takes for someone who knows the game by heart.

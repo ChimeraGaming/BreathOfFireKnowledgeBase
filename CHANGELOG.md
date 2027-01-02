@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.237 - 2027-01-02
+
+- Breath of Fire IV: added casts for nine fish, a second plan for raising the heroes and tips on money, stealing and the Rider, from a Japanese play report.
+- Breath of Fire III: added findings from the test diary of GAME大宝庫.
+
 ## 0.3.236 - 2027-01-02
 
 - Breath of Fire IV: added 21 English screenshots from the Steam version, among them the opening film, all twelve masters, a combo of 107 hits and seven enemies.
