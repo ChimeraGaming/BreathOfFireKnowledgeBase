@@ -6214,6 +6214,154 @@
     "scene": "bof1-journey-cave"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-general-stone-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "サンダーストーン against しょうぐん (Knight)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-item1.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "Under ナナイ王国 (Nanai), リュウ (Ryu) uses サンダーストーン (T.Bolt) in the fight against しょうぐん (Knight). It does 80 damage.",
+    "caption": "Under ナナイ王国 (Nanai), リュウ (Ryu) uses サンダーストーン (T.Bolt) in the fight against しょうぐん (Knight). It does 80 damage.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "bosses",
+      "items"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "Knight",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-general-heals-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "しょうぐん (Knight) heals himself",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-genkininare.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "しょうぐん (Knight) heals himself under ナナイ王国 (Nanai). The name of the move, げんきになれ, means \"get well\". リュウ (Ryu) has 43 HP.",
+    "caption": "しょうぐん (Knight) heals himself under ナナイ王国 (Nanai). The name of the move, げんきになれ, means \"get well\". リュウ (Ryu) has 43 HP.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "bosses",
+      "abilities"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "Knight",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-general-rises-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "しょうぐん (Knight) stands up again",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kiai.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The energy bar of しょうぐん (Knight) is empty, but he stays on his feet under ナナイ王国 (Nanai) with a shout and fights on against リュウ (Ryu).",
+    "caption": "The energy bar of しょうぐん (Knight) is empty, but he stays on his feet under ナナイ王国 (Nanai) with a shout and fights on against リュウ (Ryu).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "Knight",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-quake-key-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "The key in the device under ナナイ (Nanai)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kagi.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "After the fight リュウ (Ryu) stands at the device under ナナイ王国 (Nanai). The text: \"There is something like a key in the middle. Will you take it?\" The answers are はい (yes) and いいえ (no).",
+    "caption": "After the fight リュウ (Ryu) stands at the device under ナナイ王国 (Nanai). The text: \"There is something like a key in the middle. Will you take it?\" The answers are はい (yes) and いいえ (no).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "story",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "だいちのかぎ",
+      "E.Key"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-quake-energy-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "The energy breaks loose",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-paniku.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) has taken the key from the device under ナナイ王国 (Nanai). The text: \"...And then a terrible amount of energy poured out!\"",
+    "caption": "リュウ (Ryu) has taken the key from the device under ナナイ王国 (Nanai). The text: \"...And then a terrible amount of energy poured out!\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "だいちのかぎ",
+      "E.Key"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-ruins-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6269,6 +6417,36 @@
     ],
     "language": "english",
     "scene": "bof1-journey-ruins"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-nanai-gone-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "On the ground where ナナイ (Nanai) stood",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-ansin.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "On the bare ground where ナナイ王国 (Nanai) stood, someone from カンタベル (Camlon) is not angry with リュウ (Ryu). The text: \"Perhaps it is good that such a terrible thing was crushed...\"",
+    "caption": "On the bare ground where ナナイ王国 (Nanai) stood, someone from カンタベル (Camlon) is not angry with リュウ (Ryu). The text: \"Perhaps it is good that such a terrible thing was crushed...\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "ナナイ王国",
+      "Nanai"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-east-japanese",
@@ -6329,6 +6507,36 @@
     "scene": "bof1-journey-east"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-tired-soldier-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12414",
+    "title": "The soldier in カンタベル (Camlon)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-heisinoyume.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "A soldier who fled from ナナイ王国 (Nanai) talks to リュウ (Ryu) by the river in カンタベル (Camlon). The text: \"It seems I am not cut out to be a soldier.\" Next he wonders if he should become an entertainer.",
+    "caption": "A soldier who fled from ナナイ王国 (Nanai) talks to リュウ (Ryu) by the river in カンタベル (Camlon). The text: \"It seems I am not cut out to be a soldier.\" Next he wonders if he should become an entertainer.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "カンタベル",
+      "Camlon",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-winlan-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6385,6 +6593,64 @@
     ],
     "language": "english",
     "scene": "bof1-journey-winlan"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-winlan-keeper-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12415",
+    "title": "あずかりや in ウインディア (Winlan)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-azukariya.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) at the counter of the あずかりや in ウインディア (Winlan), which keeps items and money for him. The text: \"Welcome to the storekeeper. What can I do for you?\"",
+    "caption": "リュウ (Ryu) at the counter of the あずかりや in ウインディア (Winlan), which keeps items and money for him. The text: \"Welcome to the storekeeper. What can I do for you?\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "shops",
+      "settlements"
+    ],
+    "subjects": [
+      "あずかりや",
+      "ウインディア",
+      "Winlan"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-winlan-envoy-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12415",
+    "title": "The king sent the envoy away",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-windianoheisi.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "In the castle of ウインディア (Winlan) a soldier tells リュウ (Ryu) about the king. The text: \"He said that we must never trample on other countries to save ourselves, and sent the envoy of the Dark Dragons away.\"",
+    "caption": "In the castle of ウインディア (Winlan) a soldier tells リュウ (Ryu) about the king. The text: \"He said that we must never trample on other countries to save ourselves, and sent the envoy of the Dark Dragons away.\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "ウインディア",
+      "Winlan",
+      "黒竜族",
+      "Dark Dragons"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-nina-japanese",
@@ -6505,6 +6771,36 @@
     "scene": "bof1-journey-letter"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-nina-secret-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12415",
+    "title": "ニーナ (Nina) keeps the poison secret",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-ohimesama.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina), at the top, talks to her maid in the castle of ウインディア (Winlan) while two guards stop リュウ (Ryu). The text: \"Everyone would be upset if they knew that my father has been poisoned!\"",
+    "caption": "ニーナ (Nina), at the top, talks to her maid in the castle of ウインディア (Winlan) while two guards stop リュウ (Ryu). The text: \"Everyone would be upset if they knew that my father has been poisoned!\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-escort-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6563,6 +6859,36 @@
     "scene": "bof1-journey-escort"
   },
   {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-nina-soldiers-slimes-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12415",
+    "title": "ニーナ (Nina) and her soldiers against three スライム (Slime)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-05-battle-field-wings.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play5/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina), at level 5 with 36 HP, and her two soldiers fight three スライム (Slime). All three hover above the ground on their wings.",
+    "caption": "ニーナ (Nina), at level 5 with 36 HP, and her two soldiers fight three スライム (Slime). All three hover above the ground on their wings.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】).",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina",
+      "スライム",
+      "Slime"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof1-journey-romero-japanese",
     "gameId": "bof1",
     "file": "games/bof1/docs/story/journey.md",
@@ -6619,6 +6945,36 @@
     ],
     "language": "english",
     "scene": "bof1-journey-romero"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-romero-night-japanese",
+    "file": "games/bof1/docs/story/journey.md",
+    "section": "12416",
+    "title": "ロメロ村 (Romero) at night",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-05-ralk-romero-nigth.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play5/",
+    "width": 1280,
+    "height": 720,
+    "alt": "ニーナ (Nina) and two soldiers in ロメロ村 (Romero) at night. Someone who was dead before says: \"Since I came back to life I do not even get hungry. It is quite comfortable.\"",
+    "caption": "ニーナ (Nina) and two soldiers in ロメロ村 (Romero) at night. Someone who was dead before says: \"Since I came back to life I do not even get hungry. It is quite comfortable.\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】).",
+    "topics": [
+      "settlements",
+      "story"
+    ],
+    "subjects": [
+      "ロメロ村",
+      "Romero",
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "japanese"
   },
   {
     "gameId": "bof1",
@@ -162449,7 +162805,38 @@
       "Nina",
       "Dr. Wily"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-guest-romero-chief"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-romero-chief-japanese",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12331",
+    "title": "The chief of ロメロ村 (Romero)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-05-talk-romero2.jpg",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play5/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands at the right beside the two soldiers of ニーナ (Nina). A villager tells her: \"And then the dead we buried in the graves all came back to life! What a shock!\"",
+    "caption": "The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands at the right beside the two soldiers of ニーナ (Nina). A villager tells her: \"And then the dead we buried in the graves all came back to life! What a shock!\"",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】).",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ロメロ村",
+      "Romero",
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "japanese",
+    "scene": "bof1-guest-romero-chief"
   },
   {
     "id": "bof1-guest-honda-statues",

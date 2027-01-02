@@ -352,6 +352,46 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
 <!-- /illustration:bof1-journey-cave -->
 
+<!-- illustration:bof1-planet0-general-stone-japanese -->
+![Under ナナイ王国 (Nanai), リュウ (Ryu) uses サンダーストーン (T.Bolt) in the fight against しょうぐん (Knight). It does 80 damage.](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-item1.jpg)
+
+*Under ナナイ王国 (Nanai), リュウ (Ryu) uses サンダーストーン (T.Bolt) in the fight against しょうぐん (Knight). It does 80 damage.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-general-stone-japanese -->
+
+<!-- illustration:bof1-planet0-general-heals-japanese -->
+![しょうぐん (Knight) heals himself under ナナイ王国 (Nanai). The name of the move, げんきになれ, means "get well". リュウ (Ryu) has 43 HP.](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-genkininare.jpg)
+
+*しょうぐん (Knight) heals himself under ナナイ王国 (Nanai). The name of the move, げんきになれ, means "get well". リュウ (Ryu) has 43 HP.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-general-heals-japanese -->
+
+<!-- illustration:bof1-planet0-general-rises-japanese -->
+![The energy bar of しょうぐん (Knight) is empty, but he stays on his feet under ナナイ王国 (Nanai) with a shout and fights on against リュウ (Ryu).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kiai.jpg)
+
+*The energy bar of しょうぐん (Knight) is empty, but he stays on his feet under ナナイ王国 (Nanai) with a shout and fights on against リュウ (Ryu).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-general-rises-japanese -->
+
+<!-- illustration:bof1-planet0-quake-key-japanese -->
+![After the fight リュウ (Ryu) stands at the device under ナナイ王国 (Nanai). The text: "There is something like a key in the middle. Will you take it?" The answers are はい (yes) and いいえ (no).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kagi.jpg)
+
+*After the fight リュウ (Ryu) stands at the device under ナナイ王国 (Nanai). The text: "There is something like a key in the middle. Will you take it?" The answers are はい (yes) and いいえ (no).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-quake-key-japanese -->
+
+<!-- illustration:bof1-planet0-quake-energy-japanese -->
+![リュウ (Ryu) has taken the key from the device under ナナイ王国 (Nanai). The text: "...And then a terrible amount of energy poured out!"](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-paniku.jpg)
+
+*リュウ (Ryu) has taken the key from the device under ナナイ王国 (Nanai). The text: "...And then a terrible amount of energy poured out!"*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-quake-energy-japanese -->
+
 <!-- illustration:bof1-journey-ruins-japanese -->
 ![Only ruins are left of ナナイ王国 (Nanai) on the world map.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/44f78cbbf0309f83337a22e6277d1b7e.png)
 
@@ -368,6 +408,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
 <!-- /illustration:bof1-journey-ruins -->
 
+<!-- illustration:bof1-planet0-nanai-gone-japanese -->
+![On the bare ground where ナナイ王国 (Nanai) stood, someone from カンタベル (Camlon) is not angry with リュウ (Ryu). The text: "Perhaps it is good that such a terrible thing was crushed..."](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-ansin.jpg)
+
+*On the bare ground where ナナイ王国 (Nanai) stood, someone from カンタベル (Camlon) is not angry with リュウ (Ryu). The text: "Perhaps it is good that such a terrible thing was crushed..."*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-nanai-gone-japanese -->
+
 <!-- illustration:bof1-journey-east-japanese -->
 ![At カンタベル (Camlon) Ryu is told to go east to ウインディア (Winlan).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3b26f4fa37446553031afdb69c01f0ef.png)
 
@@ -383,6 +431,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/).
 <!-- /illustration:bof1-journey-east -->
+
+<!-- illustration:bof1-planet0-tired-soldier-japanese -->
+![A soldier who fled from ナナイ王国 (Nanai) talks to リュウ (Ryu) by the river in カンタベル (Camlon). The text: "It seems I am not cut out to be a soldier." Next he wonders if he should become an entertainer.](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-heisinoyume.jpg)
+
+*A soldier who fled from ナナイ王国 (Nanai) talks to リュウ (Ryu) by the river in カンタベル (Camlon). The text: "It seems I am not cut out to be a soldier." Next he wonders if he should become an entertainer.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-tired-soldier-japanese -->
 
 A cave under the castle leads to the だいちのしんでん (palace of the earth) and the Quake Control. Ryu beats the しょうぐん (Knight) there and takes the だいちのかぎ (E.Key). A strange voice tells him to run, and the whole town is destroyed. Back in カンタベル he is told to go east. [diary part 2](https://studiopoppo.jp/poppoblog/game-play/52875/), [playthrough part 3](https://lparchive.org/Breath-of-Fire/Update%2003/).
 
@@ -405,6 +461,22 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
 <!-- /illustration:bof1-journey-winlan -->
+
+<!-- illustration:bof1-planet0-winlan-keeper-japanese -->
+![リュウ (Ryu) at the counter of the あずかりや in ウインディア (Winlan), which keeps items and money for him. The text: "Welcome to the storekeeper. What can I do for you?"](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-azukariya.jpg)
+
+*リュウ (Ryu) at the counter of the あずかりや in ウインディア (Winlan), which keeps items and money for him. The text: "Welcome to the storekeeper. What can I do for you?"*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-winlan-keeper-japanese -->
+
+<!-- illustration:bof1-planet0-winlan-envoy-japanese -->
+![In the castle of ウインディア (Winlan) a soldier tells リュウ (Ryu) about the king. The text: "He said that we must never trample on other countries to save ourselves, and sent the envoy of the Dark Dragons away."](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-windianoheisi.jpg)
+
+*In the castle of ウインディア (Winlan) a soldier tells リュウ (Ryu) about the king. The text: "He said that we must never trample on other countries to save ourselves, and sent the envoy of the Dark Dragons away."*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-winlan-envoy-japanese -->
 
 <!-- illustration:bof1-journey-nina-japanese -->
 ![ニーナ says that she loves her father and her country.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/58c32f412530c358154ba4fcca95dbc9.png)
@@ -438,6 +510,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
 <!-- /illustration:bof1-journey-letter -->
 
+<!-- illustration:bof1-planet0-nina-secret-japanese -->
+![ニーナ (Nina), at the top, talks to her maid in the castle of ウインディア (Winlan) while two guards stop リュウ (Ryu). The text: "Everyone would be upset if they knew that my father has been poisoned!"](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-ohimesama.jpg)
+
+*ニーナ (Nina), at the top, talks to her maid in the castle of ウインディア (Winlan) while two guards stop リュウ (Ryu). The text: "Everyone would be upset if they knew that my father has been poisoned!"*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/).
+<!-- /illustration:bof1-planet0-nina-secret-japanese -->
+
 <!-- illustration:bof1-journey-escort-japanese -->
 ![Two soldiers ask ニーナ to take them along in アウラの洞窟.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/640c432e9c00e57f538806b7061bf4e2.png)
 
@@ -453,6 +533,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2004/).
 <!-- /illustration:bof1-journey-escort -->
+
+<!-- illustration:bof1-planet0-nina-soldiers-slimes-japanese -->
+![ニーナ (Nina), at level 5 with 36 HP, and her two soldiers fight three スライム (Slime). All three hover above the ground on their wings.](https://planet0.website/wp-content/uploads/2026/02/bof1-05-battle-field-wings.jpg)
+
+*ニーナ (Nina), at level 5 with 36 HP, and her two soldiers fight three スライム (Slime). All three hover above the ground on their wings.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】). [Source](https://planet0.website/game-diary/breath-of-fire-play5/).
+<!-- /illustration:bof1-planet0-nina-soldiers-slimes-japanese -->
 
 The king is ill. He fell ill after he opened a letter from ゾーゴン. While Ryu sleeps, the game switches to princess ニーナ, who sets out to get the medicine from the wizard of カーマの塔 (Karma). Two soldiers join her in アウラの洞窟, the cave near the city. [diary part 3](https://studiopoppo.jp/poppoblog/game-play/53103/), [playthrough part 4](https://lparchive.org/Breath-of-Fire/Update%2004/).
 
@@ -475,6 +563,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
 <!-- /illustration:bof1-journey-romero -->
+
+<!-- illustration:bof1-planet0-romero-night-japanese -->
+![ニーナ (Nina) and two soldiers in ロメロ村 (Romero) at night. Someone who was dead before says: "Since I came back to life I do not even get hungry. It is quite comfortable."](https://planet0.website/wp-content/uploads/2026/02/bof1-05-ralk-romero-nigth.jpg)
+
+*ニーナ (Nina) and two soldiers in ロメロ村 (Romero) at night. Someone who was dead before says: "Since I came back to life I do not even get hungry. It is quite comfortable."*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】). [Source](https://planet0.website/game-diary/breath-of-fire-play5/).
+<!-- /illustration:bof1-planet0-romero-night-japanese -->
 
 <!-- illustration:bof1-planet0-z6-1-japanese -->
 ![ニーナ (Nina) and two soldiers hear in the rebuilt カンタベル (Camlon) that a statue of the hero is being made there.](https://planet0.website/wp-content/uploads/2026/02/bof1-06-talk-kantaberu2.webp)

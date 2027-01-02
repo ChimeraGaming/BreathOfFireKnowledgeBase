@@ -474,6 +474,14 @@ SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication an
 SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/).
 <!-- /illustration:bof1-guest-romero-chief -->
 
+<!-- illustration:bof1-planet0-romero-chief-japanese -->
+![The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands at the right beside the two soldiers of ニーナ (Nina). A villager tells her: "And then the dead we buried in the graves all came back to life! What a shock!"](https://planet0.website/wp-content/uploads/2026/02/bof1-05-talk-romero2.jpg)
+
+*The chief of ロメロ村 (Romero), a bald man with white hair at the sides, stands at the right beside the two soldiers of ニーナ (Nina). A villager tells her: "And then the dead we buried in the graves all came back to life! What a shock!"*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【ニーナ様そこ代わって!!】ブレスオブファイア【画像多めのプレイ日記⑤】). [Source](https://planet0.website/game-diary/breath-of-fire-play5/).
+<!-- /illustration:bof1-planet0-romero-chief-japanese -->
+
 <!-- illustration:bof1-guest-honda-statues -->
 ![Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). ダンク (Karn), ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) walk between the fountains.](https://www.dragnier.net/wp-content/uploads/2026/09/Breath-of-Fire-SNES-Auria-Statues-4X-PAR.png)
 

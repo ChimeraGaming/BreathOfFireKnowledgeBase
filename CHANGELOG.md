@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.217 - 2027-01-02
+
+- Breath of Fire I: added 13 Japanese pictures of the fight under Nanai, the key, Camlon, Winlan with princess Nina, and Romero.
+
 ## 0.3.216 - 2027-01-02
 
 - Breath of Fire IV: added Nina and Ursula from the opening film, and a sharper picture of Ryu and Nina.
