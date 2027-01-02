@@ -198,5 +198,63 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 | Knight | ハサート (Speed) and カテクト (Protect) 2 AP, ギガート (Might) 4 AP, トプリフ (Restore) and ヤクリフ (Remedy) 12 AP, Combustion: about 600 to 700 damage to all | ???: リフラル (Vitalize) 20 AP, メコム (Ragnarok) 12 AP |
 | Tiger | シャドウウォーク (Shadowwalk) 8 AP, DragonBreath, Tempest. The fastest dragon of all | パワー (Force): Hurricane instead of Tempest |
 | Onion | スイートブレス (Dream Breath) and 毒ブレス (Venom Breath) 3 AP, DragonBreath, Geo Breath | ダーク (Shadow): Gaea'sBreath instead of Geo Breath, and 5% of the HP come back each turn |
+## [31516] Which genes against which boss
+
+The choices of metroid213, from the [Boss Guide](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_23.txt) of 2003 for the English version. They are one player's opinion, and we have not tested them.
+
+<!-- illustration:bof3-botaoka-boss-dolphin-in-31516-japanese -->
+![かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).](https://assets.st-note.com/img/1771827549-tvHVspS4yDOlXC1amcbxUj7P.png?width=1200)
+
+*かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-botaoka-boss-dolphin-in-31516-japanese -->
+
+<!-- illustration:bof3-botaoka-boss-dolphin-in-31516-english -->
+![Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9CDLXERlvBb9vCF_VaETygtphY0rxg8SGzbT2Xonl_eoFCqYK_yEVy2yvJNYQVpvjz7R5um-nEhz17yxqlVaS30oCnAdMCvBIC-WNbMjKL8hYWyJRhacPHWbxJSaYEetr4XOzyO8IlR_kXjm5e_6MnXxlewdzgRk70caeNNb9sHsq3H9CSXNDLI95/s1440/ULES00193_00476.jpg)
+
+*Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html).
+<!-- /illustration:bof3-botaoka-boss-dolphin-in-31516-english -->
+
+<!-- illustration:bof3-gap-l15-8-in-31516-japanese -->
+![リュウ (Ryu) in a dragon form fights ガイスト (Gaist) alone. One of the two torches, かがりび, burns beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694826)
+
+*リュウ (Ryu) in a dragon form fights ガイスト (Gaist) alone. One of the two torches, かがりび, burns beside him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
+<!-- /illustration:bof3-gap-l15-8-in-31516-japanese -->
+
+<!-- illustration:bof3-gap-l15-8-in-31516-english -->
+![Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgILDmvekhOfB_xK4XET4n38kHeMeBHytos0SpiQyvC5wm0qW19gvg6OzYJwzUyOdOOgicvjtODCGdSTqyzKk5gWYPS4aQVoGmuXrx43GvaBWTsZF8cf8pNqukSdadGHyspFbJPJGLJeEoxLhM7amRgmW1HbSCov0RH6GiBhUPJoz6WUOU8O3FTq3VH/s1440/ULES00193_00695.jpg)
+
+*Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html).
+<!-- /illustration:bof3-gap-l15-8-in-31516-english -->
+
+| Boss | Genes | How |
+| --- | --- | --- |
+| バリオ (Balio) and サント (Sunder), in ウインディア (Wyndia) | フレイム (Flame) | Flame Claw each turn. At level 20 the kicks do only about 10 damage |
+| ミュートプラント (Mutant) | Flame, Defender | Flame Claw. Fire stops its healing |
+| ドダイ (Dodai) with クロー (Claw) | Flame, Reverse | Frost Claw at ドダイ. When he is beaten, the fight is over |
+| エミタイ (Emitai) and two Golems | Flame, Defender | The change into a dragon works in this hall too, although it blocks magic |
+| スタリオン (Stallion), ゲイザー (Gazer) | Flame, Defender | Flame Claw |
+| かんさいイルカ (Dolphin) | Thunder, Eldritch | バルハラー (Myollnir) until the AP run low, then Thunder Claw |
+| ギシャボルゴ (Gisshan) and his two beasts | Frost, Eldritch | Frost Claw at ギシャボルゴ, who heals the others, then グレイゴル (Blizzard) |
+| ガーランド (Garr), in the 天使の塔 (Angel Tower) | Frost, Eldritch | グレイゴル or Frost Claw |
+| ドラゴンゾンビ (Dragon Zombie) | Defender, Eldritch | トプリフ (Restore) cast at it does about 500 damage, because it is undead |
+| ワータイガー (Weretiger) | Shadow, Reverse, Defender | Shining Claw |
+| おばけなめくじ (Huge Slug) | Flame, Miracle | Flame Claw as a ベヒモス, about 600 a turn |
+| キノコルゲ (Shroom) | Fusion, with モモ (Momo) and ペコロス (Peco) | Combustion, about 500 a turn |
+| ガイスト (Gaist) | Force, Frost | Frost Claw, first at the torches |
+| アンモナイカ (Ammonite), two | Thunder, Force | Thunder Claw at one of them, then オーラスマッシュ (Aura) |
+| エルダードラゴン (Elder) | none | リュウ (Ryu) cannot become a dragon in this fight |
+| マンモ (Manmo) | Miracle, ??? | MeteorStrike as a ドラゴンパンク (Mammoth) |
+| ヘテロキメラ (Chimera), ヘルライダー (Arwan), ドラゴンロード (Dragon Lord) | Force, Trance | オーラスマッシュ |
+
+アングラ (Angler) takes in lightning as healing, so leave サンダー (Thunder) out there. ミクバ (Mikba) is the one boss for whom the guide advises against a dragon: リュウ (Ryu) has to heal while レイ (Rei) fights as a ワータイガー (Weretiger). More on each fight is on the page for the [bosses](../enemies/bosses.md).
+
 
 [The dragons](index.md) | [Which form is selected](selection.md) | [Changing back](restoration.md) | [Playing](../walkthroughs/playing.md) | [Master index](../master-index.md)

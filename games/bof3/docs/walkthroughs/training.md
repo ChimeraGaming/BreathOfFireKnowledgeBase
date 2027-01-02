@@ -557,5 +557,43 @@ Some HP differ a little from [our lists of bosses](../enemies/bosses.md), which 
 - **Running away.** In the whole run 147 of 205 fights to run from ended at the first try, 50 at the second and 8 at the third.
 - **Guarding** in the fight at the house of レイ (Rei) does not make the damage smaller.
 - **Learning from ババデル (Bunyan).** リュウ (Ryu) goes to him at level 6. Each level then gives 2 more HP, 2 more power and 1 more defense, but 2 less AP and 3 less intelligence.
+## [32577] A plan that gives every level to a master
+
+Angelwingnl wrote a [Power-up Guide](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_11.txt) in 2001 in which no hero gains a level on his own. Each one always has a master, and goes to the next when the first has nothing more to teach. These are the levels at which the guide changes:
+
+<!-- illustration:bof3-journey-mygas-in-32577-japanese -->
+![メイガス (Mygas) offers to teach his magic and to be their master.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173539)
+
+*メイガス (Mygas) offers to teach his magic and to be their master.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-journey-mygas-in-32577-japanese -->
+
+<!-- illustration:bof3-journey-mygas-in-32577-english -->
+![Mygas introduces himself as a great wizard beside the tree stump.](https://lparchive.org/Breath-of-Fire-III/Update%2004/53-SLUS_004.22_24122012_112603_0136.jpg)
+
+*Mygas introduces himself as a great wizard beside the tree stump.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2004/).
+<!-- /illustration:bof3-journey-mygas-in-32577-english -->
+
+| Hero | Masters, with the level at the end |
+| --- | --- |
+| リュウ (Ryu) | from level 1 メイガス (Mygas) to 9, ドロンゾ (D'Lonzo) to 13, ギョド (Giotto) to 21, ディース (Deis) to 36, then ディース or リー (Lee) |
+| ニーナ (Nina) | from 5 デュランダール (Durandal) to 8, ホンダラ (Hondara) to 16, エミタイ (Emitai) to 22, ウィン (Wynn) to 25, then リー, ディース or エミタイ |
+| モモ (Momo) | from 10 メルリープ (Meryleep) to 18, ラング (Lang) to 21, then リー or ディース |
+| ペコロス (Peco) | from 1 賢樹 (Yggdrasil) to 9, ババデル (Bunyan) to 19, then バイス (Bais) or 竜の神 (Ladon) |
+| ガーランド (Garr) | from 13 ファール (Fahl) to 19, ハチオー (Hachio) to 23, then バイス or 竜の神 |
+| レイ (Rei) | from 20 竜の神 to 29, then バイス or 竜の神 |
+
+- **Waiting for a master.** A hero who is knocked out at the end of a fight gains no EXP. The guide lets リュウ (Ryu) fall in every fight until he can learn from メイガス. Losing HP this way is never permanent. レイ and ティーポ (Teepo) may gain levels as they like in the meantime.
+- **そうどり (Monopolize)** does the same later: one hero takes all the EXP, and the others stay at their level.
+- **Keep one of each weapon** from the start. ドロンゾ wants to see 15 or more kinds in the bags, and weapons that somebody wears do not count.
+- **Spend first, pay later.** メイガス takes all the money there is, so the guide buys everything it needs before going to him.
+- **The price of 竜の神.** In nine levels with him レイ gained a single HP. The guide makes up for it with 命のかけら (Life Shard), stolen from グミダイン (GooTitan) at リヴェット山 (Mt. Levett).
+- **Save the items that raise a value** and have them copied. At the end the writer had 73 パワーフード (Power Food), 52 つばめのす (Swallow Eye) and 43 プロテイン (Protein), and gave nearly all of them to リュウ (Ryu).
+
+The plan of pu2014 [above](#32552) has the same idea, but it aims at the values at level 99 and not at the skills.
+
 
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Masters](../masters/index.md) | [Steals and drops](../items/steal-and-drops.md) | [Monsters](../enemies/monsters-adult.md) | [Master index](../master-index.md)
