@@ -10,6 +10,14 @@ plaught-armor's USA `SLUS_013.24` source at `8906ac0` documents the original SGA
 Yorae native project at 29f6970, based on USA SLUS-01324; project display. Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named. [Source](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L541-L547).
 <!-- /illustration:bof4-yorae-camp-menu-bitmap -->
 
+<!-- illustration:bof4-nk-status-rows -->
+![The status menu of the Japanese PlayStation version asks whose data to show. リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) are in front under Forward, サイアス (Scias), アースラ (Ursula) and マスター (Ershin) behind under Backward.](https://assets.st-note.com/img/1744748762-76hkBtcOo249SqZPpiXa8Lsr.jpg)
+
+*The status menu of the Japanese PlayStation version asks whose data to show. リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) are in front under Forward, サイアス (Scias), アースラ (Ursula) and マスター (Ershin) behind under Backward.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-status-rows -->
+
 ## [40621] Commands and records have different fields
 
 SGAMEN is overlay `0x11`, loaded at `0x801AA000`; the replaced tick is `0x801AA28C`. Its seven original commands retain numbers 0-6: Item, Special, Equip, Status, Change, Setting and Save. Added Masters/Journal commands open host panels instead. [Command enum and overview][camp].

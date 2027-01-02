@@ -337,7 +337,17 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2007/).
 <!-- /illustration:bof4-journey-ershin-joins -->
 
+<!-- illustration:bof4-nk-chamba-roofs -->
+![ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) stand on the roofs of チャンバ (Chamba), where planks lead over the dark fog of the hex.](https://assets.st-note.com/img/1744749852-YnMoSsIyv4b5leqra7XAgOPK.jpg)
+
+*ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) stand on the roofs of チャンバ (Chamba), where planks lead over the dark fog of the hex.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-chamba-roofs -->
+
 Everybody in the town refuses. Then マスター (Ershin) comes back through the gate and offers to take them. [そるらっぴー, part 5](https://sol-rappy.blogspot.com/2016/06/4-5.html), [playthrough part 07](https://lparchive.org/Breath-of-Fire-IV/Update%2007/).
+
+The writer of the picture on the roofs only calls it a town sunk in the curse. That it is チャンバ (Chamba) is our conclusion: the north of the town is a maze of roofs and planks over the fog of the hex, as [part 08](https://lparchive.org/Breath-of-Fire-IV/Update%2008/) tells. クレイ (Cray) is there, so the photo is from a later visit.
 
 ## [42417] The same dream
 

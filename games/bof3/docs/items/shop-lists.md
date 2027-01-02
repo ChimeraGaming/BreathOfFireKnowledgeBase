@@ -125,6 +125,22 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 The pictures show lower prices, because the party has マーチャントパス (Coupons), which take 20% off.
 
+<!-- illustration:bof3-journey-dragnier-map-in-31383-japanese -->
+![リュウ (Ryu) at ドラグニール (Dragnier) on the map, the town of the 竜族 (Brood) who gave up their power and fled here.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895446)
+
+*リュウ (Ryu) at ドラグニール (Dragnier) on the map, the town of the 竜族 (Brood) who gave up their power and fled here.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-journey-dragnier-map-in-31383-japanese -->
+
+<!-- illustration:bof3-labyrinth-ancient-city-in-31383-japanese -->
+![古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674357)
+
+*古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」). [Source](https://labyrinthwalk.no-mania.com/Entry/842/).
+<!-- /illustration:bof3-labyrinth-ancient-city-in-31383-japanese -->
+
 <!-- illustration:bof3-gear-kombinat-shop -->
 ![The shop of Kombinat has the Heat Shotel, power 76 and weight 3, for 7,600 zenny instead of 9,500.](https://lparchive.org/Breath-of-Fire-III/Update%2019/92-SLUS_004.22_03022013_102138_0639.png)
 

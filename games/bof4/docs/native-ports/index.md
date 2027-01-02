@@ -10,6 +10,14 @@ The two projects compared below translate the US PlayStation game's MIPS instruc
 Yorae native project at 29f6970, based on USA SLUS-01324; project display. Capcom (game imagery); richenberg (Yorae project and screenshot publication); plaught-armor (upstream port); GitHub (host). Capturer not separately named. [Source](https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/29f69709d26aded086490e8cd7bb897784107df8/site/index.html#L533-L537).
 <!-- /illustration:bof4-yorae-battle-hud -->
 
+<!-- illustration:bof4-nk-battle-display -->
+![The battle display of the Japanese PlayStation version, for comparison. ニーナ (Nina), マスター (Ershin), クレイ (Cray), サイアス (Scias), リュウ (Ryu) and アースラ (Ursula) stand against two シャドウ (Shadow). Each portrait shows HP above and AP below.](https://assets.st-note.com/img/1744668644-CH8k1YxaDR5EI7T2uy9wZlGF.jpg)
+
+*The battle display of the Japanese PlayStation version, for comparison. ニーナ (Nina), マスター (Ershin), クレイ (Cray), サイアス (Scias), リュウ (Ryu) and アースラ (Ursula) stand against two シャドウ (Shadow). Each portrait shows HP above and AP below.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-battle-display -->
+
 ## [40401] Project comparison
 
 | Project | Inspected version | Language and framework | Platform evidence | Source license |

@@ -107,6 +107,22 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 These appear on the way to ウインディア (Wyndia) and below its castle.
 
+<!-- illustration:bof3-journey-myrneg-in-31433-japanese -->
+![リュウ (Ryu) stands before モーランジ山 (Mt. Myrneg) on the world map.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173649)
+
+*リュウ (Ryu) stands before モーランジ山 (Mt. Myrneg) on the world map.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
+<!-- /illustration:bof3-journey-myrneg-in-31433-japanese -->
+
+<!-- illustration:bof3-journey-boumore-in-31433-japanese -->
+![リュウ (Ryu) at the foot of ボウモウ山 (Mt. Boumore), east of 闘都 (Genmel).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255495)
+
+*リュウ (Ryu) at the foot of ボウモウ山 (Mt. Boumore), east of 闘都 (Genmel).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
+<!-- /illustration:bof3-journey-boumore-in-31433-japanese -->
+
 <!-- illustration:bof3-monster-07-10 -->
 ![Ryu learns Double Blow from a NutTroop on Mt. Myrneg.](https://lparchive.org/Breath-of-Fire-III/Update%2007/10-SLUS_004.22_04012013_145824_0233.png)
 

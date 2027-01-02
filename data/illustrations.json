@@ -82653,6 +82653,68 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-belt-in-32561-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "The mutant on the conveyor belt",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534544-pzF4PQdvNmGWa9kc3MJRU0AV.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "On the conveyor belt above the lava, the mutant says that it was born by some mistake.",
+    "caption": "On the conveyor belt above the lava, the mutant says that it was born by some mistake.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "ミュートプラント",
+      "リュウ",
+      "ニーナ",
+      "モモ",
+      "ゴミすて場"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-journey-turn-off-in-32561-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32561",
+    "title": "Turn it off!",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715301",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/768/",
+    "width": 639,
+    "height": 436,
+    "alt": "At the top of 灯台 (Lighthouse), a fairy shouts that they should put out the light.",
+    "caption": "At the top of 灯台 (Lighthouse), a fairy shouts that they should put out the light.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "bosses"
+    ],
+    "subjects": [
+      "Faerie",
+      "リュウ",
+      "ニーナ",
+      "ペコロス",
+      "灯台"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-almar-wyndia-catacombs-tombstone",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -107460,6 +107522,63 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-dragnier-map-in-31383-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "ドラグニール",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895446",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/833/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) at ドラグニール (Dragnier) on the map, the town of the 竜族 (Brood) who gave up their power and fled here.",
+    "caption": "リュウ (Ryu) at ドラグニール (Dragnier) on the map, the town of the 竜族 (Brood) who gave up their power and fled here.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ドラグニール",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-ancient-city-in-31383-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31383",
+    "title": "古の都 on the world map",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367674357",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/842/",
+    "width": 640,
+    "height": 480,
+    "alt": "古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.",
+    "caption": "古の都 (Caer Xhan) is selected on the desert map. The guide text describes it as an empty city lined with machines.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 24日目 「砂塵の彼方へ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "古の都",
+      "Caer Xhan",
+      "World map"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-gear-kombinat-shop",
     "gameId": "bof3",
     "file": "games/bof3/docs/items/shop-lists.md",
@@ -108340,6 +108459,64 @@
     "scene": "bof3-journey-goos-in-31438-english"
   },
   {
+    "id": "bof3-journey-myrneg-in-31433-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31433",
+    "title": "モーランジ山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173649",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 640,
+    "height": 382,
+    "alt": "リュウ (Ryu) stands before モーランジ山 (Mt. Myrneg) on the world map.",
+    "caption": "リュウ (Ryu) stands before モーランジ山 (Mt. Myrneg) on the world map.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "モーランジ山",
+      "World map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-journey-boumore-in-31433-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters.md",
+    "section": "31433",
+    "title": "ボウモウ山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255495",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/751/",
+    "width": 639,
+    "height": 380,
+    "alt": "リュウ (Ryu) at the foot of ボウモウ山 (Mt. Boumore), east of 闘都 (Genmel).",
+    "caption": "リュウ (Ryu) at the foot of ボウモウ山 (Mt. Boumore), east of 闘都 (Genmel).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ボウモウ山",
+      "リュウ",
+      "ウインディア中部"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-monster-07-10",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/monsters.md",
@@ -108961,6 +109138,62 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-ogre-road-in-31441-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31441",
+    "title": "オウガー街道",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235529",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/774/",
+    "width": 634,
+    "height": 421,
+    "alt": "リュウ (Ryu) at オウガー街道 (Ogre Road) on the map, a road through a dim forest with talk of monsters.",
+    "caption": "リュウ (Ryu) at オウガー街道 (Ogre Road) on the map, a road through a dim forest with talk of monsters.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "オウガー街道",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-journey-levett-in-31441-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31441",
+    "title": "リヴェット山",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586729",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/778/",
+    "width": 639,
+    "height": 438,
+    "alt": "リュウ (Ryu) at リヴェット山 (Mt. Levett) on the map, a steep path between the mine and the main road.",
+    "caption": "リュウ (Ryu) at リヴェット山 (Mt. Levett) on the map, a steep path between the mine and the main road.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リヴェット山",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-monster-14-26",
     "gameId": "bof3",
     "file": "games/bof3/docs/enemies/monsters-adult.md",
@@ -109256,6 +109489,61 @@
       "BarbBulb"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-journey-steel-beach-in-31443-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31443",
+    "title": "機械浜",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694875",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/809/",
+    "width": 639,
+    "height": 429,
+    "alt": "リュウ (Ryu) at 機械浜 (Steel Beach) on the map, where machines from across the sea wash up.",
+    "caption": "リュウ (Ryu) at 機械浜 (Steel Beach) on the map, where machines from across the sea wash up.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "機械浜",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-journey-black-ship-in-31443-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31443",
+    "title": "黒い船",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422913",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/820/",
+    "width": 640,
+    "height": 405,
+    "alt": "The deck of the 黒い船 (Black Ship), a large ship made of iron.",
+    "caption": "The deck of the 黒い船 (Black Ship), a large ship made of iron.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "黒い船"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-monster-19-6",
@@ -110157,6 +110445,33 @@
       "Wraith"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-journey-dream-warp-in-31448-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/monsters-adult.md",
+    "section": "31448",
+    "title": "The warp panels",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848785",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/844/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) next to one of the patterns on the ground that take him to another place in the dream.",
+    "caption": "リュウ (Ryu) next to one of the patterns on the ground that take him to another place in the dream.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof3-monster-23-62",
@@ -114610,6 +114925,32 @@
     "language": "english"
   },
   {
+    "id": "bof4-nk-battle-display",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/native-ports/index.md",
+    "section": "40400",
+    "title": "The battle display of the Japanese PlayStation version",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744668644-CH8k1YxaDR5EI7T2uy9wZlGF.jpg",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 2174,
+    "height": 1676,
+    "alt": "The battle display of the Japanese PlayStation version, for comparison. ニーナ (Nina), マスター (Ershin), クレイ (Cray), サイアス (Scias), リュウ (Ryu) and アースラ (Ursula) stand against two シャドウ (Shadow). Each portrait shows HP above and AP below.",
+    "caption": "The battle display of the Japanese PlayStation version, for comparison. ニーナ (Nina), マスター (Ershin), クレイ (Cray), サイアス (Scias), リュウ (Ryu) and アースラ (Ursula) stand against two シャドウ (Shadow). Each portrait shows HP above and AP below.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Battle display"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-yorae-camp-menu-bitmap",
     "gameId": "bof4",
     "file": "games/bof4/docs/technical/camp-menu.md",
@@ -114634,6 +114975,32 @@
       "Camp menu with bitmap lettering"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-nk-status-rows",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/technical/camp-menu.md",
+    "section": "40620",
+    "title": "The front and the back row in the Japanese PlayStation version",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744748762-76hkBtcOo249SqZPpiXa8Lsr.jpg",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 2494,
+    "height": 1894,
+    "alt": "The status menu of the Japanese PlayStation version asks whose data to show. リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) are in front under Forward, サイアス (Scias), アースラ (Ursula) and マスター (Ershin) behind under Backward.",
+    "caption": "The status menu of the Japanese PlayStation version asks whose data to show. リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) are in front under Forward, サイアス (Scias), アースラ (Ursula) and マスター (Ershin) behind under Backward.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Status menu"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rpgfan-pier-compass",
@@ -119482,6 +119849,32 @@
     ],
     "language": "english",
     "scene": "bof4-journey-sandflier"
+  },
+  {
+    "id": "bof4-nk-sandflier-start",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42432",
+    "title": "The start of a run with the 砂船 (sandflier)",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744750314-BcGXCm8kg3VwSEFJWLiqbHf2.jpg",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 2133,
+    "height": 1672,
+    "alt": "START! The 砂船 (sandflier) sets off on its course. The best time so far, 51 seconds, stands below the clock.",
+    "caption": "START! The 砂船 (sandflier) sets off on its course. The best time so far, 51 seconds, stands below the clock.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "砂船 (sandflier)"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-journey-checkpoint-japanese",
@@ -125360,6 +125753,32 @@
     ],
     "language": "english",
     "scene": "bof4-journey-ershin-joins"
+  },
+  {
+    "id": "bof4-nk-chamba-roofs",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42416",
+    "title": "The roofs of チャンバ (Chamba) above the hex",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744749852-YnMoSsIyv4b5leqra7XAgOPK.jpg",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 1972,
+    "height": 1528,
+    "alt": "ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) stand on the roofs of チャンバ (Chamba), where planks lead over the dark fog of the hex.",
+    "caption": "ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) stand on the roofs of チャンバ (Chamba), where planks lead over the dark fog of the hex.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "チャンバ (Chamba)"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-journey-cray-tent-japanese",

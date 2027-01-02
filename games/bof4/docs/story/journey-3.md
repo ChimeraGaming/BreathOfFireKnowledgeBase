@@ -203,7 +203,15 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に�
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
 <!-- /illustration:bof4-journey-sandflier -->
 
-A crash costs time, and the dunes can be used to jump over barriers. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 33](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
+<!-- illustration:bof4-nk-sandflier-start -->
+![START! The 砂船 (sandflier) sets off on its course. The best time so far, 51 seconds, stands below the clock.](https://assets.st-note.com/img/1744750314-BcGXCm8kg3VwSEFJWLiqbHf2.jpg)
+
+*START! The 砂船 (sandflier) sets off on its course. The best time so far, 51 seconds, stands below the clock.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-sandflier-start -->
+
+A crash costs time, and the dunes can be used to jump over barriers. The game keeps the [best time](https://note.com/joyous_camel929/n/ncfdcbe9040db) of a course, so you can race for a record. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 33](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
 
 ## [42433] The checkpoint
 

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.231 - 2027-01-02
+
+- Breath of Fire IV: Japanese pictures of the battle display, the front and back row, the start of a run with the sandflier and the roofs of Chamba.
+- Breath of Fire III: Japanese pictures of the places in six sections about monsters, puzzles and shops that had only English ones.
+
 ## 0.3.230 - 2027-01-02
 
 - Breath of Fire III: the HP and agility of the bosses with the speed needed for an EX turn, advice from a speed runner, and how strong four dragon forms make リュウ (Ryu).

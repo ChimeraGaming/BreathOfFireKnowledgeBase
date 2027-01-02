@@ -14,6 +14,22 @@ Contents: [Dauna Mine to Mt. Levett](#31441), [Plant and Tidal Caves](#31442), [
 
 These meet リュウ (Ryu) and ガーランド (Garr) at the start of the adult years.
 
+<!-- illustration:bof3-journey-ogre-road-in-31441-japanese -->
+![リュウ (Ryu) at オウガー街道 (Ogre Road) on the map, a road through a dim forest with talk of monsters.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235529)
+
+*リュウ (Ryu) at オウガー街道 (Ogre Road) on the map, a road through a dim forest with talk of monsters.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
+<!-- /illustration:bof3-journey-ogre-road-in-31441-japanese -->
+
+<!-- illustration:bof3-journey-levett-in-31441-japanese -->
+![リュウ (Ryu) at リヴェット山 (Mt. Levett) on the map, a steep path between the mine and the main road.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586729)
+
+*リュウ (Ryu) at リヴェット山 (Mt. Levett) on the map, a steep path between the mine and the main road.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」). [Source](https://labyrinthwalk.no-mania.com/Entry/778/).
+<!-- /illustration:bof3-journey-levett-in-31441-japanese -->
+
 <!-- illustration:bof3-monster-14-26 -->
 ![Two ZombieDrs stand beside the rails of Dauna Mine. Garr and Ryu fight them.](https://lparchive.org/Breath-of-Fire-III/Update%2014/21-SLUS_004.22_22012013_135207_0249.png)
 
@@ -142,6 +158,22 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_�
 ## [31443] Steel Beach and Black Ship
 
 These appear in the freighter on the beach and on the ship that crosses the sea.
+
+<!-- illustration:bof3-journey-steel-beach-in-31443-japanese -->
+![リュウ (Ryu) at 機械浜 (Steel Beach) on the map, where machines from across the sea wash up.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694875)
+
+*リュウ (Ryu) at 機械浜 (Steel Beach) on the map, where machines from across the sea wash up.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/).
+<!-- /illustration:bof3-journey-steel-beach-in-31443-japanese -->
+
+<!-- illustration:bof3-journey-black-ship-in-31443-japanese -->
+![The deck of the 黒い船 (Black Ship), a large ship made of iron.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422913)
+
+*The deck of the 黒い船 (Black Ship), a large ship made of iron.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」). [Source](https://labyrinthwalk.no-mania.com/Entry/820/).
+<!-- /illustration:bof3-journey-black-ship-in-31443-japanese -->
 
 <!-- illustration:bof3-monster-19-6 -->
 ![The Bolt, BoltMage and BoltArch stand together in a cabin of the Black Ship. Rei, Ryu and Momo fight them.](https://lparchive.org/Breath-of-Fire-III/Update%2019/5-SLUS_004.22_03022013_095611_0667.png)
@@ -520,6 +552,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ## [31448] Dream world
 
 リュウ (Ryu) is alone here. GAME大宝庫 leaves weaknesses and most items open.
+
+<!-- illustration:bof3-journey-dream-warp-in-31448-japanese -->
+![リュウ (Ryu) next to one of the patterns on the ground that take him to another place in the dream.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848785)
+
+*リュウ (Ryu) next to one of the patterns on the ground that take him to another place in the dream.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
+<!-- /illustration:bof3-journey-dream-warp-in-31448-japanese -->
 
 <!-- illustration:bof3-monster-23-62 -->
 ![Two Thanotos face Ryu, who is alone in the dream world.](https://lparchive.org/Breath-of-Fire-III/Update%2023/45-SLUS_004.22_03022013_224020_0690.png)

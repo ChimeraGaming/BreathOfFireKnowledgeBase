@@ -8,6 +8,22 @@ The directions come from the walkthrough of Almar's Guides: [Chapter 1](https://
 
 These are the puzzles up to 天使の塔 (Angel Tower).
 
+<!-- illustration:bof3-journey-belt-in-32561-japanese -->
+![On the conveyor belt above the lava, the mutant says that it was born by some mistake.](https://assets.st-note.com/img/1770534544-pzF4PQdvNmGWa9kc3MJRU0AV.png?width=1200)
+
+*On the conveyor belt above the lava, the mutant says that it was born by some mistake.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
+<!-- /illustration:bof3-journey-belt-in-32561-japanese -->
+
+<!-- illustration:bof3-journey-turn-off-in-32561-japanese -->
+![At the top of 灯台 (Lighthouse), a fairy shouts that they should put out the light.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715301)
+
+*At the top of 灯台 (Lighthouse), a fairy shouts that they should put out the light.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
+<!-- /illustration:bof3-journey-turn-off-in-32561-japanese -->
+
 <!-- illustration:bof3-almar-wyndia-catacombs-tombstone -->
 ![Nina and Ryu at the gravestone in the Wyndia Catacombs where the words are entered.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/FullPlaythrough/Wyndia%20Catacombs%20Tombstone.png)
 
