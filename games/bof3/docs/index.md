@@ -29,6 +29,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Puzzles and hidden ways](walkthroughs/puzzles.md) | Solutions for the puzzles, in the order of the story, with pictures |
 | [Training and rare items](walkthroughs/training.md) | Which masters to choose for each hero, quick levels and the rarest items |
 | [Bosses](enemies/bosses.md) | Every boss in story order with place, HP, items and tactics |
+| [What each boss does](enemies/boss-behavior.md) | How often each boss uses each attack, and when that changes |
 | Enemies of the [childhood](enemies/monsters.md) and the [adult years](enemies/monsters-adult.md) | 103 ordinary enemies in Japanese and English with places, values, weaknesses and items |
 | [All skills](enemies/skills.md) | All 80 skills in Japanese and English with AP, effect and who teaches them |
 | Treasure of the [childhood](items/treasure.md) and [adult years](items/treasure-adult.md) | 261 finds in 60 places, in Japanese and English |

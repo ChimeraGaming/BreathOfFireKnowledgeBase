@@ -791,6 +791,8 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html).
 <!-- /illustration:bof3-boss-gaist-in-31428-english -->
 
+How often each boss uses each attack is on its own page: [What each boss does](boss-behavior.md).
+
 | Boss | Weak point | Advice |
 | --- | --- | --- |
 | ぬえ | 炎 (fire) | Use パダム and メガ. At the second fight it has more HP and uses バル once. Only レイ should use normal attacks, because it often strikes back. |

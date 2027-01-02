@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.220 - 2027-01-02
+
+- Breath of Fire III: added a page that shows how often each boss uses each attack and when that changes, and how speedrunners keep a boss in its first turn.
+- Added the Japanese speedrun chart it comes from to the resources.
+
 ## 0.3.219 - 2027-01-02
 
 - Breath of Fire I: added a page with floor maps and routes for the tower in the dream of Mogu, the nightmare of Mote and Tock.

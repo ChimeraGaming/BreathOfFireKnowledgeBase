@@ -167580,5 +167580,261 @@
       "時空の塔 4F"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof3-botaoka-boss-amalgam-in-31458-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31458",
+    "title": "コンガーマリト",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534543-C0EGzaRmY7ASLP25dOf8bpKk.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "コンガーマリト (Amalgam) appears beside マクニール (McNeil) before Ryu, ティーポ (Teepo) and レイ (Rei). The text says: See! This is the power of a great family!",
+    "caption": "コンガーマリト (Amalgam) appears beside マクニール (McNeil) before Ryu, ティーポ (Teepo) and レイ (Rei). The text says: See! This is the power of a great family!",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "コンガーマリト",
+      "マクニール",
+      "ティーポ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-amalgam-in-31458-japanese"
+  },
+  {
+    "id": "bof3-boss-amalgam-in-31458-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31458",
+    "title": "Amalgam",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_6_7Ngzf0fazlSQTQJ2ak96MbBOJRvflXtx3aKeGrIt-IfoVMiYEuBAXKBNluCbGSWQcF2hGygSEr2OY4O96InOHKga4RGyqj3tnKLtfLpb6mJP6-sEC0fFzytiH0SWjBrM70e2k3DB8-sLXkoG6wbLRIlF6vBcYSox58NVkI8yuGJoOoKtNmNCnF/s1440/ULES00193_00164.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-7.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Amalgam, five McNeil ghosts in one body, fights Ryu, Teepo and Rei in McNeil Manor.",
+    "caption": "Amalgam, five McNeil ghosts in one body, fights Ryu, Teepo and Rei in McNeil Manor.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Amalgam",
+      "McNeil Manor",
+      "Ryu",
+      "Teepo",
+      "Rei"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-amalgam-in-31458-japanese"
+  },
+  {
+    "id": "bof3-botaoka-boss-gaist-in-31459-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31459",
+    "title": "ガイスト",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-Dm5u7PfJdBKGWw6ILe3yxsa4.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ガイスト (Gaist) tests Ryu alone between two torches in クリフ (Cliff).",
+    "caption": "ガイスト (Gaist) tests Ryu alone between two torches in クリフ (Cliff).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ガイスト"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-gaist-in-31459-japanese"
+  },
+  {
+    "id": "bof3-boss-gaist-in-31459-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31459",
+    "title": "Gaist",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgILDmvekhOfB_xK4XET4n38kHeMeBHytos0SpiQyvC5wm0qW19gvg6OzYJwzUyOdOOgicvjtODCGdSTqyzKk5gWYPS4aQVoGmuXrx43GvaBWTsZF8cf8pNqukSdadGHyspFbJPJGLJeEoxLhM7amRgmW1HbSCov0RH6GiBhUPJoz6WUOU8O3FTq3VH/s1440/ULES00193_00695.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.",
+    "caption": "Gaist, a Guardian, tests Ryu alone between two torches in his home in Cliff.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Gaist",
+      "Cliff",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-gaist-in-31459-japanese"
+  },
+  {
+    "id": "bof3-botaoka-boss-dragon-lord-in-31460-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31460",
+    "title": "ドラゴンロード",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827553-5wjJUPBvHKduAqry8ZRkL1za.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ティーポ (Teepo) has turned into the ドラゴンロード (Dragon Lord) in Eden and faces モモ (Momo), Ryu and ニーナ (Nina).",
+    "caption": "ティーポ (Teepo) has turned into the ドラゴンロード (Dragon Lord) in Eden and faces モモ (Momo), Ryu and ニーナ (Nina).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ドラゴンロード",
+      "ティーポ",
+      "モモ",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-dragon-lord-in-31460-japanese"
+  },
+  {
+    "id": "bof3-boss-dragon-lord-in-31460-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31460",
+    "title": "Dragon Lord",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZnIEnqX6-xdgE94q9p_XsOogGlgafQ56Mxw4s2vmAYCvyK20lkSUaq7X9bsMdRDfRZ8_zkOj55J628F1p_rsuph6TQzxAXIIhWZFrOai_0AqnqLuaNl7eyEqw80LVOguz6K-_3uhgd0ffTLol0-1qztTDq2ulTlQd85zBqPSX4HQnIdZrOxSkZOsI/s1440/ULES00193_00982.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Teepo has turned into the Dragon Lord in Eden and faces Peco, Ryu and Rei.",
+    "caption": "Teepo has turned into the Dragon Lord in Eden and faces Peco, Ryu and Rei.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Dragon Lord",
+      "Teepo",
+      "Eden",
+      "Myria Station",
+      "Ryu",
+      "Rei",
+      "Peco"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-dragon-lord-in-31460-japanese"
+  },
+  {
+    "id": "bof3-botaoka-boss-mikba-in-31461-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31461",
+    "title": "ミクバ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827550-3XMnRjZ2gCUztL7IaHbvK1Fm.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "ミクバ (Mikba) has beaten ガーランド (Garr), Ryu and レイ (Rei) at the 関所 (Checkpoint). The screen darkens, and the text says that the party has been wiped out.",
+    "caption": "ミクバ (Mikba) has beaten ガーランド (Garr), Ryu and レイ (Rei) at the 関所 (Checkpoint). The screen darkens, and the text says that the party has been wiped out.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ミクバ",
+      "ガーランド",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-mikba-in-31461-japanese"
+  },
+  {
+    "id": "bof3-boss-mikba-in-31461-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/boss-behavior.md",
+    "section": "31461",
+    "title": "Mikba",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsROUz6QVEkkKqtVG7c6NQQviH8kRiCKuPL-5-HTAnZpz7O9KtaJTXy44v_VsgpL14ERbS6IbjwpH9AAsVV_7oNCbQrU2ev2s2Bd4XNA3aiyXceCHt99D8e4SuK7mMHsz25cZHHbItqCUslivdGJc-bx8M8_PUZtObjY6W_fs8X6aIEvH1-XHhJz6-/s1440/ULES00193_00600.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-25.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Mikba, the boss of Syn City, shows his true form to Nina and Ryu at the Checkpoint. Rei lies beside them.",
+    "caption": "Mikba, the boss of Syn City, shows his true form to Nina and Ryu at the Checkpoint. Rei lies beside them.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Mikba",
+      "Checkpoint",
+      "Ryu",
+      "Nina",
+      "Rei"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-mikba-in-31461-japanese"
   }
 ]

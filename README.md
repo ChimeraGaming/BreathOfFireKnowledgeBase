@@ -764,6 +764,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ぼたおか | [PS1版【ブレスオブファイアIII】振り返るプレイ日記1](https://note.com/quirky_mimosa779/n/nca9926c3a42a), [PS1版【ブレスオブファイアIII】振り返るプレイ日記2](https://note.com/quirky_mimosa779/n/n3fede5319a16) |
 | みお; Game*Spark | [【今なら1本500円】原作準拠『バイオ』三部作や『ブレス オブ ファイアIV』がSteamに！もちろん日本語入り](https://www.gamespark.jp/article/2026/04/02/164664.html) |
 | みるきぃ | [Breath of Fire 3 PlayStation any% route](https://gmokiba.amebaownd.com/pages/1974236/page_201806022106) |
+| みるきぃ (gagamilky-hub) | [PS版 ブレスオブファイアⅢ RTA 攻略チャート(日本語版 good end)](https://github.com/gagamilky-hub/BOF3) |
 | や | [Preserved Breath of Fire 3 route and battle notes](https://note.com/yakkyun893/n/ncb28701f5928) |
 | カワチ; ファミ通.com | [『ブレス オブ ファイアII 使命の子』30周年。前作の500年後を舞台にしたストーリーで、自分の町を作る“共同体”を導入したのは本作から【今日は何の日？】](https://www.famitsu.com/article/202412/25708), [『ブレス オブ ファイア V ドラゴンクォーター』が発売された日。暗い地下を舞台にしたシビアな難度のRPG。最後に地上に出られたときの解放感は唯一無二【今日は何の日？】](https://www.famitsu.com/article/202411/23919) |
 | クロートー; とりとめのない記録 (Rakuten Blog) | [ブレスオブファイア３　クリア！](https://plaza.rakuten.co.jp/guendren/diary/201108190000/), [ブレスオブファイア４　うつろわざるもの　クリア！](https://plaza.rakuten.co.jp/guendren/diary/201201090000/), [ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（探索編）](https://plaza.rakuten.co.jp/guendren/diary/201103230000/), [ブレスオブファイア５ ドラゴンクォーター 攻略ガイドライン？（戦闘編）](https://plaza.rakuten.co.jp/guendren/diary/201103240000/), [ブレスオブファイア５ ドラゴンクォーター　クリア感想](https://plaza.rakuten.co.jp/guendren/diary/201103250000/) |

@@ -4257,5 +4257,36 @@
     "evidence": [
       "http://infinifyashsoft.web.fc2.com/buresu3...index.htm"
     ]
+  },
+  {
+    "id": "bof3-milky-rta-chart",
+    "name": "PS版 ブレスオブファイアⅢ RTA 攻略チャート(日本語版 good end)",
+    "author": "みるきぃ (gagamilky-hub)",
+    "originalUrl": "https://github.com/gagamilky-hub/BOF3",
+    "canonicalUrl": "https://github.com/gagamilky-hub/BOF3",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Speedrun chart through the whole game to the good ending, with the values and behavior of the bosses, item pickups, puzzle answers and lineups. A second chart does it without resets, and a third file is the log of a run of 7:06:54 on June 24, 2021.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://github.com/gagamilky-hub/BOF3",
+    "limitations": [
+      "In Japanese.",
+      "Written for speed, not for a first game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://github.com/gagamilky-hub/BOF3"
+    ]
   }
 ]
