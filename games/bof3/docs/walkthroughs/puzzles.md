@@ -356,6 +356,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/masters/meryleep/).
 <!-- /illustration:bof3-almar-rock-to-kick-into-meryleeps-pond -->
 
+<!-- illustration:bof3-journey-hut-in-32564-japanese -->
+![In the hut by the farms of マクニール村 (McNeil), ズルスル (Loki) tells the three that night has come. ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) have waited there.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173541)
+
+*In the hut by the farms of マクニール村 (McNeil), ズルスル (Loki) tells the three that night has come. ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) have waited there.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
+<!-- /illustration:bof3-journey-hut-in-32564-japanese -->
+
 | Place | What to do |
 | --- | --- |
 | The house of ババデル (Bunyan) | Put レイ (Rei) in front to pick the lock. The Beef Jerky is in the cabinet downstairs |

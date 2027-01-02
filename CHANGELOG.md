@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.215 - 2027-01-02
+
+- Added Japanese pictures to eight parts of Breath of Fire I to IV that had only English ones: easy to miss things, residents, hard ways and the world map, dragon forms, and how to make an enemy use its skill.
+
 ## 0.3.214 - 2027-01-02
 
 - Breath of Fire V: added a part on the lottery for a trip to Naples, with both sides of the flyer from the box.

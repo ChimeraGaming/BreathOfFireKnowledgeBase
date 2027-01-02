@@ -209,6 +209,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2046/).
 <!-- /illustration:bof4-learn-reversal -->
 
+<!-- illustration:bof4-pu2014-shadow-walk-in-41217-japanese -->
+![The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.](https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg)
+
+*The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_03\_第一章). [Source](https://ameblo.jp/pu2014/entry-12233170170.html).
+<!-- /illustration:bof4-pu2014-shadow-walk-in-41217-japanese -->
+
 | Skill | Enemy | When it uses the skill |
 | --- | --- | --- |
 | シャドウウォーク (Shadowwalk) | ぐんたいコウモリ (Army Bat) | When it has few HP left. Poison brings it there without killing it. It uses the skill three times, and three more times after a 知力の種 (Wisdom Seed) |

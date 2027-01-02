@@ -360,6 +360,46 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/almarsfavorite/).
 <!-- /illustration:bof3-almar-almars-favorite-dragon-transformations -->
 
+<!-- illustration:bof3-form-kaiser-in-31508-japanese -->
+![As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590401)
+
+*As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-kaiser-in-31508-japanese -->
+
+<!-- illustration:bof3-form-warrior-in-31508-japanese -->
+![ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590379)
+
+*ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-warrior-in-31508-japanese -->
+
+<!-- illustration:bof3-labyrinth-play-tiamat-in-31508-japanese -->
+![リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590388)
+
+*リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-tiamat-in-31508-japanese -->
+
+<!-- illustration:bof3-form-myrmidon-in-31508-japanese -->
+![ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590383)
+
+*ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-myrmidon-in-31508-japanese -->
+
+<!-- illustration:bof3-labyrinth-play-hybrid-in-31508-japanese -->
+![リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627839)
+
+*リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-labyrinth-play-hybrid-in-31508-japanese -->
+
 | Form | Genes | AP | What the guide uses it for |
 | --- | --- | ---: | --- |
 | カイザー (Kaiser) | Infinity, Trance, Radiance | 53 | The strongest form, but so costly that a companion has to give Ryu items |

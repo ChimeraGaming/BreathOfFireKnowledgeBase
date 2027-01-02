@@ -429,6 +429,22 @@ English Game Boy Advance version, as the guide states; revision not stated. Capc
 English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter2/).
 <!-- /illustration:bof1-almar-trade-g-bar-for-icicle -->
 
+<!-- illustration:bof1-find-53460-07-in-12330-japanese -->
+![リュウ (Ryu) finds the まほうのちず (Map) under the barrel in the cellar of a house in ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/af63ced80f435616823d9ff84db88ad0.png)
+
+*リュウ (Ryu) finds the まほうのちず (Map) under the barrel in the cellar of a house in ロメロ村 (Romero).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
+<!-- /illustration:bof1-find-53460-07-in-12330-japanese -->
+
+<!-- illustration:bof1-journey-icicle-in-12330-japanese -->
+![ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) open the こおりのせんす (Icicle) at the end of the cave against the heat.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d37d8bfb510257c4f81ac04aab24e6a3.png)
+
+*ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) open the こおりのせんす (Icicle) at the end of the cave against the heat.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
+<!-- /illustration:bof1-journey-icicle-in-12330-japanese -->
+
 | Thing | Where | What it is for |
 | --- | --- | --- |
 | てっこうせき (I.Ore) | In the cave of Aura, west of ウインディア (Winlan), on the way to ロメロ村 (Romero) | The smith of タタール村 (Tantar) makes the のこぎり (Saw) from it. Without it you have to go all the way back |

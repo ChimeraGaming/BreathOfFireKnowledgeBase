@@ -599,6 +599,22 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
 <!-- /illustration:bof2-almar-surfy-township-resident -->
 
+<!-- illustration:bof2-nintendo-resident-in-22369-japanese -->
+![A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif)
+
+*A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.*
+
+Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html).
+<!-- /illustration:bof2-nintendo-resident-in-22369-japanese -->
+
+<!-- illustration:bof2-journey-vegetable-in-22369-japanese -->
+![The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called "Vegetable". The text: "'Vegetable', made by Salvador"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241117/20241117173724.jpg)
+
+*The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called "Vegetable". The text: "'Vegetable', made by Salvador"*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/11/17/174401).
+<!-- /illustration:bof2-journey-vegetable-in-22369-japanese -->
+
 | House | English names, as the guide writes them |
 | --- | --- |
 | 1 | ワッツ Watts, ヘッケラー Hekkeller, ケイ Kay, プー Poo, パック Back |
@@ -688,6 +704,14 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
 <!-- /illustration:bof2-almar-st-eva-church-floor-tile-puzzle -->
 
+<!-- illustration:bof2-pu2014-26924-02-in-22370-japanese -->
+![ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.](https://stat.ameba.jp/user_images/20141005/20/pu2014/80/cf/p/o0360024013088603262.png)
+
+*ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
+<!-- /illustration:bof2-pu2014-26924-02-in-22370-japanese -->
+
 | Place | What to do |
 | --- | --- |
 | スイマー城 (SimaFort) | From the throne room take the doorway on the right. Pull the lever under the arrow, and the painting moves away from two stairs |
@@ -732,6 +756,14 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter3/).
 <!-- /illustration:bof2-almar-evrai-map-location -->
+
+<!-- illustration:bof2-drink592-world-map-in-22371-japanese -->
+![The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).](https://stat.ameba.jp/user_images/20221026/09/drink592/c5/1e/g/o0444042215193700542.gif)
+
+*The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).*
+
+Japanese guide map for the Super Famicom version. Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769472801.html).
+<!-- /illustration:bof2-drink592-world-map-in-22371-japanese -->
 
 | Place | Where |
 | --- | --- |

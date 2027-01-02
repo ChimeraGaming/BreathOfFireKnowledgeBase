@@ -46391,7 +46391,8 @@
       "Romero",
       "Map"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof1-find-53460-07-in-12330-japanese"
   },
   {
     "id": "bof1-almar-trade-g-bar-for-icicle",
@@ -46421,6 +46422,64 @@
       "G.Bar"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-find-53460-07-in-12330-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12330",
+    "title": "まほうのちず",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/af63ced80f435616823d9ff84db88ad0.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53460/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) finds the まほうのちず (Map) under the barrel in the cellar of a house in ロメロ村 (Romero).",
+    "caption": "リュウ (Ryu) finds the まほうのちず (Map) under the barrel in the cellar of a house in ロメロ村 (Romero).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "まほうのちず"
+    ],
+    "language": "japanese",
+    "scene": "bof1-find-53460-07-in-12330-japanese"
+  },
+  {
+    "id": "bof1-journey-icicle-in-12330-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12330",
+    "title": "こおりのせんす",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d37d8bfb510257c4f81ac04aab24e6a3.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53658/",
+    "width": 256,
+    "height": 224,
+    "alt": "ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) open the こおりのせんす (Icicle) at the end of the cave against the heat.",
+    "caption": "ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) open the こおりのせんす (Icicle) at the end of the cave against the heat.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "こおりのせんす",
+      "ギリアム (Bo)",
+      "ニーナ (Nina)",
+      "リュウ (Ryu)"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-journey-camlonmap-in-12329-japanese",
@@ -47179,6 +47238,33 @@
       "Native shop comparison"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-erio-04-01-in-21300-japanese",
+    "file": "games/bof2/docs/items/index.md",
+    "section": "21300",
+    "title": "The weapon shop in コルセアの町 (Coursair)",
+    "imageUrl": "https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure086.jpg",
+    "sourcePage": "https://eriomura.com/blog/4001",
+    "width": 435,
+    "height": 323,
+    "alt": "The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.",
+    "caption": "The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.",
+    "version": "Japanese version on Nintendo Switch Online",
+    "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話).",
+    "topics": [
+      "shops",
+      "equipment"
+    ],
+    "subjects": [
+      "コルセアの町"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-original-cooking-menu",
@@ -81944,6 +82030,36 @@
     "language": "english"
   },
   {
+    "id": "bof3-journey-hut-in-32564-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32564",
+    "title": "Night in the hut",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173541",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
+    "width": 638,
+    "height": 439,
+    "alt": "In the hut by the farms of マクニール村 (McNeil), ズルスル (Loki) tells the three that night has come. ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) have waited there.",
+    "caption": "In the hut by the farms of マクニール村 (McNeil), ズルスル (Loki) tells the three that night has come. ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) have waited there.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "story"
+    ],
+    "subjects": [
+      "ズルスル",
+      "ティーポ",
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-almar-dauna-mine-switches",
     "gameId": "bof3",
     "file": "games/bof3/docs/walkthroughs/puzzles.md",
@@ -104996,6 +105112,147 @@
     "language": "english"
   },
   {
+    "id": "bof3-form-kaiser-in-31508-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "カイザードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590401",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.",
+    "caption": "As カイザードラゴン (Kaiser) リュウ (Ryu) keeps his shape and his sword, and his hair turns golden. モモ (Momo) and ガーランド (Garr) stand beside him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "カイザードラゴン",
+      "リュウ",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-form-warrior-in-31508-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "ウォリアドラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590379",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).",
+    "caption": "ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ウォリアドラゴン",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-play-tiamat-in-31508-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "ティアマト",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590388",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.",
+    "caption": "リュウ (Ryu) as ティアマト (Tiamat), coiled above the ground. He fights alone in this form.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ティアマト",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-form-myrmidon-in-31508-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "ウォリアセカンド",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590383",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).",
+    "caption": "ウォリアセカンド (Myrmidon) beside モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ウォリアセカンド",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-labyrinth-play-hybrid-in-31508-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31508",
+    "title": "ハイブリッド with モモ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367627839",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.",
+    "caption": "リュウ (Ryu) as the ハイブリッド (Hybrid) that comes from フュージョン (Fusion) with モモ (Momo) in the party. Momo and ペコロス (Peco) stand beside it.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "ハイブリッド",
+      "フュージョン",
+      "モモ",
+      "ペコロス"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof3-labyrinth-red-cat",
     "gameId": "bof3",
     "file": "games/bof3/docs/fishing/index.md",
@@ -124072,6 +124329,35 @@
       "Astana"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-pu2014-shadow-walk-in-41217-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41217",
+    "title": "シャドウウォーク from ぐんたいコウモリ",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/02/pu2014/9f/b5/j/o0620041313833146762.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233170170.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.",
+    "caption": "The name シャドウウォーク appears in a battle with ぐんたいコウモリ (Army Bat). The source uses this fight to learn the skill.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_03_第一章).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "abilities",
+      "enemies"
+    ],
+    "subjects": [
+      "シャドウウォーク",
+      "ぐんたいコウモリ",
+      "Army Bat"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-mini-cubes",
@@ -157128,6 +157414,33 @@
     "language": "english"
   },
   {
+    "id": "bof2-drink592-world-map-in-22371-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22371",
+    "title": "World map with Japanese names",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221026/09/drink592/c5/1e/g/o0444042215193700542.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769472801.html",
+    "width": 444,
+    "height": 422,
+    "alt": "The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).",
+    "caption": "The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).",
+    "version": "Japanese guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "World map"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-almar-simafort-moving-painting",
     "gameId": "bof2",
     "file": "games/bof2/docs/playing/tips-and-secrets.md",
@@ -157390,6 +157703,34 @@
       "Nina"
     ],
     "language": "english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-pu2014-26924-02-in-22370-japanese",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22370",
+    "title": "The mushroom of マオリ山 (Mt. Maori)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/80/cf/p/o0360024013088603262.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.",
+    "caption": "ステン (Sten) gets the きのこ (Mushroom) at the top of マオリ山 (Mt. Maori). ニーナ (Nina) and リュウ (Ryu) are with him.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "きのこ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-almar-breath-of-fire-2-sprites-in-township",
@@ -158021,6 +158362,64 @@
       "Ryu"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof2-nintendo-resident-in-22369-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "A new resident",
+    "kind": "screenshot",
+    "imageUrl": "https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_b.gif",
+    "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html",
+    "width": 540,
+    "height": 191,
+    "alt": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "caption": "A man says he wants to run a weapon shop, and the party can take him along. In the second picture his weapon shop is open.",
+    "version": "Japanese Wii Virtual Console version",
+    "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "共同体",
+      "TownShip",
+      "武器屋"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-journey-vegetable-in-22369-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22369",
+    "title": "やさい",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241117/20241117173724.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/11/17/174401",
+    "width": 1024,
+    "height": 768,
+    "alt": "The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called \"Vegetable\". The text: \"'Vegetable', made by Salvador\"",
+    "caption": "The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called \"Vegetable\". The text: \"'Vegetable', made by Salvador\"",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "サルバドル",
+      "共同体",
+      "リュウ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof2-kiroe-240929-2-japanese",

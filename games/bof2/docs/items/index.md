@@ -10,6 +10,14 @@ Selected original USA SNES consumers from rages4calm's disassembly at 4fec3a951f
 USA SNES-based native project at f4035f3; optional comparison interface. Capcom (original game imagery); rages4calm and contributors (native project and screenshot publication); GitHub (host). Capturer not separately named. [Source](https://github.com/rages4calm/BreathOfFire2SNESRecomp/blob/f4035f30dba55866272335673f8f31c3c562329c/README.md#battles-and-menus).
 <!-- /illustration:bof2-native-shop-comparison -->
 
+<!-- illustration:bof2-erio-04-01-in-21300-japanese -->
+![The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.](https://eriomura.sakura.ne.jp/images/games/burefai2/4/bure086.jpg)
+
+*The weapon shop in コルセアの町 (Coursair), from the ろっかくぼう (HexadST) for 250 Z to the てつのこう (SteelAR) for 120 Z.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第四話). [Source](https://eriomura.com/blog/4001).
+<!-- /illustration:bof2-erio-04-01-in-21300-japanese -->
+
 Every weapon, piece of armor, item and shop in Japanese and English has a page of its own: [weapons](weapons.md), [armor and accessories](armor.md), [items](list.md) and [shops](shops.md). What lies in chests, dressers and shelves is listed by place for the [first half](treasure.md) and the [second half](treasure-2.md).
 
 Contents: [inventory](#21301), [records](#21302), [equipment](#21303), [weight](#21304), [prices](#21305), [money](#21306), [community notes](#21307), [gaps](#21308).
