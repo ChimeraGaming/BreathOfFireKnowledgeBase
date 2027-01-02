@@ -127,7 +127,7 @@ For the livestock the guide says SEN on one page and INT on another. A laborator
 
 ## [51809] What the laboratory and the markets offer
 
-Item research brings these in order: ジャンク, ゴールドEXP (Gold XP), ぬいぐるみ, おとしだま (Present), ミラージュ爆弾 (Mirage Bomb), 動体探知機 (Tracker), ハリセン and ミラージュ大爆弾 (Mirage Blast). The guide calls the last one the most important. Up to 20 ゴールドEXP (Gold XP) add to each other, so it also advises rebuilding the laboratory to get more of them.
+Item research brings these in order: ジャンク, ゴールドEXP (Gold XP), ぬいぐるみ (Stuffed Toy), おとしだま (Present), ミラージュ爆弾 (Mirage Bomb), 動体探知機 (Tracker), ハリセン (Slapper) and ミラージュ大爆弾 (Mirage Blast). The guide calls the last one the most important. Up to 20 ゴールドEXP (Gold XP) add to each other, so it also advises rebuilding the laboratory to get more of them.
 
 A market becomes one of four shops. Each list is in the order of the guide:
 
@@ -161,7 +161,7 @@ Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラ�
 | ジャッコウハンター | Beat 9 邪公 (Duke) | 1,000 experience |
 | ワンラウンドバトラー | Win within one turn 9 times in a row | なんてね (Kidding!) |
 | トライバスター | Beat 9 enemies with three heads | エンジェルコート+6 (Angel Coat) |
-| ハードパンチャー | Do 999 damage or more in one combo, without D-Dive | セルティス+9 |
+| ハードパンチャー | Do 999 damage or more in one combo, without D-Dive | セルティス+9 (Celtis) |
 | ロボクラッシャー | Beat 9 robots | チョバムプレート (ChobhamPlate) |
 
 There are also stars for a D-Ratio of 1/256 or better, 3 clears, 40 hours in all, 15 saves, 300 fights, 500 beaten enemies and one ナゲット (Nugget) sold for 8,000 or more. All stars together bring ラキエータ+9 (Stinger). ([真攻略園 華板口: 検定屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennteiya...tikusannya.htm))
@@ -199,7 +199,7 @@ Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラ�
 | Item | Effect |
 | --- | --- |
 | うまにく (Fresh Meat) | Size, taste and toughness +1 |
-| くさったニク | Size, taste and toughness -1 |
+| くさったニク (Rotten Meat) | Size, taste and toughness -1 |
 | こんらんキノコ (Confushroom) | Size +1 |
 | ねむりキノコ (Sleepyshroom) | Taste +1 |
 | 毒キノコ (Poisonshroom) | Makes it ill |

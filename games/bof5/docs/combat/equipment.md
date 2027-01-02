@@ -1,6 +1,6 @@
 # [51294] Weapons, Suits, Shields and Items
 
-What the members can carry in Breath of Fire V: Dragon Quarter. Japanese names and numbers follow the guide of 銀の意思. English names come from the shops and menus in the playthrough by Scintilla and were matched by price, strength and owner. An empty cell means that no source opened so far shows the name.
+What the members can carry in Breath of Fire V: Dragon Quarter. Japanese names and numbers follow the guide of 銀の意思. English names come from the shops and menus in the playthrough by Scintilla and were matched by price, strength and owner. More of them come from the [item](https://tartarus.rpgclassics.com/bof5/items.shtml) and [weapon](https://tartarus.rpgclassics.com/bof5/weapons.shtml) lists of RPGClassics, which we matched by price, effect and meaning. An empty cell means that no source opened so far shows the name.
 
 Weapons, shields and suits can have a number from +1 to +9. In the English shops each step adds a tenth of the price. A weapon gains 3 attack or magic for each step, and a suit gains 1 defense and 1 movement. An item found in a box or left by an enemy has to be identified by Jaju before it can be worn.
 
@@ -57,7 +57,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | レンジャーエッジ | Ranger Edge | 400 | 1.5 | 16 |  | 6 |  |  |
 | バスターソード | Buster Sword | 1,000 | 1.5 | 20 |  | 12 |  |  |
 | 剛剣 | Strong Sword | 1,500 | 2 | 12 |  | 2 |  |  |
-| セルティス |  | 5,000 | 1.5 | 30 |  | 15 | -20% |  |
+| セルティス | Celtis | 5,000 | 1.5 | 30 |  | 15 | -20% |  |
 | ルビーメーザー | Ruby Maser | 3,000 | 1.5 | 22 | 10 | 4 |  | Fire |
 | サファイアメーザ | Sapphire Maser | 3,000 | 1.5 | 22 | 10 | 4 |  | Ice |
 | プラズマメーザー | Plasma Maser | 3,000 | 1.5 | 22 | 10 | 4 |  | Electric |
@@ -78,8 +78,8 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | ホーリーハート | Holy Heart | 20,000 | 5 |  | 32 | 15 |  | Holds キリエ (Kyrie) |
 | デモニックサイズ | Demonscythe | 20,000 | 5 |  | 32 | 15 |  | Holds ワース (Death) |
 | アンテナ | Antenna | 1,200 | 4 |  | 3 | 1 |  |  |
-| アンテナDX |  | 6,800 | 4 |  | 3 | 1 |  | Holds バルハラー (Valhalla) |
-| ハリセン |  | 320 | 1 | 42 |  | 2 | -25% | Hits like a physical weapon |
+| アンテナDX | DeluxAntenna | 6,800 | 4 |  | 3 | 1 |  | Holds バルハラー (Valhalla) |
+| ハリセン | Slapper | 320 | 1 | 42 |  | 2 | -25% | Hits like a physical weapon |
 
 ### Guns of リン (Lin)
 
@@ -89,7 +89,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | パビエーダ | Victorious | 1,600 | 6 | 20 |  | 5 | -10% |  |
 | アフターマート | AutoRifle | 3,000 | 5 | 12 |  | 10 | +20% |  |
 | ピスタリエート | Handgun | 5,000 | 6 | 22 |  | 8 | -10% |  |
-| スナイーピル |  | 8,000 | 9 | 26 |  | 13 | +50% |  |
+| スナイーピル | SniperScope | 8,000 | 9 | 26 |  | 13 | +50% |  |
 | ラキエータ | Stinger | 80,000 | 4 | 44 |  | 15 | -25% |  |
 | バムバルディ | Grenade | 118,000 | 6 | 40 |  | 3 | -10% |  |
 | プラーミャルーチ | Flame Cannon | 3,200 | 5 | 18 |  | 4 | -10% | Fire |
@@ -316,7 +316,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | Japanese | English | Price | Effect |
 | --- | --- | --- | --- |
 | うまにく | Fresh Meat | 8 | Bait. Used in battle it restores 10 HP |
-| くさったニク |  | 4 | Drives enemies away. Used in battle it leaves 1 HP |
+| くさったニク | Rotten Meat | 4 | Drives enemies away. Used in battle it leaves 1 HP |
 | 毒キノコ | Poisonshroom | 16 | Bait that poisons |
 | こんらんキノコ | Confushroom | 16 | Bait that confuses |
 | ねむりキノコ | Sleepyshroom | 16 | Bait that puts to sleep |
@@ -334,27 +334,27 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | チャージAP | AP Charge | 160 | One full AP bar |
 | フルチャージAP | Full AP | 320 | All AP |
 | 毒けし | Antidote | 20 | Cures poison |
-| 目薬 |  | 20 | Cures blind |
+| 目薬 | Eye Drops | 20 | Cures blind |
 | アンロック | Unlock | 20 | Cures lock |
-| ワクチン |  | 20 | Cures virus |
+| ワクチン | Vaccine | 20 | Cures virus |
 | ウェイクアップ | Wake Up | 20 | Cures confusion and sleep |
 | フットルース | Footloose | 20 | Cures bind |
 | 万能薬 | Multimeds | 100 | Cures every status problem except fainting |
 | きつけ薬 | Tonic | 500 | Revives a member with half of the HP |
 | 全能薬 |  | 500 | Cures every status problem and restores all HP |
-| 大全能薬 |  | 1,500 | The same for everybody |
+| 大全能薬 | Mega Panacea | 1,500 | The same for everybody |
 | HPアップ | HP Plus | 300 | Highest HP +1 |
 | APアップ | AP Plus | 500 | Highest AP +1 |
-| パワーフード |  | 300 | Attack +1 |
+| パワーフード | Power Meal | 300 | Attack +1 |
 | プロテイン | Protein | 300 | Defense +1 |
 | ジュジュ | Juju | 300 | Magic +1 |
-| リフレックス |  | 300 | Speed +1 |
+| リフレックス | Reflex | 300 | Speed +1 |
 | ロングフット | Longfoot | 300 | Movement +1 |
 | ブーストパワー | Power Boost | 64 | Attack +25% in battle |
 | ブーストアーマー | Armour Boost | 64 | Defense +25% in battle |
 | ブーストマジック | Magic Boost | 64 | Magic +25% in battle |
-| ブーストスピード |  | 64 | Speed +25% in battle |
-| ブーストレンジ |  | 64 | Movement +25% in battle |
+| ブーストスピード | Speed Boost | 64 | Speed +25% in battle |
+| ブーストレンジ | Range Boost | 64 | Movement +25% in battle |
 | セブンスセンス | 7th Sense | 700 | All values 1.5 times for one turn |
 | セーブトークン | Save Token | 20 | One save at a テレコーダー (Telecorder) |
 | エスケープ | Escape | 320 | Ends a battle without reaching the exit |
@@ -368,24 +368,52 @@ These things are only good for selling. A shop pays a quarter of the price:
 | Japanese | English | Price |
 | --- | --- | --- |
 | ジャンク | Junk | 100 |
-| 魔光塵 |  | 200 |
+| 魔光塵 | Lurid Dust | 200 |
 | バッテリーパック | Battery Pack | 400 |
-| ぬいぐるみ |  | 1,000 |
-| セーフティロック |  | 1,600 |
-| 小ゼニー入れ |  | 1,200 |
-| 魔光石 |  | 4,000 |
-| ゴースト石 |  | 8,000 |
+| ぬいぐるみ | Stuffed Toy | 1,000 |
+| セーフティロック | Safety Lock | 1,600 |
+| 小ゼニー入れ | Zennypurse | 1,200 |
+| 魔光石 | Lurid Stone | 4,000 |
+| ゴースト石 | Ghost Stone | 8,000 |
 | ジェネレータ | Generator | 10,000 |
 | ドラゴンズティア | Dragon Tear | 260,000 |
-| ブラザーマッスル |  | 4,000 |
-| レッグウォーマー |  | 3,200 |
+| ブラザーマッスル | Pump Muscles | 4,000 |
+| レッグウォーマー | Legwarmers | 3,200 |
 | スポンジ | Sponge | 800 |
-| オイル |  | 2,000 |
-| ブリキのおもちゃ |  | 8,000 |
-| フナムシ |  | 804 |
-| アブラむし |  | 804 |
-| イトコンニャク |  | 392 |
+| オイル | Oil | 2,000 |
+| ブリキのおもちゃ | Tin Toy | 8,000 |
+| フナムシ | Louse | 804 |
+| アブラむし | Aphid | 804 |
+| イトコンニャク | Jelly Pasta | 392 |
 | アフロ | Afro | 2,000 |
 | V | V | 5,200 |
+## [51289] What Leo sells at each stop
+
+Leo sells the items. Her goods stay the same in every run, but they differ from place to place. Arma's weapons, suits and shields change from run to run, so the source gives no list for her.
+
+Every one of these shops has the きずセット (Heal Kit), the 応急セット (Aid Kit) and the きつけ薬 (Tonic). The table names the rest, in the order of the source. Prices are in the table [above](#51298).
+
+| Place | Also sold |
+| --- | --- |
+| LowSector Borough | Fresh Meat, Dynamite, Bomb, Antidote, Wake Up, Multimeds, Escape |
+| Old Waste Shaft 1F | Confushroom, Sleepyshroom, Dynamite, Bomb, Antidote, Footloose, Wake Up |
+| Junk City, first visit | Fresh Meat, Dynamite, Bomb, Antidote, Footloose, Wake Up, Escape |
+| EndSector Borough | Fresh Meat, Dynamite, Bomb, Antidote, Footloose, Wake Up, Escape |
+| Lift: LowSector 1 | Fresh Meat, Dynamite, Bomb, Antidote, Footloose, Wake Up, Escape |
+| LowSector Borough, after the battle | Fresh Meat, Dynamite, Bomb, Antidote, Footloose, Wake Up, Escape |
+| CorpLab Entrance | Fresh Meat, Bomb, Med Kit, Antidote, Wake Up, Multimeds, Escape |
+| CorpLab 5F, before the Frozen Road | Confushroom, Sleepyshroom, Dynamite, Bomb, Antidote, Footloose, Wake Up |
+| Frozen Road 4F | Confushroom, Prox Bomb, Med Kit, Antidote, Vaccine, Multimeds, Escape |
+| MidSector Mall, Free TradeSector | Fresh Meat, Sleepyshroom, Bomb, Prox Bomb, Med Kit, Mega Aid Kit, Multimeds |
+| Trinity Pit | Sleepyshroom, Confushroom, Bomb, Prox Bomb, Antidote, Vaccine, Multimeds |
+| TopSector Borough | Sleepyshroom, Confushroom, Prox Bomb, Med Kit, Mega Aid Kit, Multimeds, Escape |
+| Centre Entrance | Med Kit, Mega Aid Kit, Trauma Kit, Multimeds |
+
+- At Lift: LowSector 1 all three women are there, but only Leo does business.
+- At Frozen Road 4F, in Trinity Pit and at the Centre Entrance only Leo and Jaju are there.
+- In the MidSector Mall Jaju is hard to see. She stands between two buildings on the left.
+
+Source: [RPGClassics, Shopping List](https://tartarus.rpgclassics.com/bof5/shops.shtml).
+
 
 [Skills](skills.md) | [Treasure](treasure.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

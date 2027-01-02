@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.256 - 2027-01-02
+
+- Added 25 English names of items and weapons to Breath of Fire V, and a table of what Leo sells at each of 13 stops.
+
 ## 0.3.255 - 2027-01-02
 
 - Added a door in ライフライン (Lifeline) that needs a D-Ratio of 1/512, and the way into 放棄商業区 (Old TradeSector) in a second run, to Breath of Fire V.

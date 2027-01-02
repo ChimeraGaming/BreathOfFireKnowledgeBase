@@ -67,7 +67,7 @@ The list names what the guide found behind each door. [廃物遺棄坑](https://
 | 廃物遺棄坑5F (Waste Shaft 5F) | 1/2048 | グランレイギル (G-Iceblast) |
 | 公社ラボ1F (BioCorp Labs 1F) | 1/4096 | グランパドラーム (G-Inferno) |
 | 第一工業区2F西側 (First Industrial Sector 2F, west) | 1/1024 | リフレクション (Reflect), and a short way to 3F |
-| ライフライン下層 (Lower Lifeline) | 1/4096 and 1/512 | ハリセン+3, and another way through the next map behind the 1/512 door |
+| ライフライン下層 (Lower Lifeline) | 1/4096 and 1/512 | ハリセン+3 (Slapper), and another way through the next map behind the 1/512 door |
 | ライフライン上層東側 (Upper Lifeline, east) | 1/512 | Named only by [レトロゲーム裏技集](https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/), which does not say what is inside |
 | ライフライン最下層 (the lowest part of Lifeline) | 1/256 | バックパック (Backpack), 逆転撃 (Reversal), なんてね (Kidding!) |
 
@@ -103,12 +103,12 @@ The chances are from the charts of 真攻略園 華板口, which count them in 2
 | タントラ (Tantra) with the power of both | シェイクブレン (Brainquake), 50% | クリムソンレイド (Crimson Raid), 25% |
 | トリニティ！？ in トリニティピット (Trinity Pit) | ヘビィスーツ+3 (Heavy Suit), 12.5% | 600 zenny, 12.5% |
 | トリニティ？？, same fight | マジカルワンド+4 (Magic Wand), 6% | 650 zenny, 12.5% |
-| トリニティ！！, same fight | レッグウォーマー, always | ルビーメーザー+3 (Ruby Maser), 12.5% |
+| トリニティ！！, same fight | レッグウォーマー (Legwarmers), always | ルビーメーザー+3 (Ruby Maser), 12.5% |
 | ゼブル, same fight | スレイブクロス+6 (SlaveClothes), 12.5% | 1,000 zenny, 12.5% |
-| ブーストボッシュ (rebuilt Bosch) at the top of ライフライン (Lifeline) | 突き (Thrust), always | 大全能薬, 50% |
-| デモネド (Deamoned) | 怒り (Anger), always | ブラザーマッスル, always |
+| ブーストボッシュ (rebuilt Bosch) at the top of ライフライン (Lifeline) | 突き (Thrust), always | 大全能薬 (Mega Panacea), 50% |
+| デモネド (Deamoned) | 怒り (Anger), always | ブラザーマッスル (Pump Muscles), always |
 | クピト (Cupid) | シルバーアーク+4 (Silver Arc), 25% | ディバインコート+4 (Divine Coat), 25% |
-| オンコット (Oncotte) | セルティス, 1.6% | スーパーヘビィ+3, 3% |
+| オンコット (Oncotte) | セルティス (Celtis), 1.6% | スーパーヘビィ+3, 3% |
 | オルテンシア (Hortensia) | ブラスリエート+4 (Bangle), 25% | セーブクイーン+4 (SaveQueen), 25% |
 | ジェズイット (Jezuit) | ソリッドリボン+8 (Solid Ribbon), 50% | エクセルスーツ+9, 3% |
 | ヴェクサシオン (Vexacion) | テラ＝ブレイク (Terabreak), 50% | マンダウパサー+9 (Mandau Blade), 3% |
