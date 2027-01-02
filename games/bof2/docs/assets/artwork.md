@@ -2,7 +2,7 @@
 
 Drawings of the heroes, villains, dragons, shamans and monsters of Breath of Fire II, and the new pictures of the Game Boy Advance version. They were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The last pictures are story spoilers.
 
-Contents: [heroes](#21011), [other characters](#21012), [dragons](#21013), [shamans and joined forms](#21014), [monsters and bosses](#21015), [Game Boy Advance version](#21016), [larger pictures](#21017), [a sketch and drawings from the manual](#21018), [the drawn world map](#21019), [the story page](#21028), [items](#21029).
+Contents: [heroes](#21011), [other characters](#21012), [dragons](#21013), [shamans and joined forms](#21014), [monsters and bosses](#21015), [Game Boy Advance version](#21016), [larger pictures](#21017), [a sketch and drawings from the manual](#21018), [the drawn world map](#21019), [the story page](#21028), [items](#21029), [the painting at the Capcom Exhibition](#21030).
 
 ## [21011] The heroes
 
@@ -621,5 +621,17 @@ The source does not name these four things, so the names are our conclusion. The
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189230819915/items-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-items -->
+
+## [21030] The painting at the Capcom Exhibition
+
+The picture for the Japanese box was painted by hand with acrylic paint on illustration board. The sign at the 大カプコン展 (Capcom Exhibition) says so, and a [visitor's photo](https://note.com/kiyu_yuha/n/n276bfe118aac) shows the painting in its frame. Without the logo you can see all of the sky and the tower at the bottom left. Where and when the show was open is on [Sketches at the Capcom Exhibition](../../../bof3/docs/assets/artwork.md#31016).
+
+<!-- illustration:bof2-exhibition-painting -->
+![The painting for the Japanese box of II in its frame at the 大カプコン展 (Capcom Exhibition). リュウ (Ryu) is in front and ニーナ (Nina) above him. On the left are リンプー (Katt), ステン (Sten), ランド (Rand) and ボッシュ (Bow), on the right タペタ (Jean) and アスパー (Spar). The sign says: Super Famicom, December 1994, acrylic paint on illustration board.](https://assets.st-note.com/production/uploads/images/186041028/c240ed2d5b83cbaa163dc315d8a01abf.jpg)
+
+*The painting for the Japanese box of II in its frame at the 大カプコン展 (Capcom Exhibition). リュウ (Ryu) is in front and ニーナ (Nina) above him. On the left are リンプー (Katt), ステン (Sten), ランド (Rand) and ボッシュ (Bow), on the right タペタ (Jean) and アスパー (Spar). The sign says: Super Famicom, December 1994, acrylic paint on illustration board.*
+
+Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026. Capcom (artwork); きゆ (photo on note) [Source](https://note.com/kiyu_yuha/n/n276bfe118aac).
+<!-- /illustration:bof2-exhibition-painting -->
 
 [Graphics and assets](index.md) | [Bosses](../playing/bosses.md) | [Shaman Union Calculations](../combat/shaman-union.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

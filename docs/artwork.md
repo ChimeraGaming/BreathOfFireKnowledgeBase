@@ -6062,6 +6062,10 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: Inside the houses of 悪夢の町 (Mare Town) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/64.html) |
 | Breath of Fire I: チャム村 (Carmen) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/68.html) |
 | Breath of Fire I: Inside the houses of チャム村 (Carmen) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/68.html) |
+| Breath of Fire III: Rough sketches for III at the 大カプコン展 (Capcom Exhibition) in Tokyo | Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026 | Capcom (artwork); IR Visions (photo and report on note) [Source](https://note.com/irvisions/n/nec42a425b13f) |
+| Breath of Fire III: ニーナ (Nina) and リュウ (Ryu) in the parade of the 大カプコン展 (Capcom Exhibition) | Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026 | Capcom (animation); sfc\_vision1990 (photo and report on note) [Source](https://note.com/sfc_vision1990/n/n5afaa5984919) |
+| Breath of Fire III: The Japanese logos of II to V at the 大カプコン展 (Capcom Exhibition) | Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026 | Capcom (logos); どせいヨッシー (photo and report on note) [Source](https://note.com/saturnyo53i/n/na4c911becb5c) |
+| Breath of Fire II: The painting for the box of II, framed at the 大カプコン展 (Capcom Exhibition) | Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026 | Capcom (artwork); きゆ (photo on note) [Source](https://note.com/kiyu_yuha/n/n276bfe118aac) |
 <!-- illustrations:end -->
 
 ## Record details

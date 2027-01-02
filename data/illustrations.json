@@ -174295,5 +174295,122 @@
       "悪夢の町 (Mare Town) and チャム村 (Carmen)"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof3-exhibition-sketches",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31016",
+    "title": "Rough sketches for III at the 大カプコン展 (Capcom Exhibition) in Tokyo",
+    "kind": "photograph",
+    "imageUrl": "https://assets.st-note.com/img/1771666715-VJkgSEZACi7OqI9jBMtbd8DP.jpg",
+    "sourcePage": "https://note.com/irvisions/n/nec42a425b13f",
+    "width": 1280,
+    "height": 960,
+    "alt": "The wall with rough pencil sketches for ブレス オブ ファイア III at the 大カプコン展 (Capcom Exhibition) in Tokyo. リュウ (Ryu) is at the top left, twice with his sword, and again right of the middle with one arm stretched out. Below him on the right is モモ (Momo) with her cannon, and beside her ニーナ (Nina) with her wings. ガーランド (Garr) crouches in the third row on the left.",
+    "caption": "The wall with rough pencil sketches for ブレス オブ ファイア III at the 大カプコン展 (Capcom Exhibition) in Tokyo. リュウ (Ryu) is at the top left, twice with his sword, and again right of the middle with one arm stretched out. Below him on the right is モモ (Momo) with her cannon, and beside her ニーナ (Nina) with her wings. ガーランド (Garr) crouches in the third row on the left.",
+    "version": "Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026",
+    "credit": "Capcom (artwork); IR Visions (photo and report on note)",
+    "rights": "The drawings belong to Capcom and the photo to its author. Source-hosted reference; no reuse grant or ownership is claimed. Outside the repository MIT license.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations",
+      "enemies"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "モモ (Momo)",
+      "ガーランド (Garr)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-exhibition-parade",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31017",
+    "title": "ニーナ (Nina) and リュウ (Ryu) in the parade of the 大カプコン展 (Capcom Exhibition)",
+    "kind": "photograph",
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/199147071/picture_pc_6ce7b3de3f2dd417a8c239ff5981c75c.png",
+    "sourcePage": "https://note.com/sfc_vision1990/n/n5afaa5984919",
+    "width": 1280,
+    "height": 960,
+    "alt": "ニーナ (Nina) and リュウ (Ryu), both as adults in III, walk across the big screen at the entrance of the 大カプコン展 (Capcom Exhibition) in Osaka. He carries his large sword on his shoulder.",
+    "caption": "ニーナ (Nina) and リュウ (Ryu), both as adults in III, walk across the big screen at the entrance of the 大カプコン展 (Capcom Exhibition) in Osaka. He carries his large sword on his shoulder.",
+    "version": "Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026",
+    "credit": "Capcom (animation); sfc_vision1990 (photo and report on note)",
+    "rights": "The drawings belong to Capcom and the photo to its author. Source-hosted reference; no reuse grant or ownership is claimed. Outside the repository MIT license.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "ニーナ (Nina)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof3-exhibition-logos",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/assets/artwork.md",
+    "section": "31017",
+    "title": "The Japanese logos of II to V at the 大カプコン展 (Capcom Exhibition)",
+    "kind": "photograph",
+    "imageUrl": "https://assets.st-note.com/img/1768269966-oF6ER02xzJaOdnWCstXgUQ1b.jpg",
+    "sourcePage": "https://note.com/saturnyo53i/n/na4c911becb5c",
+    "width": 3024,
+    "height": 4032,
+    "alt": "Part of the wall of game logos at the 大カプコン展 (Capcom Exhibition). In the right column, from the top: ブレス オブ ファイア II 使命の子, ブレス オブ ファイア III, ブレス オブ ファイア IV うつろわざるもの and ブレス オブ ファイア V ドラゴンクォーター. The other signs are for other Capcom games.",
+    "caption": "Part of the wall of game logos at the 大カプコン展 (Capcom Exhibition). In the right column, from the top: ブレス オブ ファイア II 使命の子, ブレス オブ ファイア III, ブレス オブ ファイア IV うつろわざるもの and ブレス オブ ファイア V ドラゴンクォーター. The other signs are for other Capcom games.",
+    "version": "Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026",
+    "credit": "Capcom (logos); どせいヨッシー (photo and report on note)",
+    "rights": "The drawings belong to Capcom and the photo to its author. Source-hosted reference; no reuse grant or ownership is claimed. Outside the repository MIT license.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "Logos of II to V"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-exhibition-painting",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21030",
+    "title": "The painting for the box of II, framed at the 大カプコン展 (Capcom Exhibition)",
+    "kind": "photograph",
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/186041028/c240ed2d5b83cbaa163dc315d8a01abf.jpg",
+    "sourcePage": "https://note.com/kiyu_yuha/n/n276bfe118aac",
+    "width": 1440,
+    "height": 1920,
+    "alt": "The painting for the Japanese box of II in its frame at the 大カプコン展 (Capcom Exhibition). リュウ (Ryu) is in front and ニーナ (Nina) above him. On the left are リンプー (Katt), ステン (Sten), ランド (Rand) and ボッシュ (Bow), on the right タペタ (Jean) and アスパー (Spar). The sign says: Super Famicom, December 1994, acrylic paint on illustration board.",
+    "caption": "The painting for the Japanese box of II in its frame at the 大カプコン展 (Capcom Exhibition). リュウ (Ryu) is in front and ニーナ (Nina) above him. On the left are リンプー (Katt), ステン (Sten), ランド (Rand) and ボッシュ (Bow), on the right タペタ (Jean) and アスパー (Spar). The sign says: Super Famicom, December 1994, acrylic paint on illustration board.",
+    "version": "Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026",
+    "credit": "Capcom (artwork); きゆ (photo on note)",
+    "rights": "The drawings belong to Capcom and the photo to its author. Source-hosted reference; no reuse grant or ownership is claimed. Outside the repository MIT license.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "ボッシュ (Bow)",
+      "リンプー (Katt)",
+      "ステン (Sten)",
+      "ランド (Rand)",
+      "タペタ (Jean)",
+      "アスパー (Spar)"
+    ],
+    "language": "japanese"
   }
 ]

@@ -3241,5 +3241,68 @@
     "evidence": [
       "https://bof1.pidlio.com/ene01.html"
     ]
+  },
+  {
+    "id": "bof1-tutuki-review",
+    "name": "アクションばっかり作ってるカプコンのRPG「ブレスオブファイア」クリア",
+    "author": "うにごん",
+    "originalUrl": "https://note.com/tutuki_777/n/n7988c9805d81",
+    "canonicalUrl": "https://note.com/tutuki_777/n/n7988c9805d81",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version on Nintendo Switch Online"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Review after about 26 hours on Nintendo Switch Online, with seven pictures of the Japanese version. It tells about the second wind of the bosses, the joined forms and the flea market.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/tutuki_777/n/n7988c9805d81",
+    "limitations": [
+      "In Japanese.",
+      "Opinion of one player, mostly without spoilers."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/tutuki_777/n/n7988c9805d81"
+    ]
+  },
+  {
+    "id": "bof1-10bells-diary-8",
+    "name": "どらごんにっき８完（ブレスオブファイアSFC版プレイ日記）",
+    "author": "じゅうべる",
+    "originalUrl": "https://note.com/10bellsff/n/n2f45c866be51",
+    "canonicalUrl": "https://note.com/10bellsff/n/n2f45c866be51",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Last part of a playful diary, from Scande and the emperor to the end of the game. It quotes many lines of the Japanese version.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/10bellsff/n/n2f45c866be51",
+    "limitations": [
+      "In Japanese.",
+      "No pictures.",
+      "Written as a joke diary, so the tone is not that of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/10bellsff/n/n2f45c866be51"
+    ]
   }
 ]

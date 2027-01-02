@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.228 - 2027-01-02
+
+- Breath of Fire III: added the wall of rough sketches that Capcom showed at its exhibition in Tokyo, the parade with Ryu and Nina, and where the exhibition was and is open.
+- Breath of Fire II: added the painting for the box in its frame, with the paint and board it was made with.
+- Four new resources for I and III.
+
 ## 0.3.227 - 2027-01-02
 
 - Breath of Fire III: added a map of the Desert of Death with its six items, two more treasures there, and how a Japanese player beat Berserker and ArchMage.

@@ -4319,5 +4319,69 @@
     "evidence": [
       "https://ikire-b.hatenablog.com/entry/2019/05/27/171109"
     ]
+  },
+  {
+    "id": "bof3-irvisions-exhibition",
+    "name": "大カプコン展 2026年2月23日まで東京にて開催中",
+    "author": "IR Visions",
+    "originalUrl": "https://note.com/irvisions/n/nec42a425b13f",
+    "canonicalUrl": "https://note.com/irvisions/n/nec42a425b13f",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Report on the Capcom Exhibition in Tokyo with 41 photos. Two are about III: the wall of rough sketches, and Ryu and Nina in the parade at the entrance.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/irvisions/n/nec42a425b13f",
+    "limitations": [
+      "In Japanese.",
+      "Most of the report is about other Capcom games."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/irvisions/n/nec42a425b13f"
+    ]
+  },
+  {
+    "id": "bof3-yakkyun-chart",
+    "name": "ブロマガ消滅にあたってブレスオブファイア3チャート",
+    "author": "yakkyun893",
+    "originalUrl": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "canonicalUrl": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Route for a fast playthrough of III, with the HP and agility of the bosses, what to equip and learn, and notes on each part of a real run. It starts with short notes on the characters, formations, extra turns and genes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/yakkyun893/n/ncb28701f5928",
+    "limitations": [
+      "In Japanese.",
+      "The author says that the route is old and that the later half is no longer the best way.",
+      "No pictures.",
+      "It uses pet names for some moves."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/yakkyun893/n/ncb28701f5928"
+    ]
   }
 ]
