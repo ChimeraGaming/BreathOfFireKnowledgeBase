@@ -223,6 +223,64 @@ Fishing opens 36 pictures in GALLERY MODE. ラフ means rough sketch, 線画 lin
 
 The player could not get ブレスⅠ　メイン and ブレスⅡ　メイン. They need a wireless link with another PSP through ゲームシェアリング (Game Sharing).
 
+## [31708] All seventeen fishing places and their fish
+
+RRPG lists the places in the order in which the party can reach them. Where マニーロ (Manillo) is named, a coin on the hook brings up his shop.
+
+| No. | Place | What lives there |
+| --- | --- | --- |
+| 1 | Yraall: west of マクニール村 (McNeil) | グミフィッシュ (Jellyfish), ピラニー (Pirana), レインボー (RainbowTrout) |
+| 2 | Yraall: southwest of マクニール村 (McNeil) | ピラニー (Pirana), ペスラ (Puffer), ブラウン (Trout), マニーロ (Manillo) |
+| 3 | Central Wyndia: west of 闘都 (Genmel) | ピラニー (Pirana), レインボー (RainbowTrout), ビッグマウス (Bass) |
+| 4 | Eastern Wyndia: south of the tower | トベータ (Flying Fish), イシムペスラ (Blowfish), チヌーク (Black Porgy), タコ (Octopus), マニーロ (Manillo) |
+| 5 | Eastern Wyndia: before the bridge to the central part | ピラニー (Pirana), ブラウン (Trout), レインボー (RainbowTrout), ビッグマウス (Bass), ヒュージマウス (Black Bass) |
+| 6 | Central Wyndia: east of モーランジ山 (Mt. Myrneg) | グミフィッシュ (Jellyfish), ビッグマウス (Bass), 火星ダコ (MartianSquid) |
+| 7 | Rhapala: north of the bridge to Wyndia | グミフロート (Man-o'-War), トベータ (Flying Fish), タイタン (Sea Bream) |
+| 8 | Rhapala: west of ラパラ (Rhapala) | グミフロート (Man-o'-War), トベータ (Flying Fish), シーマウス (Sea Bass), タコ (Octopus) |
+| 9 | Urkan: southwest of ウルカン・タパ (Urkan Tapa) | タイタン (Sea Bream), チヌーク (Black Porgy), ランタンキャット (Angler), マニーロ (Manillo) |
+| 10 | Dauna Hills: south of ダウナ鉱山 (Dauna Mine) | レッドキャット (Red Catfish), ビッグマウス (Bass), 火星ダコ (MartianSquid) |
+| 11 | Dauna Hills: southwest of 関所 (the Checkpoint) | ピラニー (Pirana), ブラウン (Trout), レインボー (RainbowTrout), バラムンディ (Barandy), マニーロ (Manillo) |
+| 12 | Yraall: southeast of オウガー街道 (Ogre Road) | ペスラ (Puffer), ブラウン (Trout), ヒュージマウス (Black Bass) |
+| 13 | Rhapala: just southeast of クリフ (Cliff) | タコ (Octopus), ランタンキャット (Angler), ボルデビ (Devilfish), マニーロ (Manillo) |
+| 14 | Urkan: just west of 機械浜 (Steel Beach) | シーマウス (Sea Bass), ボルデビ (Devilfish), ホーンドマリーナ (Spearfish) |
+| 15 | Urkan: the cape west of 機械浜 (Steel Beach) | グミフロート (Man-o'-War), トベータ (Flying Fish), イシムペスラ (Blowfish), タイタン (Sea Bream), シーマウス (Sea Bass), チヌーク (Black Porgy), タコ (Octopus), ランタンキャット (Angler), ボルデビ (Devilfish), ホーンドマリーナ (Spearfish), マニーロ (Manillo) |
+| 16 | Central Wyndia: south of メーカース峡谷 (Maekyss Gorge). It appears while シースー (Shisu) is made | ペスラ (Puffer), 火星ダコ (MartianSquid), シオタ (Mackerel) |
+| 17 | The far shore: east of コンビナート (Kombinat) | グミフロート (Man-o'-War), トベータ (Flying Fish), ホーンドマリーナ (Spearfish), 勇魚 (Whale), マニーロ (Manillo) |
+
+([RRPG, 釣り](https://rrpg.jp/breath_of_fire_3/fishing.html))
+
+## [31709] How large each fish gets, and what it bites
+
+The sizes are the largest that RRPG has seen, and the points are the most a fish can give. The writer tested each group with its best lure, so weaker lures may not be enough. A fish does not bite a lure of another group, whatever you do. All of the points together make 9,999.
+
+| Fish | Largest size | Most points | Lures |
+| --- | --- | --- | --- |
+| グミフィッシュ (Jellyfish) | 31 | 100 | All |
+| ピラニー (Pirana) | 41 | 150 | All |
+| ペスラ (Puffer) | 53 | 200 | ポッパー (Popper), シンカー (Sinker) |
+| ブラウン (Trout) | 73 | 250 | ワーム (Worm), シンカー (Sinker) |
+| レインボー (RainbowTrout) | 72 | 300 | ワーム (Worm), シンカー (Sinker) |
+| レッドキャット (Red Catfish) | 80 | 400 | かえる (Toad) |
+| ビッグマウス (Bass) | 41 | 400 | All |
+| 火星ダコ (MartianSquid) | 81 | 600 | ワーム (Worm) |
+| ヒュージマウス (Black Bass) | 93 | 700 | All |
+| バラムンディ (Barandy) | 204 | 900 | かえる (Toad) |
+| グミフロート (Man-o'-War) | 34 | 100 | All |
+| トベータ (Flying Fish) | 23 | 150 | ポッパー (Popper) |
+| イシムペスラ (Blowfish) | 21 | 200 | ワーム (Worm), ポッパー (Popper), シンカー (Sinker) |
+| タイタン (Sea Bream) | 41 | 250 | ワーム (Worm), シンカー (Sinker) |
+| シーマウス (Sea Bass) | 64 | 500 | ワーム (Worm), ポッパー (Popper), シンカー (Sinker) |
+| チヌーク (Black Porgy) | 61 | 400 | かえる (Toad) |
+| タコ (Octopus) | 71 | 500 | ワーム (Worm) |
+| ランタンキャット (Angler) | 103 | 600 | シンカー (Sinker) |
+| ボルデビ (Devilfish) | 120 | 700 | ワーム (Worm) |
+| ホーンドマリーナ (Spearfish) | 161 | 800 | ポッパー (Popper), シンカー (Sinker) |
+| 勇魚 (Whale) | 244 | 999 | All |
+| シオタ (Mackerel) | 70 | 300 | All |
+| マニーロ (Manillo) | 200 | 500 | Coin |
+
+ヒュージマウス (Black Bass), バラムンディ (Barandy), ホーンドマリーナ (Spearfish) and 勇魚 (Whale) come only when TEC goes up, by moving the lure well. ([RRPG, 釣り](https://rrpg.jp/breath_of_fire_3/fishing.html))
+
 ## [31706] Technical scope
 
 | Subject | Entry point |

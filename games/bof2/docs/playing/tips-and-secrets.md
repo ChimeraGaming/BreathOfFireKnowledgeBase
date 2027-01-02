@@ -867,5 +867,31 @@ The arrows stop working after the boss of this place, so open the chests before.
 
 Before the party enters エバ大教会 (St. Eva Church) it hears the teaching of エバ, a prayer of twelve lines. RRPG noticed that the first letters of its lines, read from top to bottom, make a sentence: エバワヤミノシハイシヤカ. We read it as エバは闇の支配者か, which means "Is Eva the ruler of darkness?" This works only in the Japanese text. ([RRPG, 裏技・小ネタ](https://rrpg.jp/breath_of_fire_2/other.html))
 
+## [22378] How to please 山猫 (Wildcat) and learn せんぎり (Chopchop)
+
+The reward in 山猫亭 is there only for a while: until タペタ (Jean) asks for the royal ring from the prison of スイマー城 (SimaFort). 山猫 (Wildcat) teaches せんぎり (Chopchop) to one hero if the [color of the dragon's tear](index.md#22308) reaches yellow, which stands for kindness, at the end. Otherwise everybody gets 16 more maximum HP and nothing else.
+
+Each wish that is granted makes him happier, but takes away equipment for the fight. Whoever refuses has to fight ガードマン (Bouncer) before the next door. RRPG thinks that this is the easiest way:
+
+| What he says | Answer |
+| --- | --- |
+| Take off your hats | Yes. Helmets are gone for the fight |
+| Put on a napkin | No. Armor would be a ナフキン (Napkin) |
+| Hold a fork and a plate | No. Weapons and shields would be a フォーク (Fork) and おさら (Plate) |
+| Put on salt and pepper | Yes. It seems to do nothing else |
+| After the fight: Are you angry? | No |
+| After the fight: I am too kind, am I not? | Yes |
+
+Choose one of the three ways to be cooked before the fight. Whoever chooses nothing starts it with 1 HP. Learn the three larger dragons behind the waterfall first. ([RRPG, 習得イベント](https://rrpg.jp/breath_of_fire_2/learn.html))
+
+## [22379] How to learn magic from バロウズ (Barose)
+
+バロウズ (Barose) can be invited only while the party is in the dream of the great tree, and only if the fourth house of 共同体 (TownShip) is free. He teaches magic three times. The hero who talks to him must have 1 HP and no more than 1 AP. Answer yes to all four questions.
+
+- **1 HP:** a fallen hero has 1 HP again after leaving and joining the party. ちりょくのみ (WFruit) and ねこまたぎ (Bait) also help to get there.
+- **Few AP:** use up magic. リュウ (Ryu) only has to turn into a dragon.
+
+The [color of the dragon's tear](index.md#22308) decides what he teaches: パダーマ (Flame) for orange and yellow, レイギル (Freeze) for yellow green and emerald green, and ドメガ (Missile) for anything above. RRPG would give ドメガ (Missile) to アスパー (Spar), who has many AP but few attacks, and to ニーナ (Nina), who learns it only at level 57. Our [list of magic](../combat/spells.md) follows another guide, which says four times and names a fourth spell. ([RRPG, 習得イベント](https://rrpg.jp/breath_of_fire_2/learn.html))
+
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

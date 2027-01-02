@@ -157,6 +157,28 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
 <!-- /illustration:bof2-prologue-hunting-in-22304-english -->
 
+RRPG adds how many hits each animal takes and what it can leave behind:
+
+| Animal | Hits | Leaves |
+| --- | --- | --- |
+| Boar, the most common | 2 | にく (Meat), すじにく (Beef), きも (Liver), ロース (Roast) |
+| Deer | 2 | にく (Meat), すじにく (Beef), なんこつ (Tendon), ロース (Roast) |
+| Bird, fast, comes after another animal is beaten | 1 | すじにく (Beef), なんこつ (Tendon), とりにく (Chkn), たまご (Egg) |
+| Bear, ぐりずりー (Grizzly), rare. Touching it starts a fight and ends the hunt | 8 | すじにく (Beef), きも (Liver), ロース (Roast), サーロイン (SprRib) |
+| ガンヘッド (Gonghead), a monster that comes after you. Touching it ends the hunt too, and it returns after a while | 6 | Nothing |
+
+- Early in the game リンプー (Katt) is the better hunter. She has to stand close, but she strikes faster than ボッシュ (Bow) shoots, and can keep a bear from moving.
+- ボッシュ (Bow) shoots four steps far, and five steps and much faster in his best union. リンプー (Katt) cannot hunt at all in hers.
+- ディース (Bleu) burns every animal with one shot, and only おこげ (Charcoal) is left.
+- Say no when you pick up the bag, and its content changes. The bag disappears after a while.
+- アズサ (Azusa) from フタビ山 (Mt. Fubi) leads the party from 共同体 (TownShip) to a secret place with three boars, two deer and a bear, as often as you like.
+
+([RRPG, 狩り](https://rrpg.jp/breath_of_fire_2/hunting.html))
+
+
+
+
+
 ## [22305] Field actions
 
 <!-- illustration:bof2-nintendo-nina-float -->

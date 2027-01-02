@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.207 - 2027-01-02
+
+- Breath of Fire III: list all seventeen fishing places with their fish, and the largest size, the points and the lures of each fish.
+- Breath of Fire II: explain hunting, how to learn from Wildcat and how to learn magic from Barose.
+
 ## 0.3.206 - 2027-01-02
 
 - Breath of Fire II: explain the faces in the Thieves' Tomb, the moving rooms of Bando and the hidden sentence in the teaching of St. Eva.
