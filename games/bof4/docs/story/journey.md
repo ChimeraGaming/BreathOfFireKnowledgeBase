@@ -13,6 +13,44 @@ Scenes from the first chapter of Breath of Fire IV that show the same place or m
 | うつろわざるもの | Endless |
 | ゴキ | Roach |
 
+## [42479] The opening film
+
+Whoever waits at the title screen sees a drawn film. In it リュウ (Ryu) speaks a short line, the only one apart from his voice in battle, writes N.K. in the [article with these pictures](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+
+<!-- illustration:bof4-opening-ryu-nina -->
+![The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.](https://assets.st-note.com/img/1744756231-mCZWASvBXao7HLYTOn4DfKIN.jpg?width=800)
+
+*The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-opening-ryu-nina -->
+
+<!-- illustration:bof4-opening-dragon -->
+![The opening film: a huge white and green dragon hangs over the plain. ニーナ (Nina) and リュウ (Ryu) are the two tiny figures below it.](https://assets.st-note.com/img/1744756301-5Lgc97CsRhDHqWfBQiGmXbt6.jpg?width=800)
+
+*The opening film: a huge white and green dragon hangs over the plain. ニーナ (Nina) and リュウ (Ryu) are the two tiny figures below it.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-opening-dragon -->
+
+<!-- illustration:bof4-opening-foulu -->
+![The opening film in red: フォウル (Fou-Lu), with long white hair, stands beside a shining sword.](https://assets.st-note.com/img/1744756348-fVMiGFWxXp964dj2H0sN5DIn.jpg?width=800)
+
+*The opening film in red: フォウル (Fou-Lu), with long white hair, stands beside a shining sword.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-opening-foulu -->
+
+<!-- illustration:bof4-opening-ryu-cray-scias -->
+![The opening film in red: リュウ (Ryu) holds his sword up. クレイ (Cray) stands at the right and サイアス (Scias) at the left.](https://assets.st-note.com/img/1744756375-Qajpys4Cq3lvuUIZXFr8Bbi6.jpg?width=800)
+
+*The opening film in red: リュウ (Ryu) holds his sword up. クレイ (Cray) stands at the right and サイアス (Scias) at the left.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-opening-ryu-cray-scias -->
+
+First a dragon crosses the blue sky, and リュウ and ニーナ (Nina) look up at it. Then everything turns red, and the party stands before フォウル (Fou-Lu).
+
 ## [42490] The sandflier
 
 ニーナ (Nina) and クレイ (Cray) cross the desert in a 砂船 (sandflier) to look for her sister エリーナ (Elina).

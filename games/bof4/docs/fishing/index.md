@@ -10,6 +10,14 @@ These references combine Sigre's Japanese-language data and the PAL guide credit
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
 <!-- /illustration:bof4-fishing-south-desert-map -->
 
+<!-- illustration:bof4-nk-fishing-hit -->
+![HIT! A fish has taken the lure, 11.0 m away. While reeling in, keep the green bar inside the box. The gauge at the right shows the depth.](https://assets.st-note.com/img/1744841058-RCsFdyOYiPb6Z9Ej1WmUGDrA.jpg?width=800)
+
+*HIT! A fish has taken the lure, 11.0 m away. While reeling in, keep the green bar inside the box. The gauge at the right shows the depth.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-fishing-hit -->
+
 ## [41701] Records and fishing points
 
 The PAL guide awards fishing points for a new species or an improved size record, rather than every catch. A crown marks a maximum-size record. Its fish list distinguishes fishing points from Game Points. [Record rules][controls]; [fish list][fish].

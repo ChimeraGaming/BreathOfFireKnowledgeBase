@@ -216,6 +216,60 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 
 Churches can also save the game. The priest talks about the party members and the current goal too. [Let's Play Archive, part 7](https://lparchive.org/Breath-of-Fire-II/Update%2007/)
 
+## [20991] The world map with the Japanese names
+
+drink592 shows this map at the start of the [guide](https://ameblo.jp/drink592/entry-12769472801.html).
+
+<!-- illustration:bof2-drink592-world-map -->
+![The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).](https://stat.ameba.jp/user_images/20221026/09/drink592/c5/1e/g/o0444042215193700542.gif)
+
+*The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).*
+
+Japanese guide map for the Super Famicom version. Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769472801.html).
+<!-- /illustration:bof2-drink592-world-map -->
+
+| On the map | English name or meaning |
+| --- | --- |
+| モト | HomeTown |
+| 廃墟(共同体) | TownShip, a ruin at first |
+| フタビ山 | Mt. Fubi |
+| ロッコ山 | Mt. Rocco |
+| アルの洞窟 | The cave of the ウパルパ (Uparupa). Other guides call it ウパの洞窟 |
+| コルセア | Coursair |
+| タグジの森 | The wood where ババデル (Baba) is fought |
+| ウインディア | Windia |
+| ハンター小屋 | The hunters' hut |
+| カペタン村 | Capitan |
+| おばばの小屋 | The hut of オババ |
+| シャロンの森 | The wood before 魔女の塔 |
+| 魔女の塔 | Witch's Tower |
+| 封印の祠 | The shrine of the seal, by the lake |
+| やまねこ亭 | Wildcat |
+| スイマー城 | SimaFort |
+| くじら岬, くじら浜 | Whale Cape and the beach beside it |
+| 霧の谷 | The misty valley on the way south |
+| ナマンダ寺院 | Namanda |
+| ファマ村 | FarmTown |
+| コットの砦 | Kotto |
+| バンドオ教会 | Bando |
+| 天の塔 | Sky Tower, in the sea |
+| イーの洞窟 | The cave of the first chapter |
+| ゲイト村 | Gate |
+| 大賢樹 | The great wise trees, four places |
+| マオリ山 | Mt. Maori |
+| 音楽の国 | Tunlan |
+| ガンツ | Guntz |
+| 大教会 | St. Eva Church, in エブライ (Evrai) |
+| INN | An inn, two places. The southern one is 祈りの宿, near エブライ (Evrai) |
+| ハイランド | Highfort |
+| 盗人の墓 | Thieves' Tomb |
+| ディースの家 | The house of ディース (Bleu) |
+| 武器屋 | The lone weapon shop |
+| 民家 | A lone house |
+| 巨大生物の島 | The island of the giant creature |
+
+The names in the second column are those on our other pages. Where the English game's name is not confirmed, the column says what the place is.
+
 ## [20990] World and location maps
 
 The Video Game Atlas has 33 maps for the SNES game, made by Tropicon. The links open the full images. Not every room has been compared with the game. JonLeung also made a [Shaman Unisons chart](https://www.vgmaps.com/Atlas/SuperNES/BreathOfFireII-ShamanUnisons.png). [Map list at VGMaps](https://www.vgmaps.com/Atlas/SuperNES/index.htm#BreathOfFireII).

@@ -113707,6 +113707,34 @@
     "language": "english"
   },
   {
+    "id": "bof4-nk-fishing-hit",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/index.md",
+    "section": "41700",
+    "title": "A bite",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744841058-RCsFdyOYiPb6Z9Ej1WmUGDrA.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 619,
+    "alt": "HIT! A fish has taken the lure, 11.0 m away. While reeling in, keep the green bar inside the box. The gauge at the right shows the depth.",
+    "caption": "HIT! A fish has taken the lure, 11.0 m away. While reeling in, keep the green bar inside the box. The gauge at the right shows the depth.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing",
+      "minigames"
+    ],
+    "subjects": [
+      "HIT!",
+      "Fishing"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-manillo-full-card",
     "gameId": "bof4",
     "file": "games/bof4/docs/fishing/index.md",
@@ -117990,6 +118018,74 @@
     "language": "english"
   },
   {
+    "id": "bof4-nk-manillo-shyde",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42302",
+    "title": "マニーロ屋 in シェド",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744841964-JeCA9oKUGXQ18rRmIDi6v5tH.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 588,
+    "alt": "マニーロ (Manillo) greets クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) at the edge of the sand in シェド (Shyde). The choices are to trade fish, to exchange cards for prizes, or to stop.",
+    "caption": "マニーロ (Manillo) greets クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) at the edge of the sand in シェド (Shyde). The choices are to trade fish, to exchange cards for prizes, or to stop.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "shops",
+      "settlements"
+    ],
+    "subjects": [
+      "マニーロ",
+      "Manillo",
+      "シェド",
+      "Shyde",
+      "クレイ",
+      "Cray",
+      "ニーナ",
+      "Nina",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-nk-manillo-shyde-goods",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42302",
+    "title": "What マニーロ屋 in シェド wants",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744841834-B2nGFjHNpu5lVagcqJIexWDT.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 586,
+    "alt": "The goods of マニーロ屋 in シェド (Shyde). For the ブロードソード, with attack 38, weight 8 and 5 more defense, he wants two レインボー, two ヤマメ and two あゆ. The number in brackets is how many the party has.",
+    "caption": "The goods of マニーロ屋 in シェド (Shyde). For the ブロードソード, with attack 38, weight 8 and 5 more defense, he wants two レインボー, two ヤマメ and two あゆ. The number in brackets is how many the party has.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "shops",
+      "items",
+      "fishing"
+    ],
+    "subjects": [
+      "ブロードソード",
+      "シェド",
+      "Shyde",
+      "マニーロ",
+      "Manillo"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-play-tin-ball",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/index.md",
@@ -118166,6 +118262,63 @@
       "宿屋",
       "リュウ",
       "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-nk-faerie-jobs-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42304",
+    "title": "Faeries at work",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744694189-HPuNnMDcXCR7t39o0ieQZ5br.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 600,
+    "alt": "The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.",
+    "caption": "The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "minigames",
+      "menus"
+    ],
+    "subjects": [
+      "共同体",
+      "妖精"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-nk-faerie-help",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42304",
+    "title": "The lessons of the faerie village",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744694373-qDSU24b1cOQYLA6GxJrMiowg.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 582,
+    "alt": "A faerie asks what the party wants to know. The lessons are: the beginning, food and hunting, tactics, types and abilities, culture and jobs, placing faeries in jobs, clearing land, and building houses.",
+    "caption": "A faerie asks what the party wants to know. The lessons are: the beginning, food and hunting, tactics, types and abilities, culture and jobs, placing faeries in jobs, clearing land, and building houses.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "minigames"
+    ],
+    "subjects": [
+      "共同体",
+      "妖精"
     ],
     "language": "japanese"
   },
@@ -121424,6 +121577,41 @@
     "language": "english"
   },
   {
+    "id": "bof4-nk-sand-dragon-hint",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42308",
+    "title": "A question about 砂竜",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744750608-wl8BC7iGqb9MEuO6c4UK2RHr.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 599,
+    "alt": "A sailor in シェド (Shyde) asks リュウ (Ryu) and ニーナ (Nina) if they sail a sandflier too, and if they have met 砂竜 (Sa Ryong, the Sand Dragon) yet. The answers are \"Of course!\" and \"No, not yet\".",
+    "caption": "A sailor in シェド (Shyde) asks リュウ (Ryu) and ニーナ (Nina) if they sail a sandflier too, and if they have met 砂竜 (Sa Ryong, the Sand Dragon) yet. The answers are \"Of course!\" and \"No, not yet\".",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "砂竜",
+      "Sa Ryong",
+      "シェド",
+      "Shyde",
+      "ニーナ",
+      "Nina",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-almar-rwolf-master-map-location",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/index.md",
@@ -121720,6 +121908,35 @@
       "Zhinga Mts."
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-nk-world-map",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42307",
+    "title": "The whole world map",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744758126-myBLXrKCNDtHVQ2URg9cAqin.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 652,
+    "alt": "The world map zoomed out, with リュウ (Ryu) in the middle and a dot for each place. L1 and R1 search the places, □ makes him faster, △ opens the list, and SELECT goes back.",
+    "caption": "The world map zoomed out, with リュウ (Ryu) in the middle and a dot for each place. L1 and R1 search the places, □ makes him faster, △ opens the list, and SELECT goes back.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps",
+      "menus"
+    ],
+    "subjects": [
+      "World map",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-solrappy-boss-joh",
@@ -150177,6 +150394,39 @@
     "language": "english"
   },
   {
+    "id": "bof4-nk-rod-dx",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41721",
+    "title": "The fishing menu with さおDX",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744623197-DOEscBViCHgkdf2S8x5P4X7A.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 613,
+    "alt": "The fishing menu of リュウ (Ryu), rank Rodman+ with 2,210 points. He has さおDX (Deluxe Rod) and the lure ペンシル (Flattop). The lines are 装備 (equip), データ (data), 遊び方 (how to play), ヒント (hints), 設定 (settings) and 終了 (end).",
+    "caption": "The fishing menu of リュウ (Ryu), rank Rodman+ with 2,210 points. He has さおDX (Deluxe Rod) and the lure ペンシル (Flattop). The lines are 装備 (equip), データ (data), 遊び方 (how to play), ヒント (hints), 設定 (settings) and 終了 (end).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing",
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "さおDX",
+      "Deluxe Rod",
+      "ペンシル",
+      "Flattop",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-rods-05-12",
     "gameId": "bof4",
     "file": "games/bof4/docs/fishing/rods-and-lures.md",
@@ -150229,6 +150479,36 @@
       "The lure list"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-nk-titan-lures",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41722",
+    "title": "The lures that タイタン takes",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744668002-J86bBheXWHmusw5FAU9qydZC.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 608,
+    "alt": "The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.",
+    "caption": "The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "タイタン",
+      "Sea Bream",
+      "サルディン島",
+      "Saldine"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-rods-first-spot-japanese",
@@ -150662,6 +150942,35 @@
     "subjects": [
       "エンディング",
       "Game points"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-nk-rainbow-record",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/rods-and-lures.md",
+    "section": "41724",
+    "title": "A record レインボー",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744667776-MpQrAxIBZinE9KwJauhyU5l8.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 583,
+    "alt": "リュウ (Ryu) has caught a レインボー of 55 cm beside a waterfall, a new record for 245 points. His rank is Rodman+ with 2,150 points.",
+    "caption": "リュウ (Ryu) has caught a レインボー of 55 cm beside a waterfall, a new record for 245 points. His rank is Rodman+ with 2,150 points.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing",
+      "minigames"
+    ],
+    "subjects": [
+      "レインボー",
+      "リュウ",
+      "Ryu"
     ],
     "language": "japanese"
   },
@@ -158764,6 +159073,72 @@
     "language": "japanese"
   },
   {
+    "id": "bof4-nk-order-scias",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "サイアス acts first",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744668261-I4HvMBjOG2XkuUxzoRQSP0q5.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 609,
+    "alt": "サイアス (Scias) is chosen to act first, marked 1st, against two シャドウ (Shadow). His commands are 攻撃 (attack), 特能 (special), 道具 (item) and 防御 (guard). リュウ (Ryu), マスター (Ershin) and クレイ (Cray) stand at the right.",
+    "caption": "サイアス (Scias) is chosen to act first, marked 1st, against two シャドウ (Shadow). His commands are 攻撃 (attack), 特能 (special), 道具 (item) and 防御 (guard). リュウ (Ryu), マスター (Ershin) and クレイ (Cray) stand at the right.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat",
+      "menus",
+      "abilities"
+    ],
+    "subjects": [
+      "サイアス",
+      "Scias",
+      "シャドウ",
+      "Shadow",
+      "リュウ",
+      "Ryu",
+      "マスター",
+      "Ershin",
+      "クレイ",
+      "Cray"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-nk-orochi",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41277",
+    "title": "オロチ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744669804-q1o5XRSEAKBVcsUmDafYC4M6.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 624,
+    "alt": "オロチ (Orochi) in 皇城 (the imperial castle). The text warns that it restores its own HP and that each physical attack raises all its values: beat it in one go, or run. Before the first win the rest of its data is UNKNOWN.",
+    "caption": "オロチ (Orochi) in 皇城 (the imperial castle). The text warns that it restores its own HP and that each physical attack raises all its values: beat it in one go, or run. Before the first win the rest of its data is UNKNOWN.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "オロチ",
+      "Orochi",
+      "皇城"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-rpgfan-scias-learns-in-41208-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/skills.md",
@@ -165663,5 +166038,181 @@
       "logo"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-opening-ryu-nina",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "リュウ and ニーナ in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744756231-mCZWASvBXao7HLYTOn4DfKIN.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 607,
+    "alt": "The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.",
+    "caption": "The opening film: リュウ (Ryu) shades his eyes and looks up, and ニーナ (Nina) flies behind him with pink wings.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-opening-dragon",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "A dragon in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744756301-5Lgc97CsRhDHqWfBQiGmXbt6.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 609,
+    "alt": "The opening film: a huge white and green dragon hangs over the plain. ニーナ (Nina) and リュウ (Ryu) are the two tiny figures below it.",
+    "caption": "The opening film: a huge white and green dragon hangs over the plain. ニーナ (Nina) and リュウ (Ryu) are the two tiny figures below it.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "ニーナ",
+      "Nina",
+      "Dragon"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-opening-foulu",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "フォウル in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744756348-fVMiGFWxXp964dj2H0sN5DIn.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 615,
+    "alt": "The opening film in red: フォウル (Fou-Lu), with long white hair, stands beside a shining sword.",
+    "caption": "The opening film in red: フォウル (Fou-Lu), with long white hair, stands beside a shining sword.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "フォウル",
+      "Fou-Lu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-opening-ryu-cray-scias",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "リュウ, クレイ and サイアス in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744756375-Qajpys4Cq3lvuUIZXFr8Bbi6.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 603,
+    "alt": "The opening film in red: リュウ (Ryu) holds his sword up. クレイ (Cray) stands at the right and サイアス (Scias) at the left.",
+    "caption": "The opening film in red: リュウ (Ryu) holds his sword up. クレイ (Cray) stands at the right and サイアス (Scias) at the left.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "クレイ",
+      "Cray",
+      "サイアス",
+      "Scias"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-drink592-world-map",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/maps/index.md",
+    "section": "20991",
+    "title": "World map with Japanese names",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221026/09/drink592/c5/1e/g/o0444042215193700542.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769472801.html",
+    "width": 444,
+    "height": 422,
+    "alt": "The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).",
+    "caption": "The world of Breath of Fire II with the Japanese name of each place. Red marks are towns and castles, blue marks are caves, woods, mountains and towers, and pink marks are single houses and other small places. START! points to モト (HomeTown).",
+    "version": "Japanese guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "World map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-drink592-fishing-map",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/side-trips.md",
+    "section": "22328",
+    "title": "The 32 fishing places",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221026/09/drink592/39/f3/g/o0450042715193700929.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769472801.html",
+    "width": 450,
+    "height": 427,
+    "alt": "The world of Breath of Fire II with the 32 fishing places as numbers.",
+    "caption": "The world of Breath of Fire II with the 32 fishing places as numbers.",
+    "version": "Japanese guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing",
+      "world-maps"
+    ],
+    "subjects": [
+      "World map",
+      "Fishing"
+    ],
+    "language": "japanese"
   }
 ]

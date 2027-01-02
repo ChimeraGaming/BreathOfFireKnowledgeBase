@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.213 - 2027-01-02
+
+- Breath of Fire IV: added sixteen Japanese pictures, a part on the opening film, and the Japanese name of the Deluxe Rod, さおDX.
+- Breath of Fire II: added a world map with the Japanese names and a map of all 32 fishing places.
+- Added four Japanese pages to the resources.
+
 ## 0.3.212 - 2027-01-02
 
 - Breath of Fire V: corrected two treasure boxes in Centre that were swapped, added everything that can be stolen from each boss with its chance, and added which ordinary enemies carry skills.

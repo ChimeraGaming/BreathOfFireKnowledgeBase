@@ -3212,5 +3212,67 @@
     "evidence": [
       "http://infinifyashsoft.web.fc2.com/buresu2...index.htm"
     ]
+  },
+  {
+    "id": "bof2-drink592-guide",
+    "name": "ブレスオブファイアⅡ 攻略 SFC版",
+    "author": "drink592 (風雨雷記のブログ)",
+    "originalUrl": "https://ameblo.jp/drink592/entry-12769472801.html",
+    "canonicalUrl": "https://ameblo.jp/drink592/entry-12769472801.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Guide through the whole game on one page, with a world map, a map of the 32 fishing places, the HP of bosses, the shamans, the residents and the medals.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/drink592/entry-12769472801.html",
+    "limitations": [
+      "In Japanese.",
+      "The tips were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://ameblo.jp/drink592/entry-12769472801.html"
+    ]
+  },
+  {
+    "id": "bof2-gametoushi-chart",
+    "name": "【攻略チャート】ブレスオブファイア２ 使命の子",
+    "author": "平成ゲーム倶楽部",
+    "originalUrl": "https://gametoushi.com/breathoffire2_chart/",
+    "canonicalUrl": "https://gametoushi.com/breathoffire2_chart/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Step by step chart of the story, each step with advice.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://gametoushi.com/breathoffire2_chart/",
+    "limitations": [
+      "In Japanese.",
+      "Text only. The tips were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://gametoushi.com/breathoffire2_chart/"
+    ]
   }
 ]

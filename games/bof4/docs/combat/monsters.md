@@ -555,6 +555,22 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終�
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
 <!-- /illustration:bof4-monster-gooking-japanese -->
 
+<!-- illustration:bof4-nk-order-scias -->
+![サイアス (Scias) is chosen to act first, marked 1st, against two シャドウ (Shadow). His commands are 攻撃 (attack), 特能 (special), 道具 (item) and 防御 (guard). リュウ (Ryu), マスター (Ershin) and クレイ (Cray) stand at the right.](https://assets.st-note.com/img/1744668261-I4HvMBjOG2XkuUxzoRQSP0q5.jpg?width=800)
+
+*サイアス (Scias) is chosen to act first, marked 1st, against two シャドウ (Shadow). His commands are 攻撃 (attack), 特能 (special), 道具 (item) and 防御 (guard). リュウ (Ryu), マスター (Ershin) and クレイ (Cray) stand at the right.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-order-scias -->
+
+<!-- illustration:bof4-nk-orochi -->
+![オロチ (Orochi) in 皇城 (the imperial castle). The text warns that it restores its own HP and that each physical attack raises all its values: beat it in one go, or run. Before the first win the rest of its data is UNKNOWN.](https://assets.st-note.com/img/1744669804-q1o5XRSEAKBVcsUmDafYC4M6.jpg?width=800)
+
+*オロチ (Orochi) in 皇城 (the imperial castle). The text warns that it restores its own HP and that each physical attack raises all its values: beat it in one go, or run. Before the first win the rest of its data is UNKNOWN.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-orochi -->
+
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [27](https://lparchive.org/Breath-of-Fire-IV/Update%2027/), [31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/).
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |

@@ -266,6 +266,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/masters/).
 <!-- /illustration:bof4-almar-master-bunyan-map-location -->
 
+<!-- illustration:bof4-nk-world-map -->
+![The world map zoomed out, with リュウ (Ryu) in the middle and a dot for each place. L1 and R1 search the places, □ makes him faster, △ opens the list, and SELECT goes back.](https://assets.st-note.com/img/1744758126-myBLXrKCNDtHVQ2URg9cAqin.jpg?width=800)
+
+*The world map zoomed out, with リュウ (Ryu) in the middle and a dot for each place. L1 and R1 search the places, □ makes him faster, △ opens the list, and SELECT goes back.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-world-map -->
+
 ## [42302] Trading fish at the Manillo shops
 
 The blue Manillo takes fish in place of zenny. Each row is one item and the fish it costs.
@@ -285,6 +293,22 @@ Japanese version on PlayStation Vita. Capcom (game imagery); siis's File (【ブ
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 <!-- /illustration:bof4-play-manillo-astana -->
+
+<!-- illustration:bof4-nk-manillo-shyde -->
+![マニーロ (Manillo) greets クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) at the edge of the sand in シェド (Shyde). The choices are to trade fish, to exchange cards for prizes, or to stop.](https://assets.st-note.com/img/1744841964-JeCA9oKUGXQ18rRmIDi6v5tH.jpg?width=800)
+
+*マニーロ (Manillo) greets クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) at the edge of the sand in シェド (Shyde). The choices are to trade fish, to exchange cards for prizes, or to stop.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-manillo-shyde -->
+
+<!-- illustration:bof4-nk-manillo-shyde-goods -->
+![The goods of マニーロ屋 in シェド (Shyde). For the ブロードソード, with attack 38, weight 8 and 5 more defense, he wants two レインボー, two ヤマメ and two あゆ. The number in brackets is how many the party has.](https://assets.st-note.com/img/1744841834-B2nGFjHNpu5lVagcqJIexWDT.jpg?width=800)
+
+*The goods of マニーロ屋 in シェド (Shyde). For the ブロードソード, with attack 38, weight 8 and 5 more defense, he wants two レインボー, two ヤマメ and two あゆ. The number in brackets is how many the party has.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-manillo-shyde-goods -->
 
 | Place | Item | Fish |
 | --- | --- | --- |
@@ -431,6 +455,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Japanese version; release not stated. Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識). [Source](https://note.com/eklua/n/necc323bc235d).
 <!-- /illustration:bof4-play-faerie-inn-japanese -->
+
+<!-- illustration:bof4-nk-faerie-jobs-japanese -->
+![The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.](https://assets.st-note.com/img/1744694189-HPuNnMDcXCR7t39o0ieQZ5br.jpg?width=800)
+
+*The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-faerie-jobs-japanese -->
+
+<!-- illustration:bof4-nk-faerie-help -->
+![A faerie asks what the party wants to know. The lessons are: the beginning, food and hunting, tactics, types and abilities, culture and jobs, placing faeries in jobs, clearing land, and building houses.](https://assets.st-note.com/img/1744694373-qDSU24b1cOQYLA6GxJrMiowg.jpg?width=800)
+
+*A faerie asks what the party wants to know. The lessons are: the beginning, food and hunting, tactics, types and abilities, culture and jobs, placing faeries in jobs, clearing land, and building houses.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-faerie-help -->
 
 | Job | Culture needed | What it does |
 | --- | --- | --- |
@@ -652,6 +692,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/dragongemlocations/).
 <!-- /illustration:bof4-almar-myrmidon-dragon-gem-map-location -->
+
+<!-- illustration:bof4-nk-sand-dragon-hint -->
+![A sailor in シェド (Shyde) asks リュウ (Ryu) and ニーナ (Nina) if they sail a sandflier too, and if they have met 砂竜 (Sa Ryong, the Sand Dragon) yet. The answers are "Of course!" and "No, not yet".](https://assets.st-note.com/img/1744750608-wl8BC7iGqb9MEuO6c4UK2RHr.jpg?width=800)
+
+*A sailor in シェド (Shyde) asks リュウ (Ryu) and ニーナ (Nina) if they sail a sandflier too, and if they have met 砂竜 (Sa Ryong, the Sand Dragon) yet. The answers are "Of course!" and "No, not yet".*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-sand-dragon-hint -->
 
 - The ? mark of 賢樹 (Su Ryong) appears after visiting another ? mark between シューク (Shikk) and the checkpoint. It has two exits, and one of them opens the way.
 - The guide reached アビト (Hae Ryong) only by rowing: northwest from リプ (Lyp), or north and a little west from シューク (Shikk).

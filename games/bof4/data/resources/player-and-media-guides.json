@@ -4674,5 +4674,67 @@
     "evidence": [
       "https://uw.netlify.app/details/ps/2646"
     ]
+  },
+  {
+    "id": "bof4-nk-appeal",
+    "name": "カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。",
+    "author": "N.K. (note)",
+    "originalUrl": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "canonicalUrl": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Article of April 2025 on what makes the game special, with 29 photos of the screen: the opening film, the start of the story, battle, fishing, the faerie village and the sandflier.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "limitations": [
+      "In Japanese.",
+      "It gives away parts of the story."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/joyous_camel929/n/ncfdcbe9040db"
+    ]
+  },
+  {
+    "id": "bof4-yurecord-impressions",
+    "name": "ブレスオブファイアⅣ 感想",
+    "author": "読んだ・行った・やった",
+    "originalUrl": "https://rgp.yurecord.com/console-game/674/",
+    "canonicalUrl": "https://rgp.yurecord.com/console-game/674/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Impressions after two runs, on graphics, combos, fishing and the story of both heroes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://rgp.yurecord.com/console-game/674/",
+    "limitations": [
+      "In Japanese.",
+      "No pictures of the game. It gives away the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://rgp.yurecord.com/console-game/674/"
+    ]
   }
 ]

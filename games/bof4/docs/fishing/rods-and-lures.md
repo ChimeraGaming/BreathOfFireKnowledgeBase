@@ -48,11 +48,19 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 <!-- /illustration:bof4-rods-53-56 -->
 
+<!-- illustration:bof4-nk-rod-dx -->
+![The fishing menu of リュウ (Ryu), rank Rodman+ with 2,210 points. He has さおDX (Deluxe Rod) and the lure ペンシル (Flattop). The lines are 装備 (equip), データ (data), 遊び方 (how to play), ヒント (hints), 設定 (settings) and 終了 (end).](https://assets.st-note.com/img/1744623197-DOEscBViCHgkdf2S8x5P4X7A.jpg?width=800)
+
+*The fishing menu of リュウ (Ryu), rank Rodman+ with 2,210 points. He has さおDX (Deluxe Rod) and the lure ペンシル (Flattop). The lines are 装備 (equip), データ (data), 遊び方 (how to play), ヒント (hints), 設定 (settings) and 終了 (end).*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-rod-dx -->
+
 | Japanese | English | Power | In use | Where |
 | --- | --- | --- | --- | --- |
 | 木のさお | Wooden Rod | 1 | Easy to use, but the line breaks easily | Item shops for 50 zenny: サライの町 (Sarai), セネスタ (Synesta), シェド (Shyde), リプの町 (Lyp) |
 | たけざお | Bamboo Rod | 2 | Good range, hard to handle | ちゅんサン (Sparrow) in パーウッズの森 (Wychwood), マニーロ屋 in ウインディア (Wyndia) for 2 タイタン (Sea Bream), or the faerie item shop for 250 zenny |
-| Not found | Deluxe Rod | 2 | Good balance, easy to handle | サルディン島 (Saldine), in a chest before the fishing place |
+| さおDX | Deluxe Rod | 2 | Good balance, easy to handle | サルディン島 (Saldine), in a chest before the fishing place |
 | たくみのさお | Spanner | 3 | Handmade, good balance | ギョシル (Gyosil) in リプの町 (Lyp), for 6,000 fishing points |
 | とびまるのさお | Angling Rod | MAX | Powerful, with long range | マニーロ屋 in リプの町 (Lyp), for 2 ジャケ (Salmon), 2 ドラード (Dorado) and 2 火星ダコ (MartianSquid) |
 | きわめのさお | Master's Rod | MAX | Can be used to catch anything | ギョシル (Gyosil), for 9,500 fishing points |
@@ -60,8 +68,6 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 - **Bamboo Rod.** ちゅんサン (Sparrow) drops it. pu2014 writes that it also comes without a fight to the end, by lasting ten turns. The power bar of this rod climbs slowly, shoots to the top and comes back the other way.
 - **Spanner.** In the playthrough it was the first rod long enough to reach ドラード (Dorado) at the second and third lake spots.
 - **Angling Rod or Master's Rod.** The Master's Rod is easy to cast and reels in well, but the player of the playthrough found that it does not cast as far as the Angling Rod.
-
-No Japanese source read so far names the Deluxe Rod.
 
 Sources: [Almar's rods](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fishing-rods/) and [shops](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/shops-1/), [Dragnier](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/breath-of-fire-iv-fish-and-manillo-shop-guide/), bof4.kouryaku.red, [Gyosil](https://bof4.kouryaku.red/entry14.html), [Manillo trades](https://bof4.kouryaku.red/entry21.html), [pu2014](https://ameblo.jp/pu2014/entry-12233188856.html), and the playthrough, [part 18](https://lparchive.org/Breath-of-Fire-IV/Update%2018/), [part 47](https://lparchive.org/Breath-of-Fire-IV/Update%2047/), [part 53](https://lparchive.org/Breath-of-Fire-IV/Update%2053/).
 
@@ -84,6 +90,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
 <!-- /illustration:bof4-rods-40-45 -->
+
+<!-- illustration:bof4-nk-titan-lures -->
+![The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.](https://assets.st-note.com/img/1744668002-J86bBheXWHmusw5FAU9qydZC.jpg?width=800)
+
+*The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-titan-lures -->
 
 | Kind | Level | Japanese | English | Where |
 | --- | ---: | --- | --- | --- |
@@ -309,6 +323,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_08\_第四章). [Source](https://ameblo.jp/pu2014/entry-12234159022.html).
 <!-- /illustration:bof4-journey-results-in-41724-japanese -->
+
+<!-- illustration:bof4-nk-rainbow-record -->
+![リュウ (Ryu) has caught a レインボー of 55 cm beside a waterfall, a new record for 245 points. His rank is Rodman+ with 2,150 points.](https://assets.st-note.com/img/1744667776-MpQrAxIBZinE9KwJauhyU5l8.jpg?width=800)
+
+*リュウ (Ryu) has caught a レインボー of 55 cm beside a waterfall, a new record for 245 points. His rank is Rodman+ with 2,150 points.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-rainbow-record -->
 
 | Rank | Points in RPG Data Library | Points seen in the English playthrough |
 | --- | --- | --- |

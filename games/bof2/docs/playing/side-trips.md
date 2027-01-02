@@ -242,6 +242,34 @@ Equip the rod and use a coin as bait, because the fish ignore it. The best rod, 
 
 The great bird stops coming later in the story, so pu2014 advises to get the sword early. [diary of pu2014, part 9](https://ameblo.jp/pu2014/entry-11934392182.html), [diary of pu2014, part 13](https://ameblo.jp/pu2014/entry-11936362053.html), [playthrough part 74](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
 
+## [22328] All 32 fishing places
+
+The [guide of drink592](https://ameblo.jp/drink592/entry-12769472801.html) counts 31 places that the party can reach alone. マクリーン (MacClean) takes the party to one more.
+
+<!-- illustration:bof2-drink592-fishing-map -->
+![The world of Breath of Fire II with the 32 fishing places as numbers.](https://stat.ameba.jp/user_images/20221026/09/drink592/39/f3/g/o0450042715193700929.gif)
+
+*The world of Breath of Fire II with the 32 fishing places as numbers.*
+
+Japanese guide map for the Super Famicom version. Capcom (game imagery); drink592 (ブレスオブファイアⅡ 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769472801.html).
+<!-- /illustration:bof2-drink592-fishing-map -->
+
+| Number | What is special |
+| --- | --- |
+| 3 | マニーロ (Manillo): early armor |
+| 7 | マニーロ: バスターソード (BusterSD) |
+| 10 | マニーロ: ファイアスパイス (F.Spice) and other battle items |
+| 12 | マニーロ: ロメロのうでわ (KramerBR) for 2,000 |
+| 14 | マニーロ: small accessories |
+| 18 | マニーロ: くびかりのムチ (LopOffWP) and other weapons |
+| 23 | マニーロ: マルスのたて (MedusaSH) for 50,000. Only the great bird gets there |
+| 27 | マニーロ: ダマカスブレイド (DamageSD) |
+| 11 | Chest: あいのうでわ (LoveBR) |
+| 20 | Chest: いのちのよろい (LifeAR) |
+| 26 | Chest: こうていのけん (EmpireSD). Only the great bird gets there, and only before the seal in ゲイト村 (Gate) is broken |
+
+The goods come from our list of [what マニーロ sells](../items/shops.md#21343). We matched its eight places with the numbers by their position. マニーロ swims by once per visit. Leave the fishing place and come back to meet him again.
+
 ## [22334] マニーロ, the merchant in the water
 
 Sometimes a round fish merchant swims at a fishing spot, and only a coin catches him.
