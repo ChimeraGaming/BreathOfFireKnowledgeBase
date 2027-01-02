@@ -616,6 +616,8 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | シューイエロー (Y.Troop) and シューグリーン (G.Troop) at 関所 (the checkpoint) | クレイ (Cray) |
 | The night on the haunted ship | ニーナ (Nina) and アースラ (Ursula) |
 
+**The night on the ship.** The ドッペルゲンガー (Copycat) changes with the way it is hit. Magic turns it into ハッスルじじい (Wizard), and physical attacks turn it into another enemy. If nobody hits it for three rounds, it gets angry and uses あばれる (Blitz). ハッスルじじい either casts a random spell or uses こしがいたい (Bad Back), which does nothing. Turning it into ハッスルじじい and beating the rats all at once gives much less experience, which helps a run at low levels. [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [Japanese diary of pu2014](https://ameblo.jp/pu2014/entry-12233394115.html).
+
 **The checkpoint with a weak Cray.** The two guards have 700 HP each and give 1,400 EXP and 200 zenny together. えくるあ won with Cray at level 7:
 
 1. G.Troop is the dangerous one, because of シーザ (Sever). Use めいれい (Command) to make Y.Troop attack it. The guards are not clever, so it works.

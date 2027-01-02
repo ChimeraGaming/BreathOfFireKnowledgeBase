@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.235 - 2027-01-02
+
+- Breath of Fire IV: added 27 sharp screenshots that players shared from the Steam version, the word list of the パブパブ (Pabpab) language, talks at the camp, what the names うつろわざるもの and うつろうもの mean, and the fight on the ship at シューク (Shikk). Corrected the starting level of リュウ (Ryu) to 1.
+- Breath of Fire III: added how speed runners walk without random fights.
+- Added three pages to the resource lists.
+
 ## 0.3.234 - 2027-01-02
 
 - Added 44 Japanese pictures to the story, map and monster pages of Breath of Fire I and II, with their text in English, and four Japanese pages with play notes to the resource lists.

@@ -36,6 +36,14 @@ What each of them does outside battle:
 
 A Will is something that a member does without an order.
 
+<!-- illustration:bof4-steamuser-247-japanese -->
+![The menu eleven minutes into the game. ニーナ (Nina) is at level 5 with 301 HP and 21 AP, リュウ (Ryu) at level 1 with 230 HP and 6 AP. The party has 500 zenny.](https://images.steamusercontent.com/ugc/13937660463627935051/CCC6852EACB5BD9AB282B09A5568BAF1E3A369DF/)
+
+*The menu eleven minutes into the game. ニーナ (Nina) is at level 5 with 301 HP and 21 AP, リュウ (Ryu) at level 1 with 230 HP and 6 AP. The party has 500 zenny.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); WARGAZE (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698362814).
+<!-- /illustration:bof4-steamuser-247-japanese -->
+
 <!-- illustration:bof4-pu2014-40550-00-japanese -->
 ![サイアス (Scias) at level 70 with ババデル (Bunyan) as his master, after 800 battles. His will is しんがん.](https://stat.ameba.jp/user_images/20170109/02/pu2014/4a/1e/j/o0620041313841236860.jpg)
 
@@ -46,12 +54,12 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_13\_�
 
 | Name | Level | HP | AP | CP | Attack | Defense | Speed | Wisdom |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| リュウ (Ryu) | 12 | 230 | 6 | 3 | 22 | 14 | 4 | 7 |
+| リュウ (Ryu) | 1 | 230 | 6 | 3 | 22 | 14 | 4 | 7 |
 | ニーナ (Nina) | 5 | 301 | 21 | 3 | 19 | 18 | 22 | 26 |
 | クレイ (Cray) | 7 | 460 | 16 | 1 | 40 | 31 | 5 | 9 |
 | マスター (Ershin) | 3 | 313 | 5 | 5 | 27 | 29 | 0 | 5 |
 
-The source has no values for サイアス (Scias) and アースラ (Ursula), and they are not filled in here. The level of 12 for リュウ (Ryu) does not fit the other values, but it is what the source says.
+The source has no values for サイアス (Scias) and アースラ (Ursula), and they are not filled in here. The source gives リュウ (Ryu) level 12, which did not fit his other values. The menu at the start of the Japanese Steam version shows him at level 1 with the same 230 HP, 6 AP and 3 CP, so the table has level 1. [Steam screenshot by WARGAZE](https://steamcommunity.com/sharedfiles/filedetails/?id=3698362814).
 
 | Name | Will | What happens |
 | --- | --- | --- |

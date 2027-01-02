@@ -64,6 +64,14 @@ American PlayStation version, named by Dragnier. Capcom (game imagery); Dragnier
 European PC version of 2003, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/).
 <!-- /illustration:bof4-diff-goo-pc -->
 
+<!-- illustration:bof4-steamuser-261-japanese -->
+![The key settings of the PC version. C talks and confirms, V acts and cancels, Z opens the menu, X runs, A and D turn the camera, and the Tab key changes the order of the party.](https://images.steamusercontent.com/ugc/13405802570547170233/1BF81B86376B4EBDAAAAE748AFB96776762EF5B2/)
+
+*The key settings of the PC version. C talks and confirms, V acts and cancels, Z opens the menu, X runs, A and D turn the camera, and the Tab key changes the order of the party.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); zalemu (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3697544572).
+<!-- /illustration:bof4-steamuser-261-japanese -->
+
 | What | PlayStation | PC |
 | --- | --- | --- |
 | Picture | 320 x 240, title 640 x 480 | 640 x 480 and more. Wide settings stretch it |

@@ -43,6 +43,14 @@ While the party waits on the island for the water to go down, ニーナ (Nina) a
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
 <!-- /illustration:bof4-journey-pool-watch-japanese -->
 
+<!-- illustration:bof4-steamuser-006-japanese -->
+![リュウ (Ryu) stands before the rock at the pool on the island, and ニーナ (Nina) scolds him for looking. The text: "Silly Ryu... you pervert!"](https://images.steamusercontent.com/ugc/18369104719423894287/303BD2C04FAC145929097D83477CED6DD3075C79/)
+
+*リュウ (Ryu) stands before the rock at the pool on the island, and ニーナ (Nina) scolds him for looking. The text: "Silly Ryu... you pervert!"*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082489).
+<!-- /illustration:bof4-steamuser-006-japanese -->
+
 リュウ (Ryu) has to keep watch. He looks around the rock, アースラ (Ursula) shoots, and he runs away. [そるらっぴー, part 21](https://sol-rappy.blogspot.com/2016/06/4-21.html), [playthrough part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/).
 
 ## [42496] The end of ソーニル (Soniel)

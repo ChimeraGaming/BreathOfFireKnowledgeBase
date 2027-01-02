@@ -882,4 +882,34 @@ These come from two collections of tips. We have not tried them in the game.
 | Fishing | With patience, even the たけざお (Bamboo Rod) reaches the spot of いさな (Whale) ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
 | The last fight with フォウル (Fou-Lu) | Sell spare weapons and buy 99 せいれい石 (Soul Gem). When one breaks, put on the next. It is slow, but safe ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
 
+## [42319] Talking at the camp
+
+In camp リュウ (Ryu) can walk around and speak to the others, and a faerie sits at the side.
+
+<!-- illustration:bof4-steamuser-040-japanese -->
+![サイアス (Scias) speaks to リュウ (Ryu) behind the tent at the camp, with マスター (Ershin) beside them. The text: "It would pay..."](https://images.steamusercontent.com/ugc/16046420419637620451/BD5EB2525926E0BB4ABECBB8894E7D4BD4F20C85/)
+
+*サイアス (Scias) speaks to リュウ (Ryu) behind the tent at the camp, with マスター (Ershin) beside them. The text: "It would pay..."*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081318).
+<!-- /illustration:bof4-steamuser-040-japanese -->
+
+<!-- illustration:bof4-steamuser-117-english -->
+![Scias tells Ryu behind the tent at the camp that he would make a lot of money. Ershin sits beside them.](https://images.steamusercontent.com/ugc/9689376803619441661/F46FF76D083C65E26DDFAADEF191225993A91DF8/)
+
+*Scias tells Ryu behind the tent at the camp that he would make a lot of money. Ershin sits beside them.*
+
+English text, Steam version of 2026. Capcom (game imagery); Vanacutt (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3779494710).
+<!-- /illustration:bof4-steamuser-117-english -->
+
+<!-- illustration:bof4-steamuser-037-japanese -->
+![マスター (Ershin) tells リュウ (Ryu) at the camp that this is what it means to have got involved with a dragon. クレイ (Cray) stands by the fire and a faerie sits at the left.](https://images.steamusercontent.com/ugc/14778852350258766185/72C4558869405FC14949D2B082A23870F980ED67/)
+
+*マスター (Ershin) tells リュウ (Ryu) at the camp that this is what it means to have got involved with a dragon. クレイ (Cray) stands by the fire and a faerie sits at the left.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081411).
+<!-- /illustration:bof4-steamuser-037-japanese -->
+
+What they say changes with the story. サイアス (Scias), for example, talks about money: he has dropped some small change, or he thinks about work that would pay. Screenshots of the Steam version by [houtarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081347) and [Vanacutt](https://steamcommunity.com/sharedfiles/filedetails/?id=3779494710) show this in both languages.
+
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

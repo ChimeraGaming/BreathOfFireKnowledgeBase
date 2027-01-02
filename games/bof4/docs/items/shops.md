@@ -193,6 +193,14 @@ The children of the village run the shop.
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2025/).
 <!-- /illustration:bof4-gear-chek-shop -->
 
+<!-- illustration:bof4-steamuser-032-japanese -->
+![リュウ (Ryu) and クレイ (Cray) meet a cat on a roof in チェクの村 (Chek). People stand at a counter with goods and at the well behind them.](https://images.steamusercontent.com/ugc/14760913339140607851/606D2EC501745C7E3864BDAEC6E5D0D998B8B450/)
+
+*リュウ (Ryu) and クレイ (Cray) meet a cat on a roof in チェクの村 (Chek). People stand at a counter with goods and at the well behind them.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081580).
+<!-- /illustration:bof4-steamuser-032-japanese -->
+
 Pictures from playthrough part [25](https://lparchive.org/Breath-of-Fire-IV/Update%2025/).
 
 | Shop | Japanese | English | Zenny |

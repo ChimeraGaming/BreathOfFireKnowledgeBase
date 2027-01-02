@@ -4446,5 +4446,36 @@
     "evidence": [
       "https://renote.net/articles/322948"
     ]
+  },
+  {
+    "id": "bof3-suidounayoru-psp",
+    "name": "PSP版 ブレス オブ ファイアIII",
+    "author": "水曜どうでしょうな夜",
+    "originalUrl": "https://suidounayoru.aikotoba.jp/psp_breathoffire3.html",
+    "canonicalUrl": "https://suidounayoru.aikotoba.jp/psp_breathoffire3.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PSP version"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "Play notes of 2008 on the PSP version: the way through the desert and its treasures, the floor panels that give shocks, the samples in the laboratory, and both endings.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://suidounayoru.aikotoba.jp/psp_breathoffire3.html",
+    "limitations": [
+      "In Japanese.",
+      "Text only."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://suidounayoru.aikotoba.jp/psp_breathoffire3.html"
+    ]
   }
 ]

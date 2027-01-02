@@ -17,6 +17,14 @@ Scenes from the second chapter of Breath of Fire IV that show the same place or 
 
 クレイ (Cray) is held in ルディア (Ludia), and サイアス (Scias) has to watch over the others.
 
+<!-- illustration:bof4-steamuser-042-japanese -->
+![The title of the second chapter, 第二章 うつろわざるもの. In the English version the うつろわざるもの are called the Endless.](https://images.steamusercontent.com/ugc/9580681463715024574/37AF7BB46DDE396EA25175DDDD81AC7AB6130BC1/)
+
+*The title of the second chapter, 第二章 うつろわざるもの. In the English version the うつろわざるもの are called the Endless.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081168).
+<!-- /illustration:bof4-steamuser-042-japanese -->
+
 <!-- illustration:bof4-journey-scias-joins-japanese -->
 ![サイアス (Scias) asks ニーナ (Nina) and リュウ (Ryu) where they are going and says he will come, in ルディア (Ludia).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjav48hIKPMT3tC3wAzcVQkD6hRDOl9Cli0lmS2vwoMAZmIdmGWELD8CzY5rC9mi8NHVeVjMPClne20Ix6jVdgpOswta9yIEaoAjSilZ68wG7ZXSESKoAwZGqJcMpxeMHXD4lovhIIk5fDe/s800/BoF4-048.jpg)
 
@@ -545,6 +553,24 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2025/).
 <!-- /illustration:bof4-journey-rhem -->
 
+<!-- illustration:bof4-steamuser-029-japanese -->
+![A child in チェクの村 (Chek) tells リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) that the gods are called うつろわざるもの.](https://images.steamusercontent.com/ugc/16590123797266662384/0FCB892AF2323F63F39C55BEA5DBC1B00AFF626F/)
+
+*A child in チェクの村 (Chek) tells リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) that the gods are called うつろわざるもの.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081652).
+<!-- /illustration:bof4-steamuser-029-japanese -->
+
+<!-- illustration:bof4-steamuser-031-japanese -->
+![The child in チェクの村 (Chek) says that people are called うつろうもの. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) listen.](https://images.steamusercontent.com/ugc/11299160049665235747/04E79CDA3D7D85DEC4B24D0103145AE81299DB54/)
+
+*The child in チェクの村 (Chek) says that people are called うつろうもの. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) listen.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081590).
+<!-- /illustration:bof4-steamuser-031-japanese -->
+
+A child in the village explains two names. The gods are called うつろわざるもの because they do not change as time goes by. People are called うつろうもの, which means those that change with time. The first name is the Japanese subtitle of the game and the title of the second chapter, and the second is the title of the last chapter. [Steam screenshot by houtarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081668), [Steam screenshot by houtarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081630).
+
 The elder also sees that someone is sealed inside マスター (Ershin). The party goes into that mind and frees ディース (Deis), who needs the body of リーム (Rhem) to come out. [そるらっぴー, part 14](https://sol-rappy.blogspot.com/2016/06/4-14.html), [playthrough part 25](https://lparchive.org/Breath-of-Fire-IV/Update%2025/).
 
 ## [42427] The dream of ディース (Deis)
@@ -621,6 +647,24 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2027/).
 <!-- /illustration:bof4-journey-dragons-called -->
 
+<!-- illustration:bof4-steamuser-036-japanese -->
+![ラーウィ (P'ung Ryong) tells リュウ (Ryu) and ニーナ (Nina) on the flying boat that the うつろわざるもの (Endless) were summoned into this world by people.](https://images.steamusercontent.com/ugc/10652692113678452686/215E9C4C1E6D3C5F6FC1D92C94C4E36BBE82C6BC/)
+
+*ラーウィ (P'ung Ryong) tells リュウ (Ryu) and ニーナ (Nina) on the flying boat that the うつろわざるもの (Endless) were summoned into this world by people.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081442).
+<!-- /illustration:bof4-steamuser-036-japanese -->
+
+<!-- illustration:bof4-steamuser-035-japanese -->
+![ラーウィ (P'ung Ryong) says beside the flying boat of リュウ (Ryu) and ニーナ (Nina) that アルカイの竜 (the Yorae Dragon) can become a god or a demon, depending on the one who summons it.](https://images.steamusercontent.com/ugc/13099600015191404910/9E2CB2D0147306E83904FA42192A8A1C23E507AC/)
+
+*ラーウィ (P'ung Ryong) says beside the flying boat of リュウ (Ryu) and ニーナ (Nina) that アルカイの竜 (the Yorae Dragon) can become a god or a demon, depending on the one who summons it.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081480).
+<!-- /illustration:bof4-steamuser-035-japanese -->
+
+ラーウィ (P'ung Ryong) says the same about all of them: people have summoned the うつろわざるもの (Endless) into this world. アルカイの竜 (the Yorae Dragon) has only just been summoned, so it is not yet settled what it will be. It can become a god or a demon, depending on the one who calls it. [Steam screenshot by houtarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081554).
+
 リュウ (Ryu) is only half of what was summoned. The other half is フォウル (Fou-Lu), and the two will meet. [そるらっぴー, part 16](https://sol-rappy.blogspot.com/2016/06/4-16.html), [playthrough part 27](https://lparchive.org/Breath-of-Fire-IV/Update%2027/).
 
 ## [42428] The woman who hid フォウル (Fou-Lu)
@@ -666,6 +710,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Japanese version; release not stated. Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは). [Source](https://www.asa-mushi.net/entry/2019/01/25/170544).
 <!-- /illustration:bof4-asamushi-mami-sorry -->
+
+<!-- illustration:bof4-steamuser-026-japanese -->
+![マミ (Mami) tells フォウル (Fou-Lu) in her house in ソン村 (Sonne) that her oven is broken, and that this is useful now. It is his way out.](https://images.steamusercontent.com/ugc/12931899982456749053/D1848A308A4952ACF8F0B6D9BA94F4AA58C6DE6C/)
+
+*マミ (Mami) tells フォウル (Fou-Lu) in her house in ソン村 (Sonne) that her oven is broken, and that this is useful now. It is his way out.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081735).
+<!-- /illustration:bof4-steamuser-026-japanese -->
 
 Mami holds the door shut. She had hoped that he might live a normal life there with her. She shows him a way out through the broken oven wall. [pu2014, BOF4_04_第二章](https://ameblo.jp/pu2014/entry-12233188856.html), [playthrough part 28](https://lparchive.org/Breath-of-Fire-IV/Update%2028/).
 

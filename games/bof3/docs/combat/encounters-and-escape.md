@@ -32,6 +32,8 @@ For each party slot, the search makes two passes of up to eight checks. Each pas
 
 Keep the source's unusual nudge call separate from a corrected geometric interpretation: it passes `g_EncounterOriginCellY` as both starting coordinates to `Area_CanWalkBetween`. No retail test here establishes whether that spelling is intentional or erroneous. The native branch also adds validity checks before reading character-slot mappings for unused party entries; the matching expression does not contain those checks. [Exact branch and call][build].
 
+Players use this. With the formation スクラム (Defense), ペコロス (Peco) or ガーランド (Garr) in the first place and somebody other than Garr in front, a party that walks along the walls meets no fights. The Japanese article supposes that the two large figures find no room. The code above agrees: both have the larger placement key, and one member without a place is enough to stop the battle. That these two are the same thing is our conclusion, and it was not tested here. [RENOTE, page 19](https://renote.net/articles/322948/page/19).
+
 ## [31265] Enemy placement and final filtering
 
 The base enemy-position table index is `placed + rolled * (rolled - 1) / 2`. It uses the rolled group size and the number already placed. The routine adds a five-unit offset on one axis, rotates by encounter direction and searches the spawn-offset table in half-unit increments. Map reach and overlap against earlier active enemies must both pass. A failed enemy search removes that candidate rather than forcing its position. [Enemy placement][build].

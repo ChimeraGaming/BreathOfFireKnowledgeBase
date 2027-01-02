@@ -36,6 +36,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 <!-- /illustration:bof4-skill-knock-out -->
 
+<!-- illustration:bof4-steamuser-020-japanese -->
+![アースラ (Ursula) has learned こしがいたい (Bad Back) from ハッスルじじい (Wizard) in the hold of the ship. ニーナ (Nina) stands beside her.](https://images.steamusercontent.com/ugc/14657391621972632428/8A5084D7CF3E49076FB733EB53F044A63A2DB766/)
+
+*アースラ (Ursula) has learned こしがいたい (Bad Back) from ハッスルじじい (Wizard) in the hold of the ship. ニーナ (Nina) stands beside her.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082017).
+<!-- /illustration:bof4-steamuser-020-japanese -->
+
 Pictures from playthrough parts [34](https://lparchive.org/Breath-of-Fire-IV/Update%2034/) and [39](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 
 | Japanese | English | AP | Element | Target | What it does | Learned from |

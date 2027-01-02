@@ -119,6 +119,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
 <!-- /illustration:bof4-journey-north-desert-map -->
 
+<!-- illustration:bof4-steamuser-059-japanese -->
+![ニーナ (Nina) asks クレイ (Cray) on the 砂船 (sandflier) if they will find her sister エリーナ (Elina).](https://images.steamusercontent.com/ugc/12925087066433867220/5FD31D94D69CF4C2A811A80182CFCC60ABCF9292/)
+
+*ニーナ (Nina) asks クレイ (Cray) on the 砂船 (sandflier) if they will find her sister エリーナ (Elina).*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802080464).
+<!-- /illustration:bof4-steamuser-059-japanese -->
+
 A dragon attacks them and the sandflier breaks. クレイ (Cray) stays with it, and ニーナ (Nina) goes to サライの町 (Sarai) alone to buy parts. [そるらっぴー, part 1](https://sol-rappy.blogspot.com/2016/06/4-1.html), [そるらっぴー, part 2](https://sol-rappy.blogspot.com/2016/06/4-2.html), [playthrough part 01](https://lparchive.org/Breath-of-Fire-IV/Update%2001/).
 
 ## [42412] The dragon in the crater
@@ -141,6 +149,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2002/).
 <!-- /illustration:bof4-journey-crater -->
 
+<!-- illustration:bof4-steamuser-248-japanese -->
+![ニーナ (Nina) turns away in the crater and asks リュウ (Ryu), whom she has just found without clothes, to put something on.](https://images.steamusercontent.com/ugc/12674157710964610387/D4679B891687879966FCE1954838E91E3EE2B9B9/)
+
+*ニーナ (Nina) turns away in the crater and asks リュウ (Ryu), whom she has just found without clothes, to put something on.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); WARGAZE (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698361432).
+<!-- /illustration:bof4-steamuser-248-japanese -->
+
+<!-- illustration:bof4-steamuser-241-english -->
+![Nina turns away in the crater and asks Ryu, whom she has just found, if he could put on some clothes.](https://images.steamusercontent.com/ugc/17082263398057451698/5E5F9836C8BB02A420F9549948C04BC42E887549/)
+
+*Nina turns away in the crater and asks Ryu, whom she has just found, if he could put on some clothes.*
+
+English text, Steam version of 2026. Capcom (game imagery); Kojiro\_S (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3700919903).
+<!-- /illustration:bof4-steamuser-241-english -->
+
 It shows itself, looks at her and flies away. Right after that she finds リュウ (Ryu), who does not know where he comes from. [そるらっぴー, part 2](https://sol-rappy.blogspot.com/2016/06/4-2.html), [playthrough part 02](https://lparchive.org/Breath-of-Fire-IV/Update%2002/).
 
 ## [42421] The cliff
@@ -162,6 +186,14 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (BOFシ�
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
 <!-- /illustration:bof4-journey-cliff -->
+
+<!-- illustration:bof4-steamuser-058-japanese -->
+![ニーナ (Nina) tells リュウ (Ryu) on the way up the rocks that high places make her a little dizzy, and that this is fun.](https://images.steamusercontent.com/ugc/15794390778117171774/9026223585C1E734D5EA873DDA4783D374223657/)
+
+*ニーナ (Nina) tells リュウ (Ryu) on the way up the rocks that high places make her a little dizzy, and that this is fun.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802080498).
+<!-- /illustration:bof4-steamuser-058-japanese -->
 
 She was never in danger, because her wings let her fly a little. She still thanks him for it. [sfc-2020, part 1](https://ameblo.jp/sfc-2020/entry-12810017908.html), [playthrough part 03](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
 
@@ -232,6 +264,30 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
 <!-- /illustration:bof4-journey-foulu-menu -->
+
+<!-- illustration:bof4-steamuser-056-japanese -->
+![フォウル (Fou-Lu) orders オンクー (Won-Qu) in 皇帝墓所 (his tomb) to guard the place where he slept, and オンクー obeys.](https://images.steamusercontent.com/ugc/15609868563673791068/9C9950174EF8C31DBDE60FFF3909D4B0EE86BD3D/)
+
+*フォウル (Fou-Lu) orders オンクー (Won-Qu) in 皇帝墓所 (his tomb) to guard the place where he slept, and オンクー obeys.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802080632).
+<!-- /illustration:bof4-steamuser-056-japanese -->
+
+<!-- illustration:bof4-steamuser-057-japanese -->
+![フォウル (Fou-Lu) sees the full moon as he wakes. The text: "So the time... has come..."](https://images.steamusercontent.com/ugc/17084040595640687884/4E43B63D277475BC0012F4959DEB7E611F4BBB2A/)
+
+*フォウル (Fou-Lu) sees the full moon as he wakes. The text: "So the time... has come..."*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802080556).
+<!-- /illustration:bof4-steamuser-057-japanese -->
+
+<!-- illustration:bof4-steamuser-246-english -->
+![Fou-Lu says under the full moon that the time has come.](https://images.steamusercontent.com/ugc/17680802835518085521/1DB8604107F8339CE6F993751CC103B66B21E6AE/)
+
+*Fou-Lu says under the full moon that the time has come.*
+
+English text, Steam version of 2026. Capcom (game imagery); DankWestern (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698678379).
+<!-- /illustration:bof4-steamuser-246-english -->
 
 The soldiers sent against him have no chance. Then ヨム (Yohm) comes, calls カーム (Kham) and sets the forest on fire. Water is the element of フォウル (Fou-Lu), and his power has not fully come back. Then he is knocked off a rope bridge. [そるらっぴー, part 3](https://sol-rappy.blogspot.com/2016/06/4-3.html), [playthrough part 04](https://lparchive.org/Breath-of-Fire-IV/Update%2004/).
 

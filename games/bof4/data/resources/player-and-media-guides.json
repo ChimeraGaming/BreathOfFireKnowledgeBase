@@ -4860,5 +4860,36 @@
     "evidence": [
       "https://www.0gamer.net/entry/2019/07/30/130843"
     ]
+  },
+  {
+    "id": "bof4-steam-community-screenshots",
+    "name": "Breath of Fire IV screenshots on the Steam community",
+    "author": "Steam users",
+    "originalUrl": "https://steamcommunity.com/app/4249150/screenshots/",
+    "canonicalUrl": "https://steamcommunity.com/app/4249150/screenshots/",
+    "category": "Player guides",
+    "versions": [
+      "Steam version of 2026"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Screenshots that players have shared from the Steam version of 2026, in Japanese, English and Portuguese. They show dialogue, battles, menus and the results after the ending.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://steamcommunity.com/app/4249150/screenshots/",
+    "limitations": [
+      "Each picture belongs to the user who shared it, and most have no description.",
+      "New pictures appear at the top, so a single one is easier to find through its own page."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://steamcommunity.com/app/4249150/screenshots/"
+    ]
   }
 ]

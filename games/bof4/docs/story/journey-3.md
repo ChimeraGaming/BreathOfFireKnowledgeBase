@@ -503,6 +503,57 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 It is hungry, and giving it food helps later: when the party is attacked at the village, the creature speaks up for them. Its people have a language of their own, and ベイト (Beyd) has written a dictionary of it. [そるらっぴー, part 20](https://sol-rappy.blogspot.com/2016/06/4-20.html), [playthrough part 38](https://lparchive.org/Breath-of-Fire-IV/Update%2038/).
 
+## [42488] Words of the パブパブ (Pabpab) language
+
+ベイト (Beyd) has written down what the words of the hairy people mean, and the list can be read at his house in the village.
+
+<!-- illustration:bof4-steamuser-018-japanese -->
+![The first page of the word list at the house of ベイト (Beyd) in パブパブ (Pabpab), with リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) at the wall. アイン means between, イシ means east and ウェシ means west.](https://images.steamusercontent.com/ugc/11169447714743397618/361A47CB7EC043DF0E542EE736F48AD0D44DDAB9/)
+
+*The first page of the word list at the house of ベイト (Beyd) in パブパブ (Pabpab), with リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) at the wall. アイン means between, イシ means east and ウェシ means west.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082058).
+<!-- /illustration:bof4-steamuser-018-japanese -->
+
+<!-- illustration:bof4-steamuser-010-japanese -->
+![The word list of ベイト (Beyd) in パブパブ (Pabpab) says that プカプカ means at ease and slowly, and also "what will be will be".](https://images.steamusercontent.com/ugc/17821367016743359106/41E1AB75F4428149E76A883B4C2E25B56A16DF44/)
+
+*The word list of ベイト (Beyd) in パブパブ (Pabpab) says that プカプカ means at ease and slowly, and also "what will be will be".*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082339).
+<!-- /illustration:bof4-steamuser-010-japanese -->
+
+These are the words in the screenshots that houtarus took of the Japanese version, in the order of the list. The screenshots may not show every page.
+
+| Word | Meaning in Japanese | Meaning in English |
+| --- | --- | --- |
+| アイン | 〜の間 | between |
+| イシ | 東 | east |
+| ウェシ | 西 | west |
+| カイル | 案内、教え | to guide, to teach |
+| コ | ここ、これ | here, this |
+| サナミ | 南 | south |
+| サント | ありがとう | thank you |
+| ソンナ | ごめんなさい | I am sorry |
+| タアン | 時間 | time |
+| タトル | おどる | to dance |
+| テミ | 悪いやつ | bad one |
+| トレジャ | 宝物 | treasure |
+| ナー | 魚 | fish |
+| ニ | あなた、それ | you, that |
+| ノ | ちがう、だめ | wrong, no |
+| ノスタ | 北 | north |
+| パケト | けれども | but |
+| パブパブ | わたし達 | we |
+| プレチ | 友達、いいやつ | friend, good one |
+| プカプカ | のんびり、ゆっくり | at ease, slowly. It can also mean "what will be will be" |
+| ポト | もっと、スゴイ | more, great |
+| ミチュ | ひみつ | secret |
+| リクク | 薬 | medicine |
+| ロイ | 石、いわ | stone, rock |
+
+So パブパブ, the name of the village, is simply their word for "we". The meanings in English are our translation of the Japanese list, not the words of the English version. [Steam screenshot by houtarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082309).
+
 ## [42437] モクジン (Trean)
 
 These enemies do not move and have very many HP, so they are good for practicing combos.
@@ -658,6 +709,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
 <!-- /illustration:bof4-journey-nina-talk -->
+
+<!-- illustration:bof4-steamuser-004-japanese -->
+![マスター (Ershin) wonders on the island if people cannot live at ease like this. ニーナ (Nina) and リュウ (Ryu) stand between the palm trees beside her, near the green tent.](https://images.steamusercontent.com/ugc/18061653137171432347/99097225760178B844B48911F5400217C71FC44C/)
+
+*マスター (Ershin) wonders on the island if people cannot live at ease like this. ニーナ (Nina) and リュウ (Ryu) stand between the palm trees beside her, near the green tent.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082532).
+<!-- /illustration:bof4-steamuser-004-japanese -->
+
+<!-- illustration:bof4-steamuser-007-japanese -->
+![The night on the beach of the island: アースラ (Ursula) and ニーナ (Nina) sit by the tent, サイアス (Scias) leans on the palm tree beside マスター (Ershin), クレイ (Cray) stands by the fire and リュウ (Ryu) sits in front.](https://images.steamusercontent.com/ugc/16201056245669234682/543FBDBFCE10CEAE3C7F88EC727B1C6C7463BB30/)
+
+*The night on the beach of the island: アースラ (Ursula) and ニーナ (Nina) sit by the tent, サイアス (Scias) leans on the palm tree beside マスター (Ershin), クレイ (Cray) stands by the fire and リュウ (Ryu) sits in front.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802082440).
+<!-- /illustration:bof4-steamuser-007-japanese -->
 
 A chest holds the さおDX (Deluxe Rod), and リュウ (Ryu) has to catch a fish. Later ニーナ (Nina) goes with him and talks about クレイ (Cray). [そるらっぴー, part 20](https://sol-rappy.blogspot.com/2016/06/4-20.html), [そるらっぴー, part 22](https://sol-rappy.blogspot.com/2016/06/4-22.html), [playthrough part 40](https://lparchive.org/Breath-of-Fire-IV/Update%2040/), [playthrough part 41](https://lparchive.org/Breath-of-Fire-IV/Update%2041/).
 

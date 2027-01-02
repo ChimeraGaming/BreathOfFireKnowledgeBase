@@ -36,6 +36,14 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_�
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
 <!-- /illustration:bof4-pu2014-22389-00-japanese -->
 
+<!-- illustration:bof4-steamuser-224-english -->
+![The message at the 1000th beaten enemy: the Rusted Sword changes into Slayer. Ryu, Scias and Ursula are in front.](https://images.steamusercontent.com/ugc/13873057366365022448/67BF640E65E413B4F2DFD63212F7883982979AAA/)
+
+*The message at the 1000th beaten enemy: the Rusted Sword changes into Slayer. Ryu, Scias and Ursula are in front.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3704870134).
+<!-- /illustration:bof4-steamuser-224-english -->
+
 Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
 
 | Japanese | English | Attack | Weight | Effect | Who can use it | Where to get it |

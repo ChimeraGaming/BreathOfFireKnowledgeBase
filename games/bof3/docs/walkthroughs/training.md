@@ -461,6 +461,7 @@ Only the explorers of the faerie village bring these, says YU: 女神のぞう (
 Some of its tricks help in any game:
 
 - **Walk to meet fewer enemies.** In ズブロ火山 (Mt. Zublo), タイドパレス (Tidal Caves) and 機械墓場 (Steel Grave) the run had no random fight at all. Our page on [encounters](../combat/encounters-and-escape.md#31261) shows why: while walking, steps count only 70%.
+- **Walk past enemies with ペコロス (Peco) or ガーランド (Garr).** RENOTE describes this trick from speed runs: choose the formation スクラム (Defense), put ペコロス or ガーランド first, let somebody other than ガーランド lead the way, and walk along the walls. Then no fight begins. The article supposes that the large battle figures of the two find no room beside each other. Our page on [party positions](../combat/encounters-and-escape.md#31264) fits this. ([RENOTE, page 19](https://renote.net/articles/322948/page/19))
 - **The guards of マクニール邸 (McNeil Manor).** Press Start to pause, and run in the moment the light goes out.
 - **Fishing.** With the fish on the hook, press ○ fast and hold left or down. That pulls the fish quickly to the left.
 - **The valve of 灯台 (Lighthouse).** Press when the top of the fifth wave is in the middle.

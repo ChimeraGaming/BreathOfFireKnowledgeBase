@@ -124958,6 +124958,35 @@
     "scene": "bof4-journey-north-desert-map"
   },
   {
+    "id": "bof4-steamuser-059-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42490",
+    "title": "姉さまを探して",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/12925087066433867220/5FD31D94D69CF4C2A811A80182CFCC60ABCF9292/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802080464",
+    "width": 1280,
+    "height": 800,
+    "alt": "ニーナ (Nina) asks クレイ (Cray) on the 砂船 (sandflier) if they will find her sister エリーナ (Elina).",
+    "caption": "ニーナ (Nina) asks クレイ (Cray) on the 砂船 (sandflier) if they will find her sister エリーナ (Elina).",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "クレイ",
+      "砂船"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-crater",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey.md",
@@ -124986,6 +125015,64 @@
     ],
     "language": "english",
     "scene": "bof4-journey-crater"
+  },
+  {
+    "id": "bof4-steamuser-248-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42412",
+    "title": "何か着てください",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/12674157710964610387/D4679B891687879966FCE1954838E91E3EE2B9B9/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698361432",
+    "width": 1280,
+    "height": 800,
+    "alt": "ニーナ (Nina) turns away in the crater and asks リュウ (Ryu), whom she has just found without clothes, to put something on.",
+    "caption": "ニーナ (Nina) turns away in the crater and asks リュウ (Ryu), whom she has just found without clothes, to put something on.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); WARGAZE (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-steamuser-241-english"
+  },
+  {
+    "id": "bof4-steamuser-241-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42412",
+    "title": "Nina asks Ryu to get dressed",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17082263398057451698/5E5F9836C8BB02A420F9549948C04BC42E887549/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3700919903",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Nina turns away in the crater and asks Ryu, whom she has just found, if he could put on some clothes.",
+    "caption": "Nina turns away in the crater and asks Ryu, whom she has just found, if he could put on some clothes.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Kojiro_S (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-241-english"
   },
   {
     "id": "bof4-journey-cliff-japanese",
@@ -125045,6 +125132,35 @@
     ],
     "language": "english",
     "scene": "bof4-journey-cliff"
+  },
+  {
+    "id": "bof4-steamuser-058-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42421",
+    "title": "高い所",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/15794390778117171774/9026223585C1E734D5EA873DDA4783D374223657/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802080498",
+    "width": 1280,
+    "height": 800,
+    "alt": "ニーナ (Nina) tells リュウ (Ryu) on the way up the rocks that high places make her a little dizzy, and that this is fun.",
+    "caption": "ニーナ (Nina) tells リュウ (Ryu) on the way up the rocks that high places make her a little dizzy, and that this is fun.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "がけ"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-journey-foulu-dragon-japanese",
@@ -125277,6 +125393,92 @@
     ],
     "language": "english",
     "scene": "bof4-journey-foulu-menu"
+  },
+  {
+    "id": "bof4-steamuser-056-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42413",
+    "title": "オンクーと寝所",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/15609868563673791068/9C9950174EF8C31DBDE60FFF3909D4B0EE86BD3D/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802080632",
+    "width": 1280,
+    "height": 800,
+    "alt": "フォウル (Fou-Lu) orders オンクー (Won-Qu) in 皇帝墓所 (his tomb) to guard the place where he slept, and オンクー obeys.",
+    "caption": "フォウル (Fou-Lu) orders オンクー (Won-Qu) in 皇帝墓所 (his tomb) to guard the place where he slept, and オンクー obeys.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル",
+      "オンクー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-057-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42413",
+    "title": "時は満ちた",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17084040595640687884/4E43B63D277475BC0012F4959DEB7E611F4BBB2A/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802080556",
+    "width": 1280,
+    "height": 800,
+    "alt": "フォウル (Fou-Lu) sees the full moon as he wakes. The text: \"So the time... has come...\"",
+    "caption": "フォウル (Fou-Lu) sees the full moon as he wakes. The text: \"So the time... has come...\"",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル",
+      "月"
+    ],
+    "language": "japanese",
+    "scene": "bof4-steamuser-246-english"
+  },
+  {
+    "id": "bof4-steamuser-246-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42413",
+    "title": "The time hath come",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17680802835518085521/1DB8604107F8339CE6F993751CC103B66B21E6AE/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698678379",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Fou-Lu says under the full moon that the time has come.",
+    "caption": "Fou-Lu says under the full moon that the time has come.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); DankWestern (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "moon"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-246-english"
   },
   {
     "id": "bof4-journey-sarai-japanese",
@@ -127636,6 +127838,32 @@
     "scene": "bof4-journey-astana-caught"
   },
   {
+    "id": "bof4-steamuser-042-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42463",
+    "title": "第二章",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/9580681463715024574/37AF7BB46DDE396EA25175DDDD81AC7AB6130BC1/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081168",
+    "width": 1280,
+    "height": 800,
+    "alt": "The title of the second chapter, 第二章 うつろわざるもの. In the English version the うつろわざるもの are called the Endless.",
+    "caption": "The title of the second chapter, 第二章 うつろわざるもの. In the English version the うつろわざるもの are called the Endless.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "第二章 うつろわざるもの"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-scias-joins-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -129204,6 +129432,62 @@
     "scene": "bof4-journey-rhem"
   },
   {
+    "id": "bof4-steamuser-029-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42471",
+    "title": "うつろわざるもの",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/16590123797266662384/0FCB892AF2323F63F39C55BEA5DBC1B00AFF626F/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081652",
+    "width": 1280,
+    "height": 800,
+    "alt": "A child in チェクの村 (Chek) tells リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) that the gods are called うつろわざるもの.",
+    "caption": "A child in チェクの村 (Chek) tells リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) that the gods are called うつろわざるもの.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "チェクの村",
+      "うつろわざるもの"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-031-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42471",
+    "title": "うつろうもの",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/11299160049665235747/04E79CDA3D7D85DEC4B24D0103145AE81299DB54/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081590",
+    "width": 1280,
+    "height": 800,
+    "alt": "The child in チェクの村 (Chek) says that people are called うつろうもの. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) listen.",
+    "caption": "The child in チェクの村 (Chek) says that people are called うつろうもの. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) listen.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "チェクの村",
+      "うつろうもの"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-sonne-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -129517,6 +129801,62 @@
     "scene": "bof4-journey-dragons-called"
   },
   {
+    "id": "bof4-steamuser-036-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42472",
+    "title": "ラーウィとうつろわざるもの",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/10652692113678452686/215E9C4C1E6D3C5F6FC1D92C94C4E36BBE82C6BC/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081442",
+    "width": 1280,
+    "height": 800,
+    "alt": "ラーウィ (P'ung Ryong) tells リュウ (Ryu) and ニーナ (Nina) on the flying boat that the うつろわざるもの (Endless) were summoned into this world by people.",
+    "caption": "ラーウィ (P'ung Ryong) tells リュウ (Ryu) and ニーナ (Nina) on the flying boat that the うつろわざるもの (Endless) were summoned into this world by people.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ラーウィ",
+      "うつろわざるもの"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-035-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42472",
+    "title": "アルカイの竜とは",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/13099600015191404910/9E2CB2D0147306E83904FA42192A8A1C23E507AC/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081480",
+    "width": 1280,
+    "height": 800,
+    "alt": "ラーウィ (P'ung Ryong) says beside the flying boat of リュウ (Ryu) and ニーナ (Nina) that アルカイの竜 (the Yorae Dragon) can become a god or a demon, depending on the one who summons it.",
+    "caption": "ラーウィ (P'ung Ryong) says beside the flying boat of リュウ (Ryu) and ニーナ (Nina) that アルカイの竜 (the Yorae Dragon) can become a god or a demon, depending on the one who summons it.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ラーウィ",
+      "アルカイの竜"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-volcano-path-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -129723,6 +130063,35 @@
       "Fou-Lu",
       "ソン村",
       "Sonne"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-026-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42428",
+    "title": "壊れたかまど",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/12931899982456749053/D1848A308A4952ACF8F0B6D9BA94F4AA58C6DE6C/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081735",
+    "width": 1280,
+    "height": 800,
+    "alt": "マミ (Mami) tells フォウル (Fou-Lu) in her house in ソン村 (Sonne) that her oven is broken, and that this is useful now. It is his way out.",
+    "caption": "マミ (Mami) tells フォウル (Fou-Lu) in her house in ソン村 (Sonne) that her oven is broken, and that this is useful now. It is his way out.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マミ",
+      "フォウル",
+      "かまど"
     ],
     "language": "japanese"
   },
@@ -131130,6 +131499,62 @@
     "scene": "bof4-journey-nina-talk"
   },
   {
+    "id": "bof4-steamuser-004-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42449",
+    "title": "島のマスター",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/18061653137171432347/99097225760178B844B48911F5400217C71FC44C/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802082532",
+    "width": 1280,
+    "height": 800,
+    "alt": "マスター (Ershin) wonders on the island if people cannot live at ease like this. ニーナ (Nina) and リュウ (Ryu) stand between the palm trees beside her, near the green tent.",
+    "caption": "マスター (Ershin) wonders on the island if people cannot live at ease like this. ニーナ (Nina) and リュウ (Ryu) stand between the palm trees beside her, near the green tent.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マスター",
+      "名なし島"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-007-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42449",
+    "title": "島の夜",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/16201056245669234682/543FBDBFCE10CEAE3C7F88EC727B1C6C7463BB30/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802082440",
+    "width": 1280,
+    "height": 800,
+    "alt": "The night on the beach of the island: アースラ (Ursula) and ニーナ (Nina) sit by the tent, サイアス (Scias) leans on the palm tree beside マスター (Ershin), クレイ (Cray) stands by the fire and リュウ (Ryu) sits in front.",
+    "caption": "The night on the beach of the island: アースラ (Ursula) and ニーナ (Nina) sit by the tent, サイアス (Scias) leans on the palm tree beside マスター (Ershin), クレイ (Cray) stands by the fire and リュウ (Ryu) sits in front.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "名なし島",
+      "キャンプ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-a-tur-greets-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-3.md",
@@ -132321,6 +132746,34 @@
     "subjects": [
       "ニーナ",
       "アースラ",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-006-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/cut-scenes.md",
+    "section": "42495",
+    "title": "ばか、リュウ",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/18369104719423894287/303BD2C04FAC145929097D83477CED6DD3075C79/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802082489",
+    "width": 1280,
+    "height": 800,
+    "alt": "リュウ (Ryu) stands before the rock at the pool on the island, and ニーナ (Nina) scolds him for looking. The text: \"Silly Ryu... you pervert!\"",
+    "caption": "リュウ (Ryu) stands before the rock at the pool on the island, and ニーナ (Nina) scolds him for looking. The text: \"Silly Ryu... you pervert!\"",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
       "リュウ"
     ],
     "language": "japanese"
@@ -150187,6 +150640,34 @@
     "language": "english"
   },
   {
+    "id": "bof4-steamuser-021-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "ハッスルじじい",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14140527232358422967/2617EACAC2F1650E7E3FF62500B8E3A24F02151C/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081941",
+    "width": 1280,
+    "height": 800,
+    "alt": "ハッスルじじい (Wizard) in the hold of the ship at シューク (Shikk) uses こしがいたい (Bad Back), which does nothing. ニーナ (Nina) and アースラ (Ursula) fight it alone.",
+    "caption": "ハッスルじじい (Wizard) in the hold of the ship at シューク (Shikk) uses こしがいたい (Bad Back), which does nothing. ニーナ (Nina) and アースラ (Ursula) fight it alone.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ハッスルじじい",
+      "こしがいたい"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-monster-mask",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/monsters.md",
@@ -150641,6 +151122,34 @@
     "language": "english"
   },
   {
+    "id": "bof4-steamuser-020-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41205",
+    "title": "こしがいたいをおぼえた",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14657391621972632428/8A5084D7CF3E49076FB733EB53F044A63A2DB766/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802082017",
+    "width": 1280,
+    "height": 800,
+    "alt": "アースラ (Ursula) has learned こしがいたい (Bad Back) from ハッスルじじい (Wizard) in the hold of the ship. ニーナ (Nina) stands beside her.",
+    "caption": "アースラ (Ursula) has learned こしがいたい (Bad Back) from ハッスルじじい (Wizard) in the hold of the ship. ニーナ (Nina) stands beside her.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "abilities",
+      "combat"
+    ],
+    "subjects": [
+      "アースラ",
+      "こしがいたい"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-skill-triple-blow",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/skills.md",
@@ -151082,6 +151591,34 @@
       "Shop"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-032-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/shops.md",
+    "section": "41460",
+    "title": "チェクの村の屋根",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14760913339140607851/606D2EC501745C7E3864BDAEC6E5D0D998B8B450/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081580",
+    "width": 1280,
+    "height": 800,
+    "alt": "リュウ (Ryu) and クレイ (Cray) meet a cat on a roof in チェクの村 (Chek). People stand at a counter with goods and at the well behind them.",
+    "caption": "リュウ (Ryu) and クレイ (Cray) meet a cat on a roof in チェクの村 (Chek). People stand at a counter with goods and at the well behind them.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "shops",
+      "settlements"
+    ],
+    "subjects": [
+      "チェクの村",
+      "猫"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-gear-rei-shop",
@@ -154758,7 +155295,37 @@
       "リュウ",
       "サビた刀"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-steamuser-224-english"
+  },
+  {
+    "id": "bof4-steamuser-224-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41431",
+    "title": "The Rusted Sword changes",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/13873057366365022448/67BF640E65E413B4F2DFD63212F7883982979AAA/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3704870134",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The message at the 1000th beaten enemy: the Rusted Sword changes into Slayer. Ryu, Scias and Ursula are in front.",
+    "caption": "The message at the 1000th beaten enemy: the Rusted Sword changes into Slayer. Ryu, Scias and Ursula are in front.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment",
+      "combat"
+    ],
+    "subjects": [
+      "Rusted Sword",
+      "Slayer"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-224-english"
   },
   {
     "gameId": "bof4",
@@ -155037,6 +155604,35 @@
       "Combo"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-247-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41238",
+    "title": "始まりのメニュー",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/13937660463627935051/CCC6852EACB5BD9AB282B09A5568BAF1E3A369DF/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698362814",
+    "width": 1280,
+    "height": 800,
+    "alt": "The menu eleven minutes into the game. ニーナ (Nina) is at level 5 with 301 HP and 21 AP, リュウ (Ryu) at level 1 with 230 HP and 6 AP. The party has 500 zenny.",
+    "caption": "The menu eleven minutes into the game. ニーナ (Nina) is at level 5 with 301 HP and 21 AP, リュウ (Ryu) at level 1 with 230 HP and 6 AP. The party has 500 zenny.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); WARGAZE (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "リュウ",
+      "メニュー"
+    ],
+    "language": "japanese"
   },
   {
     "gameId": "bof4",
@@ -165534,6 +166130,33 @@
       "Eye Goo"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-261-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/differences.md",
+    "section": "40342",
+    "title": "ボタン設定",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/13405802570547170233/1BF81B86376B4EBDAAAAE748AFB96776762EF5B2/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3697544572",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The key settings of the PC version. C talks and confirms, V acts and cancels, Z opens the menu, X runs, A and D turn the camera, and the Tab key changes the order of the party.",
+    "caption": "The key settings of the PC version. C talks and confirms, V acts and cancels, Z opens the menu, X runs, A and D turn the camera, and the Tab key changes the order of the party.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); zalemu (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "ボタン設定",
+      "キーボード"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-diff-title-pc-japanese",
@@ -176332,5 +176955,147 @@
       "Guide book"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-018-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42488",
+    "title": "ベイトの辞書、最初のページ",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/11169447714743397618/361A47CB7EC043DF0E542EE736F48AD0D44DDAB9/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802082058",
+    "width": 1280,
+    "height": 800,
+    "alt": "The first page of the word list at the house of ベイト (Beyd) in パブパブ (Pabpab), with リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) at the wall. アイン means between, イシ means east and ウェシ means west.",
+    "caption": "The first page of the word list at the house of ベイト (Beyd) in パブパブ (Pabpab), with リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) at the wall. アイン means between, イシ means east and ウェシ means west.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "パブパブ",
+      "ベイト"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-010-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42488",
+    "title": "プカプカの意味",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17821367016743359106/41E1AB75F4428149E76A883B4C2E25B56A16DF44/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802082339",
+    "width": 1280,
+    "height": 800,
+    "alt": "The word list of ベイト (Beyd) in パブパブ (Pabpab) says that プカプカ means at ease and slowly, and also \"what will be will be\".",
+    "caption": "The word list of ベイト (Beyd) in パブパブ (Pabpab) says that プカプカ means at ease and slowly, and also \"what will be will be\".",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "パブパブ",
+      "プカプカ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-040-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42319",
+    "title": "サイアスとキャンプ",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/16046420419637620451/BD5EB2525926E0BB4ABECBB8894E7D4BD4F20C85/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081318",
+    "width": 1280,
+    "height": 800,
+    "alt": "サイアス (Scias) speaks to リュウ (Ryu) behind the tent at the camp, with マスター (Ershin) beside them. The text: \"It would pay...\"",
+    "caption": "サイアス (Scias) speaks to リュウ (Ryu) behind the tent at the camp, with マスター (Ershin) beside them. The text: \"It would pay...\"",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "サイアス",
+      "キャンプ"
+    ],
+    "language": "japanese",
+    "scene": "bof4-steamuser-117-english"
+  },
+  {
+    "id": "bof4-steamuser-117-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42319",
+    "title": "Scias at the camp",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/9689376803619441661/F46FF76D083C65E26DDFAADEF191225993A91DF8/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779494710",
+    "width": 1280,
+    "height": 800,
+    "alt": "Scias tells Ryu behind the tent at the camp that he would make a lot of money. Ershin sits beside them.",
+    "caption": "Scias tells Ryu behind the tent at the camp that he would make a lot of money. Ershin sits beside them.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Vanacutt (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Scias",
+      "camp"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-117-english"
+  },
+  {
+    "id": "bof4-steamuser-037-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42319",
+    "title": "マスターとキャンプ",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14778852350258766185/72C4558869405FC14949D2B082A23870F980ED67/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802081411",
+    "width": 1280,
+    "height": 800,
+    "alt": "マスター (Ershin) tells リュウ (Ryu) at the camp that this is what it means to have got involved with a dragon. クレイ (Cray) stands by the fire and a faerie sits at the left.",
+    "caption": "マスター (Ershin) tells リュウ (Ryu) at the camp that this is what it means to have got involved with a dragon. クレイ (Cray) stands by the fire and a faerie sits at the left.",
+    "version": "Japanese text, Steam version of 2026",
+    "credit": "Capcom (game imagery); houtarus (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "マスター",
+      "キャンプ"
+    ],
+    "language": "japanese"
   }
 ]

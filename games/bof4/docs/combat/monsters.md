@@ -330,6 +330,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 <!-- /illustration:bof4-monster-krabby -->
 
+<!-- illustration:bof4-steamuser-021-japanese -->
+![ハッスルじじい (Wizard) in the hold of the ship at シューク (Shikk) uses こしがいたい (Bad Back), which does nothing. ニーナ (Nina) and アースラ (Ursula) fight it alone.](https://images.steamusercontent.com/ugc/14140527232358422967/2617EACAC2F1650E7E3FF62500B8E3A24F02151C/)
+
+*ハッスルじじい (Wizard) in the hold of the ship at シューク (Shikk) uses こしがいたい (Bad Back), which does nothing. ニーナ (Nina) and アースラ (Ursula) fight it alone.*
+
+Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081941).
+<!-- /illustration:bof4-steamuser-021-japanese -->
+
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/), [39](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
@@ -347,7 +355,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | スイミングラブ | Krabby | 500 | 800 | fire, earth | ねむり玉, フォーク | マスイ (Knock Out) | 火の山島 (Island of Fire) |
 | めだまタンク | Istalk | 430 | 230 | wind | 知力の種, 知力の実 | 自爆 | 火の山島 (Island of Fire) |
 | おちむしゃ | Sepoy | 650 | 280 | fire, holy | オニカブト, しこみドス | ソードブレイカー (Swordbreaker), 気合ため (Focus) | 火の山島 (Island of Fire) |
-| ハッスルじじい | Wizard | 500 | 400 |  | 必勝はちまき, ゴウマ杖 | こしがいたい | 火の山島 (Island of Fire) |
+| ハッスルじじい | Wizard | 500 | 400 |  | 必勝はちまき, ゴウマ杖 | こしがいたい | The hold of the ship at シューク (Shikk), 火の山島 (Island of Fire) |
 
 ## [41275] Pabpab, Saldine and the river
 
