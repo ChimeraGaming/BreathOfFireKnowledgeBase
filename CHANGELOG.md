@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.275 - 2027-01-02
+
+- Added how strong each dragon form is, how to use the dragons, and what the seven called dragons look like, to Breath of Fire IV.
+
 ## 0.3.274 - 2027-01-02
 
 - Added which genes to use against which boss, and a plan that gives every level to a master, to Breath of Fire III.

@@ -195327,5 +195327,179 @@
     ],
     "language": "english",
     "scene": "bof3-journey-mygas-in-32577-english"
+  },
+  {
+    "id": "bof4-steamuser-257-english-in-41515",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41515",
+    "title": "Ryu at level 61",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14961946163252704711/E7149A0392BCC1279A55F7533ABDA807E89542B3/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698133638",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.",
+    "caption": "The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Will"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-journey-kaiser-in-41515-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41515",
+    "title": "The dragon that リュウ becomes",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-v368sb9gFE9-K0TxmhP6yXP0do1oryl1dtLfcn4yfglfoZ31gDk63RRrF6mF-P4_8f-9mdSvYiNGkWXLilXfRDh8g3dL93ZzHJg5hox2bvKLJpuzvoJe0bQ2twFu-c-1WKYXvmzhPGLA/s800/BoF4-091.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-16.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The dragon that リュウ (Ryu) becomes after ラッソ (Rasso) has nearly beaten him.",
+    "caption": "The dragon that リュウ (Ryu) becomes after ラッソ (Rasso) has nearly beaten him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "竜"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-kaiser-in-41515-english"
+  },
+  {
+    "id": "bof4-journey-kaiser-in-41515-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41515",
+    "title": "The Kaiser Dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2030/66-Breath_of_Fire_IV_01586.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2030/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Kaiser Dragon, the form that Ryu takes after Rasso has nearly beaten him.",
+    "caption": "The Kaiser Dragon, the form that Ryu takes after Rasso has nearly beaten him.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "Kaiser Dragon",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-kaiser-in-41515-english"
+  },
+  {
+    "id": "bof4-dragon-punk-in-41516",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41516",
+    "title": "Punk",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/9-Breath_of_Fire_IV_02544.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "パンク (Punk), the stronger form of ヘンナー (Mutant).",
+    "caption": "パンク (Punk), the stronger form of ヘンナー (Mutant).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "Punk"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-nameless-one-in-41517",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41517",
+    "title": "The Nameless One",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/35-Breath_of_Fire_IV_02248.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2042/",
+    "width": 640,
+    "height": 480,
+    "alt": "The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.",
+    "caption": "The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "The Nameless One",
+      "Quarry",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-sa-ryong-in-41517",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41517",
+    "title": "Sa Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/19-Breath_of_Fire_IV_01774.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.",
+    "caption": "Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Sa Ryong",
+      "North Desert",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
   }
 ]

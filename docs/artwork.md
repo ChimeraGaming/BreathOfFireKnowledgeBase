@@ -6779,6 +6779,12 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: Gaist | Guide image labeled ULES00193; executable revision unverified | Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html) |
 | Breath of Fire III: The offer of メイガス | Japanese PlayStation version; photo of the screen | Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/) |
 | Breath of Fire III: The great wizard Mygas | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2004/) |
+| Breath of Fire IV: Ryu at level 61 | English text, Steam version of 2026 | Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698133638) |
+| Breath of Fire IV: The dragon that リュウ becomes | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html) |
+| Breath of Fire IV: The Kaiser Dragon | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2030/) |
+| Breath of Fire IV: Punk | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/) |
+| Breath of Fire IV: The Nameless One | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/) |
+| Breath of Fire IV: Sa Ryong | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/) |
 <!-- illustrations:end -->
 
 ## Record details

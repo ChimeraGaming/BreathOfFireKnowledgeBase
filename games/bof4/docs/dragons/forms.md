@@ -4,7 +4,7 @@ Every form that リュウ (Ryu) and フォウル (Fou-Lu) can take in Breath of 
 
 The Japanese names follow [Sigre's Dragon Data](https://www.ne.jp/asahi/personal/heaven/games/bof4/dragon.html), [bof4.kouryaku.red](https://bof4.kouryaku.red/entry15.html) and a [dictionary of special moves](http://hissatuwaza.kill.jp/setume/bof4.0.htm) written by readers. The English names and the moves follow Almar's Guides ([forms](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-forms/), [dragons](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragons/), [moves](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/dragon-skills/)). Names were matched by user, place and effect.
 
-Contents: [forms](#41511), [moves of each form](#41512), [dragon magic](#41513), [dragons to call](#41514). The records behind the forms are on [Dragon transformations](index.md).
+Contents: [forms](#41511), [moves of each form](#41512), [dragon magic](#41513), [dragons to call](#41514), [how strong each form is](#41515), [using the dragons](#41516), [what the seven dragons look like](#41517), [names](#41518), [what a cheat device has shown](#41519). The records behind the forms are on [Dragon transformations](index.md).
 
 ## [41511] Forms
 
@@ -206,5 +206,135 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | 海竜アビト (Hae Ryong) | 大海流 (Flood Tide) | Breath of wind and water that can stun |
 | 草竜タープ (Ch'o Ryong) | 大回復 (Healing Wind) | Heals the party and cures status problems |
 | 岩竜 (the Nameless One) | 大特異点 (Fulguration) | Gravity attack. The damage depends on the HP of the enemy |
+## [41515] How strong each form is
+
+The values of the user in percent, as DarkStorm measured them over three games with the English PlayStation version. They come from the [Dragon Handbook for Breath of Fire IV](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_18.txt), written from 2000 to 2001. A dash means no change.
+
+<!-- illustration:bof4-steamuser-257-english-in-41515 -->
+![The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.](https://images.steamusercontent.com/ugc/14961946163252704711/E7149A0392BCC1279A55F7533ABDA807E89542B3/)
+
+*The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698133638).
+<!-- /illustration:bof4-steamuser-257-english-in-41515 -->
+
+<!-- illustration:bof4-journey-kaiser-in-41515-japanese -->
+![The dragon that リュウ (Ryu) becomes after ラッソ (Rasso) has nearly beaten him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-v368sb9gFE9-K0TxmhP6yXP0do1oryl1dtLfcn4yfglfoZ31gDk63RRrF6mF-P4_8f-9mdSvYiNGkWXLilXfRDh8g3dL93ZzHJg5hox2bvKLJpuzvoJe0bQ2twFu-c-1WKYXvmzhPGLA/s800/BoF4-091.jpg)
+
+*The dragon that リュウ (Ryu) becomes after ラッソ (Rasso) has nearly beaten him.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html).
+<!-- /illustration:bof4-journey-kaiser-in-41515-japanese -->
+
+<!-- illustration:bof4-journey-kaiser-in-41515-english -->
+![The Kaiser Dragon, the form that Ryu takes after Rasso has nearly beaten him.](https://lparchive.org/Breath-of-Fire-IV/Update%2030/66-Breath_of_Fire_IV_01586.jpg)
+
+*The Kaiser Dragon, the form that Ryu takes after Rasso has nearly beaten him.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2030/).
+<!-- /illustration:bof4-journey-kaiser-in-41515-english -->
+
+| Form | User | HP | Attack | Defense | Agility | Wisdom |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| オーラ (Aura) | Ryu | 150% | 120% | 110% | - | 120% |
+| ワイバーン (Wyvern) | Ryu | 150% | 120% | 120% | - | 130% |
+| ジャブジブ (Weyr) | Ryu | 200% | 180% | 170% | 150% | 200% |
+| ウォリア (Myrmidon) | Ryu | 150% | 120% | 120% | 120% | - |
+| ナイト (Knight) | Ryu | 180% | 140% | 130% | 150% | 120% |
+| ベヘモス (Behemoth) | Ryu | 220% | 140% | 140% | 50% | 50% |
+| ベヘモス | Fou-Lu | 220% | 150% | 140% | 50% | 50% |
+| バンダスナッチ (Mammoth) | both | 350% | 160% | 160% | 50% | 50% |
+| ヘンナー (Mutant) | Ryu | 50% | 50% | - | 80% | 180% |
+| パンク (Punk) | Ryu | 50% | 50% | - | - | 250% |
+| カイザー (Kaiser) | Ryu | 300% | 200% | 150% | 150% | 200% |
+| スピリチュアル (Astral) | Fou-Lu | 150% | 130% | 110% | 120% | - |
+| サーペント (Serpent) | Fou-Lu | 150% | 160% | - | 150% | - |
+| ジャバウォック (Peist) | Fou-Lu | 200% | 210% | 110% | 180% | - |
+| タイラント (Tyrant) | Fou-Lu | 300% | 150% | 120% | 150% | 120% |
+
+- Attack and defense count without weapon and armor. What the equipment gives is added afterwards at its plain value.
+- The status screen above allows a check, in the Steam version: リュウ (Ryu) has 3,972 HP. Aura and Myrmidon have 5,958, which is 150%, and Mutant has 1,986, which is 50%. Only Wyvern differs. Its 7,149 HP are 180% and not 150%.
+- HP stop at 9,999. The 300% of タイラント are a guess of the writer for that reason.
+- アンフィニ (Infini) does not depend on anybody: 9,999 HP, 999 AP, 646 attack, 402 defense, 286 agility and 500 wisdom.
+- So ジャブジブ is almost as strong as カイザー, has more defense and costs fewer AP.
+
+## [41516] Using the dragons
+
+Tips from the same handbook.
+
+<!-- illustration:bof4-dragon-punk-in-41516 -->
+![パンク (Punk), the stronger form of ヘンナー (Mutant).](https://lparchive.org/Breath-of-Fire-IV/Update%2048/9-Breath_of_Fire_IV_02544.jpg)
+
+*パンク (Punk), the stronger form of ヘンナー (Mutant).*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+<!-- /illustration:bof4-dragon-punk-in-41516 -->
+
+- **HP of a dragon.** Spells and items that heal do not work on it. It gets 1 HP back with each step outside a battle. A dragon that has fallen can be used again only after a night at an inn or in the camp, or after アンブローシア (Ambrosia), which only リュウ (Ryu) can use and only in battle.
+- **シャーマンリング (Shaman's Ring)** lowers the cost of the change, of staying in the form and of the moves to three quarters.
+- **やすむ (Rest)** from the めだまグミ (Eye Goo) of the first area gives AP back for the next change. At level 46 it gave リュウ (Ryu) about 200 HP and 20 AP. It works better after おやすみなさい (Snooze) from another hero, and best with the wisdom of パンク.
+- **Breath last.** Most breaths hit 6 times, ベヘモス 9 times, ウォリア 12 times and カイザー 16 times. As the second attack of a combo a breath hits 3 more times, and as the third 6 more times. Only another breath can follow a breath.
+- **Teaching.** リュウ (Ryu) can teach his moves to the others: they guard while he attacks an enemy. シャドウウォーク (Shadowwalk) from ナイト and 呪爆 (Curse) from パンク are easy to get this way. SpiritBlast is gone once ウォリア has become ナイト.
+- **ヘンナー and パンク** hit weakly, but スタードロップ can lower all values of the enemies to half. The writer uses it against サイクロプス (Cyclops) and its relatives.
+- **Losing エラー (Flawed Gem).** Whoever gives it to フーマンチュ (Fu Chuman) in exchange for news loses ヘンナー for good. カイザー can be controlled all the same: only the seven called dragons count for that.
+- **A dragon spell of rank 3** becomes something bigger after magic of two fitting elements. See [The smith and special combos](../playing/index.md#42306).
+
+## [41517] What the seven dragons look like when called
+
+Each can be called once, and again after a night at an inn. The camp is not enough. Calling costs no AP.
+
+<!-- illustration:bof4-play-nameless-one-in-41517 -->
+![The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.](https://lparchive.org/Breath-of-Fire-IV/Update%2042/35-Breath_of_Fire_IV_02248.jpg)
+
+*The Nameless One, the Rock Dragon, speaks to Ryu, Nina and Cray in the quarry.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2042/).
+<!-- /illustration:bof4-play-nameless-one-in-41517 -->
+
+<!-- illustration:bof4-play-sa-ryong-in-41517 -->
+![Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/19-Breath_of_Fire_IV_01774.jpg)
+
+*Sa Ryong, the Sand Dragon, speaks to Ryu, Nina and Cray at an oasis in the North Desert.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-play-sa-ryong-in-41517 -->
+
+| Dragon | What is seen | Hits |
+| --- | --- | --- |
+| 風竜ラーウィ (P'ung Ryong) | Flies between the clouds to the enemies on a small piece of grassland. A tear falls from its eye and becomes a rainstorm | 8 |
+| 草竜タープ (Ch'o Ryong) | Opens its wings in a magic circle. A glade grows around the party, and sparks of light heal everybody who is still standing | |
+| 泥竜ノスト (Ni Ryong) | A see-through worm with large eyes comes out of the mud and roars, and a wave of mud covers the enemies | 12 |
+| 砂竜ジュナー (Sa Ryong) | Digs through the sand, breaks out below the enemies and throws them into the air, one after another | 6 |
+| 樹竜 賢樹 (Su Ryong) | A tree with a face, six small legs and the wings of a dragonfly. It puts a shield with eight sides around the party | |
+| 海竜アビト (Hae Ryong) | Rises from the sea, with a long neck, a shell and tentacles, and shoots water from two pipes on its shoulders | 6 |
+| 岩竜 (the Nameless One) | A giant jellyfish of stone. Between its arms grows a ball of gravity that falls on the enemies | 8 |
+
+岩竜 takes a part of the HP that the enemies still have, so it is best used first. It can never beat anyone. 樹竜 protects only for the rest of the turn, which makes it useless when the party acts last. The writer calls it the weakest of the seven.
+
+## [41518] Where the names of the forms come from
+
+The handbook traces them. The Japanese names are not always the same words.
+
+| Japanese | English | Where the name comes from |
+| --- | --- | --- |
+| ジャブジブ, バンダスナッチ, ジャバウォック | Weyr, Mammoth, Peist | The Japanese names are the Jubjub, the Bandersnatch and the Jabberwock, creatures from the poem Jabberwocky by Lewis Carroll |
+| | Weyr | In the Pern books of Anne McCaffrey this is the home of dragons, not a dragon |
+| | Peist | A water dragon of Ireland |
+| ウォリア | Myrmidon | The Myrmidons are the warriors of Achilles in Greek legend. The Japanese name is simply "warrior" |
+| ベヘモス | Behemoth | A huge animal in the Bible |
+| カイザー | Kaiser | The German word for emperor, from the name Caesar |
+| スピリチュアル | Astral | "Spiritual" in Japanese. The English name means "of the stars" |
+| アンフィニ | Infini | Infinity |
+
+## [41519] What a cheat device has shown
+
+DarkStorm also tried out the moves with a GameShark. None of this can happen in a normal game.
+
+- **A fourth dragon combo exists.** Wind, water and then Pa Bing'ah become Mjollnir. Only Fou-Lu has Pa Bing'ah, and he always fights alone, so nobody can ever do it. It hits each enemy once and is weaker than the three others.
+- **Every hero can breathe.** With a breath on the list, each of them changes into the full dragon for the attack.
+- **フォウル in the party.** The game stops as soon as he has companions. Alone he has ウォリア, ナイト, ヘンナー and パンク too, if リュウ (Ryu) has found them.
+- **Changing for the others.** When somebody else uses the command to change, the game shows the face of フォウル and then stops.
+- **Two kinds of each breath.** The stronger forms use a breath of their own. It looks the same but for スタードロップ, where it decides the level.
+
 
 [Dragon transformations](index.md) | [All magic](../combat/magic.md) | [All skills](../combat/skills.md) | [Characters](../combat/characters.md) | [Master index](../master-index.md)
