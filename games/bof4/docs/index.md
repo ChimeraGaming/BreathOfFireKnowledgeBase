@@ -347,17 +347,17 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 These sheets come from RPGFan's artwork gallery and show people of the towns. Some have handwritten notes in Japanese. The photos of book pages come from a [photo review of the English art book](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
 
 <!-- illustration:bof4-design-01 -->
-![Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch01.jpg)
+![Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe. わらわら beside the group means that they come in swarms. The note below asks if the 砂の民, the people of the sand, should be a kind of mole too.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch01.jpg)
 
-*Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe.*
+*Design sheet with the word モグラ (mole): moles in work clothes, with wide hats and masks, and one with a pickaxe. わらわら beside the group means that they come in swarms. The note below asks if the 砂の民, the people of the sand, should be a kind of mole too.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-design-01 -->
 
 <!-- illustration:bof4-design-02 -->
-![Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon).](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch02.jpg)
+![Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon). The boy at the top right is marked 小僧, a young helper, and the old head is marked 白髪 (white hair).](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch02.jpg)
 
-*Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon).*
+*Design sheet with masked figures in hoods and a family of monkeys. The note at the bottom reads 修理屋 サルのモンじい (repairman, old monkey Mon). The boy at the top right is marked 小僧, a young helper, and the old head is marked 白髪 (white hair).*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-design-02 -->
@@ -387,9 +387,9 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 <!-- /illustration:bof4-design-06 -->
 
 <!-- illustration:bof4-design-07 -->
-![Design sheet with the heading フーレンの里 (Worent): a guard with a spear, villagers, old people and the three elders (三長老).](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch07.jpg)
+![Design sheet with the heading フーレンの里 (Worent). The notes call the man with the spear 衛兵のにーちゃん, a young guard, and say that he is otherwise almost the same as クレイ (Cray). Below are old women and men (ばーさんやじーさん), at the right the three elders (三長老).](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-sketch07.jpg)
 
-*Design sheet with the heading フーレンの里 (Worent): a guard with a spear, villagers, old people and the three elders (三長老).*
+*Design sheet with the heading フーレンの里 (Worent). The notes call the man with the spear 衛兵のにーちゃん, a young guard, and say that he is otherwise almost the same as クレイ (Cray). Below are old women and men (ばーさんやじーさん), at the right the three elders (三長老).*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-design-07 -->
@@ -419,17 +419,17 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 <!-- /illustration:bof4-art-nina-three-sides -->
 
 <!-- illustration:bof4-art-imperial-soldiers -->
-![Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-06.jpg)
+![Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up. The note お面はいろいろある says that there are various masks.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-06.jpg)
 
-*Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up.*
+*Design sheet with the heading 帝国兵 (imperial soldiers): two soldiers with a spiked club and a halberd, and the face of one with his mask pushed up. The note お面はいろいろある says that there are various masks.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-art-imperial-soldiers -->
 
 <!-- illustration:bof4-art-crater-dragon -->
-![Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes, and smaller drawings of its eye, its head and its body.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon2.jpg)
+![Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes. The notes say that the ears are like horns, mark the gills and the eye, and allow the spikes on the back to be left out if there are not enough polygons.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon2.jpg)
 
-*Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes, and smaller drawings of its eye, its head and its body.*
+*Design sheet with the heading クレーターのドラゴン (dragon of the crater): a striped dragon with ears like pipes. The notes say that the ears are like horns, mark the gills and the eye, and allow the spikes on the back to be left out if there are not enough polygons.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-art-crater-dragon -->

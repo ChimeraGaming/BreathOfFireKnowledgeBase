@@ -269,9 +269,9 @@ The story of these places is told under [Romero and Karma](../story/journey.md#1
 The map writes the Japanese names in Latin letters. This table gives them as they stand on the map.
 
 <!-- illustration:bof1-place-map -->
-![The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The text wishes that the protection of the 竜の神 (dragon god) may always be with you.](https://64.media.tumblr.com/0da87ea53ef8a9ba2d36ffb64f03268c/tumblr_otn8ijCZzW1tu022ro1_1280.jpg)
+![The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The three notes tell the player to set out into this wide world, to look at the map when lost, and wish them the protection of the 竜の神 (dragon god).](https://64.media.tumblr.com/0da87ea53ef8a9ba2d36ffb64f03268c/tumblr_otn8ijCZzW1tu022ro1_1280.jpg)
 
-*The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The text wishes that the protection of the 竜の神 (dragon god) may always be with you.*
+*The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The three notes tell the player to set out into this wide world, to look at the map when lost, and wish them the protection of the 竜の神 (dragon god).*
 
 Printed map of the Japanese version on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166304702915/our-very-final-update-for-capcomunitys-breath).
 <!-- /illustration:bof1-place-map -->

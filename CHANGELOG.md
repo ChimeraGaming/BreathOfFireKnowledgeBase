@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.194 - 2027-01-02
+
+- Tell in English what the Japanese text says on the story page, the monster sheets and the maps of Breath of Fire I and II, and translate the handwritten notes on the design sheets of IV.
+
 ## 0.3.193 - 2027-01-02
 
 - Name people in 76 more game pictures of all five games that only said "the boy", "the old man", "a woman" or "the hero", such as Ganer in the machine, Deis behind the wall of light and Teepo in Eden.

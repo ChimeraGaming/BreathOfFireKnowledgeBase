@@ -3,9 +3,9 @@
 Ryu and Fou-Lu transform through Meditate. Their dragon HP, human combatant state and summoned-dragon abilities are separate subjects. [Red Herring's form reference][forms]. The technical notes below concern the USA PlayStation source annotations at `8906ac0` and Red Herring's research at `f668731`; the Japanese player reference has its own naming and version limits.
 
 <!-- illustration:bof4-artwork-aura-dragon -->
-![This sheet of dragon sketches is headed オーラドラゴン.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon1.jpg)
+![This sheet of dragon sketches is headed オーラドラゴン (aura dragon), with クレーターのドラゴン (dragon of the crater) below it. The notes say that triangles or squares would do as well for the shape at the top, and that the pupil glows in an eye that is black where it would be white.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-auradragon1.jpg)
 
-*This sheet of dragon sketches is headed オーラドラゴン.*
+*This sheet of dragon sketches is headed オーラドラゴン (aura dragon), with クレーターのドラゴン (dragon of the crater) below it. The notes say that triangles or squares would do as well for the shape at the top, and that the pupil glows in an eye that is black where it would be white.*
 
 Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
 <!-- /illustration:bof4-artwork-aura-dragon -->

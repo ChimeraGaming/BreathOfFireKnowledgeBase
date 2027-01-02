@@ -18,9 +18,9 @@ Japanese dates come from [Capcom's history published by Famitsu](https://www.fam
 The box calls the game a チェンジフルRPG and lists what is new since the Super Famicom:
 
 <!-- illustration:bof1-chihaya-a-0-japanese -->
-![The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/da/73/j/o1080068515705174638.jpg)
+![The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG. The logo carries the Japanese subtitle 竜の戦士, which means dragon warrior.](https://stat.ameba.jp/user_images/20251028/21/chihayafuru0402/da/73/j/o1080068515705174638.jpg)
 
-*The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG.*
+*The front of the Japanese box: ニーナ (Nina) spreads her wings in front of a large dark face. The box names the genre チェンジフルRPG. The logo carries the Japanese subtitle 竜の戦士, which means dragon warrior.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
 <!-- /illustration:bof1-chihaya-a-0-japanese -->

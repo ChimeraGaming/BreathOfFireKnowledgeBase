@@ -311,17 +311,17 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 <!-- /illustration:bof2-art-uparupa -->
 
 <!-- illustration:bof2-art-sheet-ifeleet -->
-![イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text calls Ifeleet a demon born from flames, and D.Crsdr a fanatic who gave body and soul to an evil god.](https://64.media.tumblr.com/7ff32cafa4432d27ae83bdaf0f565315/tumblr_py2krjPCKt1tu022ro1_r2_1280.png)
+![イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text says that Ifeleet was born from flames, burns everything that comes near and lives only in the demon world. D.Crsdr gave body and soul to an evil god and fears neither wounds nor death.](https://64.media.tumblr.com/7ff32cafa4432d27ae83bdaf0f565315/tumblr_py2krjPCKt1tu022ro1_r2_1280.png)
 
-*イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text calls Ifeleet a demon born from flames, and D.Crsdr a fanatic who gave body and soul to an evil god.*
+*イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text says that Ifeleet was born from flames, burns everything that comes near and lives only in the demon world. D.Crsdr gave body and soul to an evil god and fears neither wounds nor death.*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189217948984/enemies-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-sheet-ifeleet -->
 
 <!-- illustration:bof2-art-sheet-golem -->
-![バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text calls Bugbear a bear that lives in the forest, and says an evil wizard made S.Golem but let it go because it was so stupid.](https://64.media.tumblr.com/f0a9d60d635f17f995961c3494d8d1b7/tumblr_py2kr0HNMq1tu022ro1_r2_1280.png)
+![バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text says that Bugbear lives in the forest and swings its long claws at the neck of its prey. An evil wizard made S.Golem but let it go because it was so stupid. Now and then it remembers to hit, and then it hits hard.](https://64.media.tumblr.com/f0a9d60d635f17f995961c3494d8d1b7/tumblr_py2kr0HNMq1tu022ro1_r2_1280.png)
 
-*バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text calls Bugbear a bear that lives in the forest, and says an evil wizard made S.Golem but let it go because it was so stupid.*
+*バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text says that Bugbear lives in the forest and swings its long claws at the neck of its prey. An evil wizard made S.Golem but let it go because it was so stupid. Now and then it remembers to hit, and then it hits hard.*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189215604341/enemies-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-sheet-golem -->
@@ -580,24 +580,31 @@ Photo of the book Breath of Fire: Official Complete Works, English edition of 20
 This map was painted for the Japanese version. It has no place names. More about maps is on [Maps and World Data](../maps/index.md).
 
 <!-- illustration:bof2-art-drawn-map -->
-![The drawn world map of the Japanese version. The text says that you travel this wide world with your companions, and that many people wait to meet you.](https://64.media.tumblr.com/101cb5eafc306f34b2602ea601493b95/tumblr_py2kteSbdP1tu022ro1_1280.jpg)
+![The drawn world map of the Japanese version. The heading means "the world of Breath of Fire II". The text says that you travel this wide world with your companions, and that many people wait to meet you.](https://64.media.tumblr.com/101cb5eafc306f34b2602ea601493b95/tumblr_py2kteSbdP1tu022ro1_1280.jpg)
 
-*The drawn world map of the Japanese version. The text says that you travel this wide world with your companions, and that many people wait to meet you.*
+*The drawn world map of the Japanese version. The heading means "the world of Breath of Fire II". The text says that you travel this wide world with your companions, and that many people wait to meet you.*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189232977526/the-map-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-drawn-map -->
 
 ## [21028] The story page
 
-The text is titled ストーリー. It says that 500 years have passed since the eight heroes, and that their story has become a legend. The boy リュウ (Ryu) lives with his father and his little sister in the remote village ゲイト.
+The page is titled ストーリー (story). The green line promises a tale of heroes long gone and of heroes nobody has met yet.
 
 <!-- illustration:bof2-art-story-page -->
-![リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate).](https://64.media.tumblr.com/13061c5e3717d32bf2356f67bf62ae9f/tumblr_py2l08GZxr1tu022ro2_1280.jpg)
+![リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate). The text tells how the first Ryu beat ミリア (Myria), why the dragon people went into hiding, and how a new Ryu grows up 500 years later.](https://64.media.tumblr.com/13061c5e3717d32bf2356f67bf62ae9f/tumblr_py2l08GZxr1tu022ro2_1280.jpg)
 
-*リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate).*
+*リュウ (Ryu) as a child, at the right, and his little sister ユア look up at the dragon that sleeps before the gate behind ゲイト村 (Gate). The text tells how the first Ryu beat ミリア (Myria), why the dragon people went into hiding, and how a new Ryu grows up 500 years later.*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the).
 <!-- /illustration:bof2-art-story-page -->
+
+What the page tells, in our words:
+
+- **The first game:** リュウ (Ryu), a warrior of the 白竜族 (Light Dragons), and his companions stopped the evil goddess ミリア (Myria), and the world was at peace again.
+- **The dragon people:** the 黒竜族 (Dark Dragons) and the 白竜族 became one people under the dragon warrior. They felt guilty because their great power had put the world in danger, so they went into hiding.
+- **500 years later:** the story of the eight heroes is only an old legend.
+- **The new hero:** in the remote village ゲイト (Gate) a boy lives with his father and his little sister. His name is リュウ. He does not know yet what waits for him, or that the fate of the world will depend on it.
 
 The page does not name the two children, but the blue hair, the white dress and the red shoes of the girl are those of [ユア](#21012), and the boy has the blue hair of リュウ. The game begins at this place: [ユア runs off to the sleeping dragon](../story/prologue.md#22413). Much later the dragon turns out to be [their mother バレリー](../story/journey-6.md).
 
