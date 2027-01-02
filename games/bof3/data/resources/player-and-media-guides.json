@@ -4508,5 +4508,66 @@
     "evidence": [
       "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a23"
     ]
+  },
+  {
+    "id": "bof3-arrpeegeez-faerie-village",
+    "name": "Breath of Fire III Walkthrough: Faerie Village Guide",
+    "author": "SLTE; arrpeegeez.com",
+    "originalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "canonicalUrl": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "category": "Player guides",
+    "versions": [
+      "English PSP version, ULES00193"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "How to build the faerie village, with every job, gift and shop list, and screenshots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "limitations": [
+      "The values of a newborn faerie are called random there. The program takes them from a fixed list."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html"
+    ]
+  },
+  {
+    "id": "bof3-tulonnote-village-run",
+    "name": "【10.1】妖精の村　発展の軌跡",
+    "author": "ッォｎ",
+    "originalUrl": "https://ameblo.jp/tulonnote/entry-12593167115.html",
+    "canonicalUrl": "https://ameblo.jp/tulonnote/entry-12593167115.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PSP"
+    ],
+    "description": "A full run of the faerie village, written down step by step: who works where, the food, and each level after every 5 or 10 battles.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/tulonnote/entry-12593167115.html",
+    "limitations": [
+      "In Japanese.",
+      "The pictures of the article are no longer online."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://ameblo.jp/tulonnote/entry-12593167115.html"
+    ]
   }
 ]

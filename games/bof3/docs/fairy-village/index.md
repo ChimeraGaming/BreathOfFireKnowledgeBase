@@ -1,6 +1,6 @@
 # [31800] Fairy Village
 
-This chapter brings together existing Fairy Village research, source code, save layouts and player references. It explains how the system works in Breath of Fire III and credits the projects that documented it.
+**To play:** [Running the Faerie Village](running.md) covers the first steps, all 60 faeries, the jobs and their prizes.
 
 <!-- illustration:bof3-village-assignment -->
 ![The village board shows waiting fairies, work areas and a selected worker named Melon.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDpXYjSalla6ok7EzwbtE-aYLphvP5FYhKX_sDn6epNUV1dRF1iUqt7l9JbnLO1qHJZ7VS3YCStLvER8srnPk1PzBkPSNDYa4t9JbRYVxOlgir_ZvA_KbssCW9bSXjBkPB5GrFKUUxSkArZlD9dXp1DuhaaiwQRF2-0B3_FMDYHpnwRFUpYL7tPQXx/s1440/ULES00193_01077.jpg)
@@ -33,6 +33,14 @@ Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2014/).
 <!-- /illustration:bof3-english-village-menu -->
+
+This chapter brings together existing Fairy Village research, source code, save layouts and player references. It explains how the system works in Breath of Fire III and credits the projects that documented it.
+
+
+
+
+
+
 
 ## [31801] Existing implementation
 

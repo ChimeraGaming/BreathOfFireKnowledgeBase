@@ -178,7 +178,7 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 ## [31384] Shops of the Faerie Village
 
-A weapon shop, an item shop and a handyman shop can be built in the 共同体 (Faerie Village). Each has one list for 早さ (speed) and one for 性能 (ability), and the player chooses. [Faerie Village](../fairy-village/index.md) explains how to build them.
+A weapon shop, an item shop and a handyman shop can be built in the 共同体 (Faerie Village), once [a faerie works as a merchant](../fairy-village/running.md#31878). Each has one list for 早さ (speed) and one for 性能 (ability), and the player chooses. [Faerie Village](../fairy-village/index.md) explains how to build them.
 
 <!-- illustration:bof3-gear-angler-rod-in-31384-japanese -->
 ![The handyman shop of the 共同体 (Faerie Village) sells とびまるのさお (Angler Rod) for 2,000 zenny.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457423)
@@ -211,6 +211,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-gear-village-handyman -->
+
+<!-- illustration:bof3-fv-item-shop -->
+![The item shop for ability: Green Apple 5, Vitamin 50, Panacea 100, Ammonia 200, High Boots 3,000, Lion's Belt 3,000, Napalm 800, Dream Ring 1,000 and Balance Ring 1,000.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin17ySBkbh_8zS8M-JLUl8gsw-pTjIM7_AmwuH-lsR-bbiT2QT3CmQWz8LOuVBHtCza_mnbFl9IFp0oNQPZ8R7z8n-Psc4jIfJaVxxgmWwfovzjUBTAc1V7d2OYmJVaPJoDu0Nk01I4GPw0qJk4wNYe4Ballc0tm0bvmUwi9pFSy3ZRYf_mzTHXRFw/s1440/ULES00193_01083.jpg)
+
+*The item shop for ability: Green Apple 5, Vitamin 50, Panacea 100, Ammonia 200, High Boots 3,000, Lion's Belt 3,000, Napalm 800, Dream Ring 1,000 and Balance Ring 1,000.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-fv-item-shop -->
 
 | Shop | Goods |
 | --- | --- |

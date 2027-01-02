@@ -296,14 +296,6 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記13\_�
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記16\_クリア情報とその後). [Source](https://ameblo.jp/pu2014/entry-11926505641.html).
 <!-- /illustration:bof3-training-05641-0 -->
 
-<!-- illustration:bof3-training-54896-0 -->
-![The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.](https://stat.ameba.jp/user_images/20140831/10/pu2014/a1/71/j/o0480027213051777253.jpg)
-
-*The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.*
-
-Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記08\_青年期共同体とLv上げ). [Source](https://ameblo.jp/pu2014/entry-11917554896.html).
-<!-- /illustration:bof3-training-54896-0 -->
-
 <!-- illustration:bof3-training-58528-10 -->
 ![The last count with モモ (Momo), ガーランド (Garr) and リュウ (Ryu): 70 hours 58 minutes, 2,337 battles and 1,315,524 ゼニー.](https://stat.ameba.jp/user_images/20141125/00/pu2014/9a/d9/j/o0480041513139484657.jpg)
 

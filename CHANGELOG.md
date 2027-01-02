@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.247 - 2027-01-02
+
+- Added a page on building and running the faerie village of Breath of Fire III: first steps, births and food, all 60 faeries with their values in English and Japanese, every job, what explorers find, copying and the casino.
+- Added eleven English screenshots of that village.
+
 ## 0.3.246 - 2027-01-02
 
 - Added a page on building and running the faerie village of Breath of Fire IV: the natures and values of the faeries, births, jobs, shops by nature, hunting, and which fish makes which fruit.

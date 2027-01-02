@@ -149,6 +149,14 @@ The report groups deaths in pages of seven, joins in pages of twenty, and other 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-botaoka-village-board -->
 
+<!-- illustration:bof3-fv-losses -->
+![Page 1 of the wooden board, with the changes in the population. Two faeries have died, Spice and Aptel. Both did not come back from an expedition.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7Z7P3MOh4nF76QkjTky6jssSxWq_KsPAeIZ3revnW9KvzD2aKF3j2m2TQ1MtKnleh4wIzvNTzglc_gh8r8Ynf8--NkqmeON03K2j0lPzwJ8DjypQyJrOqLHmDXCfaLh8SBbueVaFv8FGfUVvTFozNHpW0iOCFrsqNJffT2DR6YB_5KVylkXeCtpVL/s1440/ULES00193_01084.jpg)
+
+*Page 1 of the wooden board, with the changes in the population. Two faeries have died, Spice and Aptel. Both did not come back from an expedition.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-fv-losses -->
+
 Report rendering, input handling and graphics are separate source relationships from the state calculations documented here.
 
 ## [31836] Room capacity follows the village area

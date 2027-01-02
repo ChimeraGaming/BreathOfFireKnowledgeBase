@@ -67,4 +67,4 @@ Research dates use UTC. Development status, verification confidence, and game-ve
 
 The guide brings together resource records, release information and technical findings. Coverage varies by chapter, and gaps are listed alongside the research.
 
-See [Fairy Village](fairy-village/index.md), [maps](maps/index.md), and the [limitations register](limitations/index.md) for the detailed notes collected so far. This repository documents existing knowledge; it does not recreate the game or develop replacement tools.
+See [Fairy Village](fairy-village/index.md) and [how to run it](fairy-village/running.md), [maps](maps/index.md), and the [limitations register](limitations/index.md) for the detailed notes collected so far. This repository documents existing knowledge; it does not recreate the game or develop replacement tools.

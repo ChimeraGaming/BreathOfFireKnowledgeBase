@@ -115173,8 +115173,8 @@
   {
     "id": "bof3-training-54896-0",
     "gameId": "bof3",
-    "file": "games/bof3/docs/walkthroughs/training.md",
-    "section": "32555",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31878",
     "title": "507 battles",
     "kind": "screenshot",
     "imageUrl": "https://stat.ameba.jp/user_images/20140831/10/pu2014/a1/71/j/o0480027213051777253.jpg",
@@ -115195,7 +115195,8 @@
     "subjects": [
       "507 battles"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-fv-inn-count"
   },
   {
     "id": "bof3-training-58528-10",
@@ -170642,7 +170643,8 @@
       "Faerie Village",
       "人口変動"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof3-fv-losses"
   },
   {
     "id": "bof1-drink592-world-map",
@@ -179768,5 +179770,361 @@
       "Darkstalker"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof3-fv-square",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31857",
+    "title": "In front of the small house",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6BUNjElrOrUl4OXpPHgccpn2sjNXt-BfQhdBQUL9k5a3RZdZCkkIoKxdQfQOZj-gpFez0s-bXpZx-859gmJs_lmeOTNZ4GnKRPXPEIkfFpYnzfah-QVRHTWjaaUsGsTMbOnKUgNrbLYK5eDYRMhEUmFHLKKUqmpWk8LZwP-5IXC-c6wL9Zzo4mmYN/s1440/ULES00193_01080.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "リュウ (Ryu) stands with a faerie in front of the small wooden house, the first house of the village. This is where the work is given out.",
+    "caption": "リュウ (Ryu) stands with a faerie in front of the small wooden house, the first house of the village. This is where the work is given out.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-topics",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31857",
+    "title": "The board: what is new",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSfPlc68HHKHdB7zPyEc2Atf7qUHMKjIPvw8VWOMQeBreONXfzlMA4zb8MUazs_IoB1pCAhad2wNf922oy_cnGfsAZsIqGTu7W758ZBC0NyZ-QavbYF-0KvgVZyn0oDgfAamOvPXZ_PDnwEyLYY2D1Nhv-72yRWDZZ09fHXgBuXFq_OGaqbK8E9OIR/s1440/ULES00193_01097.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Page 2 of the wooden board near the entrance, called Topics. The culture level rose, Rebe finished exploring, Wolke and Jill have new goods, and Pear made a new song.",
+    "caption": "Page 2 of the wooden board near the entrance, called Topics. The culture level rose, Rebe finished exploring, Wolke and Jill have new goods, and Pear made a new song.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Topics",
+      "Rebe",
+      "Wolke",
+      "Jill",
+      "Pear"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-scholars",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31858",
+    "title": "Scholars thinking up jobs",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXBuhJwesWmOfF_krrenZLlX6pBi0KVX9ou-mX1ZyX5kaCN9aOroUxL32gSTsvdqjThDGJ4w2A9dvH5ttoK9DB6LaodP-q0Bc2qeEMMhPeK200HJ_VnER8ORWmQoNoDKMuE8p7Lxt9IjC6S1rDenYGFvltwkw-Ci23UZ-GKTXbSR33DaSBUyQMIuVX/s1440/ULES00193_01087.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Three faeries work as scholars in one room. One tells モモ (Momo) that she is thinking up new jobs.",
+    "caption": "Three faeries work as scholars in one room. One tells モモ (Momo) that she is thinking up new jobs.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Scholar",
+      "Momo"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-inn-count",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31878",
+    "title": "The inn counts 2,222 monsters",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRCnFqmZfGCJjj64nfcVRY8Sg5M2zrnqJznOFRZrz1DQbPymvH8AbXz-EGL0sFs2XOUtyIYzF2Znc1n8JWf4_HzIzKhAoWu9dgX3l0ZBUcrFdGmc8eJdrilllOn2cDrnmXeaYqpfs4RwdW1boEoNTRkBi5jcLS1odgC13rsxdPMiXG51fFbcn8uo93/s1440/ULES00193_01090.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The second faerie of the inn tells モモ (Momo), ニーナ (Nina) and リュウ (Ryu) that they have run into monsters 2,222 times.",
+    "caption": "The second faerie of the inn tells モモ (Momo), ニーナ (Nina) and リュウ (Ryu) that they have run into monsters 2,222 times.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Inn",
+      "Momo",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-fv-inn-count"
+  },
+  {
+    "id": "bof3-fv-fortune",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31878",
+    "title": "The fortune teller",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmwpzfMrvL2SQsIoODFGLj2IyIb_fbPCOLp9XcQ5vMzs-LHFPYpSe7mujNII1CmN30W5hyLXhA9r2lSik6EZOIQwXteEFaQMaLrXCHJNK76ZBp3E4fOQmRjzNRxu3QRDb6Fdd4QW-x1EZfXA6fmApJYq32VkSEdBr9JqDhMV3yfxRn7-BgNZJbzklj/s1440/ULES00193_01088.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "A fortune teller of the village sees something horrible in the future of モモ (Momo) and リュウ (Ryu).",
+    "caption": "A fortune teller of the village sees something horrible in the future of モモ (Momo) and リュウ (Ryu).",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Fortune",
+      "Momo",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-antiques",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31878",
+    "title": "Selling Beads to the antiques shop",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEY1npX3wGK-m5ci1LIcj1s3eJEq4Cac6q2yFXSZwttn-yT4rVlRe1wRwXDA1Ob6HSLgHm7vWT1OAx_Mbv3SjSaa-nnL4VynSTIxcvcomOLidnjVWGBQDLLO3gLnZ6lXjJTpu8rXd-5czYZ6ES8QhbqA4AioKZES8oeDqL_tLv26nxhKed0hFpVksx/s1440/ULES00193_01096.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The antiques shop of the village pays 3,000 zenny for まがたま (Beads).",
+    "caption": "The antiques shop of the village pays 3,000 zenny for まがたま (Beads).",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Antiques",
+      "Beads"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-music",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31878",
+    "title": "Country Living in the music room",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSwsf3pviZ9rPWz2tfqWtqnmx2AF70KhNRJFu1Rc8_DKEG31-PIDoSL9zdP8896QINVa1LuKGuDLdAfXspzV0iTSCaJlP21eFlWsnw-X-tzJth4Wrmi8P4Svia0bNc8aaUiRSJmxuldzWuj0_mEa8ZqHX6ZEw7o55YzXLCKyRYTR6pjxQI7LYpljgh/s1440/ULES00193_01093.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The music room is about to play Country Living, いなかぐらし in Japanese.",
+    "caption": "The music room is about to play Country Living, いなかぐらし in Japanese.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Music",
+      "Country Living"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-copy",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31888",
+    "title": "Two Ivory Dice from the copy shop",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEga3Mbeg5B1QI3pfMbnvPNdOuax1S3j-ZsFoJf1TIh1BjvEENjzGRhGJTZpQ0sZbVAPtZbRjTUZBQ2CLFGETuKfuap5ydHzeBi6j32Oj1-FXzXq9NoNlzuL1VsSYPcHd-NBu8UnqrfwD1hMT_iT75RVUbnq3XmL4BrZkKTp049PfcG9hHQLUZy4VgPy/s1440/ULES00193_01107.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The copy worked: リュウ (Ryu) and ガーランド (Garr) get two リッチマード (Ivory Dice) back for one.",
+    "caption": "The copy worked: リュウ (Ryu) and ガーランド (Garr) get two リッチマード (Ivory Dice) back for one.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "items"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Copy",
+      "Ivory Dice",
+      "Ryu",
+      "Garr"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-high-low",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31889",
+    "title": "High & Low",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ8qXR0QPfDWes8jKH51FqZIsCvNnktynT54pJ8Kt4hbTDWEG-412brHc2ymcficA1h5YWxJowm1Q4AN8odC0gx6uM-ZfH6Mfjs3TaKGkiRCKg_mpRW8CdRQawyY1SISb9WogDvNBXGgpEyMATrmaglNFsTktKl2BLEcyQ8Z5hkIsJt40jroV9A2vF/s1440/ULES00193_01098.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "High & Low with 100 zenny in the pot. The first card is a 9, so the next one must be lower.",
+    "caption": "High & Low with 100 zenny in the pot. The first card is a 9, so the next one must be lower.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "minigames"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Casino",
+      "High & Low"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-numbers",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31889",
+    "title": "Numbers",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw38jhyHds4SUDbANvFqS43ErIyS0UlXTe1-vPgAy5qon9MsAckOYWe_efPiSMpgP1zdlOGkuIiPXzgB3OoMbw3KM6WSLAvhlieMRnBlzGGacZpcD6C__VpNU-st4nKOwq8bNAQNM7QH37N1SO3uqIABPiZXTFIQ6WlIxZmdF7zYkBZYH_ACSdIztf/s1440/ULES00193_01102.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Numbers: the guess 132 is right at the fifth try, and the prize is 連げんきだま (Vitamins). The list at the left shows the hits in red and the blows in blue.",
+    "caption": "Numbers: the guess 132 is right at the fifth try, and the prize is 連げんきだま (Vitamins). The list at the left shows the hits in red and the blows in blue.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "minigames"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Casino",
+      "Numbers",
+      "Vitamins"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-losses",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/mechanics.md",
+    "section": "31835",
+    "title": "Two explorers lost",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7Z7P3MOh4nF76QkjTky6jssSxWq_KsPAeIZ3revnW9KvzD2aKF3j2m2TQ1MtKnleh4wIzvNTzglc_gh8r8Ynf8--NkqmeON03K2j0lPzwJ8DjypQyJrOqLHmDXCfaLh8SBbueVaFv8FGfUVvTFozNHpW0iOCFrsqNJffT2DR6YB_5KVylkXeCtpVL/s1440/ULES00193_01084.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Page 1 of the wooden board, with the changes in the population. Two faeries have died, Spice and Aptel. Both did not come back from an expedition.",
+    "caption": "Page 1 of the wooden board, with the changes in the population. Two faeries have died, Spice and Aptel. Both did not come back from an expedition.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Population change",
+      "Spice"
+    ],
+    "language": "english",
+    "scene": "bof3-fv-losses"
+  },
+  {
+    "id": "bof3-fv-item-shop",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31384",
+    "title": "The item shop for ability",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin17ySBkbh_8zS8M-JLUl8gsw-pTjIM7_AmwuH-lsR-bbiT2QT3CmQWz8LOuVBHtCza_mnbFl9IFp0oNQPZ8R7z8n-Psc4jIfJaVxxgmWwfovzjUBTAc1V7d2OYmJVaPJoDu0Nk01I4GPw0qJk4wNYe4Ballc0tm0bvmUwi9pFSy3ZRYf_mzTHXRFw/s1440/ULES00193_01083.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The item shop for ability: Green Apple 5, Vitamin 50, Panacea 100, Ammonia 200, High Boots 3,000, Lion's Belt 3,000, Napalm 800, Dream Ring 1,000 and Balance Ring 1,000.",
+    "caption": "The item shop for ability: Green Apple 5, Vitamin 50, Panacea 100, Ammonia 200, High Boots 3,000, Lion's Belt 3,000, Napalm 800, Dream Ring 1,000 and Balance Ring 1,000.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "shops",
+      "settlements",
+      "items"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Item shop"
+    ],
+    "language": "english"
   }
 ]

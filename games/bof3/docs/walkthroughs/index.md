@@ -50,7 +50,7 @@ Guide scope matters: confirm platform, localization, optional-content coverage, 
 | Character growth and lessons | [Masters](../masters/index.md): growth modifiers, lesson levels, recruitment checkpoints and source conflicts |
 | Ryu's transformations | [Dragon transformations](../dragons/index.md): gene identifiers, attributed AP costs and named combinations |
 | Fishing and Giotto | [Fishing](../fishing/index.md): ranks, scoring, gear and trade-table scope |
-| Fairy Village | [Village mechanics and research](../fairy-village/index.md) |
+| Fairy Village | [Running the Faerie Village](../fairy-village/running.md), [village mechanics and research](../fairy-village/index.md) |
 
 Player references are available in [Characters](../characters/index.md), [Combat](../combat/index.md), [Equipment and Items](../items/index.md), and [Enemies and Bosses](../enemies/index.md). Complete datasets still need verified links to shops, drops, treasure locations, maps and version-specific technical records. The current chapters identify what was read in the US source, what comes from a player guide, and what still needs original-game testing. See [versions](../releases/index.md) before applying a value to another edition.
 
