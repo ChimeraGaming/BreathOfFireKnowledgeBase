@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.201 - 2027-01-02
+
+- Explain the own battle command of each hero of Breath of Fire II, say when its music changes, and list which enemies of III have the items that raise values.
+
 ## 0.3.200 - 2027-01-02
 
 - Add the best equipment for every character of Breath of Fire II, III and IV and where it comes from, what can be missed in II, the hidden values of III, and three Japanese guides.

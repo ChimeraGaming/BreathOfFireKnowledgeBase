@@ -179,6 +179,21 @@ Each of these raises one value for good.
 | さかなのお頭 | Fish-head | 100 | intelligence +1 | Tidal Caves, Factory |
 | すごいもぐさ | Moxa | 100 | raises willpower (ガッツ) | Wyndia |
 
+Some enemies have these items too, so they can be collected without end. A Japanese guide names the best places: ([ドーピングアイテムを集めよう](http://infinifyashsoft.web.fc2.com/buresu3...kiwameru...do-pinnguaitemuwoatumeyou.htm))
+
+| Item | Enemy | Place | How |
+| --- | --- | --- | --- |
+| 命のかけら (Life Shard) | グミダイン (GooTitan) | The forest of the faeries | Steal, 1/64 |
+| 魔法のかけら (Magic Shard) | ベネトレイター (Reaper) | 鉄塔 (Antenna Tower) | Steal, 1/64 |
+| パワーフード (Power Food) | ホブゴブリン (Hobgobln) | ファクトリー (Factory) | Steal, 1/64 |
+| パワーフード (Power Food) | ヨーン (FoulWeed) | Last dungeon | Steal, 1/64 |
+| プロテイン (Protein) | カザンガン (Vulcan) | ズブロ火山 (Mt. Zublo) | Steal, 1/64 |
+| プロテイン (Protein) | ヨーン (FoulWeed) | Last dungeon | Left after the fight, 1/64 |
+| つばめのす (Swallow Eye) | ずつつき (Slasher) | リヴェット山 (Mt. Levett) | Left after the fight, 1/128 |
+| すごいもぐさ (Moxa) | ヒルオウ (FireSlug) | ゴミすて場 (Dump) | Left after the fight, 1/64 |
+
+The さかなのお頭 (Fish-head) is a present of the [gift shop](../fairy-village/gifts.md) after seven fights. つばめのす (Swallow Eye) can also be found while walking through the desert.
+
 ## [31375] Antiques
 
 The antique shop in the 共同体 (Faerie Village) pays 100 times the ordinary price.

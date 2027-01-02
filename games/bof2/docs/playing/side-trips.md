@@ -352,6 +352,18 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 He takes the same house as ダイエ and サルバドル. pu2014 therefore kept a second save file only for the music. [diary of pu2014, part 9](https://ameblo.jp/pu2014/entry-11934392182.html).
 
+The music on the map and in battle changes as the story goes on. The names are those of a Japanese guide ([Q&A](http://infinifyashsoft.web.fc2.com/buresu2...q.a.htm)):
+
+| Music | Name | From when |
+| --- | --- | --- |
+| Map | ぼくらレンジャー | The start |
+| Map | ブレスオブファイア | After the cooking in スイマー城 (SimaFort) |
+| Map | ぼくらのたびだち | After ランド (Rand) has beaten the boss of ファマ村 (FarmTown) alone |
+| Battle | クロスカウンター | The start |
+| Battle | 死して屍 | After ハイランド城 (Highfort) |
+
+In the game itself, number 15 of the list is written ぼくたちのたびだち.
+
 ## [22339] Where the six shamans wait
 
 Almar's Guides shows where each シャーマン is found in the English Super NES version. Two of them cannot be missed.

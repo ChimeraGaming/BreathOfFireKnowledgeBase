@@ -6,7 +6,7 @@ AP, effect and levels come from RRPG ([magic](https://rrpg.jp/breath_of_fire_2/m
 
 RRPG gives ペポーパ (Hush) 4 AP, and KWhazit gives 5. RRPG counts メガ (Bomb) and ドメガ (Missile) as magic without an element, and KWhazit counts them as wind. "From the start" means that the spell is there when the member joins. How damage is worked out is on the page for [magic damage](magic-damage.md).
 
-Contents: [attack](#21268), [healing](#21269), [support](#21278), [special skills](#21279), [attacks of enemies](#21229).
+Contents: [attack](#21268), [healing](#21269), [support](#21278), [special skills](#21279), [commands of each hero](#21239), [attacks of enemies](#21229).
 
 ## [21268] Attack magic
 
@@ -234,6 +234,47 @@ English fan translation, shown in a playthrough; not the official English text. 
 | せんぎり | Chopchop | 0 | About 50 to 80 damage to one enemy, whatever its defense | Anybody, from 山猫 (Wildcat) in 山猫亭 |
 | ド・ブンバ・ラ | Boombada | 20 | Takes half of the HP of all enemies. Not bosses | Anybody, from the music game in ナマンダ寺院 (Namanda) |
 | アンフィニ | Anfini | 0 | Works only in the fight before the last one | Ryu, in the trial at the start of the lower part of 無限の塔 (Infinity) |
+
+## [21239] Commands of each hero
+
+Every hero has one command in battle that nobody else has. It costs no AP. A hero who joins with a [shaman](shaman-union.md) and gets a new body often gets a new command too.
+
+| Hero | Japanese | English game | Meaning | What it does |
+| --- | --- | --- | --- | --- |
+| リュウ (Ryu) | きあい | Guts | Fighting spirit | Heals リュウ (Ryu), more when badly hurt and with more flames for Guts. Fails once in eight times |
+| ボッシュ (Bow) | ねらう | Shot | Aim | Kills one enemy at once, or does only 1 damage. Never works on bosses |
+| リンプー (Katt) | さそう | Dare | Bait | Draws the attacks of the enemies. Clever enemies and attacks on everybody are not drawn |
+| ランド (Rand) | きつけ | Wake | Rouse | Hits a member of the party. Somebody who has fallen can get up with 1 HP, one try for each in a fight |
+| ニーナ (Nina) | きりょく | Will | Willpower | Gives back 16 AP, or 24 when they are all gone. Fails three times in ten |
+| ステン (Sten) | しにまね | Rip | Play dead | Attacks and then plays dead. Enemies who fall for it hit somebody at the back. Defense is lower for the turn |
+| タペタ (Jean) | つきつき | Jab | Thrust | Hits all enemies, more weakly when there are many |
+| アスパー (Spar) | しぜん | Ntre | Nature | Depends on the ground, see below. Does nothing indoors |
+| ディース (Bleu) | だっぴ | Shed | Molt | Heals all HP and most bad conditions, but lowers defense |
+
+The commands of the new bodies:
+
+| Hero | Japanese | English game | Meaning | What it does |
+| --- | --- | --- | --- | --- |
+| ボッシュ (Bow) | らんしゃ | Spry | Barrage | Hits all enemies |
+| リンプー (Katt) | ため | Keep | Charge | Waits one turn and then hits two to three times as hard |
+| ニーナ (Nina) | おはらい | Bnsh | Exorcism | Makes the enemies flee, but not bosses |
+| ステン (Sten) | すりかえ | Sweh | Swap | Changes the enemies for others of the same place, which helps when looking for a rare one |
+| タペタ (Jean) | きりさく | Chop | Rend | Waits one turn and then can kill all enemies at once, but not bosses |
+| アスパー (Spar), mushroom girl | ほうし | Spor | Spores | Puts all enemies to sleep, or the own party when the wind is against it |
+| アスパー (Spar), bulb | はな | Bud | Flower | Waits one turn and then hits somebody twice as hard in each of the next four turns |
+
+What しぜん (Ntre) does in each place:
+
+| Ground | Effect |
+| --- | --- |
+| At a lake | Halves the defense of all enemies, once in a fight |
+| Desert | 88 to 95 damage to all enemies, whatever their defense |
+| Forest | 176 to 191 damage to all enemies, whatever their defense |
+| Anywhere else outdoors | Heals everybody by 32 HP |
+
+Sources: [Breath of Fire II - Battle Commands](https://kwhazit.ucoz.net/trans/BoF2/skills.html) by KWhazit, and the lists of [特技](http://infinifyashsoft.web.fc2.com/buresu2...nakamade-ta...tokugi.htm) in a Japanese guide.
+
+The sources differ on ボッシュ (Bow). The guide says that ねらう (Shot) works more often at a higher level. KWhazit believes that the luck of the enemy decides it.
 
 ## [21229] Attacks of enemies
 
