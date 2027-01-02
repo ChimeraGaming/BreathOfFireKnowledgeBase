@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.265 - 2027-01-02
+
+- Added a page on a planned speedrun to Breath of Fire II, with a way to beat each boss and a warning about a save that may block the game.
+
 ## 0.3.264 - 2027-01-02
 
 - Added a plan for going through Breath of Fire I without ordinary battles to the walkthrough.

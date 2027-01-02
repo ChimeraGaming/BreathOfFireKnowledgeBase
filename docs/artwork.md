@@ -6693,6 +6693,12 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: C.Nut | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/) |
 | Breath of Fire I: ヒュール | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/) |
 | Breath of Fire I: The item shop in ドラグニール (Drogen) | Japanese version on Nintendo Switch | Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html) |
+| Breath of Fire II: おうごんとう 6000ゼニー | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html) |
+| Breath of Fire II: The breath of クワドラ (Kuwadora) | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記07\_真犯人確保). [Source](https://ameblo.jp/pu2014/entry-11930848489.html) |
+| Breath of Fire II: Kuwadora | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/) |
+| Breath of Fire II: シュプケー | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/08/160946) |
+| Breath of Fire II: Shupukay | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2054/) |
+| Breath of Fire II: カイザードラゴン (G.Drgn) against レイ (Ray) | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html) |
 <!-- illustrations:end -->
 
 ## Record details

@@ -192728,5 +192728,193 @@
       "まもりけむり"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-side-sugar-in-22396",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/fast-run.md",
+    "section": "22396",
+    "title": "おうごんとう 6000ゼニー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141004/18/pu2014/e0/3f/p/o0360024013087347969.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "The party sells おうごんとう (golden sugar) in a shop and gets 6000 Zenny for each one.",
+    "caption": "The party sells おうごんとう (golden sugar) in a shop and gets 6000 Zenny for each one.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops"
+    ],
+    "subjects": [
+      "おうごんとう",
+      "Cooking"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-48489-12-in-22397-japanese",
+    "file": "games/bof2/docs/playing/fast-run.md",
+    "section": "22397",
+    "title": "The breath of クワドラ (Kuwadora)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140927/08/pu2014/64/e0/p/o0360024013079522391.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11930848489.html",
+    "width": 360,
+    "height": 240,
+    "alt": "クワドラ (Kuwadora) breathes at リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) under スイマー城 (SimaFort).",
+    "caption": "クワドラ (Kuwadora) breathes at リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) under スイマー城 (SimaFort).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記07_真犯人確保).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "クワドラ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-pu2014-48489-12-in-22397-english"
+  },
+  {
+    "id": "bof2-pu2014-48489-12-in-22397-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/fast-run.md",
+    "section": "22397",
+    "title": "Kuwadora",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2034/22-Breath_of_Fire_II_(USA)014.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2034/",
+    "width": 512,
+    "height": 448,
+    "alt": "Kuwadora, the false prince, fights Ryu, Katt, Sten and Nina in SimaFort.",
+    "caption": "Kuwadora, the false prince, fights Ryu, Katt, Sten and Nina in SimaFort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Kuwadora",
+      "Ryu",
+      "Katt",
+      "Sten",
+      "Nina",
+      "SimaFort"
+    ],
+    "language": "english",
+    "scene": "bof2-pu2014-48489-12-in-22397-english"
+  },
+  {
+    "id": "bof2-kiroe-boss-shupukay-in-22398-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/fast-run.md",
+    "section": "22398",
+    "title": "シュプケー",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154213.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
+    "width": 1024,
+    "height": 768,
+    "alt": "シュプケー (Shupukay) fights リュウ (Ryu), ステン (Sten), ボッシュ (Bow) and アスパー (Spar) in ハイランド城 (Highfort).",
+    "caption": "シュプケー (Shupukay) fights リュウ (Ryu), ステン (Sten), ボッシュ (Bow) and アスパー (Spar) in ハイランド城 (Highfort).",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "シュプケー",
+      "リュウ",
+      "ハイランド城",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "ボッシュ (Bow)",
+      "アスパー (Spar)"
+    ],
+    "language": "japanese",
+    "scene": "bof2-kiroe-boss-shupukay-in-22398-english"
+  },
+  {
+    "id": "bof2-kiroe-boss-shupukay-in-22398-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/fast-run.md",
+    "section": "22398",
+    "title": "Shupukay",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2054/52-Breath_of_Fire_II_(USA)042.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2054/",
+    "width": 512,
+    "height": 448,
+    "alt": "Shupukay fights Ryu, Sten, Jean and Nina in Highfort.",
+    "caption": "Shupukay fights Ryu, Sten, Jean and Nina in Highfort.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Shupukay",
+      "Ryu",
+      "Sten",
+      "Jean",
+      "Nina",
+      "Highfort"
+    ],
+    "language": "english",
+    "scene": "bof2-kiroe-boss-shupukay-in-22398-english"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-70404-02-in-22399",
+    "file": "games/bof2/docs/playing/fast-run.md",
+    "section": "22399",
+    "title": "カイザードラゴン (G.Drgn) against レイ (Ray)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141011/10/pu2014/86/e3/p/o0360024013094223298.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11937470404.html",
+    "width": 360,
+    "height": 240,
+    "alt": "リュウ (Ryu) has turned into カイザードラゴン (G.Drgn) and ends the fight against レイ (Ray). He has 0 AP.",
+    "caption": "リュウ (Ryu) has turned into カイザードラゴン (G.Drgn) and ends the fight against レイ (Ray). He has 0 AP.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記14_バッドエンディング).",
+    "topics": [
+      "bosses",
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ"
+    ],
+    "language": "japanese"
   }
 ]

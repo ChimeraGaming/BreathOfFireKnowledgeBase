@@ -763,6 +763,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | Yuko Takehara (music, as credited on the store page); Capcom (publisher) | [Breath of Fire II Sound Collection](https://store.steampowered.com/app/1335080/) |
 | Zach Wilkerson, Matt Wardell and Mike Salbato; RPGFan | [Retro Encounter Final Thoughts: Breath of Fire II](https://www.rpgfan.com/feature/retro-encounter-final-thoughts-breath-of-fire-ii/) |
 | Zach Wilkerson, Matt Wardell, Mike Salbato and Paul Dennis; RPGFan | [Retro Encounter 464 - Breath of Fire II Part I](https://www.rpgfan.com/2025/07/17/retro-encounter-464-breath-of-fire-ii-part-i/), [Retro Encounter 465 - Breath of Fire II Part II](https://www.rpgfan.com/2025/07/31/retro-encounter-465-breath-of-fire-ii-part-ii/) |
+| aaaaR (ｆ (日々の事)＝雑記) | [ブレスオブファイア２ＲＴＡ](https://aaaar.hatenadiary.org/entry/20090319/p1) |
 | abyssonym | [Painsong Randomizer](https://github.com/abyssonym/painsong) |
 | abyssonym; README credits early research by secondadvent | [The Vast and the Violent randomizer](https://github.com/abyssonym/vast_violence) |
 | asamushi (ちょっとだけ冒険記) | [【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは](https://www.asa-mushi.net/entry/2019/01/25/170544) |

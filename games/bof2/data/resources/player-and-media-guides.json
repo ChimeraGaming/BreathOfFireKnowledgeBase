@@ -3587,5 +3587,37 @@
     "evidence": [
       "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93"
     ]
+  },
+  {
+    "id": "bof2-aaaar-rta",
+    "name": "ブレスオブファイア２ＲＴＡ",
+    "author": "aaaaR (ｆ (日々の事)＝雑記)",
+    "originalUrl": "https://aaaar.hatenadiary.org/entry/20090319/p1",
+    "canonicalUrl": "https://aaaar.hatenadiary.org/entry/20090319/p1",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "A plan for a speedrun in three parts from March 2009, with what to buy, where to save and how to beat each boss. Other entries hold notes on fishing, hunting, a save that blocks the game, and what the heroes say in TownShip.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://aaaar.hatenadiary.org/entry/20090319/p1",
+    "limitations": [
+      "In Japanese.",
+      "A plan by one player. It is not a timed record.",
+      "The console is not stated."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://aaaar.hatenadiary.org/entry/20090319/p1"
+    ]
   }
 ]

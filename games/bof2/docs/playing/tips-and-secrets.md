@@ -173,6 +173,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 - **A young girl for ゲド.** He talks only to young women: リンプー (Katt) or ニーナ (Nina), but not ディース (Bleu). アスパー (Spar) also counts when fused into the shape of a girl, for which the Water Shaman alone is enough.
 - **Where is パティ (Patty)?** Near the end people send the party from place to place. She is in TownShip as soon as the party has asked about her in コットの砦 (Kotto), so the other stops can be skipped.
 - **Hunting quickly.** What an animal leaves behind changes with time, mostly for the worse. It blinks before it is gone.
+- **A save that can end the game.** One player could not go on after saving at くじら岬 (Whale Cape) and losing during the events in スイマー城 (SimaFort). The report is on [A fast run](fast-run.md#22396).
 - **The name ニカノル.** The last boss calls the hero ニカノル. ゲームの里 tried the game with that name for the hero. Nothing changes.
 
 Sources: [裏技・小ネタ](https://gesato.com/sfc/bof2/koneta.html), [part 31](https://lparchive.org/Breath-of-Fire-II/Update%2031/), [part 46](https://lparchive.org/Breath-of-Fire-II/Update%2046/), [part 68](https://lparchive.org/Breath-of-Fire-II/Update%2068/), [part 74](https://lparchive.org/Breath-of-Fire-II/Update%2074/) and [part 86](https://lparchive.org/Breath-of-Fire-II/Update%2086/) of the playthrough.
