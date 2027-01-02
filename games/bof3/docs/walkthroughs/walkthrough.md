@@ -89,4 +89,20 @@ The way through the game in order, with what to bring and what is easy to miss. 
 
 ([真攻略園 華板口, chart 4](http://infinifyashsoft.web.fc2.com/buresu3...kouryaku...seinennki2.htm))
 
+## [32589] After the ending
+
+Save at the very end, after the last picture. The file is then marked [CLEAR](../story/journey-14.md). When it is loaded, the party stands in ドラグニール (Dragnier) as it was when ミリア (Myria) fell, and can fight her again. A cleared file also opens this:
+
+| Where | What |
+| --- | --- |
+| The musicians in the 共同体 (Faerie Village) | The second fairy plays the ending song ピュアアゲイン (Pure Again), as it is or as karaoke without the singing. Once it starts it cannot be stopped. The other fairy has 40 pieces from the game, cleared or not |
+| The cabin on the cape west of 機械浜 (Steel Beach), 7,000 fishing points | Three とのさまがえる (Ding Frog). There are no others, but the fairies can copy them |
+| The same cabin, 9,000 points | きわめのさお (Master's Rod) |
+| The same cabin, 9,500 points | まんねんひつ (Fountain Pen), with which skills can be moved without スキルインク (Skill Ink) |
+| The start menu of the PSP version | FISHING MODE, with [tasks against the clock](../releases/history.md) |
+
+The strongest ordinary enemies, バーサーカー (Berserkr) and マジックマスター (ArchMage), can be met in the コンテナヤード (Container Yard) even before the end. How others beat them is on the page of [bosses](../enemies/bosses.md).
+
+Sources: [RRPG, クリア特典](https://rrpg.jp/breath_of_fire_3/clear.html) and [RRPG, 仕事](https://rrpg.jp/breath_of_fire_3/work.html). Fishing ranks: [Fishing](../fishing/index.md).
+
 [Walkthroughs](index.md) | [Playing](playing.md) | [Puzzles](puzzles.md) | [Training](training.md) | [Best equipment](../items/best-equipment.md) | [Bosses](../enemies/bosses.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

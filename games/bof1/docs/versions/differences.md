@@ -160,6 +160,7 @@ European Game Boy Advance version with three languages, named by Dragnier. Capco
 | Walking | One speed | B runs. An option makes it automatic |
 | Trading | None | EXCHANGE, with a link cable |
 | Sound | | Lower quality, and some instruments differ |
+| The three soldiers on the way to カーマの塔 (Karma) | No names. Two go with ニーナ (Nina), the third with リュウ (Ryu) | ライ, ジーク and エノン in the Japanese version ([RRPG](https://rrpg.jp/breath_of_fire/character.html)) |
 | After the end | The end | A screen To be Continued with Ryu from Breath of Fire II |
 
 The European edition with three languages asks for English, French or German when it starts for the first time.

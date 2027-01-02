@@ -1094,19 +1094,19 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-55658-26-japanese -->
 
 <!-- illustration:bof1-chihaya-e-83-japanese -->
-![The words after the credits thank the player for playing.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e2/ec/j/o1080074615711956865.jpg)
+![The words あそんでくださって、どうもありがとう after the credits of the Game Boy Advance version. They mean: "Thank you very much for playing."](https://livedoor.blogimg.jp/mukucell/imgs/4/f/4f795925.png)
 
-*The words after the credits thank the player for playing.*
+*The words あそんでくださって、どうもありがとう after the credits of the Game Boy Advance version. They mean: "Thank you very much for playing."*
 
-Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+Japanese Game Boy Advance version. Capcom (game imagery); mukucell (70本目 ブレスオブファイア 竜の戦士(カプコン)). [Source](https://mukucell.livedoor.blog/archives/15982867.html).
 <!-- /illustration:bof1-chihaya-e-83-japanese -->
 
 <!-- illustration:bof1-chihaya-e-84-japanese -->
-![The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/5f/21/j/o1080071715711956870.jpg)
+![The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END. A dragon made of clouds rises behind them.](https://livedoor.blogimg.jp/mukucell/imgs/5/5/55ead5a7.png)
 
-*The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END.*
+*The last picture after the good ending of the Game Boy Advance version shows ニーナ (Nina) and リュウ (Ryu) with the word END. A dragon made of clouds rises behind them.*
 
-Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+Japanese Game Boy Advance version. Capcom (game imagery); mukucell (70本目 ブレスオブファイア 竜の戦士(カプコン)). [Source](https://mukucell.livedoor.blog/archives/15982867.html).
 <!-- /illustration:bof1-chihaya-e-84-japanese -->
 
 Then the friends fly home to mend what the war has broken, and part one by one. [diary part 35](https://studiopoppo.jp/poppoblog/game-play/55658/), [playthrough part 45](https://lparchive.org/Breath-of-Fire/Update%2045/).

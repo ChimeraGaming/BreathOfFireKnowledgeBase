@@ -4,12 +4,22 @@ The first game has two comics, a third one that carries on from them, four guide
 
 ## [10351] Comics
 
+<!-- illustration:bof1-mukucell-comic-karn-japanese -->
+![Two drawings from the comic by 八雲ひろし. ダンク (Karn), seen from behind, asks the "old man" if it is not enough that only the two of them have known such sorrow. ギリアム (Bo) answers: "Kid, you..."](https://livedoor.blogimg.jp/mukucell/imgs/4/b/4b0448a4.jpg)
+
+*Two drawings from the comic by 八雲ひろし. ダンク (Karn), seen from behind, asks the "old man" if it is not enough that only the two of them have known such sorrow. ギリアム (Bo) answers: "Kid, you..."*
+
+Japanese comic of 1993 and 1994. 八雲ひろし, Capcom (comic); 徳間書店 (publisher); mukucell (photograph). [Source](https://mukucell.livedoor.blog/archives/15982867.html).
+<!-- /illustration:bof1-mukucell-comic-karn-japanese -->
+
 | Title | By | Published | What it is |
 | --- | --- | --- | --- |
 | ブレス オブ ファイア -竜の戦士- | 八雲ひろし | 徳間書店, two books: [November 1, 1993](https://shopping.bookoff.co.jp/used/0015016582) and [May 1, 1994](https://shopping.bookoff.co.jp/used/0015016555) | The story of the game as a comic. It ran in the magazine ファミリーコンピュータMagazine |
 | ブレス オブ ファイア -翼の王女- | 沢村烈 (story), ハヤトコウジ (drawings) | 集英社, two books: [新たな危機の章](https://shopping.bookoff.co.jp/used/0011414859) (a new danger), September 2, 1994, and [決戦の章](https://shopping.bookoff.co.jp/used/0011414860) (the decisive battle), December 2, 1994 | A story after the game, with ニーナ (Nina) as the heroine. It ran in 月刊少年ジャンプ |
 | ブレス オブ ファイア PART II -小さな冒険者- | ハヤトコウジ | 集英社, one book, [July 4, 1995](https://shopping.bookoff.co.jp/used/0015118764) | A side story to 翼の王女 |
 
+- The comic by 八雲ひろし ran for six chapters. It tells above all how each hero comes to join, with more about their past than the game has and a few changes. The band around the first book calls it 邂逅篇 (the meeting). ([mukucell](https://mukucell.livedoor.blog/archives/15982867.html))
+- The names in the picture are our conclusion. The speaker calls himself オイラ, has the short hair of ダンク (Karn), whose clan was wiped out, and talks to an older man with the nose of a wolf. That is ギリアム (Bo).
 - 沢村烈 is another name of 三条陸 (Riku Sanjo), who wrote ドラゴンクエスト ダイの大冒険 (Dragon Quest: The Adventure of Dai) at the same time.
 - The comic had to show people from the game but was not allowed to give its story away. So Sanjo made Nina the heroine and set the story after the game.
 - From the second chapter on, Sanjo only gave a rough plot, and ハヤトコウジ worked it out freely.

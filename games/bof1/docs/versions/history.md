@@ -49,11 +49,21 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリ
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレイ開始～ニーナ加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328829.html).
 <!-- /illustration:bof1-chihaya-a-14-japanese -->
 
+<!-- illustration:bof1-mukucell-cartridge-japanese -->
+![The Japanese cartridge for the Game Boy Advance, AGB-ABFJ-JPN. The label has the logo with 竜の戦士 and the years 1993 and 2001.](https://livedoor.blogimg.jp/mukucell/imgs/1/c/1c9bde18.jpg)
+
+*The Japanese cartridge for the Game Boy Advance, AGB-ABFJ-JPN. The label has the logo with 竜の戦士 and the years 1993 and 2001.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); mukucell (70本目 ブレスオブファイア 竜の戦士(カプコン)). [Source](https://mukucell.livedoor.blog/archives/15982867.html).
+<!-- /illustration:bof1-mukucell-cartridge-japanese -->
+
 - **中断機能:** the game can be suspended anywhere, so it can be left at any time.
 - **ダッシュ機能:** the characters can run.
 - **アイテム交換:** two players can trade items with a link cable. Each needs a cartridge.
 
 The box also says that the game runs only on the Game Boy Advance, not on Game Boy Color, Game Boy or Super Game Boy.
+
+The Japanese manual had more than ten mistakes, such as wrong words and units. A sheet with corrections lies in the box. ([mukucell](https://mukucell.livedoor.blog/archives/15982867.html))
 
 The menus use whole words, such as アイテム (items), とくのう (abilities) and たいれつ (rows), where the Super Famicom version has single characters. ちゅうだん in the menu is the command to suspend the game.
 

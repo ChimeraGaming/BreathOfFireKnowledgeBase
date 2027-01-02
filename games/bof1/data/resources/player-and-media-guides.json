@@ -3462,5 +3462,36 @@
     "evidence": [
       "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a2"
     ]
+  },
+  {
+    "id": "bof1-mukucell-gba-review",
+    "name": "70本目 ブレスオブファイア 竜の戦士(カプコン)",
+    "author": "mukucell",
+    "originalUrl": "https://mukucell.livedoor.blog/archives/15982867.html",
+    "canonicalUrl": "https://mukucell.livedoor.blog/archives/15982867.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "A review from 2022 by a player who wants to finish every Game Boy Advance game, with the last screens of the game, the cartridge and a look at the comic.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://mukucell.livedoor.blog/archives/15982867.html",
+    "limitations": [
+      "In Japanese.",
+      "One photo shows the covers of both comic books. The second cover has an unclothed figure."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://mukucell.livedoor.blog/archives/15982867.html"
+    ]
   }
 ]

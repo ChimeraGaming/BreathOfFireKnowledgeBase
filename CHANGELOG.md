@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.241 - 2027-01-02
+
+- Breath of Fire III: added what a cleared file gives after the ending, and a note on the two different values for the HP of Berserker.
+- Breath of Fire I: added the Japanese Game Boy Advance cartridge, a picture and facts of the comic, the names of the three soldiers and the correction sheet of the manual, and replaced two photos of the ending by clear screenshots.
+
 ## 0.3.240 - 2027-01-02
 
 - Breath of Fire II: added a page on the shamans, with every ultimate and smaller union, the values they add, and the 16 teams in which all three friends can have a new body at once.
