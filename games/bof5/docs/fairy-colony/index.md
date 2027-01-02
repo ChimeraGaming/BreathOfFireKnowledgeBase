@@ -144,6 +144,14 @@ A market becomes one of four shops. Each list is in the order of the guide:
 
 The 検定屋 hands out prizes for feats. Choose a test first, or the feat does not count.
 
+<!-- illustration:bof5-nfe-combo-master -->
+![リュウ (Ryu) has passed a test at the counter of the 検定屋 in 共同体 (Fairy Colony), between cups and plaques. The text: "Congratulations, you have met the challenge of Combo Master!"](https://assets.st-note.com/img/1772889761-PG1LrOIezihwjKRN2qM3lg4t.png)
+
+*リュウ (Ryu) has passed a test at the counter of the 検定屋 in 共同体 (Fairy Colony), between cups and plaques. The text: "Congratulations, you have met the challenge of Combo Master!"*
+
+Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2).
+<!-- /illustration:bof5-nfe-combo-master -->
+
 | Test | Feat | Prize |
 | --- | --- | --- |
 | チキンランナー | Run away 9 times in a row | こっちにきな！ |
@@ -173,6 +181,14 @@ The diary of [あやかし屋備忘録](http://paralyze.cocolog-nifty.com/librar
 
 The star for the best price is the hardest one. The guide goes about it like this:
 
+<!-- illustration:bof5-nfe-big-nugget -->
+![リュウ (Ryu) stands in front of a huge ナゲット (Nugget) at the 畜産屋 (livestock room) of 共同体 (Fairy Colony). Small ones sit in the cages, and the sign on the left shows the face of one.](https://assets.st-note.com/img/1772889739-xAM6l0U1vPeZNGrWdFnOQ7jp.png)
+
+*リュウ (Ryu) stands in front of a huge ナゲット (Nugget) at the 畜産屋 (livestock room) of 共同体 (Fairy Colony). Small ones sit in the cages, and the sign on the left shows the face of one.*
+
+Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2).
+<!-- /illustration:bof5-nfe-big-nugget -->
+
 1. Bring the livestock room to level 4. The steps take 40, 80 and 120 beaten enemies with weak ants, and 10, 20 and 30 when INT and HP together reach 220.
 2. Wait until マツザ, カウベ or マエザ is for sale. These three are the best kinds, so buy one at any price.
 3. Feed it only Dドリンク, which appears at level 4, and give it about 5 うまにく (Fresh Meat).
@@ -187,7 +203,7 @@ The star for the best price is the hardest one. The guide goes about it like thi
 | 毒キノコ (Poisonshroom) | Makes it ill |
 | 万能薬 (Multimeds) | Cures it |
 
-Luck still plays a part, so save before the sale. ([真攻略園 華板口: 畜産屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...tikusan.htm))
+Luck still plays a part, so save before the sale. ([真攻略園 華板口: 畜産屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...tikusan.htm)) The writer of the picture only calls the animal huge. That it is a ナゲット (Nugget) is our conclusion from its eyes, lips, feelers and feet, which are those of the enemy, and from the sign.
 
 [Ranking and SOL](../combat/ranking-and-sol.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 

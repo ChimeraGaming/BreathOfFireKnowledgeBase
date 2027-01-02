@@ -3274,5 +3274,69 @@
     "evidence": [
       "https://gametoushi.com/breathoffire2_chart/"
     ]
+  },
+  {
+    "id": "bof2-kskpiyo-essay",
+    "name": "vol.15 ブレスオブファイア2 使命の子",
+    "author": "ぴよ (note)",
+    "originalUrl": "https://note.com/kskpiyo/n/n5ec5deeebe83",
+    "canonicalUrl": "https://note.com/kskpiyo/n/n5ec5deeebe83",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Essay on the Dragon's Tear, the losses in the story and the 500 years since the first game.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/kskpiyo/n/n5ec5deeebe83",
+    "limitations": [
+      "In Japanese.",
+      "Tells much of the story.",
+      "The writer played it until shortly before the end."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/kskpiyo/n/n5ec5deeebe83"
+    ]
+  },
+  {
+    "id": "bof2-origin-aura-essay",
+    "name": "ゲーム徒然～ブレスオブファイアⅡ～",
+    "author": "あうら (note)",
+    "originalUrl": "https://note.com/origin_aura/n/n9647b320393c",
+    "canonicalUrl": "https://note.com/origin_aura/n/n9647b320393c",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "Essay on the sad turns in the last part of the story, the music and ランド (Rand).",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/origin_aura/n/n9647b320393c",
+    "limitations": [
+      "In Japanese.",
+      "Tells the ending.",
+      "Written from memory."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/origin_aura/n/n9647b320393c"
+    ]
   }
 ]

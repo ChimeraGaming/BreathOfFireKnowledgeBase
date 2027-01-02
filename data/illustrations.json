@@ -134852,7 +134852,65 @@
       "Absolute Defense",
       "Geofront"
     ],
-    "language": "english"
+    "language": "english",
+    "scene": "bof5-chetyre-defense"
+  },
+  {
+    "id": "bof5-nfe-chetyre-start",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "D-ブレス (D-Breath) against チェトレ (Chetyre)",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1772890472-iMbv9h1AYNPWoClZ2atQnBTc.png",
+    "sourcePage": "https://note.com/n_fe/n/n2030133d68b2",
+    "width": 730,
+    "height": 547,
+    "alt": "リュウ (Ryu) breaks down the Absolute Defense of チェトレ (Chetyre) with D-ブレス (D-Breath). The D-Counter is at 40%.",
+    "caption": "リュウ (Ryu) breaks down the Absolute Defense of チェトレ (Chetyre) with D-ブレス (D-Breath). The D-Counter is at 40%.",
+    "version": "Japanese PlayStation 2 version",
+    "credit": "Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥)",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "チェトレ (Chetyre)",
+      "リュウ (Ryu)",
+      "D-Counter"
+    ],
+    "language": "japanese",
+    "scene": "bof5-chetyre-defense"
+  },
+  {
+    "id": "bof5-nfe-chetyre-100",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/bosses.md",
+    "section": "51216",
+    "title": "The D-Counter at 100% against チェトレ (Chetyre)",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1772890510-COaYsRX2xpN4kd15ZmMHc9lt.png",
+    "sourcePage": "https://note.com/n_fe/n/n2030133d68b2",
+    "width": 730,
+    "height": 547,
+    "alt": "The D-Counter of リュウ (Ryu) reaches 100% in the fight with チェトレ (Chetyre). His D-ブレス (D-Breath) fades, and the seven lights of the Absolute Defense have gone out.",
+    "caption": "The D-Counter of リュウ (Ryu) reaches 100% in the fight with チェトレ (Chetyre). His D-ブレス (D-Breath) fades, and the seven lights of the Absolute Defense have gone out.",
+    "version": "Japanese PlayStation 2 version",
+    "credit": "Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥)",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses"
+    ],
+    "subjects": [
+      "チェトレ (Chetyre)",
+      "リュウ (Ryu)",
+      "D-Counter"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof5-boss-49-14",
@@ -157320,23 +157378,23 @@
     "language": "japanese"
   },
   {
-    "id": "bof5-ryointothesky-clear-save-japanese",
+    "id": "bof5-nfe-clear-save",
     "gameId": "bof5",
     "file": "games/bof5/docs/combat/playing.md",
     "section": "51237",
-    "title": "The save after the first clear",
+    "title": "The save after the second clear",
     "kind": "screenshot",
-    "imageUrl": "https://stat.ameba.jp/user_images/20250118/05/ryointothesky/d8/44/j/o4000300015534304043.jpg",
-    "sourcePage": "https://ameblo.jp/ryointothesky/entry-12882877164.html",
-    "width": 4000,
-    "height": 3000,
-    "alt": "The save of リュウ (Ryu) after the ending: Clear 1, Retry 2 and a D-ratio of 1/2048 after 28 hours and 13 minutes. The messages say that the game has been saved and that there is no suspended game.",
-    "caption": "The save of リュウ (Ryu) after the ending: Clear 1, Retry 2 and a D-ratio of 1/2048 after 28 hours and 13 minutes. The messages say that the game has been saved and that there is no suspended game.",
-    "version": "Japanese PlayStation 2 version; photo of the screen",
-    "credit": "Capcom (game imagery); ryointothesky (ブレスオブファイア5 ドラゴンクォーター（PS2GA）クリア).",
+    "imageUrl": "https://assets.st-note.com/img/1772890852-CM5XohT8d12EBFSyYRJcgZLW.png",
+    "sourcePage": "https://note.com/n_fe/n/n2030133d68b2",
+    "width": 730,
+    "height": 547,
+    "alt": "The save of リュウ (Ryu) after the second ending: Clear 2, Retry 5 and a D-ratio of 1/1024 after 72 hours and 58 minutes. The messages say that the game has been saved and that there is no suspended game.",
+    "caption": "The save of リュウ (Ryu) after the second ending: Clear 2, Retry 5 and a D-ratio of 1/1024 after 72 hours and 58 minutes. The messages say that the game has been saved and that there is no suspended game.",
+    "version": "Japanese PlayStation 2 version",
+    "credit": "Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥)",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "topics": [
       "menus"
     ],
@@ -174410,6 +174468,61 @@
       "ランド (Rand)",
       "タペタ (Jean)",
       "アスパー (Spar)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-nfe-combo-master",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/fairy-colony/index.md",
+    "section": "51810",
+    "title": "The counter of the 検定屋 in 共同体 (Fairy Colony)",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1772889761-PG1LrOIezihwjKRN2qM3lg4t.png",
+    "sourcePage": "https://note.com/n_fe/n/n2030133d68b2",
+    "width": 730,
+    "height": 547,
+    "alt": "リュウ (Ryu) has passed a test at the counter of the 検定屋 in 共同体 (Fairy Colony), between cups and plaques. The text: \"Congratulations, you have met the challenge of Combo Master!\"",
+    "caption": "リュウ (Ryu) has passed a test at the counter of the 検定屋 in 共同体 (Fairy Colony), between cups and plaques. The text: \"Congratulations, you have met the challenge of Combo Master!\"",
+    "version": "Japanese PlayStation 2 version",
+    "credit": "Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥)",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "検定屋",
+      "リュウ (Ryu)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-nfe-big-nugget",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/fairy-colony/index.md",
+    "section": "51811",
+    "title": "A huge ナゲット (Nugget) at the 畜産屋",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1772889739-xAM6l0U1vPeZNGrWdFnOQ7jp.png",
+    "sourcePage": "https://note.com/n_fe/n/n2030133d68b2",
+    "width": 730,
+    "height": 547,
+    "alt": "リュウ (Ryu) stands in front of a huge ナゲット (Nugget) at the 畜産屋 (livestock room) of 共同体 (Fairy Colony). Small ones sit in the cages, and the sign on the left shows the face of one.",
+    "caption": "リュウ (Ryu) stands in front of a huge ナゲット (Nugget) at the 畜産屋 (livestock room) of 共同体 (Fairy Colony). Small ones sit in the cages, and the sign on the left shows the face of one.",
+    "version": "Japanese PlayStation 2 version",
+    "credit": "Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥)",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "ナゲット (Nugget)",
+      "リュウ (Ryu)",
+      "畜産屋"
     ],
     "language": "japanese"
   }

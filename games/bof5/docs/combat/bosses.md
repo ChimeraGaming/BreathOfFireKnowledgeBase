@@ -500,6 +500,22 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2028/).
 <!-- /illustration:bof5-boss-28-13 -->
 
+<!-- illustration:bof5-nfe-chetyre-start -->
+![リュウ (Ryu) breaks down the Absolute Defense of チェトレ (Chetyre) with D-ブレス (D-Breath). The D-Counter is at 40%.](https://assets.st-note.com/img/1772890472-iMbv9h1AYNPWoClZ2atQnBTc.png)
+
+*リュウ (Ryu) breaks down the Absolute Defense of チェトレ (Chetyre) with D-ブレス (D-Breath). The D-Counter is at 40%.*
+
+Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2).
+<!-- /illustration:bof5-nfe-chetyre-start -->
+
+<!-- illustration:bof5-nfe-chetyre-100 -->
+![The D-Counter of リュウ (Ryu) reaches 100% in the fight with チェトレ (Chetyre). His D-ブレス (D-Breath) fades, and the seven lights of the Absolute Defense have gone out.](https://assets.st-note.com/img/1772890510-COaYsRX2xpN4kd15ZmMHc9lt.png)
+
+*The D-Counter of リュウ (Ryu) reaches 100% in the fight with チェトレ (Chetyre). His D-ブレス (D-Breath) fades, and the seven lights of the Absolute Defense have gone out.*
+
+Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2).
+<!-- /illustration:bof5-nfe-chetyre-100 -->
+
 | Boss | Japanese name | Place | HP and Absolute Defense | Advice |
 | --- | --- | --- | --- | --- |
 | Elyon | エリュオン | Geovator | 6,000, Absolute Defense 300 | The fight has four parts, called Worlds. In the first he makes two copies of himself with about 3,000 HP each. The last one starts on turn thirteen and is the hardest. ([part 26](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2026/)) |

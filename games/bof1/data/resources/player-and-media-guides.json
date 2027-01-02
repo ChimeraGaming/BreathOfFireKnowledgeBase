@@ -3304,5 +3304,37 @@
     "evidence": [
       "https://note.com/10bellsff/n/n2f45c866be51"
     ]
+  },
+  {
+    "id": "bof1-evanescent-memo",
+    "name": "【プレイメモ】ブレスオブファイア（switch）",
+    "author": "餅屋 (note)",
+    "originalUrl": "https://note.com/evanescent_/n/nb64a4a4e28fd",
+    "canonicalUrl": "https://note.com/evanescent_/n/nb64a4a4e28fd",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Play memo of January 2022, place by place from ドラグニール (Drogen) to the last boss. It took about a week, with many まもりけむり against fights.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/evanescent_/n/nb64a4a4e28fd",
+    "limitations": [
+      "In Japanese.",
+      "Played with the help of a guide site.",
+      "Tells the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/evanescent_/n/nb64a4a4e28fd"
+    ]
   }
 ]

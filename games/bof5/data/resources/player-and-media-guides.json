@@ -2306,5 +2306,130 @@
     "evidence": [
       "https://note.com/harutsume/n/n95a21f2447c2"
     ]
+  },
+  {
+    "id": "bof5-nfe-first-run",
+    "name": "ブレスオブファイアⅤ ドラゴンクォーターで大号泣しました。(ネタバレ有)",
+    "author": "中邑フエコ (note)",
+    "originalUrl": "https://note.com/n_fe/n/n39c8cba247a2",
+    "canonicalUrl": "https://note.com/n_fe/n/n39c8cba247a2",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Thoughts after a first clear without a guide: how the scarce items, the enemies that never return and the D-Counter make the player feel like Ryu. Links the videos of the whole run.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/n_fe/n/n39c8cba247a2",
+    "limitations": [
+      "In Japanese.",
+      "Tells the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/n_fe/n/n39c8cba247a2"
+    ]
+  },
+  {
+    "id": "bof5-nfe-second-run",
+    "name": "ドラクォ２周目 活動記録⑥(ネタバレ有り）",
+    "author": "中邑フエコ (note)",
+    "originalUrl": "https://note.com/n_fe/n/n2030133d68b2",
+    "canonicalUrl": "https://note.com/n_fe/n/n2030133d68b2",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Diary of March 2026 on the end of a second run, from the 上層区 to the ending: the added SOL scenes, the fight with Jezuit, Chetyre and the save with a D-Ratio of 1/1024. With sixteen pictures.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/n_fe/n/n2030133d68b2",
+    "limitations": [
+      "In Japanese.",
+      "Tells the ending.",
+      "Only the last part has pictures, because the recording of the first part was lost."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/n_fe/n/n2030133d68b2"
+    ]
+  },
+  {
+    "id": "bof5-ppsnuwa-article",
+    "name": "実は最近RPGばっかり遊んでいた話　ブレスオブファイア5編",
+    "author": "PPSnuwa (note)",
+    "originalUrl": "https://note.com/ppsnuwa/n/n4790fba75504",
+    "canonicalUrl": "https://note.com/ppsnuwa/n/n4790fba75504",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "How a newcomer needed three runs: beaten by the large ant in the first, out of D-Counter at 97% before the last dungeon in the second, and through in the third, with the D-Counter in the upper sixties before the last boss.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/ppsnuwa/n/n4790fba75504",
+    "limitations": [
+      "In Japanese.",
+      "A report of one player, not a step by step guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/ppsnuwa/n/n4790fba75504"
+    ]
+  },
+  {
+    "id": "bof5-coroha-review",
+    "name": "ゲームレビュー『ブレスオブファイアV ドラゴンクォーター』",
+    "author": "ころは (note)",
+    "originalUrl": "https://note.com/coroha_llc/n/n5af1c177ee71",
+    "canonicalUrl": "https://note.com/coroha_llc/n/n5af1c177ee71",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Review on how the D-Ratio, the D-Counter, SOL and the Fairy Colony carry the story. Two people give 7 and 9 points.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/coroha_llc/n/n5af1c177ee71",
+    "limitations": [
+      "In Japanese.",
+      "A review, not a guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/coroha_llc/n/n5af1c177ee71"
+    ]
   }
 ]

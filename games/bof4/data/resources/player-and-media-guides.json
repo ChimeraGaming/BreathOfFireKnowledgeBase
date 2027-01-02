@@ -4767,5 +4767,37 @@
     "evidence": [
       "https://www.asa-mushi.net/entry/2019/01/25/170544"
     ]
+  },
+  {
+    "id": "bof4-tekko-memo",
+    "name": "ゲーム『ブレスオブファイア４』感想メモ",
+    "author": "てっこうまじん (note)",
+    "originalUrl": "https://note.com/tekko_majin/n/ndb7b31680345",
+    "canonicalUrl": "https://note.com/tekko_majin/n/ndb7b31680345",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Short notes on the sprites, the small games, the masters and the characters.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://note.com/tekko_majin/n/ndb7b31680345",
+    "limitations": [
+      "In Japanese.",
+      "The writer stopped at the fight with シャイ and ツゥ and saw the rest on video.",
+      "Tells the ending."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://note.com/tekko_majin/n/ndb7b31680345"
+    ]
   }
 ]

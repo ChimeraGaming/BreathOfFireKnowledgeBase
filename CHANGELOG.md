@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.229 - 2027-01-02
+
+- Breath of Fire V: Japanese pictures of the 検定屋 and of a huge ナゲット (Nugget) in the Fairy Colony, and of the last fight with the D-Counter at 40% and 100%. A direct picture of the save after a clear replaces a photo of the screen.
+- Eight new player articles and diaries for Breath of Fire I, II, IV and V.
+
 ## 0.3.228 - 2027-01-02
 
 - Breath of Fire III: added the wall of rough sketches that Capcom showed at its exhibition in Tokyo, the parade with Ryu and Nina, and where the exhibition was and is open.
