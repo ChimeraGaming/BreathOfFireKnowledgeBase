@@ -57,7 +57,9 @@ In 中央省庁区 (Centre) the last three boxes depend on which of the メン�
 
 Some doors open only for a リュウ (Ryu) with a better D-Ratio. In the first run his D-Ratio is 1/8192, so they stay shut until the game is played again.
 
-The list names what the guide found behind each of them. [廃物遺棄坑](https://www.silver-intention.com/Game/BOF5/Story1-3.php), [公社ラボ](https://www.silver-intention.com/Game/BOF5/Story2-2.php), [第一工業区](https://www.silver-intention.com/Game/BOF5/Story3-1.php), [ライフライン](https://www.silver-intention.com/Game/BOF5/Story4-1.php), [playthrough part 45](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/).
+One more extra area opens through a scene instead. In a second or later run, talk to リン (Lin) at once after the talk with メベト (Mebeth) in トリニティピット (Trinity Pit). A [SOL scene](../story/sol-scenes.md) follows, and the door in the northwest leads to 放棄商業区 (Old TradeSector). ([レトロゲーム裏技集](https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/))
+
+The list names what the guide found behind each door. [廃物遺棄坑](https://www.silver-intention.com/Game/BOF5/Story1-3.php), [公社ラボ](https://www.silver-intention.com/Game/BOF5/Story2-2.php), [第一工業区](https://www.silver-intention.com/Game/BOF5/Story3-1.php), [ライフライン](https://www.silver-intention.com/Game/BOF5/Story4-1.php), [playthrough part 45](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2045/).
 
 | Place | D-Ratio | Inside |
 | --- | --- | --- |
@@ -66,6 +68,7 @@ The list names what the guide found behind each of them. [廃物遺棄坑](https
 | 公社ラボ1F (BioCorp Labs 1F) | 1/4096 | グランパドラーム (G-Inferno) |
 | 第一工業区2F西側 (First Industrial Sector 2F, west) | 1/1024 | リフレクション (Reflect), and a short way to 3F |
 | ライフライン下層 (Lower Lifeline) | 1/4096 and 1/512 | ハリセン+3, and another way through the next map behind the 1/512 door |
+| ライフライン上層東側 (Upper Lifeline, east) | 1/512 | Named only by [レトロゲーム裏技集](https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/), which does not say what is inside |
 | ライフライン最下層 (the lowest part of Lifeline) | 1/256 | バックパック (Backpack), 逆転撃 (Reversal), なんてね (Kidding!) |
 
 ## [51273] What bosses carry

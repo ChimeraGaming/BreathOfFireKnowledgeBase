@@ -862,6 +862,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ブレスオブファイア3 完全攻略 (砂漠越えとアイテム(こうていの剣と命のよろいの場所)) | [Map of the 死せる砂漠 (Desert of Death) with six items](https://www.game-bof3.com/tips/sabakukoe-item/) |
 | ムニエル (motley notes) | [ブレス オブ ファイア 竜の戦士 プレイ日記](https://muuniel.livedoor.blog/archives/21777396.html) |
 | ヨシムネ; 電ファミニコゲーマー | [『ブレス オブ ファイアIV うつろわざるもの』復刻版がPC向けに配信。発売25周年の直前にいきなり帰ってきた](https://news.denfaminicogamer.jp/news/2504252r) |
+| レトロゲーム裏技集 | [【PS2】ブレス オブ ファイアⅤ　ドラゴンクォーター 裏技](https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/) |
 | ロックマンユニティ ウッチーのブログ (Capcom) | [ゲームアーカイブス「ブレス オブ ファイアIV うつろわざるもの」とは！](https://rockmanunity.blog.jp/archives/7178505.html) |
 | 中邑フエコ (note) | [ブレスオブファイアⅤ ドラゴンクォーターで大号泣しました。(ネタバレ有)](https://note.com/n_fe/n/n39c8cba247a2), [ドラクォ２周目 活動記録⑥(ネタバレ有り）](https://note.com/n_fe/n/n2030133d68b2) |
 | 久田晴 (writer); Denfaminicogamer (publication) | [『ブレス オブ ファイア』がブラウザで無料公開 (Capcom Town browser release report)](https://news.denfaminicogamer.jp/news/230929i) |

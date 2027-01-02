@@ -166,6 +166,8 @@ Japanese PlayStation 2 version. Capcom (game imagery); 中邑フエコ (ドラ�
 
 There are also stars for a D-Ratio of 1/256 or better, 3 clears, 40 hours in all, 15 saves, 300 fights, 500 beaten enemies and one ナゲット (Nugget) sold for 8,000 or more. All stars together bring ラキエータ+9 (Stinger). ([真攻略園 華板口: 検定屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennteiya...tikusannya.htm))
 
+[レトロゲーム裏技集](https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/) lists the same nine tests, but gives エンジェルコート+5 and セルティス+5 as prizes instead of +6 and +9. We have not checked which is right.
+
 The diary of [あやかし屋備忘録](http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html) shows where these tests go fast in a second run:
 
 | Test | Good place |

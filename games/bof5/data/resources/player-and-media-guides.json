@@ -2434,5 +2434,36 @@
     "evidence": [
       "https://note.com/coroha_llc/n/n5af1c177ee71"
     ]
+  },
+  {
+    "id": "bof5-retrogame-urawaza",
+    "name": "【PS2】ブレス オブ ファイアⅤ　ドラゴンクォーター 裏技",
+    "author": "レトロゲーム裏技集",
+    "originalUrl": "https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/",
+    "canonicalUrl": "https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A Japanese tips page with the doors that need a D-Ratio, the SOL scene that opens 放棄商業区, ココン・ホレ and the nine tests of 検定屋 with their prizes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/",
+    "limitations": [
+      "In Japanese.",
+      "Short. It does not say what lies behind the doors."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/"
+    ]
   }
 ]

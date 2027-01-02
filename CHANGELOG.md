@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.255 - 2027-01-02
+
+- Added a door in ライフライン (Lifeline) that needs a D-Ratio of 1/512, and the way into 放棄商業区 (Old TradeSector) in a second run, to Breath of Fire V.
+- Added a Japanese tips page for Breath of Fire V to the resources, and noted where its prizes for the tests of 検定屋 differ.
+
 ## 0.3.254 - 2027-01-02
 
 - Added 31 pictures to 12 sections that had none: shops, spells and equipment of Breath of Fire II, samples, masters, fishing and shops of III, and monsters, equipment and faeries of IV.
