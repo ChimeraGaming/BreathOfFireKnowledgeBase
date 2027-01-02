@@ -4477,5 +4477,36 @@
     "evidence": [
       "https://suidounayoru.aikotoba.jp/psp_breathoffire3.html"
     ]
+  },
+  {
+    "id": "bof3-mobarpg-walkthrough",
+    "name": "ブレスオブファイア3 (ドット絵RPGプレイメモ)",
+    "author": "mobarpg",
+    "originalUrl": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a23",
+    "canonicalUrl": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a23",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A walkthrough in 15 parts with the items and shops of each place, and lists of the masters, genes, fishing spots, trades of マニーロ and the faerie village.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a23",
+    "limitations": [
+      "In Japanese.",
+      "Jokes stand between the steps."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a23"
+    ]
   }
 ]

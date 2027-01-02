@@ -64,6 +64,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
 <!-- /illustration:bof2-pu2014-26924-06-japanese -->
 
+<!-- illustration:bof2-ps4janeka-fusedmenu-japanese -->
+![The main menu in 共同体 (TownShip). ボッシュ (Bow) and ランド (Rand) have other faces after the fusion, リュウ (Ryu) and ディース (Bleu) cannot fuse.](https://ps4.tokyo/wp-content/uploads/2020/04/2020040212003600-80F923768D742848D9C9A08632967120.jpg)
+
+*The main menu in 共同体 (TownShip). ボッシュ (Bow) and ランド (Rand) have other faces after the fusion, リュウ (Ryu) and ディース (Bleu) cannot fuse.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア2　使命の子【クリア感想】). [Source](https://ps4.tokyo/bof2/).
+<!-- /illustration:bof2-ps4janeka-fusedmenu-japanese -->
+
 For character index c and the resulting pair index p, it reads the combination byte at:
 
     0x58A61 + 21*c + p

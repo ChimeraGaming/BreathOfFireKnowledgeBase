@@ -3430,5 +3430,37 @@
     "evidence": [
       "https://note.com/10bellsff/n/nfa30436b6ce6"
     ]
+  },
+  {
+    "id": "bof1-mobarpg-walkthrough",
+    "name": "ブレスオブファイア (ドット絵RPGプレイメモ)",
+    "author": "mobarpg",
+    "originalUrl": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a2",
+    "canonicalUrl": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a2",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A walkthrough in 14 parts with the items and shops of each place, and lists of the fusions, dragon shrines, fishing spots and digging spots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a2",
+    "limitations": [
+      "In Japanese.",
+      "The walkthrough was first written for the older site りうはん or 銀のくま of the same writer.",
+      "The writer expects it to fit the Game Boy Advance version too but did not check it."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a2"
+    ]
   }
 ]

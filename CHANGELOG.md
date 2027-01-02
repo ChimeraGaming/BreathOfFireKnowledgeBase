@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.238 - 2027-01-02
+
+- Breath of Fire II: added three Japanese screenshots (the flying TownShip, Ryu as a dragon against E.Dragon, the menu after fusions) and replaced three photos or small pictures by clear screenshots.
+- Breath of Fire I: replaced the photo of the fight with Zog by a clear screenshot.
+- Added a Japanese walkthrough of Breath of Fire I, II and III, and a few tips from it.
+
 ## 0.3.237 - 2027-01-02
 
 - Breath of Fire IV: added casts for nine fish, a second plan for raising the heroes and tips on money, stealing and the Rider, from a Japanese play report.

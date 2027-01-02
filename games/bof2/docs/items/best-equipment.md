@@ -37,7 +37,7 @@ Which weapon and armor suits each character best at the end of the game, and wha
 ## [21396] What can be missed
 
 - **ログハウス (log houses):** everybody in the well of カペタン村 (Capitan) must be saved. レイ (Ray) then teaches リバル (Renew). Otherwise it is アプリフ (Cure 2).
-- **山猫亭:** go there before you get the royal ring, which means before スイマー城 (SimaFort). ヤマネコ (Wildcat) then gives せんぎり (Chopchop) to one member if forgiven, or 16 more maximum HP to all four if not.
+- **山猫亭:** go there before you get the royal ring, which means before スイマー城 (SimaFort). ヤマネコ (Wildcat) then gives せんぎり (Chopchop) to one member if forgiven, or 16 more maximum HP to all four if not. [ドット絵RPGプレイメモ](https://seesaawiki.jp/mobarpg/d/%be%ae%a5%cd%a5%bf%a1%a1%28%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22%29) names what counts before the fight: follow four or more of the notes on the walls for せんぎり, or ignore two or more for the HP.
 - **The earth shaman:** put 2,000 zenny or more into the offering box of ナマンダ寺院 (Namanda) before going to エブライ (Evrai).
 - **ディース (Bleu):** possible once the くじらベル (W.Bell) is found. Visit the house in the quicksand east of 盗人の墓 (Thieves' Tomb) first, then talk to the student on the second floor of the magic school in モトの町 (HomeTown).
 - **The flying 共同体 (TownShip):** do not beat the old man in the fight with ガードアイ (Guardeye).

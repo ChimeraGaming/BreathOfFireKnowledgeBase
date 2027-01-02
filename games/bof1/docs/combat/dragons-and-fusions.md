@@ -284,11 +284,11 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリ
 <!-- /illustration:bof1-chihaya-e-56-japanese -->
 
 <!-- illustration:bof1-chihaya-e-28-japanese -->
-![リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/58/08/j/o1080072915711955139.jpg)
+![リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).](https://ps4.tokyo/wp-content/uploads/2020/06/2020032008082000-80F923768D742848D9C9A08632967120.jpg)
 
 *リュウ (Ryu) as カイザードラゴン (Rudra) fights ゾーゴン (Zog) in 帝都 (Scande), beside ニーナ (Nina), ディース (Bleu) and the fused ダンク (Karn).*
 
-Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア　竜の戦士【クリア感想】). [Source](https://ps4.tokyo/bof1/).
 <!-- /illustration:bof1-chihaya-e-28-japanese -->
 
 <!-- illustration:bof1-chihaya-e-65-japanese -->

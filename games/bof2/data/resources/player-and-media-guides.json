@@ -3400,5 +3400,68 @@
     "evidence": [
       "https://hmx9900.wordpress.com/2010/10/17/%e3%83%96%e3%83%ac%e3%82%b9-%e3%82%aa%e3%83%96-%e3%83%95%e3%82%a1%e3%82%a4%e3%82%a2ii-%e4%bd%bf%e5%91%bd%e3%81%ae%e5%ad%90%e3%80%80gba%e7%89%88/"
     ]
+  },
+  {
+    "id": "bof2-mobarpg-walkthrough",
+    "name": "ブレスオブファイア2 (ドット絵RPGプレイメモ)",
+    "author": "mobarpg",
+    "originalUrl": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22",
+    "canonicalUrl": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A walkthrough in 12 parts with the items and shops of each place, and lists of the people for 共同体 (TownShip), the shamans, the fishing chests and the shops of マニーロ.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22",
+    "limitations": [
+      "In Japanese.",
+      "The walkthrough was first written for the older site りうはん or 銀のくま of the same writer.",
+      "The writer expects it to fit the Game Boy Advance version too but did not check it."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://seesaawiki.jp/mobarpg/d/%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22"
+    ]
+  },
+  {
+    "id": "bof2-ps4janeka-review",
+    "name": "【レビュー】ブレスオブファイア2　使命の子【クリア感想】",
+    "author": "PS4じゃねーか",
+    "originalUrl": "https://ps4.tokyo/bof2/",
+    "canonicalUrl": "https://ps4.tokyo/bof2/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "A review from 2020 after 20 hours with the Nintendo Switch Online version, with seven screenshots.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ps4.tokyo/bof2/",
+    "limitations": [
+      "In Japanese.",
+      "It is a review, not a guide."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://ps4.tokyo/bof2/"
+    ]
   }
 ]

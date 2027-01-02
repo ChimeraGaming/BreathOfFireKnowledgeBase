@@ -379,11 +379,11 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-mctusk -->
 
 <!-- illustration:bof2-kiroe-boss-mctusk -->
-![The head of the circus (M-C-Tusk) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow), who came to save アスパー (Spar).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173818.jpg)
+![The head of the circus (M-C-Tusk) fights リュウ (Ryu), ランド (Rand), ディース (Bleu) and ニーナ (Nina) in the tent.](https://ps4.tokyo/wp-content/uploads/2020/04/2020033010090600-80F923768D742848D9C9A08632967120.jpg)
 
-*The head of the circus (M-C-Tusk) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow), who came to save アスパー (Spar).*
+*The head of the circus (M-C-Tusk) fights リュウ (Ryu), ランド (Rand), ディース (Bleu) and ニーナ (Nina) in the tent.*
 
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア2　使命の子【クリア感想】). [Source](https://ps4.tokyo/bof2/).
 <!-- /illustration:bof2-kiroe-boss-mctusk -->
 
 | Boss | Japanese name | Name in the playthrough | HP | Experience | Coins | Advice |
@@ -626,7 +626,7 @@ Saving the old man, Ganer, is one of the conditions for the good ending.
 
 ## [22326] Barubary and Deathevn
 
-Barubary can be fought together or by Ryu alone. Alone, Ryu starts with full HP and AP, and Barubary keeps the damage from before.
+Barubary can be fought together or by Ryu alone. Alone, Ryu starts with full HP and AP, and Barubary keeps the damage from before. Who wins alone is told where a chest is: from the place of the fight turn right, use the stick of リンプー (Katt), go right, down and right, and use the long arm of ステン (Sten). The chest can be taken without that fight too ([ドット絵RPGプレイメモ](https://seesaawiki.jp/mobarpg/d/%be%ae%a5%cd%a5%bf%a1%a1%28%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22%29)).
 
 <!-- illustration:bof2-boss-barubary -->
 ![Barubary fights Ryu, Bow, Jean and Spar. Ryu can also choose to fight alone.](https://lparchive.org/Breath-of-Fire-II/Update%2093/49-Breath_of_Fire_II_%28USA%29044.png)
@@ -637,11 +637,11 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-barubary -->
 
 <!-- illustration:bof2-pu2014-49200-04-japanese -->
-![Thunder hits ボッシュ (Bow) in the fight against バルバロイ (Barubary). リュウ (Ryu), アスパー (Spar) and ニーナ (Nina) fight beside him.](https://stat.ameba.jp/user_images/20141011/15/pu2014/2e/71/p/o0360024013094409683.png)
+![バルバロイ (Barubary) fights リュウ (Ryu), ディース (Bleu) and two fused friends: ランド (Rand), now small, and ボッシュ (Bow), who looks like a machine.](https://ps4.tokyo/wp-content/uploads/2020/04/2020040409573700-80F923768D742848D9C9A08632967120.jpg)
 
-*Thunder hits ボッシュ (Bow) in the fight against バルバロイ (Barubary). リュウ (Ryu), アスパー (Spar) and ニーナ (Nina) fight beside him.*
+*バルバロイ (Barubary) fights リュウ (Ryu), ディース (Bleu) and two fused friends: ランド (Rand), now small, and ボッシュ (Bow), who looks like a machine.*
 
-Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア2　使命の子【クリア感想】). [Source](https://ps4.tokyo/bof2/).
 <!-- /illustration:bof2-pu2014-49200-04-japanese -->
 
 <!-- illustration:bof2-boss-deathevn -->

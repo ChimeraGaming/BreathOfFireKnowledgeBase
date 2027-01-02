@@ -379,6 +379,7 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 | Place | Japanese | English | Where |
 | --- | --- | --- | --- |
+| コンビナート (Kombinat) | ホーミングボム | Homing Bomb | From the machine soldier hidden behind the wooden crates, for the third answer from the top ([ドット絵RPGプレイメモ](https://seesaawiki.jp/mobarpg/d/%a5%e1%a1%bc%a5%ab%a5%b9%b6%ae%c3%ab%a1%c1%a5%b3%a5%f3%a5%d3%a5%ca%a1%bc%a5%c8)) |
 | ドラグニール (Dragnier) | スキルインク | Skill Ink | Shelf in the house of the feast |
 | ドラグニール (Dragnier) | リッチマード | Ivory Dice | Shelf in the underground room |
 | ファクトリー (Factory) | 知力の種 | Wisdom Seed | Outside, chest at the top |

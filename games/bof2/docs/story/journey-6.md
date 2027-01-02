@@ -7,11 +7,11 @@ The party goes down to the evil god. The Japanese pictures are photos of the Gam
 If リュウ (Ryu) chooses to fight, the dragon turns into a woman with wings.
 
 <!-- illustration:bof2-journey-itrustyou-japanese -->
-![バレリー, his mother, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165930.jpg)
+![バレリー, his mother, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.](https://ps4.tokyo/wp-content/uploads/2020/04/2020040309325900-80F923768D742848D9C9A08632967120.jpg)
 
 *バレリー, his mother, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.*
 
-Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア2　使命の子【クリア感想】). [Source](https://ps4.tokyo/bof2/).
 <!-- /illustration:bof2-journey-itrustyou-japanese -->
 
 <!-- illustration:bof2-journey-itrustyou -->
@@ -45,6 +45,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２３). [Source](https://sakekan.themedia.jp/posts/4390045).
 <!-- /illustration:bof2-sakekan-23-1-japanese -->
+
+<!-- illustration:bof2-ps4janeka-evildragon-japanese -->
+![リュウ (Ryu), turned into カイザードラゴン (G.Drgn) with two heads, breathes on イーブルドラゴン (E.Dragon).](https://ps4.tokyo/wp-content/uploads/2020/04/2020040310174400-80F923768D742848D9C9A08632967120.jpg)
+
+*リュウ (Ryu), turned into カイザードラゴン (G.Drgn) with two heads, breathes on イーブルドラゴン (E.Dragon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア2　使命の子【クリア感想】). [Source](https://ps4.tokyo/bof2/).
+<!-- /illustration:bof2-ps4janeka-evildragon-japanese -->
 
 She is his mother バレリー. Only the death of one of the dragon people opens the gate, so she walks into it herself. [diary entry of 2025-07-21](https://kiroe.hatenablog.com/entry/2025/07/21/172248), [playthrough part 88](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 
@@ -339,6 +347,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html).
 <!-- /illustration:bof2-pu2014-70404-10-japanese -->
+
+<!-- illustration:bof2-ps4janeka-flyingtown-japanese -->
+![共同体 (TownShip) has risen into the clouds with the ground it stands on, in the ending that the reviewer calls the good one.](https://ps4.tokyo/wp-content/uploads/2020/04/2020040410501500-80F923768D742848D9C9A08632967120.jpg)
+
+*共同体 (TownShip) has risen into the clouds with the ground it stands on, in the ending that the reviewer calls the good one.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); PS4じゃねーか (【レビュー】ブレスオブファイア2　使命の子【クリア感想】). [Source](https://ps4.tokyo/bof2/).
+<!-- /illustration:bof2-ps4janeka-flyingtown-japanese -->
 
 He turns into a dragon like his mother and closes it. Which friend finds him depends on the party: in the diary it is the second member, タペタ (Jean).
 

@@ -493,7 +493,7 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 | Holy (セイニィ) | Seny | In a room under バンドオ教会 (Bando), after the fight with レイ (Ray) and the end of エブライ (Evrai) |
 | Devil | Shin | Just inside the western entrance of Infinity, reached through the grass outside |
 
-The game says nothing after the twentieth gift at Namanda, so count them. The Japanese guide RRPG names 1,700 zenny in all as enough, and says that Solo appears after the scene on the fifth floor of エバ大教会 (St. Eva Church) ([攻略チャート６](https://rrpg.jp/breath_of_fire_2/chart_6.html)). The guide found Seny in the first room on the right without touching the arrows, and advises to look into every room if she is not there. Who can join with whom is under [shaman union](../combat/shaman-union.md#21241).
+The game says nothing after the twentieth gift at Namanda, so count them. [ドット絵RPGプレイメモ](https://seesaawiki.jp/mobarpg/d/%a5%b7%a5%e3%a1%bc%a5%de%a5%f3%b9%e7%c2%ce%a1%a1%28%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22%29) gives 17 gifts as enough on the Super Famicom, and 5 on the Game Boy Advance. The Japanese guide RRPG names 1,700 zenny in all as enough, and says that Solo appears after the scene on the fifth floor of エバ大教会 (St. Eva Church) ([攻略チャート６](https://rrpg.jp/breath_of_fire_2/chart_6.html)). The guide found Seny in the first room on the right without touching the arrows, and advises to look into every room if she is not there. Who can join with whom is under [shaman union](../combat/shaman-union.md#21241).
 
 ([Shamans and How to Locate Them](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/))
 
