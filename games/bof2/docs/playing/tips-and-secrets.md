@@ -907,6 +907,22 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2077/).
 <!-- /illustration:bof2-find-77-109-in-22376 -->
 
+<!-- illustration:bof2-journey-saynie-in-22376-japanese -->
+![セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg)
+
+*セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
+<!-- /illustration:bof2-journey-saynie-in-22376-japanese -->
+
+<!-- illustration:bof2-journey-saynie-in-22376-english -->
+![Saynie, the Holy Shaman, shows herself in a hidden room under Bando.](https://lparchive.org/Breath-of-Fire-II/Update%2084/46-Breath_of_Fire_II_%28USA%29039.png)
+
+*Saynie, the Holy Shaman, shows herself in a hidden room under Bando.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2084/).
+<!-- /illustration:bof2-journey-saynie-in-22376-english -->
+
 | Moved to the right | Behind the door |
 | --- | --- |
 | 0 | Nothing |

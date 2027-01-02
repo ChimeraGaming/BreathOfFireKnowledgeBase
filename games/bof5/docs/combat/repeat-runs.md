@@ -14,6 +14,22 @@ The Party XP, the money and everything in a locker stay. The D-Counter goes back
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
 <!-- /illustration:bof5-play-02-104-in-51277 -->
 
+<!-- illustration:bof5-capcom-scene-tutorial-girl-in-51277-japanese -->
+![Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.](https://www.4gamer.net/games/227/G022777/20150831057/SS/008.jpg)
+
+*Capcom titles this scene 教えたガール登場！ The menu offers battle tips and an explanation of Give Up.*
+
+Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
+<!-- /illustration:bof5-capcom-scene-tutorial-girl-in-51277-japanese -->
+
+<!-- illustration:bof5-capcom-scene-tutorial-girl-in-51277-english -->
+![The girl with the puppet offers combat tips to Ryu's partner Bosch. The choices match the Japanese picture.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/99-099.png)
+
+*The girl with the puppet offers combat tips to Ryu's partner Bosch. The choices match the Japanese picture.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-capcom-scene-tutorial-girl-in-51277-english -->
+
 1. Load the game at a テレコーダー (Telecorder) and take what helps out of the locker.
 2. Go to the place, turn into the dragon and beat everything.
 3. Break the boxes, pick up everything and go back.

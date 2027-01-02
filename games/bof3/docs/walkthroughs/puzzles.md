@@ -494,6 +494,22 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-31.html).
 <!-- /illustration:bof3-shisu-tree -->
 
+<!-- illustration:bof3-journey-training-in-32566-japanese -->
+![The training with ベイト (Beyd) has 20 turns left. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) fight him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359287215)
+
+*The training with ベイト (Beyd) has 20 turns left. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) fight him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 8日目 「人とねこと鳥とふなむし」). [Source](https://labyrinthwalk.no-mania.com/Entry/763/).
+<!-- /illustration:bof3-journey-training-in-32566-japanese -->
+
+<!-- illustration:bof3-journey-training-in-32566-english -->
+![The training with Beyd has 20 turns left. Momo, Ken (Ryu) and Peco fight him.](https://lparchive.org/Breath-of-Fire-III/Update%2012/36-SLUS_004.22_19012013_184145_0119.png)
+
+*The training with Beyd has 20 turns left. Momo, Ken (Ryu) and Peco fight him.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2012/).
+<!-- /illustration:bof3-journey-training-in-32566-english -->
+
 | In the fight | Gain |
 | --- | --- |
 | Damage he takes | Maximum HP |
@@ -525,6 +541,38 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-38.html).
 <!-- /illustration:bof3-desert-rakda -->
+
+<!-- illustration:bof3-journey-antenna-in-32567-japanese -->
+![リュウ (Ryu) at the controls of the antenna on top of the tower. ニーナ (Nina) waits, and モモ (Momo) comes up the ladder.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895423)
+
+*リュウ (Ryu) at the controls of the antenna on top of the tower. ニーナ (Nina) waits, and モモ (Momo) comes up the ladder.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
+<!-- /illustration:bof3-journey-antenna-in-32567-japanese -->
+
+<!-- illustration:bof3-journey-antenna-in-32567-english -->
+![Ryu and Momo at the controls of the antenna on top of the tower. The sign tells how to align the Portal Antenna.](https://lparchive.org/Breath-of-Fire-III/Update%2019/174-SLUS_004.22_03022013_144038_0660.png)
+
+*Ryu and Momo at the controls of the antenna on top of the tower. The sign tells how to align the Portal Antenna.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
+<!-- /illustration:bof3-journey-antenna-in-32567-english -->
+
+<!-- illustration:bof3-journey-workbot-in-32567-japanese -->
+![リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504778)
+
+*リュウ (Ryu) at the control panel in ファクトリー (Factory). The round robot at the top left moves when he moves.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-journey-workbot-in-32567-japanese -->
+
+<!-- illustration:bof3-journey-workbot-in-32567-english -->
+![Ryu at the Workbot Control Panel in the Factory. The round robot at the top left moves when he moves.](https://lparchive.org/Breath-of-Fire-III/Update%2020/117-SLUS_004.22_03022013_154029_0912.png)
+
+*Ryu at the Workbot Control Panel in the Factory. The round robot at the top left moves when he moves.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2020/).
+<!-- /illustration:bof3-journey-workbot-in-32567-english -->
 
 1. East switch: 時の砂 (Hourglass) behind the east door.
 2. South switch: しっこくのつえ (LacquerStaff) behind the south door.
@@ -573,6 +621,22 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html).
 <!-- /illustration:bof3-myria-last-diary -->
+
+<!-- illustration:bof3-journey-dream-statue-in-32568-japanese -->
+![リュウ (Ryu) is alone in his own mind. A dragon statue tells him to go back at once.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848779)
+
+*リュウ (Ryu) is alone in his own mind. A dragon statue tells him to go back at once.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
+<!-- /illustration:bof3-journey-dream-statue-in-32568-japanese -->
+
+<!-- illustration:bof3-journey-dream-statue-in-32568-english -->
+![Ryu is alone in the Dream Maze. A dragon statue tells him to go back.](https://lparchive.org/Breath-of-Fire-III/Update%2023/36-SLUS_004.22_03022013_223920_0837.png)
+
+*Ryu is alone in the Dream Maze. A dragon statue tells him to go back.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
+<!-- /illustration:bof3-journey-dream-statue-in-32568-english -->
 
 | Panel | Setting |
 | --- | --- |

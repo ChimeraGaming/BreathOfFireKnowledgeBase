@@ -531,6 +531,14 @@ The faeries open an arms shop and an item shop. What they sell depends on [the n
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
 <!-- /illustration:bof4-gear-shamans-ring-in-41468 -->
 
+<!-- illustration:bof4-nk-faerie-jobs-in-41468 -->
+![The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.](https://assets.st-note.com/img/1744694189-HPuNnMDcXCR7t39o0ieQZ5br.jpg?width=800)
+
+*The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-faerie-jobs-in-41468 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | おしおきバンブー | Bamboo Stick | 130 |

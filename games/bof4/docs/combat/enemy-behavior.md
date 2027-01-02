@@ -113,6 +113,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
 <!-- /illustration:bof4-monster-mage-goo-in-41247 -->
 
+<!-- illustration:bof4-rpgfan-enemy-data-in-41247-japanese -->
+![The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure. The text: "It belongs to the goo family and has cute eyes. It has no grit, and it rests if you leave it alone."](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0223.gif)
+
+*The Japanese data display shows めだまグミ with 150/150 HP. 6z and two items are listed under Treasure. The text: "It belongs to the goo family and has cute eyes. It has no grit, and it rests if you leave it alone."*
+
+Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-enemy-data-in-41247-japanese -->
+
+<!-- illustration:bof4-rpgfan-enemy-data-in-41247-english -->
+![The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.](https://lparchive.org/Breath-of-Fire-IV/Update%2003/3-Breath_of_Fire_IV_00134.jpg)
+
+*The English data display for Eye Goo says that it is lazy and often uses Rest. Its other details are still unknown.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
+<!-- /illustration:bof4-rpgfan-enemy-data-in-41247-english -->
+
 | Enemy | What to do | What changes |
 | --- | --- | --- |
 | カイン (Cairn) | Hit it with earth in the first three turns | Twice the experience, and it stays to fight. Otherwise it flees in turn 3 |

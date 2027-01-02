@@ -109,6 +109,22 @@ The player miyacom wrote down where the hard fish bite, for a score of 9,999 poi
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
 <!-- /illustration:bof4-rods-47-48-in-41713 -->
 
+<!-- illustration:bof4-pu2014-94115-04-in-41713-japanese -->
+![リュウ (Ryu) has cast 33.3 m out to sea at 海の釣り場2 (Ocean Spot 2), which is found while sailing from リプ (Lyp).](https://stat.ameba.jp/user_images/20161230/22/pu2014/3b/a6/j/o0620041313833754363.jpg)
+
+*リュウ (Ryu) has cast 33.3 m out to sea at 海の釣り場2 (Ocean Spot 2), which is found while sailing from リプ (Lyp).*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-04-in-41713-japanese -->
+
+<!-- illustration:bof4-pu2014-94115-04-in-41713-english -->
+![Ryu has cast 32.6 m out to sea with the Angling Rod. The gauge at the lower right shows the depth.](https://lparchive.org/Breath-of-Fire-IV/Update%2047/54-Breath_of_Fire_IV_02532.jpg)
+
+*Ryu has cast 32.6 m out to sea with the Angling Rod. The gauge at the lower right shows the depth.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
+<!-- /illustration:bof4-pu2014-94115-04-in-41713-english -->
+
 | Fish | Place | Lure | Depth | Where to aim |
 | --- | --- | --- | --- | --- |
 | ブルキャット (Bullcat) | North of チャンバ (Chamba) | Worm | Bottom | Between the houses on the right. Hard to hit |

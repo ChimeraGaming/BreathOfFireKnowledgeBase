@@ -22,6 +22,22 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-fv-topics -->
 
+<!-- illustration:bof3-labyrinth-village-board-in-31857-japanese -->
+![The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build). The text: "What will you do?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235516)
+
+*The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build). The text: "What will you do?"*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
+<!-- /illustration:bof3-labyrinth-village-board-in-31857-japanese -->
+
+<!-- illustration:bof3-labyrinth-village-board-in-31857-english -->
+![The village board shows waiting fairies, work areas and a selected worker named Melon.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDpXYjSalla6ok7EzwbtE-aYLphvP5FYhKX_sDn6epNUV1dRF1iUqt7l9JbnLO1qHJZ7VS3YCStLvER8srnPk1PzBkPSNDYa4t9JbRYVxOlgir_ZvA_KbssCW9bSXjBkPB5GrFKUUxSkArZlD9dXp1DuhaaiwQRF2-0B3_FMDYHpnwRFUpYL7tPQXx/s1440/ULES00193_01077.jpg)
+
+*The assignment board puts workers, rooms and clearing/building jobs on one screen. Selecting a worker also exposes its colored stat bars.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom (game image); SLTE (guide); ArrPeeGeeZ / Blogger (host). Capturer not separately named. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-labyrinth-village-board-in-31857-english -->
+
 Talk to the faerie in front of the small house to open the work board. Put the faeries on 狩り (Hunt), 開拓 (Clear), 建築 (Build) or a room. The wooden board near the entrance tells what has changed since the last visit.
 
 **Time passes only with battles.** Battles that the party runs away from [count too](gifts.md#31804). Nothing happens during a visit.

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.281 - 2027-01-02
+
+- Gave ten sections that only had English pictures a Japanese one: one in Breath of Fire II, four in III, four in IV and one in Dragon Quarter.
+
 ## 0.3.280 - 2027-01-02
 
 - Gave 16 sections without a picture one that fits, in all five numbered games, among them the skills of Bosch, the list of fishing places of Breath of Fire III and the music of Breath of Fire II.
