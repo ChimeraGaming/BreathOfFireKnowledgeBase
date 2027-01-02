@@ -167,6 +167,14 @@ Spears are for マニーロ (Gobi).
 
 Hammers are for ビルダー (Ox).
 
+<!-- illustration:bof1-item-art-14-in-11356 -->
+![ピコピコハンマー (Mallet): a yellow toy hammer with two small horns, a smiling face and a red handle.](https://64.media.tumblr.com/7543429fb76eead07c853ed7ae688f29/tumblr_otn6t2niaJ1tu022ro6_1280.png)
+
+*ピコピコハンマー (Mallet): a yellow toy hammer with two small horns, a smiling face and a red handle.*
+
+Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys).
+<!-- /illustration:bof1-item-art-14-in-11356 -->
+
 | Japanese | English | Attack | Weight | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | きづち | Club | 30 | 6 | 2,500 | 1,250 |  | Ox | Shop in マッカ (Prima) |
@@ -181,6 +189,14 @@ Hammers are for ビルダー (Ox).
 ## [11357] Staffs
 
 Staffs are for ディース (Bleu).
+
+<!-- illustration:bof1-item-art-10-in-11357 -->
+![Probably スネークアイ (Stick): a wooden staff whose end is bent like a snake around a clear ball.](https://64.media.tumblr.com/ebd1a1edcc2b1c07c6ee8bfc1f07769f/tumblr_otn6t2niaJ1tu022ro1_1280.png)
+
+*Probably スネークアイ (Stick): a wooden staff whose end is bent like a snake around a clear ball.*
+
+Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys).
+<!-- /illustration:bof1-item-art-10-in-11357 -->
 
 | Japanese | English | Attack | Weight | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

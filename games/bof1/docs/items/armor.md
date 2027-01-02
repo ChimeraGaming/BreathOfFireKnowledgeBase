@@ -264,6 +264,22 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Only リュウ (Ryu) can fish, and he wears the rod and the bait as accessories.
 
+<!-- illustration:bof1-original-rod5-find-in-11365-japanese -->
+![The message says that the たくみのさお (Rod5) is taken, in a room in 音楽の国 (Tunlan).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/7d4a9df39e6ff3813ac8bb50b28148fc.png)
+
+*The message says that the たくみのさお (Rod5) is taken, in a room in 音楽の国 (Tunlan).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-original-rod5-find-in-11365-japanese -->
+
+<!-- illustration:bof1-original-rod5-find-in-11365-english -->
+![Bleu, Nina, Ox and Ryu receive Rod5 inside a room in Tunlan.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig18.jpg)
+
+*Bleu, Nina, Ox and Ryu receive Rod5 inside a room in Tunlan.*
+
+English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: original guide author. RetroMaggedon Gaming: publisher; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
+<!-- /illustration:bof1-original-rod5-find-in-11365-english -->
+
 The English lists also have a Rod3, which the Japanese guides do not. [Fishing in the game](../playing/index.md#12304).
 
 | Japanese | English | Buy | Sell | Effect | Who can use it | Where to get it |

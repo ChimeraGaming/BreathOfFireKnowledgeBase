@@ -869,6 +869,14 @@ If all six are saved, he teaches リバル (Renew), which brings a fallen friend
 
 A fight on one of the faces on the second floor down has an effect when it is over. Running away counts too. RRPG lists what can happen:
 
+<!-- illustration:bof2-gear-starbringer-in-22375 -->
+![リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) on the blue face in the floor of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155950.jpg)
+
+*リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) on the blue face in the floor of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
+<!-- /illustration:bof2-gear-starbringer-in-22375 -->
+
 | Face | What can happen |
 | --- | --- |
 | Angry, red | The first hero is almost dead. Or everybody is poisoned, 500 zenny are lost, or the party falls one floor |
@@ -881,6 +889,22 @@ A fight on one of the faces on the second floor down has an effect when it is ov
 ## [22376] The moving rooms of バンドオ教会 (Bando)
 
 On the second floor down, each step on an arrow moves the rooms behind the doors. What waits there depends on how often they were moved to the right. To go past four, stand on the right arrow and wait for some minutes.
+
+<!-- illustration:bof2-almar-in-route-to-holy-shaman-in-22376 -->
+![The room with the arrows on the floor below the church of Bando. Seny was behind the door at the right.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/In%20route%20to%20Holy%20Shaman.png)
+
+*The room with the arrows on the floor below the church of Bando. Seny was behind the door at the right.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
+<!-- /illustration:bof2-almar-in-route-to-holy-shaman-in-22376 -->
+
+<!-- illustration:bof2-find-77-109-in-22376 -->
+![Ryu picks up the Snake Staff in Bando church, behind the door that can be moved along the wall. It is the スネークスタッフ (SnakeST), for Katt.](https://lparchive.org/Breath-of-Fire-II/Update%2077/56-Breath_of_Fire_II_%28USA%29048.png)
+
+*Ryu picks up the Snake Staff in Bando church, behind the door that can be moved along the wall. It is the スネークスタッフ (SnakeST), for Katt.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2077/).
+<!-- /illustration:bof2-find-77-109-in-22376 -->
 
 | Moved to the right | Behind the door |
 | --- | --- |
@@ -903,6 +927,38 @@ Before the party enters エバ大教会 (St. Eva Church) it hears the teaching o
 
 The reward in 山猫亭 is there only for a while: until タペタ (Jean) asks for the royal ring from the prison of スイマー城 (SimaFort). 山猫 (Wildcat) teaches せんぎり (Chopchop) to one hero if the [color of the dragon's tear](index.md#22308) reaches yellow, which stands for kindness, at the end. Otherwise everybody gets 16 more maximum HP and nothing else.
 
+<!-- illustration:bof2-gear-sengiri-in-22378 -->
+![タペタ (Jean) learns せんぎり (Chopchop) in 山猫亭.](https://stat.ameba.jp/user_images/20140926/21/pu2014/ce/87/p/o0360024013079144480.png)
+
+*タペタ (Jean) learns せんぎり (Chopchop) in 山猫亭.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記06\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11930671062.html).
+<!-- /illustration:bof2-gear-sengiri-in-22378 -->
+
+<!-- illustration:bof2-erio-13-04-in-22378 -->
+![ガードマン (Bouncer) stops ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina), who did not undress on the way into 山猫亭.](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure287.jpg)
+
+*ガードマン (Bouncer) stops ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina), who did not undress on the way into 山猫亭.*
+
+Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
+<!-- /illustration:bof2-erio-13-04-in-22378 -->
+
+<!-- illustration:bof2-boss-wildcat-in-22378-japanese -->
+![ヤマネコ (Wildcat) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and リンプー (Katt) on the grill of his restaurant.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163532.jpg)
+
+*ヤマネコ (Wildcat) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and リンプー (Katt) on the grill of his restaurant.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/04/164741).
+<!-- /illustration:bof2-boss-wildcat-in-22378-japanese -->
+
+<!-- illustration:bof2-boss-wildcat-in-22378-english -->
+![Wildcat fights Ryu, Katt, Sten and Nina on the grill of his restaurant.](https://lparchive.org/Breath-of-Fire-II/Update%2025/41-Breath_of_Fire_II_%28USA%29039.png)
+
+*Wildcat fights Ryu, Katt, Sten and Nina on the grill of his restaurant.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
+<!-- /illustration:bof2-boss-wildcat-in-22378-english -->
+
 Each wish that is granted makes him happier, but takes away equipment for the fight. Whoever refuses has to fight ガードマン (Bouncer) before the next door. RRPG thinks that this is the easiest way:
 
 | What he says | Answer |
@@ -919,6 +975,14 @@ Choose one of the three ways to be cooked before the fight. Whoever chooses noth
 ## [22379] How to learn magic from バロウズ (Barose)
 
 バロウズ (Barose) can be invited only while the party is in the dream of the great tree, and only if the fourth house of 共同体 (TownShip) is free. He teaches magic three times. The hero who talks to him must have 1 HP and no more than 1 AP. Answer yes to all four questions.
+
+<!-- illustration:bof2-almar-barose-in-memory-in-22379 -->
+![House 4: Barose in the memory of the Great Wise Tree asks to be taken out of there. He teaches magic.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Barose%20in%20Memory.png)
+
+*House 4: Barose in the memory of the Great Wise Tree asks to be taken out of there. He teaches magic.*
+
+English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
+<!-- /illustration:bof2-almar-barose-in-memory-in-22379 -->
 
 - **1 HP:** a fallen hero has 1 HP again after leaving and joining the party. ちりょくのみ (WFruit) and ねこまたぎ (Bait) also help to get there.
 - **Few AP:** use up magic. リュウ (Ryu) only has to turn into a dragon.
@@ -962,6 +1026,22 @@ RRPG goes through the whole game in seven charts. These are the points that our 
 ## [22388] What each friend says about the head of the circus
 
 After the fight with 団長 (M-C-Tusk) the second member of the party speaks, first about him and then about アスパー (Spar), who opens the cage alone. [思想V](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99) has the Japanese lines of all seven. In short:
+
+<!-- illustration:bof2-journey-tusk-in-22388-japanese -->
+![The chief of the circus has turned into a monster. The name over the text is チーフ (chief), and he only roars.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173739.jpg)
+
+*The chief of the circus has turned into a monster. The name over the text is チーフ (chief), and he only roars.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
+<!-- /illustration:bof2-journey-tusk-in-22388-japanese -->
+
+<!-- illustration:bof2-journey-tusk-in-22388-english -->
+![The chief of the circus has turned into a monster in front of the cage of Spar.](https://lparchive.org/Breath-of-Fire-II/Update%2047/47-Breath_of_Fire_II_%28USA%29040.png)
+
+*The chief of the circus has turned into a monster in front of the cage of Spar.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2047/).
+<!-- /illustration:bof2-journey-tusk-in-22388-english -->
 
 | Friend | About 団長 (M-C-Tusk) | About アスパー (Spar) |
 | --- | --- | --- |

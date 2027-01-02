@@ -386,9 +386,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-platform -->
 
 <!-- illustration:bof3-journey-lift-leaves-japanese -->
-![The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) and ペコロス (Peco) in front. The text: "Attention... The train for Myria now leaves from platform 1..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848719)
+![The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) in front. リュウ (Ryu) and ペコロス (Peco) are almost hidden behind him. The text: "Attention... The train for Myria now leaves from platform 1..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848719)
 
-*The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) and ペコロス (Peco) in front. The text: "Attention... The train for Myria now leaves from platform 1..."*
+*The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) in front. リュウ (Ryu) and ペコロス (Peco) are almost hidden behind him. The text: "Attention... The train for Myria now leaves from platform 1..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-lift-leaves-japanese -->

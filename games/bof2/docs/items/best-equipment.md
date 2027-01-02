@@ -49,6 +49,22 @@ Which weapon and armor suits each character best at the end of the game, and wha
 
 The small island at the north edge of the map is the best place to gain levels in the middle of the game, but its monsters are too strong for plain attacks. The guide beats them like this:
 
+<!-- illustration:bof2-monster-50-008-in-21397-japanese -->
+![アトミックグミ (A.Sludge) on the island of giant monsters.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241014/20241014184059.jpg)
+
+*アトミックグミ (A.Sludge) on the island of giant monsters.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/14/185810).
+<!-- /illustration:bof2-monster-50-008-in-21397-japanese -->
+
+<!-- illustration:bof2-monster-50-008-in-21397-english -->
+![An A.Sludge on the island of giant monsters.](https://lparchive.org/Breath-of-Fire-II/Update%2050/8-Breath_of_Fire_II_%28USA%29007.png)
+
+*An A.Sludge on the island of giant monsters.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2050/).
+<!-- /illustration:bof2-monster-50-008-in-21397-english -->
+
 | Monster | Way |
 | --- | --- |
 | アトミックグミ (A.Sludge) | ワース always works. ワースリング (WorthRG) casts it when used as an item |

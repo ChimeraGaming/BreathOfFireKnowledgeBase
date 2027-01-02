@@ -354,12 +354,12 @@ pu2014 calls it a thing only for collectors. The playthrough points to the odd n
 
 ## [22337] The スターブリンガー and the hidden rooms
 
-In the 盗人の墓 the strange faces in the wall start fights, and now and then one of them gives the スターブリンガー.
+On the second floor down in the 盗人の墓 there are [faces in the floor](tips-and-secrets.md#22375). A fight on one of them has an effect, and a fight on a blue one now and then gives the スターブリンガー.
 
 <!-- illustration:bof2-side-star -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓. The text: "What luck! You have found the legendary weapon Starbringer!"](https://stat.ameba.jp/user_images/20141008/21/pu2014/be/ea/p/o0360024013091783915.png)
+![ニーナ (Nina) finds the legendary weapon スターブリンガー on the blue face in the floor of the 盗人の墓. The text: "What luck! You have found the legendary weapon Starbringer!"](https://stat.ameba.jp/user_images/20141008/21/pu2014/be/ea/p/o0360024013091783915.png)
 
-*ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓. The text: "What luck! You have found the legendary weapon Starbringer!"*
+*ニーナ (Nina) finds the legendary weapon スターブリンガー on the blue face in the floor of the 盗人の墓. The text: "What luck! You have found the legendary weapon Starbringer!"*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
 <!-- /illustration:bof2-side-star -->

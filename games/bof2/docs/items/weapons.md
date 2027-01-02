@@ -23,9 +23,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-17-30-in-21311-japanese -->
 
 <!-- illustration:bof2-gear-starbringer -->
-![リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155950.jpg)
+![リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) on the blue face in the floor of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155950.jpg)
 
-*リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"*
+*リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) on the blue face in the floor of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-gear-starbringer -->
@@ -49,7 +49,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 | エルモアのけん | ElmoreSD | 52 |  | 1,250 | Fire and holy. Defense, ACT, Wisdom, and Luck +2 | Ryu, Jean | Dropped by アンデッドシーフ |
 | こんごうのけん | BrassSD | 62 | 8,500 | 4,250 |  | Ryu | Shop in ガンツ (Guntz) |
 | バイガーソード | TigerSD | 63 |  | 7,000 | Defense +5. Used as an item it casts アプリフ (Cure 2) | Ryu | Prize for ビルメダル (Tolen) |
-| スターブリンガー | StarrSD | 68 |  | 5,000 | Holy | Ryu | Faces in the wall of 盗人の墓 (Thieves' Tomb) |
+| スターブリンガー | StarrSD | 68 |  | 5,000 | Holy | Ryu | [Blue faces](../playing/tips-and-secrets.md#22375) in the floor of 盗人の墓 (Thieves' Tomb) |
 | あしゅらのけん | GoblinSD | 68 |  | 3,850 |  | Ryu | Found in 天の塔 (Sky Tower) |
 | ダマカスブレイド | DamageSD | 82 | 12,000 | 6,000 |  | Ryu | Shop in 一軒家 (lone house on the island east of Evrai) |
 | クレセントソード | CrsntSD | 84 |  | 7,250 |  | Ryu, Jean | Found in 無限の塔 (Infinity, upper part) |

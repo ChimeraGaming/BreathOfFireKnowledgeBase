@@ -820,6 +820,22 @@ Source: [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.boss.htm). The site
 
 ## [31429] Strong enemies in 古の都
 
+<!-- illustration:bof3-journey-lift-leaves-in-31429-japanese -->
+![The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) in front. リュウ (Ryu) and ペコロス (Peco) are almost hidden behind him. The text: "Attention... The train for Myria now leaves from platform 1..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848719)
+
+*The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) in front. リュウ (Ryu) and ペコロス (Peco) are almost hidden behind him. The text: "Attention... The train for Myria now leaves from platform 1..."*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
+<!-- /illustration:bof3-journey-lift-leaves-in-31429-japanese -->
+
+<!-- illustration:bof3-journey-lift-leaves-in-31429-english -->
+![The lift for Myria leaves Platform 1 in Caer Xhan with Rei and Momo in front.](https://lparchive.org/Breath-of-Fire-III/Update%2021/90-SLUS_004.22_03022013_164113_0137.png)
+
+*The lift for Myria leaves Platform 1 in Caer Xhan with Rei and Momo in front.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/).
+<!-- /illustration:bof3-journey-lift-leaves-in-31429-english -->
+
 | Enemy | Weak point | What to know |
 | --- | --- | --- |
 | ガードソウル | | Attacks barely work at first. After one spell of an element it has no defense against that element. |

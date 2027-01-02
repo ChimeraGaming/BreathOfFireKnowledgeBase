@@ -185,6 +185,22 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 チャムむら (Carmen) sells the most expensive weapons and armor.
 
+<!-- illustration:bof1-journey-gustmap-in-11372-japanese -->
+![シャイアン (Shin), ニーナ (Nina), リュウ (Ryu) and ビルダー (Ox) come to 風の村 (Gust) between the cliffs.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/45ab391d62e37f750f5186c2e9a24c0f.png)
+
+*シャイアン (Shin), ニーナ (Nina), リュウ (Ryu) and ビルダー (Ox) come to 風の村 (Gust) between the cliffs.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
+<!-- /illustration:bof1-journey-gustmap-in-11372-japanese -->
+
+<!-- illustration:bof1-journey-gustmap-in-11372-english -->
+![Shin, Nina, Ryu and Bleu come to Gust between the cliffs.](https://lparchive.org/Breath-of-Fire/Update%2027/10-008.png)
+
+*Shin, Nina, Ryu and Bleu come to Gust between the cliffs.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2027/).
+<!-- /illustration:bof1-journey-gustmap-in-11372-english -->
+
 ### かぜのむら (Gust)
 
 | Shop | Price | Goods |

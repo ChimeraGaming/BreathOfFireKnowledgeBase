@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.252 - 2027-01-02
+
+- Added 43 pictures to 27 sections that had none: the town shops of Breath of Fire IV, tips of Breath of Fire II, and item and enemy pages of Breath of Fire, II and III.
+- Corrected where the スターブリンガー (StarrSD) of Breath of Fire II is found: on the blue faces in the floor of 盗人の墓 (Thieves' Tomb), not in the wall.
+
 ## 0.3.251 - 2027-01-02
 
 - Added 77 scenes, each in Japanese and in English, to the walkthrough pages of Breath of Fire III, IV and V, which had no pictures. Every chapter now also links to its story scenes.

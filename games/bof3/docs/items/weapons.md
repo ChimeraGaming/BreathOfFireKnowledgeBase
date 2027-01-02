@@ -139,6 +139,14 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 
 Staffs are for ニーナ (Nina).
 
+<!-- illustration:bof3-art-item-ruby-scepter-in-31352 -->
+![ルビーセプター (Ruby Scepter): a long golden staff with a red stone between white feathers.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Ruby-Scepter-Artwork.png)
+
+*ルビーセプター (Ruby Scepter): a long golden staff with a red stone between white feathers.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-item-ruby-scepter-in-31352 -->
+
 | Japanese | English | Attack | Wt | Buy | Sell | Effect | Where |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | とがったえだ | PointedStick | 1 | 1 | 10 | 5 |  | Shops: Faerie Village |

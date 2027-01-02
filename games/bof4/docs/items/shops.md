@@ -14,6 +14,30 @@ Contents: [サライの町](#41451), [チャンバ](#41452), [キリア村](#414
 
 What the shops in サライの町 (Sarai) sell.
 
+<!-- illustration:bof4-journey-sarai-in-41451-japanese -->
+![ニーナ (Nina) tells リュウ (Ryu) that this is サライの町 (Sarai).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKKfv864QWBnTXe32kXYqj64y2lYEDcBGSowfyX7PwJHAXr1GIB8JXbPMDLXscRfVtCF8Fi2DtQcANHGpuA-ipwJA9-Diy8huSGxBT-mmlYcn53Mw-EnBuiDiJtoAP5ldb9GcLeQYUpR-c/s640/BoF4-014.jpg)
+
+*ニーナ (Nina) tells リュウ (Ryu) that this is サライの町 (Sarai).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-journey-sarai-in-41451-japanese -->
+
+<!-- illustration:bof4-journey-sarai-in-41451-english -->
+![Nina tells Ryu that this is Sarai.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/29-Breath_of_Fire_IV_00258.jpg)
+
+*Nina tells Ryu that this is Sarai.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-journey-sarai-in-41451-english -->
+
+<!-- illustration:bof4-steam-sarai-in-41451 -->
+![Ryu and Nina stand between a market stall and a pack bird in the desert town of Sarai.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/11779a3d2ef4125a80d140151250eece34f5838c/ss_11779a3d2ef4125a80d140151250eece34f5838c.1920x1080.jpg)
+
+*Ryu and Nina stand between a market stall and a pack bird in the desert town of Sarai.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-sarai-in-41451 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | トネリコの杖 | Sage's Staff | 230 |
@@ -34,6 +58,14 @@ What the shops in サライの町 (Sarai) sell.
 
 What the shops in チャンバ (Chamba) sell.
 
+<!-- illustration:bof4-nk-chamba-roofs-in-41452 -->
+![ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) stand on the roofs of チャンバ (Chamba), where planks lead over the dark fog of the hex.](https://assets.st-note.com/img/1744749852-YnMoSsIyv4b5leqra7XAgOPK.jpg)
+
+*ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) stand on the roofs of チャンバ (Chamba), where planks lead over the dark fog of the hex.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-chamba-roofs-in-41452 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | ボウイナイフ | Bowie Knife | 150 |
@@ -49,6 +81,14 @@ What the shops in チャンバ (Chamba) sell.
 
 What the shops in キリア村 (Kyria) sell.
 
+<!-- illustration:bof4-mini-parrot-in-41453 -->
+![The parrot in the house of the mayor in キリア村 (Kyria) asks マスター (Ershin) and リュウ (Ryu) whether they are playing or not.](https://lparchive.org/Breath-of-Fire-IV/Update%2011/39-Breath_of_Fire_IV_00591.jpg)
+
+*The parrot in the house of the mayor in キリア村 (Kyria) asks マスター (Ershin) and リュウ (Ryu) whether they are playing or not.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2011/).
+<!-- /illustration:bof4-mini-parrot-in-41453 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | ショートソード | Short Sword | 480 |
@@ -63,6 +103,22 @@ What the shops in キリア村 (Kyria) sell.
 ## [41454] セネスタ (Synesta)
 
 What the shops in セネスタ (Synesta) sell.
+
+<!-- illustration:bof4-journey-synesta-in-41454-japanese -->
+![クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu). The text: "So this is... Synesta..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3gA3neR8JsLN1kNOuOSjyYuKVbGp8BOPdQmzzuMEeydSNDHuK6XdWcF9tS643G9_iJOPUYEraiR990smEzEFesLSC0qNz4RC10AWASqLcvofBZkxUw3worrkARfybfgKnSwN12sOG_fqA/s800/BoF4-030.jpg)
+
+*クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu). The text: "So this is... Synesta..."*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
+<!-- /illustration:bof4-journey-synesta-in-41454-japanese -->
+
+<!-- illustration:bof4-journey-synesta-in-41454-english -->
+![Cray looks at Synesta after he has climbed out of the well with Nina and Ryu.](https://lparchive.org/Breath-of-Fire-IV/Update%2013/16-Breath_of_Fire_IV_00680.jpg)
+
+*Cray looks at Synesta after he has climbed out of the well with Nina and Ryu.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
+<!-- /illustration:bof4-journey-synesta-in-41454-english -->
 
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
@@ -87,6 +143,14 @@ What the shops in セネスタ (Synesta) sell.
 
 What the shops in ハシビトの町 (Kyoin) sell.
 
+<!-- illustration:bof4-steam-kyoin-dock-in-41455 -->
+![Ryu, Nina and Cray stand on the dock at Kyoin above a sandflier.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/cceb8219b02a2c9510e36d42545f05bba6238512/ss_cceb8219b02a2c9510e36d42545f05bba6238512.1920x1080.jpg)
+
+*Ryu, Nina and Cray stand on the dock at Kyoin above a sandflier.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-kyoin-dock-in-41455 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | ガラスのドミノ | Glass Domino | 220 |
@@ -109,6 +173,14 @@ What the shops in ハシビトの町 (Kyoin) sell.
 ## [41456] アスタナ (Astana)
 
 The goods change in the last chapter.
+
+<!-- illustration:bof4-play-manillo-astana-in-41456 -->
+![The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/28-Breath_of_Fire_IV_02562.jpg)
+
+*The Manillo shop in Astana asks for a Whale, two Sturgeon and two Barandy for the Culverin, a gun.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+<!-- /illustration:bof4-play-manillo-astana-in-41456 -->
 
 | Shop | Japanese | English | Zenny | When |
 | --- | --- | --- | --- | --- |
@@ -140,6 +212,22 @@ The goods change in the last chapter.
 
 What the shops in ルディア (Ludia) sell.
 
+<!-- illustration:bof4-journey-scias-joins-in-41457-japanese -->
+![サイアス (Scias) asks ニーナ (Nina) and リュウ (Ryu) where they are going and says he will come, in ルディア (Ludia).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjav48hIKPMT3tC3wAzcVQkD6hRDOl9Cli0lmS2vwoMAZmIdmGWELD8CzY5rC9mi8NHVeVjMPClne20Ix6jVdgpOswta9yIEaoAjSilZ68wG7ZXSESKoAwZGqJcMpxeMHXD4lovhIIk5fDe/s800/BoF4-048.jpg)
+
+*サイアス (Scias) asks ニーナ (Nina) and リュウ (Ryu) where they are going and says he will come, in ルディア (Ludia).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
+<!-- /illustration:bof4-journey-scias-joins-in-41457-japanese -->
+
+<!-- illustration:bof4-journey-scias-joins-in-41457-english -->
+![Nina introduces Scias to Ryu in a room in Ludia. Ershin is in the room too.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/51-Breath_of_Fire_IV_00883.jpg)
+
+*Nina introduces Scias to Ryu in a room in Ludia. Ershin is in the room too.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2016/).
+<!-- /illustration:bof4-journey-scias-joins-in-41457-english -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | カッツバルケル | Katzbalger | 1,800 |
@@ -155,6 +243,22 @@ What the shops in ルディア (Ludia) sell.
 
 What the shops in フーレンの里 (Worent) sell.
 
+<!-- illustration:bof4-journey-whelk-in-41458-japanese -->
+![リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) may use the オーム (whelk) in フーレンの里 (Worent). A horse stands by the fence. The text: "You may use the whelk..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS_hAEsFYWcQww4Berol9lXBEbYXZZYkACq0YZ0PRu3Oz6EBNfc7gy3Wefc74Yjs0EepuSgtS6oIAtiZmPmUJwnliIM96Ck-6ziS7TQDEf5ecb4rSG7NDbLguAKabSQZqutOe15Rf-CtVA/s800/BoF4-055.jpg)
+
+*リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) may use the オーム (whelk) in フーレンの里 (Worent). A horse stands by the fence. The text: "You may use the whelk..."*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
+<!-- /illustration:bof4-journey-whelk-in-41458-japanese -->
+
+<!-- illustration:bof4-journey-whelk-in-41458-english -->
+![The whelk takes a liking to Ryu in Worent. Nina, Ershin and a horse stand nearby.](https://lparchive.org/Breath-of-Fire-IV/Update%2018/36-Breath_of_Fire_IV_00987.jpg)
+
+*The whelk takes a liking to Ryu in Worent. Nina, Ershin and a horse stand nearby.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2018/).
+<!-- /illustration:bof4-journey-whelk-in-41458-english -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | カッツバルケル | Katzbalger | 1,800 |
@@ -169,6 +273,14 @@ What the shops in フーレンの里 (Worent) sell.
 ## [41459] ウインディア (Wyndia)
 
 What the shops in ウインディア (Wyndia) sell.
+
+<!-- illustration:bof4-rpgfan-tower-compass-in-41459 -->
+![Cray, Ryu and Nina stand on the castle ramparts at Wyndia, beside the sails of a windmill. The compass is marked 90°.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0241.jpg)
+
+*Cray, Ryu and Nina stand on the castle ramparts at Wyndia, beside the sails of a windmill. The compass is marked 90°.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 22 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
+<!-- /illustration:bof4-rpgfan-tower-compass-in-41459 -->
 
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
@@ -218,6 +330,14 @@ Pictures from playthrough part [25](https://lparchive.org/Breath-of-Fire-IV/Upda
 
 What the shops in シェド (Shyde) sell.
 
+<!-- illustration:bof4-nk-manillo-shyde-in-41461 -->
+![マニーロ (Manillo) greets クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) at the edge of the sand in シェド (Shyde). The choices are to trade fish, to exchange cards for prizes, or to stop.](https://assets.st-note.com/img/1744841964-JeCA9oKUGXQ18rRmIDi6v5tH.jpg?width=800)
+
+*マニーロ (Manillo) greets クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) at the edge of the sand in シェド (Shyde). The choices are to trade fish, to exchange cards for prizes, or to stop.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-manillo-shyde-in-41461 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | キュイラス | Cuirass | 840 |
@@ -242,6 +362,22 @@ What the shops in シェド (Shyde) sell.
 
 What the shops in シューク (Shikk) sell.
 
+<!-- illustration:bof4-journey-no-women-in-41462-japanese -->
+![A sailor in シューク (Shikk) says that women must not be taken aboard.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ70zNj6ny-k9S32a0s3reBnhuj2OVEJkpfHCZhWSlkMSECjhhmP2rDUAPiU7JX6DqXTdc3DVAiHCha-nLIe1WBD4bCm6oALuBELj1y4VrxHEhs646cd7qFhzVOXKZrC0aKED_TKnc1kQo/s800/BoF4-102.jpg)
+
+*A sailor in シューク (Shikk) says that women must not be taken aboard.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19). [Source](https://sol-rappy.blogspot.com/2016/06/4-19.html).
+<!-- /illustration:bof4-journey-no-women-in-41462-japanese -->
+
+<!-- illustration:bof4-journey-no-women-in-41462-english -->
+![A sailor in Shikk tells Ryu, Nina, Ursula and Cray to wait a minute.](https://lparchive.org/Breath-of-Fire-IV/Update%2035/39-Breath_of_Fire_IV_01853.jpg)
+
+*A sailor in Shikk tells Ryu, Nina, Ursula and Cray to wait a minute.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- /illustration:bof4-journey-no-women-in-41462-english -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | クレイモア | Claymore | 5,200 |
@@ -256,6 +392,14 @@ What the shops in シューク (Shikk) sell.
 ## [41463] リプ (Lyp)
 
 What the shops in リプ (Lyp) sell.
+
+<!-- illustration:bof4-rods-47-58-in-41463 -->
+![The Manillo shop in Lyp asks for 2 Salmon, 2 Dorado and 2 MartianSquid for the Angling Rod.](https://lparchive.org/Breath-of-Fire-IV/Update%2047/52-Breath_of_Fire_IV_02530.jpg)
+
+*The Manillo shop in Lyp asks for 2 Salmon, 2 Dorado and 2 MartianSquid for the Angling Rod.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
+<!-- /illustration:bof4-rods-47-58-in-41463 -->
 
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
@@ -295,6 +439,14 @@ What the shops in コウシア村 (Koshka) sell.
 
 What the shops in チクア村 (Chiqua) sell.
 
+<!-- illustration:bof4-play-silver-ball-in-41465 -->
+![Fu Chuman in Chiqua has traded the Silver Ball for the Copper Ball.](https://lparchive.org/Breath-of-Fire-IV/Update%2044/50-Breath_of_Fire_IV_02374.jpg)
+
+*Fu Chuman in Chiqua has traded the Silver Ball for the Copper Ball.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2044/).
+<!-- /illustration:bof4-play-silver-ball-in-41465 -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | フェザーソード | FeatherSword | 9,600 |
@@ -332,6 +484,22 @@ What the shops in パウク村 (Pauk) sell.
 
 What the shops in 帝都 (Chedo) sell.
 
+<!-- illustration:bof4-journey-rhun-in-41467-japanese -->
+![The wounded general tells アースラ (Ursula) that he is all right. リュウ (Ryu), ニーナ (Nina), マスター (Ershin), サイアス (Scias) and クレイ (Cray) stand around him.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/09/9f/j/o1080081015310856449.jpg?caw=800)
+
+*The wounded general tells アースラ (Ursula) that he is all right. リュウ (Ryu), ニーナ (Nina), マスター (Ershin), サイアス (Scias) and クレイ (Cray) stand around him.*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-journey-rhun-in-41467-japanese -->
+
+<!-- illustration:bof4-journey-rhun-in-41467-english -->
+![The wounded General Rhun talks to Ursula, Ryu, Nina, Ershin, Scias and Cray in the ruins of Chedo.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/52-Breath_of_Fire_IV_02584.jpg)
+
+*The wounded General Rhun talks to Ursula, Ryu, Nina, Ershin, Scias and Cray in the ruins of Chedo.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
+<!-- /illustration:bof4-journey-rhun-in-41467-english -->
+
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
 | Arms | バルバロッサ | Barbarossa | 18,000 |
@@ -354,6 +522,14 @@ What the shops in 帝都 (Chedo) sell.
 ## [41468] 妖精村 (Faerie Village)
 
 The faeries open an arms shop and an item shop. What they sell depends on [the nature of the faeries](../fairy-village/running.md#41846) who work there.
+
+<!-- illustration:bof4-gear-shamans-ring-in-41468 -->
+![シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.](https://lparchive.org/Breath-of-Fire-IV/Update%2047/26-Breath_of_Fire_IV_02506.jpg)
+
+*シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
+<!-- /illustration:bof4-gear-shamans-ring-in-41468 -->
 
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
