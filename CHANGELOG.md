@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.260 - 2027-01-02
+
+- Added a page to Breath of Fire I on who should fight which boss, what to wear in the last dungeons and which things to use in battle, and the Japanese guide of 表裏一体 as a resource.
+
 ## 0.3.259 - 2027-01-02
 
 - Added 45 pictures to 26 sections of Breath of Fire I, II, III and IV that had none: equipment, magic, tips, fishing, faeries and bosses.

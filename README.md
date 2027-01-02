@@ -852,6 +852,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ゲームの里 (Game no Sato) | [ブレスオブファイア2 使命の子 / 攻略 (tips and leveling places)](https://gesato.com/sfc/bof2/kouryaku.html) |
 | スターメイカー / character-making.com (site); individual article byline not established; Capcom (game publisher) | [Character-creation option report](https://www.character-making.com/article/bof6/) |
 | スバル (site maintainer); 表裏一体 (guide publication) | [表裏一体: Breath of Fire fishing reference](https://omoteura.com/breath-of-fire/fishing.html) |
+| スバル (表裏一体) | [ブレスオブファイア 竜の戦士攻略](https://omoteura.com/breath-of-fire/) |
 | ッォｎ | [【10.1】妖精の村　発展の軌跡](https://ameblo.jp/tulonnote/entry-12593167115.html) |
 | ッォｎ (blog author); ッォｎのドラグニール手記 | [【10.1】妖精の村　発展の軌跡](https://ameblo.jp/tulonnote/entry-12593167115.html), [FISHING MODE](https://ameblo.jp/tulonnote/entry-12593173274.html), [【20】女神狩り　Lv.60・70・80・90・99](https://ameblo.jp/tulonnote/entry-12593175109.html), [拘り育成の注意点【共通】](https://ameblo.jp/tulonnote/entry-12593172737.html), [【4】闘都へ連れていかれ～釣り場４まで最大ポイント達成](https://ameblo.jp/tulonnote/entry-12593165198.html), [【18.1】レアアイテム拾得　完](https://ameblo.jp/tulonnote/entry-12593173090.html), [【18】２大モンスター・サンプルなぎ倒し](https://ameblo.jp/tulonnote/entry-12593172385.html) |
 | ネオン; 電撃オンライン | [SFC『ブレス オブ ファイア 竜の戦士』30周年。主人公の変身能力が光るカプコン初の本格RPG！](https://dengekionline.com/articles/178864/) |

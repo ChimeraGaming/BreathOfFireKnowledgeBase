@@ -192067,5 +192067,174 @@
       "Cray"
     ],
     "language": "none"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-e-60-in-11336",
+    "file": "games/bof1/docs/items/best-equipment.md",
+    "section": "11336",
+    "title": "カイザードラゴン (Rudra) against ジュダス (Jade)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/ad/1c/j/o1080074315711956612.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949985136.html",
+    "width": 1080,
+    "height": 743,
+    "alt": "リュウ (Ryu) as カイザードラゴン (Rudra) fights ジュダス (Jade) in 浮遊要塞 (Obelisk), with ディース (Bleu), ニーナ (Nina) and the fused ダンク (Karn). This player found him the hardest boss of the game.",
+    "caption": "リュウ (Ryu) as カイザードラゴン (Rudra) fights ジュダス (Jade) in 浮遊要塞 (Obelisk), with ディース (Bleu), ニーナ (Nina) and the fused ダンク (Karn). This player found him the hardest boss of the game.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ジュダス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-journey-dragonsh-in-11337-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/best-equipment.md",
+    "section": "11337",
+    "title": "ドラゴンシールド",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/8ea9067a83730eb52db3cae82e7750bc.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55504/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.",
+    "caption": "Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ドラゴンシールド",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-dragonsh-in-11337-english"
+  },
+  {
+    "id": "bof1-journey-dragonsh-in-11337-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/best-equipment.md",
+    "section": "11337",
+    "title": "DragonSH",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2039/55-043.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fishes the DragonSH out of the well west of Gust.",
+    "caption": "Ryu fishes the DragonSH out of the well west of Gust.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "DragonSH",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-dragonsh-in-11337-english"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-planet0-z6-5-in-11338",
+    "file": "games/bof1/docs/items/best-equipment.md",
+    "section": "11338",
+    "title": "だいちのかぎ (E.Key) against てしたムゾー (Mortea)",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/bof1-06-battle-muzo2.webp",
+    "sourcePage": "https://planet0.website/game-diary/breath-of-fire-play6/",
+    "width": 1280,
+    "height": 720,
+    "alt": "The だいちのかぎ (E.Key) does 30 damage to てしたムゾー (Mortea) in カーマの塔 (Karma). One of the soldiers with ニーナ (Nina) is down.",
+    "caption": "The だいちのかぎ (E.Key) does 30 damage to てしたムゾー (Mortea) in カーマの塔 (Karma). One of the soldiers with ニーナ (Nina) is down.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】).",
+    "topics": [
+      "bosses",
+      "items"
+    ],
+    "subjects": [
+      "てしたムゾー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-poppo-52875-19-in-11339-japanese",
+    "file": "games/bof1/docs/items/best-equipment.md",
+    "section": "11339",
+    "title": "The dresser in the inn of ナナイ王国 (Nanai)",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/17d907b3366d978ba93ee1417de67215.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52875/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) searches the dresser in the inn of ナナイ王国 (Nanai), which holds the ぶしんのたましい (S.Ptn).",
+    "caption": "リュウ (Ryu) searches the dresser in the inn of ナナイ王国 (Nanai), which holds the ぶしんのたましい (S.Ptn).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2).",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "ぶしんのたましい"
+    ],
+    "language": "japanese",
+    "scene": "bof1-poppo-52875-19-in-11339-english"
+  },
+  {
+    "id": "bof1-poppo-52875-19-in-11339-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/best-equipment.md",
+    "section": "11339",
+    "title": "S.Ptn",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2003/8-006.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2003/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu takes the S.Ptn from the dresser in the inn of Nanai, where nobody is left.",
+    "caption": "Ryu takes the S.Ptn from the dresser in the inn of Nanai, where nobody is left.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "S.Ptn"
+    ],
+    "language": "english",
+    "scene": "bof1-poppo-52875-19-in-11339-english"
   }
 ]

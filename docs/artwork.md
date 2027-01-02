@@ -6670,6 +6670,12 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: Shaman's Ring in the faerie shop | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/) |
 | Breath of Fire IV: Steal from Stoll | English text, Steam version of 2026 | Capcom (game imagery); Vanacutt (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3778392504) |
 | Breath of Fire IV: Raft minigame | Official Windows version on Steam | Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/) |
+| Breath of Fire I: カイザードラゴン (Rudra) against ジュダス (Jade) | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html) |
+| Breath of Fire I: ドラゴンシールド | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/) |
+| Breath of Fire I: DragonSH | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/) |
+| Breath of Fire I: だいちのかぎ (E.Key) against てしたムゾー (Mortea) | Japanese version on Nintendo Switch | Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/) |
+| Breath of Fire I: The dresser in the inn of ナナイ王国 (Nanai) | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/) |
+| Breath of Fire I: S.Ptn | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/) |
 <!-- illustrations:end -->
 
 ## Record details

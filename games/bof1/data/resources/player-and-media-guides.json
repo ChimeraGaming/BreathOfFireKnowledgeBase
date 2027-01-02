@@ -3555,5 +3555,37 @@
     "evidence": [
       "https://way78.com/gba/2001/bof1/compare.html"
     ]
+  },
+  {
+    "id": "bof1-omoteura-guide",
+    "name": "ブレスオブファイア 竜の戦士攻略",
+    "author": "スバル (表裏一体)",
+    "originalUrl": "https://omoteura.com/breath-of-fire/",
+    "canonicalUrl": "https://omoteura.com/breath-of-fire/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom, Game Boy Advance"
+    ],
+    "description": "A full Japanese guide with a chart of the story in eleven parts, bosses, characters, equipment, treasure, side events, endings, map data, and advice on party, money and levels.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The site keeps the rights to its text and pictures. Links are allowed.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://omoteura.com/breath-of-fire/",
+    "limitations": [
+      "In Japanese.",
+      "The site keeps the rights to its text and pictures and allows links.",
+      "The pages on advice were read in full, the others only in part."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://omoteura.com/breath-of-fire/"
+    ]
   }
 ]

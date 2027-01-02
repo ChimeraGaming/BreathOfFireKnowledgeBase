@@ -112,6 +112,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Walkthrough](playing/walkthrough.md) | The way through the whole game in order |
 | [The eight heroes](playing/heroes.md) | What each hero can do on the map and in battle, with the best equipment |
 | [Tips and secrets](playing/tips-and-secrets.md) | The rules of battle, useful tricks, Chun-Li in Bleak and other secrets |
+| [Party and equipment for the bosses](items/best-equipment.md) | Who should fight when, what to wear at the end, and things to use in battle |
 | [Items that run out](items/limited.md) | What exists only once or is sold only for a time |
 | [Unused items](items/unused.md) | 75 items that are in the data but not in the game |
 | [Dungeon maps with every chest](maps/dungeons.md) | 41 floor maps from カンタベル城 (Camlon Castle) to the 岩の巨人 (Stone Robot), with the treasure in both languages |
