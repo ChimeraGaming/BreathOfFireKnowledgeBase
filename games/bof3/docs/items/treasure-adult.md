@@ -322,9 +322,9 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_�
 In the Desert of Death the way is counted in nights.
 
 <!-- illustration:bof3-journey-platform-in-31397-japanese -->
-![At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713)
+![At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits. The text: "Only platform 1 for Orbital Station Myria can be used. Is that all right?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713)
 
-*At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.*
+*At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits. The text: "Only platform 1 for Orbital Station Myria can be used. Is that all right?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-platform-in-31397-japanese -->
@@ -472,9 +472,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 The dream world comes between Eden and the rooms below Station Myria.
 
 <!-- illustration:bof3-journey-card-a-in-31399-japanese -->
-![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
+![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him. The text: "It reads Card Key A. It seems to be an important key..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
 
-*In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.*
+*In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him. The text: "It reads Card Key A. It seems to be an important key..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
 <!-- /illustration:bof3-journey-card-a-in-31399-japanese -->

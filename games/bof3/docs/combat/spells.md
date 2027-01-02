@@ -29,9 +29,9 @@ Contents: [attack](#31209), [healing](#31219), [support](#31239).
 ニーナ (Nina) has most of these, and ガーランド (Garr) has the fire.
 
 <!-- illustration:bof3-gap-l10-14-japanese -->
-![The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503)
+![The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ. The line at the top says that the breath hits all enemies and that its damage depends on the HP left.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503)
 
-*The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.*
+*The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ. The line at the top says that the breath hits all enemies and that its damage depends on the HP left.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
 <!-- /illustration:bof3-gap-l10-14-japanese -->
@@ -133,9 +133,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-gear-ryu-vigor -->
 
 <!-- illustration:bof3-gap-l10-14-in-31219-japanese -->
-![The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503)
+![The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ. The line at the top says that the breath hits all enemies and that its damage depends on the HP left.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235503)
 
-*The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ.*
+*The skills of リュウ (Ryu) as a dragon against ドラゴンゾンビ (Dragon Zombie): ドラゴンブレス, かみつき, ファイアブレス, ファイアクロー, パドラーマ, ヤクリフ and トプリフ. The line at the top says that the breath hits all enemies and that its damage depends on the HP left.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
 <!-- /illustration:bof3-gap-l10-14-in-31219-japanese -->

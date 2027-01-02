@@ -253,9 +253,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-boss-19-92 -->
 
 <!-- illustration:bof5-boss-deamoned-meets-japanese -->
-![デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg)
+![デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne). The text: "I, Deamoned, who am a Regent, in person!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg)
 
-*デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).*
+*デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne). The text: "I, Deamoned, who am a Regent, in person!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13). [Source](https://sol-rappy.blogspot.com/2015/08/5-13.html).
 <!-- /illustration:bof5-boss-deamoned-meets-japanese -->

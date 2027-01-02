@@ -140,9 +140,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-honey-opens -->
 
 <!-- illustration:bof3-journey-servant-japanese -->
-![A servant of the goddess welcomes the party at the bottom of the station.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181352)
+![A servant of the goddess welcomes the party at the bottom of the station. The text: "Welcome, everyone. We are the ones who serve the goddess..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181352)
 
-*A servant of the goddess welcomes the party at the bottom of the station.*
+*A servant of the goddess welcomes the party at the bottom of the station. The text: "Welcome, everyone. We are the ones who serve the goddess..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
 <!-- /illustration:bof3-journey-servant-japanese -->
@@ -320,9 +320,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-the-choice -->
 
 <!-- illustration:bof3-journey-not-himself-japanese -->
-![リュウ (Ryu) feels that he would no longer be himself without his power. ミリア (Myria) waits beside him.](https://assets.st-note.com/img/1771827553-oZr8NOtuabRh5k2gnCUsiXvI.png?width=1200)
+![リュウ (Ryu) feels that he would no longer be himself without his power. ミリア (Myria) waits beside him. The text: "I had felt that I would no longer be myself..."](https://assets.st-note.com/img/1771827553-oZr8NOtuabRh5k2gnCUsiXvI.png?width=1200)
 
-*リュウ (Ryu) feels that he would no longer be himself without his power. ミリア (Myria) waits beside him.*
+*リュウ (Ryu) feels that he would no longer be himself without his power. ミリア (Myria) waits beside him. The text: "I had felt that I would no longer be myself..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-not-himself-japanese -->
@@ -502,9 +502,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-fin -->
 
 <!-- illustration:bof3-chihaya-b0-japanese -->
-![After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/4b/cd/j/o1080081014967706845.jpg)
+![After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes. The text: "Which file will you load?"](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/4b/cd/j/o1080081014967706845.jpg)
 
-*After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes.*
+*After the ending the save file is marked CLEAR. This player finished at level 35 after 37 hours and 5 minutes. The text: "Which file will you load?"*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b0-japanese -->

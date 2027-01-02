@@ -141,9 +141,9 @@ Japanese picture from たびのきろく on the series site, published October 2
 Nina decides to free クレイ (Cray) from ルディア城 (Castle Ludia). [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof4-memory-rescue -->
-![クレイ (Cray) is surprised to see Nina and Ryu on the balcony of ルディア城 at night.](https://dengekionline.com/elem/000/001/141/1141730/bof_014_cs1w1_700x525.jpg)
+![クレイ (Cray) is surprised to see Nina and Ryu on the balcony of ルディア城 at night. The text: "Nina...!? Wh... why have you come here?"](https://dengekionline.com/elem/000/001/141/1141730/bof_014_cs1w1_700x525.jpg)
 
-*クレイ (Cray) is surprised to see Nina and Ryu on the balcony of ルディア城 at night.*
+*クレイ (Cray) is surprised to see Nina and Ryu on the balcony of ルディア城 at night. The text: "Nina...!? Wh... why have you come here?"*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof4-memory-rescue -->

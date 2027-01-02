@@ -49,9 +49,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-card-b -->
 
 <!-- illustration:bof3-journey-plant-japanese -->
-![A strange plant attacks リュウ (Ryu) at the 高空ステーション・ミリア (Orbital Station Myria). レイ (Rei) and ニーナ (Nina) stand behind him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848728)
+![A strange plant attacks リュウ (Ryu) at the 高空ステーション・ミリア (Orbital Station Myria). レイ (Rei) and ニーナ (Nina) stand behind him. The text: "Ryu was attacked by a strange plant and took damage."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848728)
 
-*A strange plant attacks リュウ (Ryu) at the 高空ステーション・ミリア (Orbital Station Myria). レイ (Rei) and ニーナ (Nina) stand behind him.*
+*A strange plant attacks リュウ (Ryu) at the 高空ステーション・ミリア (Orbital Station Myria). レイ (Rei) and ニーナ (Nina) stand behind him. The text: "Ryu was attacked by a strange plant and took damage."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-plant-japanese -->
@@ -87,9 +87,9 @@ The first card lies beside ヘテロキメラ (Chimera), which sleeps in gas unt
 Behind the plants is エデン (Eden), a garden under a roof.
 
 <!-- illustration:bof3-journey-eden-japanese -->
-![レイ (Rei), リュウ (Ryu) and モモ (Momo) come up into エデン (Eden), a green garden inside the station.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848751)
+![レイ (Rei), リュウ (Ryu) and モモ (Momo) come up into エデン (Eden), a green garden inside the station. The text: "Am-a-zing!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848751)
 
-*レイ (Rei), リュウ (Ryu) and モモ (Momo) come up into エデン (Eden), a green garden inside the station.*
+*レイ (Rei), リュウ (Ryu) and モモ (Momo) come up into エデン (Eden), a green garden inside the station. The text: "Am-a-zing!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-eden-japanese -->
@@ -103,9 +103,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-eden -->
 
 <!-- illustration:bof3-journey-stranger-japanese -->
-![In エデン (Eden), ティーポ (Teepo), now with long hair, has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848757)
+![In エデン (Eden), ティーポ (Teepo), now with long hair, has expected リュウ (Ryu), モモ (Momo) and レイ (Rei). The text: "...That you have come this far... Should I say that it is just like the Brood?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848757)
 
-*In エデン (Eden), ティーポ (Teepo), now with long hair, has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).*
+*In エデン (Eden), ティーポ (Teepo), now with long hair, has expected リュウ (Ryu), モモ (Momo) and レイ (Rei). The text: "...That you have come this far... Should I say that it is just like the Brood?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-stranger-japanese -->
@@ -119,9 +119,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-stranger -->
 
 <!-- illustration:bof3-journey-is-it-teepo-japanese -->
-![レイ (Rei) recognizes ティーポ (Teepo), whom he thought dead. リュウ (Ryu) and モモ (Momo) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848763)
+![レイ (Rei) recognizes ティーポ (Teepo), whom he thought dead. リュウ (Ryu) and モモ (Momo) stand beside him. The text: "Are you not... Teepo!?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848763)
 
-*レイ (Rei) recognizes ティーポ (Teepo), whom he thought dead. リュウ (Ryu) and モモ (Momo) stand beside him.*
+*レイ (Rei) recognizes ティーポ (Teepo), whom he thought dead. リュウ (Ryu) and モモ (Momo) stand beside him. The text: "Are you not... Teepo!?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-is-it-teepo-japanese -->
@@ -135,9 +135,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-is-it-teepo -->
 
 <!-- illustration:bof3-journey-teepo-dragon-japanese -->
-![ティーポ (Teepo) remembers how he found himself in the body of a small dragon.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848768)
+![ティーポ (Teepo) remembers how he found himself in the body of a small dragon. The text: "Whoa, what is this? M-my body...!?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848768)
 
-*ティーポ (Teepo) remembers how he found himself in the body of a small dragon.*
+*ティーポ (Teepo) remembers how he found himself in the body of a small dragon. The text: "Whoa, what is this? M-my body...!?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-teepo-dragon-japanese -->
@@ -237,9 +237,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-two-ryus -->
 
 <!-- illustration:bof3-journey-teepo-surprised-japanese -->
-![ティーポ (Teepo) did not expect that the great wise tree is among the companions of リュウ (Ryu).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848802)
+![ティーポ (Teepo) did not expect that the great wise tree is among the companions of リュウ (Ryu). The text: "I did not expect that even Yggdrasil is among your friends..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848802)
 
-*ティーポ (Teepo) did not expect that the great wise tree is among the companions of リュウ (Ryu).*
+*ティーポ (Teepo) did not expect that the great wise tree is among the companions of リュウ (Ryu). The text: "I did not expect that even Yggdrasil is among your friends..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-teepo-surprised-japanese -->
@@ -307,9 +307,9 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつ�
 <!-- /illustration:bof3-kiroe-180610-6-japanese -->
 
 <!-- illustration:bof3-journey-rei-and-teepo-japanese -->
-![ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and リュウ (Ryu) and モモ (Momo) look on.](https://assets.st-note.com/img/1771827553-g9bcJsGwiZ5POBtvDXnl4CQe.png?width=1200)
+![ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and リュウ (Ryu) and モモ (Momo) look on. The text: "Ha ha... ha... This is fun..."](https://assets.st-note.com/img/1771827553-g9bcJsGwiZ5POBtvDXnl4CQe.png?width=1200)
 
-*ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and リュウ (Ryu) and モモ (Momo) look on.*
+*ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and リュウ (Ryu) and モモ (Momo) look on. The text: "Ha ha... ha... This is fun..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-rei-and-teepo-japanese -->
@@ -323,9 +323,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-rei-and-teepo -->
 
 <!-- illustration:bof3-journey-card-a-japanese -->
-![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
+![In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him. The text: "It reads Card Key A. It seems to be an important key..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1368181325)
 
-*In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him.*
+*In エデン (Eden), リュウ (Ryu) finds カードキー・A (Card Key A). レイ (Rei) and モモ (Momo) stand beside him. The text: "It reads Card Key A. It seems to be an important key..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 26日目 「燃えよドラゴン」). [Source](https://labyrinthwalk.no-mania.com/Entry/848/).
 <!-- /illustration:bof3-journey-card-a-japanese -->
@@ -355,9 +355,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-level-a -->
 
 <!-- illustration:bof3-kiroe-180610-8-japanese -->
-![At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160556.jpg)
+![At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him. The text: "But still... Damn it, Teepo..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180610/20180610160556.jpg)
 
-*At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him.*
+*At the campfire, レイ (Rei) cannot stop thinking of ティーポ (Teepo). ニーナ (Nina), リュウ (Ryu) and モモ (Momo) sit with him. The text: "But still... Damn it, Teepo..."*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/06/10/162057).
 <!-- /illustration:bof3-kiroe-180610-8-japanese -->

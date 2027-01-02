@@ -212,9 +212,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-garr-fight -->
 
 <!-- illustration:bof3-journey-garr-beaten-japanese -->
-![リュウ (Ryu) has won. ガーランド (Garr) kneels on the ground.](https://assets.st-note.com/img/1771827549-Yz1bkIAW2Jf3r4MjitSRpNu0.png?width=1200)
+![リュウ (Ryu) has won. ガーランド (Garr) kneels on the ground. The text: "You won the battle!"](https://assets.st-note.com/img/1771827549-Yz1bkIAW2Jf3r4MjitSRpNu0.png?width=1200)
 
-*リュウ (Ryu) has won. ガーランド (Garr) kneels on the ground.*
+*リュウ (Ryu) has won. ガーランド (Garr) kneels on the ground. The text: "You won the battle!"*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-garr-beaten-japanese -->

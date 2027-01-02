@@ -127,9 +127,9 @@ The three fights follow each other without a break. ゼノ (Zeno) falls in the l
 オリジン (Origin), the highest of the メンバー (Regents), sends an order with his seal to ネガティブ (the Dark Rangers).
 
 <!-- illustration:bof5-journey-origin-seal-japanese -->
-![A letter with the seal of オリジン (Origin), the highest Regent.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3ekUkXhRQMPwxmAD2T6uyChKC2s901PalrzqyWuTmkaEba8clZ5kwvy3vznMFSB_hS9rJlNqlElIDVaZzAxxyNPxta4TYNX_fIKdQMzG4CqCVjYPY71J9XQShhJyPhBfNIVs9n9pOa5OY/s512/BoF5-37.jpg)
+![A letter with the seal of オリジン (Origin), the highest Regent. The text: "The seal of Origin..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3ekUkXhRQMPwxmAD2T6uyChKC2s901PalrzqyWuTmkaEba8clZ5kwvy3vznMFSB_hS9rJlNqlElIDVaZzAxxyNPxta4TYNX_fIKdQMzG4CqCVjYPY71J9XQShhJyPhBfNIVs9n9pOa5OY/s512/BoF5-37.jpg)
 
-*A letter with the seal of オリジン (Origin), the highest Regent.*
+*A letter with the seal of オリジン (Origin), the highest Regent. The text: "The seal of Origin..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10). [Source](https://sol-rappy.blogspot.com/2015/08/5-10.html).
 <!-- /illustration:bof5-journey-origin-seal-japanese -->
@@ -143,9 +143,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-journey-origin-seal -->
 
 <!-- illustration:bof5-journey-dark-rangers-order-japanese -->
-![The three of ネガティブ (the Dark Rangers) receive an order from オリジン (Origin) himself. タントラ (Tantra) stands in the middle.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijyqL_rhuO9z0f1foG6t5J8M8Exc8ic1JeXPNjsLV5-y_mY389jaJ7YPU9eYmmatUkbJ-QIRz2XaGtAbmyHtxJ-a9Yd9uDGt2ad5OsWscbtEwXV2ZsmuxL7H3rrJSSGWEzhhL0qoyCtiHL/s512/BoF5-38.jpg)
+![The three of ネガティブ (the Dark Rangers) receive an order from オリジン (Origin) himself. タントラ (Tantra) stands in the middle. The text: "So this is... an imperial order?"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijyqL_rhuO9z0f1foG6t5J8M8Exc8ic1JeXPNjsLV5-y_mY389jaJ7YPU9eYmmatUkbJ-QIRz2XaGtAbmyHtxJ-a9Yd9uDGt2ad5OsWscbtEwXV2ZsmuxL7H3rrJSSGWEzhhL0qoyCtiHL/s512/BoF5-38.jpg)
 
-*The three of ネガティブ (the Dark Rangers) receive an order from オリジン (Origin) himself. タントラ (Tantra) stands in the middle.*
+*The three of ネガティブ (the Dark Rangers) receive an order from オリジン (Origin) himself. タントラ (Tantra) stands in the middle. The text: "So this is... an imperial order?"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10). [Source](https://sol-rappy.blogspot.com/2015/08/5-10.html).
 <!-- /illustration:bof5-journey-dark-rangers-order-japanese -->
@@ -343,9 +343,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-journey-trinity-border -->
 
 <!-- illustration:bof5-journey-lin-startled-japanese -->
-![リン (Lin) is startled at the top of the stairs, and ニーナ (Nina) and リュウ (Ryu) are behind her.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizQBJJJeEH2s4lkTsCjlwZ0byVAqtuBMRq4q5lP2stN-qAqhUYJuuSI1ynN2ZXmztQBVbzzr24yEPwB-O08CiUt0Xh80RLqUtwWKBClqrrDd6l7D16jc_2PDKr1HHx91t_tVsSSt-4EnnX/s512/BoF5-49.jpg)
+![リン (Lin) is startled at the top of the stairs, and ニーナ (Nina) and リュウ (Ryu) are behind her. The text: "...S-something... Something, my...!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizQBJJJeEH2s4lkTsCjlwZ0byVAqtuBMRq4q5lP2stN-qAqhUYJuuSI1ynN2ZXmztQBVbzzr24yEPwB-O08CiUt0Xh80RLqUtwWKBClqrrDd6l7D16jc_2PDKr1HHx91t_tVsSSt-4EnnX/s512/BoF5-49.jpg)
 
-*リン (Lin) is startled at the top of the stairs, and ニーナ (Nina) and リュウ (Ryu) are behind her.*
+*リン (Lin) is startled at the top of the stairs, and ニーナ (Nina) and リュウ (Ryu) are behind her. The text: "...S-something... Something, my...!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11). [Source](https://sol-rappy.blogspot.com/2015/08/5-11.html).
 <!-- /illustration:bof5-journey-lin-startled-japanese -->
@@ -607,9 +607,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-journey-lin-stays -->
 
 <!-- illustration:bof5-journey-deamoned-meets-japanese -->
-![デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg)
+![デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne). The text: "I, Deamoned, who am a Regent, in person!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0pVhMPg1OhyACJ7LXGBxh1yGZ_3enhprnPOdogszGBgoYL12KIrv3VHe9jUIlLgCof76rIzBfqYq2rtfNyWrinneSdAPxPL8Yn01Imhb6FrgmOII6939FFldgo6Z-mOI0z4lv2Nf4YStH/s512/BoF5-64.jpg)
 
-*デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne).*
+*デモネド (Deamoned) introduces himself as one of the メンバー (Regents) on the roof of 電力供給ビル (PowerOne). The text: "I, Deamoned, who am a Regent, in person!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 13). [Source](https://sol-rappy.blogspot.com/2015/08/5-13.html).
 <!-- /illustration:bof5-journey-deamoned-meets-japanese -->

@@ -111,9 +111,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-journey-elyon-begins -->
 
 <!-- illustration:bof5-journey-elyon-beaten-japanese -->
-![After the fight リュウ (Ryu) understands that エリュオン (Elyon) was the first of アジーン (Odjn). リン (Lin) and ニーナ (Nina) stand behind リュウ (Ryu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyquOBFBAMVXYmPpWgeQgZyvwG_R_o35svg4bRoEQBi0IDHid2NL8a01tPiwGSCS_J07SDr58pa0moegcTZWbSr2K7ZrWxOYZyTTOOMK2cHvNu5O4rgRvGDp2xwZN7eR0k_lweqNcfqCpN/s512/BoF5-77.jpg)
+![After the fight リュウ (Ryu) understands that エリュオン (Elyon) was the first of アジーン (Odjn). リン (Lin) and ニーナ (Nina) stand behind リュウ (Ryu). The text: "You are the one who first, with Odjn..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyquOBFBAMVXYmPpWgeQgZyvwG_R_o35svg4bRoEQBi0IDHid2NL8a01tPiwGSCS_J07SDr58pa0moegcTZWbSr2K7ZrWxOYZyTTOOMK2cHvNu5O4rgRvGDp2xwZN7eR0k_lweqNcfqCpN/s512/BoF5-77.jpg)
 
-*After the fight リュウ (Ryu) understands that エリュオン (Elyon) was the first of アジーン (Odjn). リン (Lin) and ニーナ (Nina) stand behind リュウ (Ryu).*
+*After the fight リュウ (Ryu) understands that エリュオン (Elyon) was the first of アジーン (Odjn). リン (Lin) and ニーナ (Nina) stand behind リュウ (Ryu). The text: "You are the one who first, with Odjn..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15). [Source](https://sol-rappy.blogspot.com/2015/09/5-15.html).
 <!-- /illustration:bof5-journey-elyon-beaten-japanese -->
@@ -133,9 +133,9 @@ On the way エリュオン (Elyon) appears. He is オリジン (Origin), the fir
 The sky is behind メインゲート (the main gate), but ボッシュ (Bosch) comes back once more.
 
 <!-- illustration:bof5-journey-main-gate-japanese -->
-![The seal of メインゲート (the main gate) shines above the party. The sky is behind it.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic1P8gLwQF_85bKGZ5pJaJLC-qDKQ_z_SeG7h7rqUZbvwoQXiY-feGg8kJXxOrch4XQA2_RmvmK3auhYOiARTRil-ho8twAc-m5A77bgU3kzcVyqLEe2XvpSepQ_TQB-kZwfuPnoCgEadm/s512/BoF5-78.jpg)
+![The seal of メインゲート (the main gate) shines above the party. The sky is behind it. The text: "Beyond that... is the sky..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic1P8gLwQF_85bKGZ5pJaJLC-qDKQ_z_SeG7h7rqUZbvwoQXiY-feGg8kJXxOrch4XQA2_RmvmK3auhYOiARTRil-ho8twAc-m5A77bgU3kzcVyqLEe2XvpSepQ_TQB-kZwfuPnoCgEadm/s512/BoF5-78.jpg)
 
-*The seal of メインゲート (the main gate) shines above the party. The sky is behind it.*
+*The seal of メインゲート (the main gate) shines above the party. The sky is behind it. The text: "Beyond that... is the sky..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 15). [Source](https://sol-rappy.blogspot.com/2015/09/5-15.html).
 <!-- /illustration:bof5-journey-main-gate-japanese -->

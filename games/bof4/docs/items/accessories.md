@@ -27,9 +27,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-gear-dragon-helm -->
 
 <!-- illustration:bof4-gear-dragon-helm-japanese -->
-![リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/7e/31/j/o1080081015310856468.jpg?caw=800)
+![リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233. The text: "A magic booster. It eases the strain on the mind. AP use falls to 3/4."](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/7e/31/j/o1080081015310856468.jpg?caw=800)
 
-*リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233.*
+*リュウ (Ryu) wears ドラゴンヘルム (Dragon Helm). With シャーマンリング (Shaman's Ring) in its place his defense would fall from 255 to 233. The text: "A magic booster. It eases the strain on the mind. AP use falls to 3/4."*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
 <!-- /illustration:bof4-gear-dragon-helm-japanese -->

@@ -15,9 +15,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-play-bunyan -->
 
 <!-- illustration:bof3-botaoka-play-bunyan -->
-![ババデル (Bunyan) scolds Ryu, レイ (Rei) and ティーポ (Teepo) outside his house in シーダの森 (Cedar Woods).](https://assets.st-note.com/img/1770534543-Idn7v1PF92SyHkumJaECTjND.png?width=1200)
+![ババデル (Bunyan) scolds Ryu, レイ (Rei) and ティーポ (Teepo) outside his house in シーダの森 (Cedar Woods). The text: "You fools..."](https://assets.st-note.com/img/1770534543-Idn7v1PF92SyHkumJaECTjND.png?width=1200)
 
-*ババデル (Bunyan) scolds Ryu, レイ (Rei) and ティーポ (Teepo) outside his house in シーダの森 (Cedar Woods).*
+*ババデル (Bunyan) scolds Ryu, レイ (Rei) and ティーポ (Teepo) outside his house in シーダの森 (Cedar Woods). The text: "You fools..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-play-bunyan -->
@@ -47,9 +47,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-play-dlonzo -->
 
 <!-- illustration:bof3-play-fahl-japanese -->
-![バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
+![バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right. The text: "...I am counting on you, Fahl. Those brats..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
 
-*バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
+*バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right. The text: "...I am counting on you, Fahl. Those brats..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
 <!-- /illustration:bof3-play-fahl-japanese -->
@@ -174,25 +174,25 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-play-bais -->
 
 <!-- illustration:bof3-pu2014-64467-00-japanese -->
-![レイ (Rei) finds ラング (Lang) behind a grave in the royal tomb of ウインディア (Wyndia).](https://stat.ameba.jp/user_images/20140831/02/pu2014/46/23/j/t02200125_0480027213051613439.jpg)
+![レイ (Rei) finds ラング (Lang) behind a grave in the royal tomb of ウインディア (Wyndia). The text: "Phew, so you have found me."](https://stat.ameba.jp/user_images/20140831/02/pu2014/46/23/j/t02200125_0480027213051613439.jpg)
 
-*レイ (Rei) finds ラング (Lang) behind a grave in the royal tomb of ウインディア (Wyndia).*
+*レイ (Rei) finds ラング (Lang) behind a grave in the royal tomb of ウインディア (Wyndia). The text: "Phew, so you have found me."*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
 <!-- /illustration:bof3-pu2014-64467-00-japanese -->
 
 <!-- illustration:bof3-pu2014-64467-02-japanese -->
-![レイ (Rei) and モモ (Momo) find バイス (Bais) in ダウナ鉱山 (Dauna Mine), past the place where the crane hit リュウ (Ryu) at the start of the game.](https://stat.ameba.jp/user_images/20140831/02/pu2014/16/61/j/t02200125_0480027213051613441.jpg)
+![レイ (Rei) and モモ (Momo) find バイス (Bais) in ダウナ鉱山 (Dauna Mine), past the place where the crane hit リュウ (Ryu) at the start of the game. The text: "Hm, you did well to find this place..."](https://stat.ameba.jp/user_images/20140831/02/pu2014/16/61/j/t02200125_0480027213051613441.jpg)
 
-*レイ (Rei) and モモ (Momo) find バイス (Bais) in ダウナ鉱山 (Dauna Mine), past the place where the crane hit リュウ (Ryu) at the start of the game.*
+*レイ (Rei) and モモ (Momo) find バイス (Bais) in ダウナ鉱山 (Dauna Mine), past the place where the crane hit リュウ (Ryu) at the start of the game. The text: "Hm, you did well to find this place..."*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
 <!-- /illustration:bof3-pu2014-64467-02-japanese -->
 
 <!-- illustration:bof3-pu2014-64467-03-japanese -->
-![リー (Lee) has been found behind the wall at the 関所 (Checkpoint). リュウ (Ryu) stands there beside two guards.](https://stat.ameba.jp/user_images/20140831/02/pu2014/51/a8/j/t02200125_0480027213051613442.jpg)
+![リー (Lee) has been found behind the wall at the 関所 (Checkpoint). リュウ (Ryu) stands there beside two guards. The text: "Oh my, you have found me."](https://stat.ameba.jp/user_images/20140831/02/pu2014/51/a8/j/t02200125_0480027213051613442.jpg)
 
-*リー (Lee) has been found behind the wall at the 関所 (Checkpoint). リュウ (Ryu) stands there beside two guards.*
+*リー (Lee) has been found behind the wall at the 関所 (Checkpoint). リュウ (Ryu) stands there beside two guards. The text: "Oh my, you have found me."*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記09\_青年期ラパラ地方まで). [Source](https://ameblo.jp/pu2014/entry-11917664467.html).
 <!-- /illustration:bof3-pu2014-64467-03-japanese -->
@@ -341,9 +341,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-play-defender -->
 
 <!-- illustration:bof3-botaoka-play-defender -->
-![ニーナ (Nina) lies beside Ryu, who is a green dragon, after the slide down ボウモウ山 (Mt. Boumore).](https://assets.st-note.com/img/1770534544-3daxQ5giWCovU8j0rwm9lszR.png?width=1200)
+![ニーナ (Nina) lies beside Ryu, who is a green dragon, after the slide down ボウモウ山 (Mt. Boumore). The text: "Mm... ugh..."](https://assets.st-note.com/img/1770534544-3daxQ5giWCovU8j0rwm9lszR.png?width=1200)
 
-*ニーナ (Nina) lies beside Ryu, who is a green dragon, after the slide down ボウモウ山 (Mt. Boumore).*
+*ニーナ (Nina) lies beside Ryu, who is a green dragon, after the slide down ボウモウ山 (Mt. Boumore). The text: "Mm... ugh..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-play-defender -->

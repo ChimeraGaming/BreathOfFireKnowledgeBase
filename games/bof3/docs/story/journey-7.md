@@ -17,9 +17,9 @@ The seventh part of the story of Breath of Fire III in scenes that show the same
 Years later a dragon runs wild in ダウナ鉱山 (Dauna Mine). ガーランド (Garr) comes to hunt it and finds リュウ (Ryu).
 
 <!-- illustration:bof3-journey-grown-japanese -->
-![The status screen shows リュウ (Ryu) as a young man after his return in ダウナ鉱山 (Dauna Mine).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235490)
+![The status screen shows リュウ (Ryu) as a young man after his return in ダウナ鉱山 (Dauna Mine). The line below the numbers says that his master is ドロンゾ (D'Lonzo).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235490)
 
-*The status screen shows リュウ (Ryu) as a young man after his return in ダウナ鉱山 (Dauna Mine).*
+*The status screen shows リュウ (Ryu) as a young man after his return in ダウナ鉱山 (Dauna Mine). The line below the numbers says that his master is ドロンゾ (D'Lonzo).*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
 <!-- /illustration:bof3-journey-grown-japanese -->
@@ -141,9 +141,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-ogre-road -->
 
 <!-- illustration:bof3-journey-tiger-japanese -->
-![On オウガー街道 (Ogre Road), ガーランド (Garr) and リュウ (Ryu) meet the ワータイガー (Weretiger).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586724)
+![On オウガー街道 (Ogre Road), ガーランド (Garr) and リュウ (Ryu) meet the ワータイガー (Weretiger). The text: "So this one is the monster... the tiger?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586724)
 
-*On オウガー街道 (Ogre Road), ガーランド (Garr) and リュウ (Ryu) meet the ワータイガー (Weretiger).*
+*On オウガー街道 (Ogre Road), ガーランド (Garr) and リュウ (Ryu) meet the ワータイガー (Weretiger). The text: "So this one is the monster... the tiger?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」). [Source](https://labyrinthwalk.no-mania.com/Entry/778/).
 <!-- /illustration:bof3-journey-tiger-japanese -->
@@ -173,9 +173,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-levett -->
 
 <!-- illustration:bof3-journey-yraall-again-japanese -->
-![リュウ (Ryu) at ウールオル街道 (Yraall Road) on the map, one of the main roads between ウインディア (Wyndia) and the mine.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586741)
+![リュウ (Ryu) at ウールオル街道 (Yraall Road) on the map, one of the main roads between ウインディア (Wyndia) and the mine. The text also says that robbers seem to appear here.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586741)
 
-*リュウ (Ryu) at ウールオル街道 (Yraall Road) on the map, one of the main roads between ウインディア (Wyndia) and the mine.*
+*リュウ (Ryu) at ウールオル街道 (Yraall Road) on the map, one of the main roads between ウインディア (Wyndia) and the mine. The text also says that robbers seem to appear here.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」). [Source](https://labyrinthwalk.no-mania.com/Entry/778/).
 <!-- /illustration:bof3-journey-yraall-again-japanese -->
@@ -329,9 +329,9 @@ There they hear that a wounded tiger has fled into シーダの森 (Cedar Woods)
 On the way to the mayor's house the party meets ニーナ (Nina), who has come with her soldiers to arrest him.
 
 <!-- illustration:bof3-journey-mcneil-arrest-japanese -->
-![Soldiers of ウインディア (Wyndia) lead マクニール (McNeil) away. ニーナ (Nina), now grown up, stands on the left.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586873)
+![Soldiers of ウインディア (Wyndia) lead マクニール (McNeil) away. ニーナ (Nina), now grown up, stands on the left. The text: "Mr. McNeil, it has become clear that you have done wrong..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586873)
 
-*Soldiers of ウインディア (Wyndia) lead マクニール (McNeil) away. ニーナ (Nina), now grown up, stands on the left.*
+*Soldiers of ウインディア (Wyndia) lead マクニール (McNeil) away. ニーナ (Nina), now grown up, stands on the left. The text: "Mr. McNeil, it has become clear that you have done wrong..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」). [Source](https://labyrinthwalk.no-mania.com/Entry/778/).
 <!-- /illustration:bof3-journey-mcneil-arrest-japanese -->
@@ -399,9 +399,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-far-checkpoint -->
 
 <!-- illustration:bof3-journey-the-don-japanese -->
-![At 関所 (Checkpoint), レイ (Rei) has found ミクバ (Mikba), the boss of the organization.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586959)
+![At 関所 (Checkpoint), レイ (Rei) has found ミクバ (Mikba), the boss of the organization. The text: "You are the big boss Mikba who runs the dark organization, are you not?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360586959)
 
-*At 関所 (Checkpoint), レイ (Rei) has found ミクバ (Mikba), the boss of the organization.*
+*At 関所 (Checkpoint), レイ (Rei) has found ミクバ (Mikba), the boss of the organization. The text: "You are the big boss Mikba who runs the dark organization, are you not?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」). [Source](https://labyrinthwalk.no-mania.com/Entry/778/).
 <!-- /illustration:bof3-journey-the-don-japanese -->
@@ -431,9 +431,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-teepo-regret -->
 
 <!-- illustration:bof3-journey-mikba-japanese -->
-![ミクバ (Mikba) has turned into a winged monster with an axe and struck レイ (Rei) down. リュウ (Ryu) and ニーナ (Nina) face him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360587011)
+![ミクバ (Mikba) has turned into a winged monster with an axe and struck レイ (Rei) down. リュウ (Ryu) and ニーナ (Nina) face him. The text: "You do not like... to hurt others? You man-eating tiger!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360587011)
 
-*ミクバ (Mikba) has turned into a winged monster with an axe and struck レイ (Rei) down. リュウ (Ryu) and ニーナ (Nina) face him.*
+*ミクバ (Mikba) has turned into a winged monster with an axe and struck レイ (Rei) down. リュウ (Ryu) and ニーナ (Nina) face him. The text: "You do not like... to hurt others? You man-eating tiger!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 12日目 「復讐に燃えるワータイガー」). [Source](https://labyrinthwalk.no-mania.com/Entry/778/).
 <!-- /illustration:bof3-journey-mikba-japanese -->

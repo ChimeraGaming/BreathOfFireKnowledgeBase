@@ -11,9 +11,9 @@ Official promotional artwork published August 13, 2015. Capcom (official game ar
 <!-- /illustration:bof4-official-ryu-foulu-art -->
 
 <!-- illustration:bof4-capcom-scene-parts -->
-![Capcom titles this scene リュウとニーナの部品集め. The speaker begins a line about ウインディア.](https://www.4gamer.net/games/227/G022777/20150831057/SS/006.jpg)
+![Capcom titles this scene リュウとニーナの部品集め. The speaker begins a line about ウインディア. The text: "You... From Wyndia..."](https://www.4gamer.net/games/227/G022777/20150831057/SS/006.jpg)
 
-*Capcom titles this scene リュウとニーナの部品集め. The speaker begins a line about ウインディア.*
+*Capcom titles this scene リュウとニーナの部品集め. The speaker begins a line about ウインディア. The text: "You... From Wyndia..."*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof4-capcom-scene-parts -->

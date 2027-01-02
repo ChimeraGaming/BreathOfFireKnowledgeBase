@@ -144,9 +144,9 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつ�
 <!-- /illustration:bof3-kiroe-180128-3-japanese -->
 
 <!-- illustration:bof3-journey-north-star-japanese -->
-![ホイス (Horis) points at 北の大星, the star that always stands in the north.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504789)
+![ホイス (Horis) points at 北の大星, the star that always stands in the north. The text: "This is the great star of the north."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504789)
 
-*ホイス (Horis) points at 北の大星, the star that always stands in the north.*
+*ホイス (Horis) points at 北の大星, the star that always stands in the north. The text: "This is the great star of the north."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
 <!-- /illustration:bof3-journey-north-star-japanese -->
@@ -160,9 +160,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-north-star -->
 
 <!-- illustration:bof3-journey-west-star-japanese -->
-![ホイス (Horis) points at 西の明星, the star in the west. It looks different from place to place.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504798)
+![ホイス (Horis) points at 西の明星, the star in the west. It looks different from place to place. The text: "And this is... the bright star of the west."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504798)
 
-*ホイス (Horis) points at 西の明星, the star in the west. It looks different from place to place.*
+*ホイス (Horis) points at 西の明星, the star in the west. It looks different from place to place. The text: "And this is... the bright star of the west."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
 <!-- /illustration:bof3-journey-west-star-japanese -->
@@ -176,9 +176,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-west-star -->
 
 <!-- illustration:bof3-journey-false-star-japanese -->
-![ホイス (Horis) points at にせの北星, a star that only looks like the one in the north.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504793)
+![ホイス (Horis) points at にせの北星, a star that only looks like the one in the north. The text: "Next, this is the false star of the north."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504793)
 
-*ホイス (Horis) points at にせの北星, a star that only looks like the one in the north.*
+*ホイス (Horis) points at にせの北星, a star that only looks like the one in the north. The text: "Next, this is the false star of the north."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
 <!-- /illustration:bof3-journey-false-star-japanese -->
@@ -278,9 +278,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-rakda-meat -->
 
 <!-- illustration:bof3-journey-no-way-back-japanese -->
-![レイ (Rei) sees that リュウ (Ryu) has killed the 砂ブタ (rakda).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180218/20180218170029.jpg)
+![レイ (Rei) sees that リュウ (Ryu) has killed the 砂ブタ (rakda). The text: "So you have killed the rakda..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180218/20180218170029.jpg)
 
-*レイ (Rei) sees that リュウ (Ryu) has killed the 砂ブタ (rakda).*
+*レイ (Rei) sees that リュウ (Ryu) has killed the 砂ブタ (rakda). The text: "So you have killed the rakda..."*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/02/18/170813).
 <!-- /illustration:bof3-journey-no-way-back-japanese -->
@@ -370,9 +370,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-beams -->
 
 <!-- illustration:bof3-journey-platform-japanese -->
-![At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713)
+![At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits. The text: "Only platform 1 for Orbital Station Myria can be used. Is that all right?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713)
 
-*At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits.*
+*At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits. The text: "Only platform 1 for Orbital Station Myria can be used. Is that all right?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-platform-japanese -->
@@ -386,9 +386,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-platform -->
 
 <!-- illustration:bof3-journey-lift-leaves-japanese -->
-![The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) and ペコロス (Peco) in front.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848719)
+![The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) and ペコロス (Peco) in front. The text: "Attention... The train for Myria now leaves from platform 1..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848719)
 
-*The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) and ペコロス (Peco) in front.*
+*The lift to ミリア (Myria) leaves platform 1 in 古の都 (Caer Xhan) with ガーランド (Garr) and ペコロス (Peco) in front. The text: "Attention... The train for Myria now leaves from platform 1..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-lift-leaves-japanese -->
@@ -402,9 +402,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-lift-leaves -->
 
 <!-- illustration:bof3-journey-lift-arrives-japanese -->
-![The lift arrives at the 高空ステーション・ミリア (Orbital Station Myria), high above the ground. ガーランド (Garr) and ペコロス (Peco) are on it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848724)
+![The lift arrives at the 高空ステーション・ミリア (Orbital Station Myria), high above the ground. ガーランド (Garr) and ペコロス (Peco) are on it. The text: "...Last stop, the platform of Orbital Station Myria."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848724)
 
-*The lift arrives at the 高空ステーション・ミリア (Orbital Station Myria), high above the ground. ガーランド (Garr) and ペコロス (Peco) are on it.*
+*The lift arrives at the 高空ステーション・ミリア (Orbital Station Myria), high above the ground. ガーランド (Garr) and ペコロス (Peco) are on it. The text: "...Last stop, the platform of Orbital Station Myria."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-lift-arrives-japanese -->

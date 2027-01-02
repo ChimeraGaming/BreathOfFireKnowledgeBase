@@ -89,9 +89,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 ペコロス (Peco), who looks like an onion, joins the party. [Report](https://dengekionline.com/elem/000/001/130/1130105/).
 
 <!-- illustration:bof3-memory-peco -->
-![ペコロス (Peco) cries out near the lava in the dump of the 実験プラント.](https://dengekionline.com/elem/000/001/130/1130118/bof_012_cs1w1_700x525.jpg)
+![ペコロス (Peco) cries out near the lava in the dump of the 実験プラント. ペコロス only squeaks: ぷっきゅぷっきゅ.](https://dengekionline.com/elem/000/001/130/1130118/bof_012_cs1w1_700x525.jpg)
 
-*ペコロス (Peco) cries out near the lava in the dump of the 実験プラント.*
+*ペコロス (Peco) cries out near the lava in the dump of the 実験プラント. ペコロス only squeaks: ぷっきゅぷっきゅ.*
 
 Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/130/1130105/).
 <!-- /illustration:bof3-memory-peco -->

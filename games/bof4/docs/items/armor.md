@@ -75,9 +75,9 @@ Pictures from playthrough part [23](https://lparchive.org/Breath-of-Fire-IV/Upda
 Only ニーナ (Nina) and アースラ (Ursula) can wear these, and some are for ニーナ (Nina) alone.
 
 <!-- illustration:bof4-pu2014-16686-00-japanese -->
-![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
 
-*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).*
+*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
 <!-- /illustration:bof4-pu2014-16686-00-japanese -->

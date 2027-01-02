@@ -53,9 +53,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-boss-joh -->
 
 <!-- illustration:bof4-solrappy-boss-kahn-synesta -->
-![カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiags2H_AZjzY90TDZvBsh6xPTQRWSz9E0uN3Bd6dok67Hp7vJJGzVZxxSVcVyn3yXyOzNXctF4dgSTfLymqcx6jONmq0k0sAzYfvftQW_8TyFWZP9z3GUgDBfSpO0k4aWrzuYTbVhv3p42/s800/BoF4-031.jpg)
+![カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta). The text: "...That is right! Just try to beat me!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiags2H_AZjzY90TDZvBsh6xPTQRWSz9E0uN3Bd6dok67Hp7vJJGzVZxxSVcVyn3yXyOzNXctF4dgSTfLymqcx6jONmq0k0sAzYfvftQW_8TyFWZP9z3GUgDBfSpO0k4aWrzuYTbVhv3p42/s800/BoF4-031.jpg)
 
-*カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta).*
+*カーン (Kahn) dares クレイ (Cray), ニーナ (Nina) and リュウ (Ryu) to beat him, in front of the house of マーロック (Marlok) in セネスタ (Synesta). The text: "...That is right! Just try to beat me!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
 <!-- /illustration:bof4-solrappy-boss-kahn-synesta -->
@@ -413,9 +413,9 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 <!-- /illustration:bof4-solrappy-boss-marl -->
 
 <!-- illustration:bof4-solrappy-boss-yohm-castle -->
-![ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTx2dC_LJI41LhpMOQdBhsvml3bVPEWb_16QlH1BuONvg2UsImJYjnDNnJp9JCLdxlAzlom2dyOroQ2ZEdi-y9P8Da-ALuZTggj29lpBbMZNVFAyydKJKtRxUaDCB53GPGRZKIdNRvdMF4/s800/BoF4-119.jpg)
+![ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle). The text: "Y-your divine majesty!?"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTx2dC_LJI41LhpMOQdBhsvml3bVPEWb_16QlH1BuONvg2UsImJYjnDNnJp9JCLdxlAzlom2dyOroQ2ZEdi-y9P8Da-ALuZTggj29lpBbMZNVFAyydKJKtRxUaDCB53GPGRZKIdNRvdMF4/s800/BoF4-119.jpg)
 
-*ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle).*
+*ヨム (Yohm) is startled to see フォウル (Fou-Lu) in 皇城 (the Imperial Castle). The text: "Y-your divine majesty!?"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
 <!-- /illustration:bof4-solrappy-boss-yohm-castle -->

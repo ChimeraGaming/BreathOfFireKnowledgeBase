@@ -229,9 +229,9 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_�
 <!-- /illustration:bof3-training-92937-4 -->
 
 <!-- illustration:bof3-training-38222-0 -->
-![A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr).](https://stat.ameba.jp/user_images/20140907/21/pu2014/6c/8c/j/o0480027213059575225.jpg)
+![A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr). The text: "This is the Ivory Charm we got on this expedition!"](https://stat.ameba.jp/user_images/20140907/21/pu2014/6c/8c/j/o0480027213059575225.jpg)
 
-*A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr).*
+*A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr). The text: "This is the Ivory Charm we got on this expedition!"*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記12\_青年期砂漠越え手前). [Source](https://ameblo.jp/pu2014/entry-11921538222.html).
 <!-- /illustration:bof3-training-38222-0 -->

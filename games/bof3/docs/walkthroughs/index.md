@@ -3,9 +3,9 @@
 Use the local reference chapters for specific systems and the reviewed external guides for story progression. A complete walkthrough and character/item/enemy databases are still in progress. [Story scenes](../story/index.md) lists scenes that Capcom chose from the game.
 
 <!-- illustration:bof3-capcom-scene-mcneil-manor -->
-![Capcom titles this scene マクニール邸への侵入. レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) stand near a man sitting beside a bed.](https://www.4gamer.net/games/227/G022777/20150831057/SS/003.jpg)
+![Capcom titles this scene マクニール邸への侵入. レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) stand near a man sitting beside a bed. The text: "We are only thieves, you know...?"](https://www.4gamer.net/games/227/G022777/20150831057/SS/003.jpg)
 
-*Capcom titles this scene マクニール邸への侵入. レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) stand near a man sitting beside a bed.*
+*Capcom titles this scene マクニール邸への侵入. レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) stand near a man sitting beside a bed. The text: "We are only thieves, you know...?"*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof3-capcom-scene-mcneil-manor -->

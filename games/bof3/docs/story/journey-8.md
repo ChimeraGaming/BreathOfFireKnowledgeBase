@@ -17,9 +17,9 @@ The eighth part of the story of Breath of Fire III in scenes that show the same 
 ニーナ (Nina) has a plan: if they solve the trouble at プラント (Plant), the king may forgive リュウ (Ryu) and let them go east.
 
 <!-- illustration:bof3-journey-what-honey-japanese -->
-![At プラント (Plant), ハニー (Honey) tries to show モモ (Momo) that リュウ (Ryu), ニーナ (Nina) and レイ (Rei) are there.](https://assets.st-note.com/img/1771827550-0KBJUyVOvLg729YwAmaNnZ1c.png?width=1200)
+![At プラント (Plant), ハニー (Honey) tries to show モモ (Momo) that リュウ (Ryu), ニーナ (Nina) and レイ (Rei) are there. The text: "Oh, what is it, Honey!"](https://assets.st-note.com/img/1771827550-0KBJUyVOvLg729YwAmaNnZ1c.png?width=1200)
 
-*At プラント (Plant), ハニー (Honey) tries to show モモ (Momo) that リュウ (Ryu), ニーナ (Nina) and レイ (Rei) are there.*
+*At プラント (Plant), ハニー (Honey) tries to show モモ (Momo) that リュウ (Ryu), ニーナ (Nina) and レイ (Rei) are there. The text: "Oh, what is it, Honey!"*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-what-honey-japanese -->
@@ -195,9 +195,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-all-right-princess -->
 
 <!-- illustration:bof3-journey-audience-japanese -->
-![ニーナ (Nina) and レイ (Rei) before the king of ウインディア (Wyndia), who will have the passport made.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748676)
+![ニーナ (Nina) and レイ (Rei) before the king of ウインディア (Wyndia), who will have the passport made. The text: "I will have the pass for the checkpoint made ready at once, so..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748676)
 
-*ニーナ (Nina) and レイ (Rei) before the king of ウインディア (Wyndia), who will have the passport made.*
+*ニーナ (Nina) and レイ (Rei) before the king of ウインディア (Wyndia), who will have the passport made. The text: "I will have the pass for the checkpoint made ready at once, so..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
 <!-- /illustration:bof3-journey-audience-japanese -->
@@ -267,9 +267,9 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつ�
 <!-- /illustration:bof3-kiroe-171029-5-japanese -->
 
 <!-- illustration:bof3-journey-portal-japanese -->
-![Under the castle, ハニー (Honey) enters a code and starts an old machine. レイ (Rei) looks on.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748687)
+![Under the castle, ハニー (Honey) enters a code and starts an old machine. レイ (Rei) looks on. The text: "Navigator code entered. Starting the port drive."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748687)
 
-*Under the castle, ハニー (Honey) enters a code and starts an old machine. レイ (Rei) looks on.*
+*Under the castle, ハニー (Honey) enters a code and starts an old machine. レイ (Rei) looks on. The text: "Navigator code entered. Starting the port drive."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
 <!-- /illustration:bof3-journey-portal-japanese -->
@@ -297,9 +297,9 @@ The king is thankful and gives them the passport. Then a soldier recognizes レ�
 The party crosses the bridge, passes through ラパラ (Rhapala) and returns to 天使の塔 (Angel Tower).
 
 <!-- illustration:bof3-journey-shadis-child-japanese -->
-![At the harbor of ラパラ (Rhapala), シャッド (Shadis) and ベイト (Beyd) have a little daughter. ジグ (Zig) flexes his muscles.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748697)
+![At the harbor of ラパラ (Rhapala), シャッド (Shadis) and ベイト (Beyd) have a little daughter. ジグ (Zig) flexes his muscles. The text: "This child...? Her name is Baby. She is our daughter."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748697)
 
-*At the harbor of ラパラ (Rhapala), シャッド (Shadis) and ベイト (Beyd) have a little daughter. ジグ (Zig) flexes his muscles.*
+*At the harbor of ラパラ (Rhapala), シャッド (Shadis) and ベイト (Beyd) have a little daughter. ジグ (Zig) flexes his muscles. The text: "This child...? Her name is Baby. She is our daughter."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
 <!-- /illustration:bof3-journey-shadis-child-japanese -->
@@ -345,9 +345,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-release-me -->
 
 <!-- illustration:bof3-journey-is-it-deis-japanese -->
-![ガーランド (Garr) recognizes ディース (Deis).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748710)
+![ガーランド (Garr) recognizes ディース (Deis). The text: "You are... Deis...?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748710)
 
-*ガーランド (Garr) recognizes ディース (Deis).*
+*ガーランド (Garr) recognizes ディース (Deis). The text: "You are... Deis...?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
 <!-- /illustration:bof3-journey-is-it-deis-japanese -->

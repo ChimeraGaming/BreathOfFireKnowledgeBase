@@ -29,9 +29,9 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_�
 <!-- /illustration:bof4-pu2014-22389-02-japanese -->
 
 <!-- illustration:bof4-pu2014-22389-00-japanese -->
-![A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front.](https://stat.ameba.jp/user_images/20170108/00/pu2014/4d/d6/j/o0620041313840399887.jpg)
+![A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front. The text: "A thousand cut down! The Rusted Sword has changed!"](https://stat.ameba.jp/user_images/20170108/00/pu2014/4d/d6/j/o0620041313840399887.jpg)
 
-*A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front.*
+*A thousand enemies are beaten, and the サビた刀 (Rusted Sword) changes. サイアス (Scias), リュウ (Ryu) and ニーナ (Nina) are in front. The text: "A thousand cut down! The Rusted Sword has changed!"*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_クリア後\_千人斬り). [Source](https://ameblo.jp/pu2014/entry-12236022389.html).
 <!-- /illustration:bof4-pu2014-22389-00-japanese -->
@@ -89,9 +89,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-gear-sages-staff -->
 
 <!-- illustration:bof4-pu2014-16686-00-in-41432-japanese -->
-![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
+![ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"](https://stat.ameba.jp/user_images/20170103/20/pu2014/b9/e9/j/o0620041313837103555.jpg)
 
-*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress).*
+*ネクロマンサー, an enemy of the army base in アスタナ (Astana), has left a デスサイズ (Skull Staff) and a ファントムドレス (PhantomDress). The text: "You got 2,130 zenny and items!"*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
 <!-- /illustration:bof4-pu2014-16686-00-in-41432-japanese -->

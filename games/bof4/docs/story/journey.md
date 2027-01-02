@@ -72,9 +72,9 @@ A dragon attacks them and the sandflier breaks. クレイ (Cray) stays with it, 
 ニーナ (Nina) climbs into a crater to look at a wrecked wagon, and something hidden growls behind her.
 
 <!-- illustration:bof4-journey-crater-japanese -->
-![ニーナ (Nina) sees that the dragon in the crater does not seem to be a monster.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQsF11bHpOZIxJd22pI-YhpDemAarKyVQzssjVb_xB1U7GqipGHVNPi1V0vYz1nHfXc2qqfi24iLNgNsSXsKoABIpmUVFTOJXUfxtzIdsOXuuTWqCVmKiDntsPIRZpjh7mUaRtZe_-doAC/s640/BoF4-006.jpg)
+![ニーナ (Nina) sees that the dragon in the crater does not seem to be a monster. The text: "It does not seem... to be a monster..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQsF11bHpOZIxJd22pI-YhpDemAarKyVQzssjVb_xB1U7GqipGHVNPi1V0vYz1nHfXc2qqfi24iLNgNsSXsKoABIpmUVFTOJXUfxtzIdsOXuuTWqCVmKiDntsPIRZpjh7mUaRtZe_-doAC/s640/BoF4-006.jpg)
 
-*ニーナ (Nina) sees that the dragon in the crater does not seem to be a monster.*
+*ニーナ (Nina) sees that the dragon in the crater does not seem to be a monster. The text: "It does not seem... to be a monster..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
 <!-- /illustration:bof4-journey-crater-japanese -->
@@ -116,9 +116,9 @@ She was never in danger, because her wings let her fly a little. She still thank
 フォウル (Fou-Lu), the first emperor, wakes in his tomb after more than 600 years.
 
 <!-- illustration:bof4-journey-foulu-dragon-japanese -->
-![フォウル (Fou-Lu) shows the soldiers what a dragon is, at night near 皇帝墓所 (his tomb).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdZBdGYlsiqaFIKf3B9gdwA5aiXrZOqoOSbD49cHq6SDeBigOcmFjUq21Fo4XtPTieBNmYj9n4MDHcsgZjzVO4CI5TpMdUln8wD9QJfH1-FZwiSjNk_p4gkhAMwVHuIltnLOI_t1fal3Fs/s640/BoF4-010.jpg)
+![フォウル (Fou-Lu) shows the soldiers what a dragon is, at night near 皇帝墓所 (his tomb). The text: "Do you understand...? This is a dragon."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdZBdGYlsiqaFIKf3B9gdwA5aiXrZOqoOSbD49cHq6SDeBigOcmFjUq21Fo4XtPTieBNmYj9n4MDHcsgZjzVO4CI5TpMdUln8wD9QJfH1-FZwiSjNk_p4gkhAMwVHuIltnLOI_t1fal3Fs/s640/BoF4-010.jpg)
 
-*フォウル (Fou-Lu) shows the soldiers what a dragon is, at night near 皇帝墓所 (his tomb).*
+*フォウル (Fou-Lu) shows the soldiers what a dragon is, at night near 皇帝墓所 (his tomb). The text: "Do you understand...? This is a dragon."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html).
 <!-- /illustration:bof4-journey-foulu-dragon-japanese -->
@@ -366,9 +366,9 @@ The mud spills over while the party crosses. The lift reaches the bottom just in
 At sunset the dragon from the dam comes back, and an old singer says that it only wants to tell リュウ (Ryu) something.
 
 <!-- illustration:bof4-journey-mud-dragon-japanese -->
-![The dragon from the dam comes up beside ニーナ (Nina), リュウ (Ryu), クレイ (Cray) and マスター (Ershin) at 夕焼けの崖.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWjlktPD0qDTmLuI7pOy28LlBE8hiAJP_dzLlfcYF8B9ni1N1FLNl4n5e0sKq9F3eObtmlOXPWjCwTTiAHXc24sisnFrPTN0O11CvWzZZsXL3NFxnyMcHlSDMgR64VQ3NJpPeyzeeDTqCs/s800/BoF4-024.jpg)
+![The dragon from the dam comes up beside ニーナ (Nina), リュウ (Ryu), クレイ (Cray) and マスター (Ershin) at 夕焼けの崖. The text: "This is..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWjlktPD0qDTmLuI7pOy28LlBE8hiAJP_dzLlfcYF8B9ni1N1FLNl4n5e0sKq9F3eObtmlOXPWjCwTTiAHXc24sisnFrPTN0O11CvWzZZsXL3NFxnyMcHlSDMgR64VQ3NJpPeyzeeDTqCs/s800/BoF4-024.jpg)
 
-*The dragon from the dam comes up beside ニーナ (Nina), リュウ (Ryu), クレイ (Cray) and マスター (Ershin) at 夕焼けの崖.*
+*The dragon from the dam comes up beside ニーナ (Nina), リュウ (Ryu), クレイ (Cray) and マスター (Ershin) at 夕焼けの崖. The text: "This is..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 6). [Source](https://sol-rappy.blogspot.com/2016/06/4-6.html).
 <!-- /illustration:bof4-journey-mud-dragon-japanese -->
@@ -464,9 +464,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 The way through the tunnel ends in a well in the middle of セネスタ (Synesta).
 
 <!-- illustration:bof4-journey-synesta-japanese -->
-![クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3gA3neR8JsLN1kNOuOSjyYuKVbGp8BOPdQmzzuMEeydSNDHuK6XdWcF9tS643G9_iJOPUYEraiR990smEzEFesLSC0qNz4RC10AWASqLcvofBZkxUw3worrkARfybfgKnSwN12sOG_fqA/s800/BoF4-030.jpg)
+![クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu). The text: "So this is... Synesta..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3gA3neR8JsLN1kNOuOSjyYuKVbGp8BOPdQmzzuMEeydSNDHuK6XdWcF9tS643G9_iJOPUYEraiR990smEzEFesLSC0qNz4RC10AWASqLcvofBZkxUw3worrkARfybfgKnSwN12sOG_fqA/s800/BoF4-030.jpg)
 
-*クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu).*
+*クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu). The text: "So this is... Synesta..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
 <!-- /illustration:bof4-journey-synesta-japanese -->
@@ -556,9 +556,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-thief-oasis -->
 
 <!-- illustration:bof4-journey-marlok-shoulders-japanese -->
-![ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4VcQiN2vqNR3grJfxfcb6Nq5XoRP3Q7uGrWr_XYbHI0eiv3GzSFbbybLEZae5Bekt9j-HLj_bdpKNWy8AhRphSf0ERcUihb3L0Q0yGkb4gSjXch__wVXlocMbFyuNzwspMkSBivkgpdV/s640/BoF4-036.jpg)
+![ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it. The text: "Aah... You rub me here and there, and it feels good..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4VcQiN2vqNR3grJfxfcb6Nq5XoRP3Q7uGrWr_XYbHI0eiv3GzSFbbybLEZae5Bekt9j-HLj_bdpKNWy8AhRphSf0ERcUihb3L0Q0yGkb4gSjXch__wVXlocMbFyuNzwspMkSBivkgpdV/s640/BoF4-036.jpg)
 
-*ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it.*
+*ニーナ (Nina) rubs the shoulders of マーロック (Marlok) in his house in セネスタ (Synesta), and he enjoys it. The text: "Aah... You rub me here and there, and it feels good..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
 <!-- /illustration:bof4-journey-marlok-shoulders-japanese -->
@@ -630,9 +630,9 @@ It is a wooden crate. This is how they get into the empire without being seen. [
 The party reaches the place from the dream, but エリーナ (Elina) is no longer there.
 
 <!-- illustration:bof4-journey-astana-caught-japanese -->
-![ニーナ (Nina) is glad that nobody saw them, but ユンナ (Yuna) has. クレイ (Cray) and リュウ (Ryu) are beside her in the base in アスタナ (Astana).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8fx3M5ppoP4_lgrkms8kpbbRVZBm5Ul5HD2cWyTYuHjbOdB5VDx9qrvmosbSXPFp1Dc6jg9M2Enf-Io05IJ8VCuXrauChmv9g8ZV929qJnsJF5ASb_Wcc_s_aCIdxdNoCFZGnSVp9DqI/s800/BoF4-047.jpg)
+![ニーナ (Nina) is glad that nobody saw them, but ユンナ (Yuna) has. クレイ (Cray) and リュウ (Ryu) are beside her in the base in アスタナ (Astana). Nina says "Good, nobody found us...", and Yuna answers "You have been found."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8fx3M5ppoP4_lgrkms8kpbbRVZBm5Ul5HD2cWyTYuHjbOdB5VDx9qrvmosbSXPFp1Dc6jg9M2Enf-Io05IJ8VCuXrauChmv9g8ZV929qJnsJF5ASb_Wcc_s_aCIdxdNoCFZGnSVp9DqI/s800/BoF4-047.jpg)
 
-*ニーナ (Nina) is glad that nobody saw them, but ユンナ (Yuna) has. クレイ (Cray) and リュウ (Ryu) are beside her in the base in アスタナ (Astana).*
+*ニーナ (Nina) is glad that nobody saw them, but ユンナ (Yuna) has. クレイ (Cray) and リュウ (Ryu) are beside her in the base in アスタナ (Astana). Nina says "Good, nobody found us...", and Yuna answers "You have been found."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9). [Source](https://sol-rappy.blogspot.com/2016/06/4-9.html).
 <!-- /illustration:bof4-journey-astana-caught-japanese -->

@@ -227,9 +227,9 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_�
 <!-- /illustration:bof4-pu2014-94115-04-japanese -->
 
 <!-- illustration:bof4-pu2014-16686-02-japanese -->
-![At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go.](https://stat.ameba.jp/user_images/20170103/20/pu2014/c7/8b/j/o0620041313837096730.jpg)
+![At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go. The text: "You cannot carry more items. The fish is released."](https://stat.ameba.jp/user_images/20170103/20/pu2014/c7/8b/j/o0620041313837096730.jpg)
 
-*At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go.*
+*At the fishing spot of サルディン島 (Saldine), リュウ (Ryu) has no room for more items, and the game lets the fish go. The text: "You cannot carry more items. The fish is released."*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_クリア後\_にゃんにゃんぼう). [Source](https://ameblo.jp/pu2014/entry-12232816686.html).
 <!-- /illustration:bof4-pu2014-16686-02-japanese -->

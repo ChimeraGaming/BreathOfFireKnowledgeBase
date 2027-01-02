@@ -62,9 +62,9 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26�
 <!-- /illustration:bof3-chihaya-a4-japanese -->
 
 <!-- illustration:bof3-chihaya-b3-japanese -->
-![The screen for changing the party on the PSP. モモ (Momo), リュウ (Ryu) and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/48/8b/j/o1080081014967706856.jpg)
+![The screen for changing the party on the PSP. モモ (Momo), リュウ (Ryu) and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait. The text: "Please change the party."](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/48/8b/j/o1080081014967706856.jpg)
 
-*The screen for changing the party on the PSP. モモ (Momo), リュウ (Ryu) and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.*
+*The screen for changing the party on the PSP. モモ (Momo), リュウ (Ryu) and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait. The text: "Please change the party."*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b3-japanese -->

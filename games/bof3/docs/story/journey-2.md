@@ -219,9 +219,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-amalgam -->
 
 <!-- illustration:bof3-pu2014-64531-02-japanese -->
-![レイ (Rei) jumps across the roof of マクニール邸 (McNeil Manor), and ティーポ (Teepo) is amazed to see him.](https://stat.ameba.jp/user_images/20140823/03/pu2014/a6/db/j/o0480027213043427875.jpg)
+![レイ (Rei) jumps across the roof of マクニール邸 (McNeil Manor), and ティーポ (Teepo) is amazed to see him. The text: "B-brother!?"](https://stat.ameba.jp/user_images/20140823/03/pu2014/a6/db/j/o0480027213043427875.jpg)
 
-*レイ (Rei) jumps across the roof of マクニール邸 (McNeil Manor), and ティーポ (Teepo) is amazed to see him.*
+*レイ (Rei) jumps across the roof of マクニール邸 (McNeil Manor), and ティーポ (Teepo) is amazed to see him. The text: "B-brother!?"*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html).
 <!-- /illustration:bof3-pu2014-64531-02-japanese -->
@@ -297,9 +297,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-rei-fire -->
 
 <!-- illustration:bof3-journey-brothers-japanese -->
-![バリオ (Balio) and サント (Sunder) wait at the bridge. They had wondered what kind of robbers they would meet.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173623)
+![バリオ (Balio) and サント (Sunder) wait at the bridge. They had wondered what kind of robbers they would meet. The text: "Oh... I had heard of robbers, so I wondered what kind of fellows they were..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173623)
 
-*バリオ (Balio) and サント (Sunder) wait at the bridge. They had wondered what kind of robbers they would meet.*
+*バリオ (Balio) and サント (Sunder) wait at the bridge. They had wondered what kind of robbers they would meet. The text: "Oh... I had heard of robbers, so I wondered what kind of fellows they were..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-journey-brothers-japanese -->
@@ -499,9 +499,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-nina -->
 
 <!-- illustration:bof3-journey-join-japanese -->
-![After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu).](https://assets.st-note.com/img/1770534544-dvHjDL0aCgh7kM942ZWIw5zR.png?width=1200)
+![After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu). The text: "Nina has joined you."](https://assets.st-note.com/img/1770534544-dvHjDL0aCgh7kM942ZWIw5zR.png?width=1200)
 
-*After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu).*
+*After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu). The text: "Nina has joined you."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-join-japanese -->

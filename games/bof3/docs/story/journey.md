@@ -23,9 +23,9 @@ The player can name the hero. He is オボカタ in the pictures from ぼたお�
 Two miners blow up a crystal that holds a small dragon. The dragon wakes up alive.
 
 <!-- illustration:bof3-journey-crystal-japanese -->
-![In the mine, ギリー (Gary) and another miner stand before a huge crystal with a small dragon inside. Charges are fixed around it.](https://assets.st-note.com/img/1770534542-su7c2ShzLZqB3raOYFoDbTQv.png?width=1200)
+![In the mine, ギリー (Gary) and another miner stand before a huge crystal with a small dragon inside. Charges are fixed around it. The text: "Hmm..."](https://assets.st-note.com/img/1770534542-su7c2ShzLZqB3raOYFoDbTQv.png?width=1200)
 
-*In the mine, ギリー (Gary) and another miner stand before a huge crystal with a small dragon inside. Charges are fixed around it.*
+*In the mine, ギリー (Gary) and another miner stand before a huge crystal with a small dragon inside. Charges are fixed around it. The text: "Hmm..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-crystal-japanese -->
@@ -39,9 +39,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-crystal -->
 
 <!-- illustration:bof3-journey-alive-japanese -->
-![The blast frees the dragon from the crystal, and ギリー (Gary) sees that it is alive.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476065)
+![The blast frees the dragon from the crystal, and ギリー (Gary) sees that it is alive. The text: "...Well, I never. It is... alive!?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476065)
 
-*The blast frees the dragon from the crystal, and ギリー (Gary) sees that it is alive.*
+*The blast frees the dragon from the crystal, and ギリー (Gary) sees that it is alive. The text: "...Well, I never. It is... alive!?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 1日目 「この物語を竜に捧ぐ」). [Source](https://labyrinthwalk.no-mania.com/Entry/742/).
 <!-- /illustration:bof3-journey-alive-japanese -->
@@ -109,9 +109,9 @@ The dragon burns every miner who attacks it. In the last room a crane knocks it 
 レイ (Rei) hunts in the woods and finds a small boy without clothes beside the broken cage.
 
 <!-- illustration:bof3-journey-woods-japanese -->
-![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left.](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
+![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left. The text: "Well, well... This is fun."](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
 
-*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left.*
+*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left. The text: "Well, well... This is fun."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-woods-japanese -->
@@ -259,9 +259,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-robbery -->
 
 <!-- illustration:bof3-journey-caught-japanese -->
-![ババデル (Bunyan) has tied up リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) in front of his house. He guessed that they would steal from him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476133)
+![ババデル (Bunyan) has tied up リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) in front of his house. He guessed that they would steal from him. The text: "So you did come to steal from my house..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476133)
 
-*ババデル (Bunyan) has tied up リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) in front of his house. He guessed that they would steal from him.*
+*ババデル (Bunyan) has tied up リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) in front of his house. He guessed that they would steal from him. The text: "So you did come to steal from my house..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 1日目 「この物語を竜に捧ぐ」). [Source](https://labyrinthwalk.no-mania.com/Entry/742/).
 <!-- /illustration:bof3-journey-caught-japanese -->
@@ -361,9 +361,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-reunion -->
 
 <!-- illustration:bof3-journey-nue-japanese -->
-![ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908668)
+![ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it. The text: "...You are here early."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908668)
 
-*ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it.*
+*ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it. The text: "...You are here early."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
 <!-- /illustration:bof3-journey-nue-japanese -->
@@ -415,9 +415,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-slide -->
 
 <!-- illustration:bof3-journey-wet-japanese -->
-![The three land in the cave behind the waterfall, and ティーポ (Teepo) is proud that he was right.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170729/20170729211306.jpg)
+![The three land in the cave behind the waterfall, and ティーポ (Teepo) is proud that he was right. The text: "...Heh heh, just as I thought. What do you say, brother?"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170729/20170729211306.jpg)
 
-*The three land in the cave behind the waterfall, and ティーポ (Teepo) is proud that he was right.*
+*The three land in the cave behind the waterfall, and ティーポ (Teepo) is proud that he was right. The text: "...Heh heh, just as I thought. What do you say, brother?"*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/07/29/212634).
 <!-- /illustration:bof3-journey-wet-japanese -->

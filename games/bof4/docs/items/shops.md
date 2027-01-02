@@ -418,9 +418,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-gear-rei-shop -->
 
 <!-- illustration:bof4-rei-stall-japanese -->
-![レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall.](https://stat.ameba.jp/user_images/20230711/17/sfc-2020/30/a2/j/o1080081015311015628.jpg?caw=800)
+![レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall. The text: "You are a fool, Teepo. Nobody gives things away for free..."](https://stat.ameba.jp/user_images/20230711/17/sfc-2020/30/a2/j/o1080081015311015628.jpg?caw=800)
 
-*レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall.*
+*レイ (Rei) scolds ティーポ (Teepo) in 捨てられた村 (the abandoned village), because nobody gives goods away for free. ニーナ (Nina) and リュウ (Ryu) stand before the stall. The text: "You are a fool, Teepo. Nobody gives things away for free..."*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼神居なくても人は生きていける⁉ブレスオブファイアⅣ うつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811645315.html).
 <!-- /illustration:bof4-rei-stall-japanese -->

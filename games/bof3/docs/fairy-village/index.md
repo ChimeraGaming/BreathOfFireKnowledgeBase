@@ -11,9 +11,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom (game imag
 <!-- /illustration:bof3-village-assignment -->
 
 <!-- illustration:bof3-labyrinth-village-board -->
-![The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235516)
+![The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build). The text: "What will you do?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235516)
 
-*The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build).*
+*The work board of the 妖精の村 (Fairy Village) when it opens, with culture (文化) at 0. The jobs on the right are 狩り (Hunt), 開拓 (Clear) and 建築 (Build). The text: "What will you do?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
 <!-- /illustration:bof3-labyrinth-village-board -->

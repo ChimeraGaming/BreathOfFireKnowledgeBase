@@ -47,9 +47,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-boss-pooch -->
 
 <!-- illustration:bof3-botaoka-boss-pooch -->
-![ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor).](https://assets.st-note.com/img/1770534543-mZdepnGPSalti6f3VO2wqTgY.png?width=1200)
+![ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor). The text: "I would feel bad about beating such a cute dog, brother."](https://assets.st-note.com/img/1770534543-mZdepnGPSalti6f3VO2wqTgY.png?width=1200)
 
-*ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor).*
+*ポイチ (Pooch), the guard dog, blocks the way of ティーポ (Teepo) and レイ (Rei) in the grounds of マクニール邸 (McNeil Manor). The text: "I would feel bad about beating such a cute dog, brother."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-boss-pooch -->
@@ -111,9 +111,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-boss-galtel -->
 
 <!-- illustration:bof3-labyrinth-boss-galtel -->
-![カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173575)
+![カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs. The text: "...Now that I, the great Galtel, the twelfth, have come out..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173575)
 
-*カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs.*
+*カルテル (Galtel), the twelfth マクニール (McNeil), appears before ティーポ (Teepo) and リュウ (Ryu) at the top of the stairs. The text: "...Now that I, the great Galtel, the twelfth, have come out..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-labyrinth-boss-galtel -->

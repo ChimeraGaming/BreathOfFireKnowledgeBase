@@ -116,9 +116,9 @@ PC version in Simplified Chinese, named by Dragnier. Capcom (game imagery); Drag
 <!-- /illustration:bof4-diff-title-simplified -->
 
 <!-- illustration:bof4-diff-launcher-japanese -->
-![The start window of the Japanese PC version, with リュウ (Ryu) and フォウル (Fou-Lu).](https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Japan-Launcher-Window.png)
+![The start window of the Japanese PC version, with リュウ (Ryu) and フォウル (Fou-Lu). The menu reads start the game, uninstall, screen resolution, before you play, CAPCOM-PC link, install DirectX 8.1 and quit.](https://www.dragnier.net/wp-content/uploads/2025/04/Breath-of-Fire-IV-PC-Japan-Launcher-Window.png)
 
-*The start window of the Japanese PC version, with リュウ (Ryu) and フォウル (Fou-Lu).*
+*The start window of the Japanese PC version, with リュウ (Ryu) and フォウル (Fou-Lu). The menu reads start the game, uninstall, screen resolution, before you play, CAPCOM-PC link, install DirectX 8.1 and quit.*
 
 Japanese PC version of 2003, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-version-differences/).
 <!-- /illustration:bof4-diff-launcher-japanese -->

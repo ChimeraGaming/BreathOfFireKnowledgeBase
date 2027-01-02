@@ -227,9 +227,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-gear-flower-jewel -->
 
 <!-- illustration:bof3-journey-tiara-in-31376-japanese -->
-![The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715305)
+![The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies. The text: "You got the Faerie Tiara."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715305)
 
-*The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.*
+*The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies. The text: "You got the Faerie Tiara."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
 <!-- /illustration:bof3-journey-tiara-in-31376-japanese -->
@@ -248,9 +248,9 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Key items are kept apart from the others and cannot be sold.
 
 <!-- illustration:bof3-pu2014-64531-01-japanese -->
-![The key items サイフ (Wallet) and たまご (Egg), both from マクニール邸 (McNeil Manor). レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) are in the party.](https://stat.ameba.jp/user_images/20140823/03/pu2014/e5/e5/j/o0480027213043429062.jpg)
+![The key items サイフ (Wallet) and たまご (Egg), both from マクニール邸 (McNeil Manor). レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) are in the party. The line at the top says that it is a very old wallet.](https://stat.ameba.jp/user_images/20140823/03/pu2014/e5/e5/j/o0480027213043429062.jpg)
 
-*The key items サイフ (Wallet) and たまご (Egg), both from マクニール邸 (McNeil Manor). レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) are in the party.*
+*The key items サイフ (Wallet) and たまご (Egg), both from マクニール邸 (McNeil Manor). レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) are in the party. The line at the top says that it is a very old wallet.*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記02\_幼年期バリオとサントに…まで). [Source](https://ameblo.jp/pu2014/entry-11913864531.html).
 <!-- /illustration:bof3-pu2014-64531-01-japanese -->

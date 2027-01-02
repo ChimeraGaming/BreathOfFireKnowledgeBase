@@ -14,9 +14,9 @@ Scenes from the third chapter of Breath of Fire IV that show the same place or m
 The chapter is called ながれ in Japanese and Streams in English.
 
 <!-- illustration:bof4-journey-chapter-three-japanese -->
-![The title of the third chapter, 第三章 ながれ.](https://stat.ameba.jp/user_images/20230706/19/sfc-2020/97/a6/j/o1080081015308961294.jpg?caw=800)
+![The title of the third chapter, 第三章 ながれ. The title means "Chapter 3: Flow".](https://stat.ameba.jp/user_images/20230706/19/sfc-2020/97/a6/j/o1080081015308961294.jpg?caw=800)
 
-*The title of the third chapter, 第三章 ながれ.*
+*The title of the third chapter, 第三章 ながれ. The title means "Chapter 3: Flow".*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
 <!-- /illustration:bof4-journey-chapter-three-japanese -->
@@ -36,9 +36,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 フォウル (Fou-Lu) has left ソン村 (Sonne) and comes to an old shrine, and a beast from the woods has followed him.
 
 <!-- illustration:bof4-journey-beast-follows-japanese -->
-![フォウル (Fou-Lu) sees that this is the beast that his power has changed, near ほこら (the shrine).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCglwfuCJST02108R_WFn58Tki8L_Q6icukvErGD5WIDsoLelPRiK-ZqP314OIH1H7jntFzLRUH6do1xppIhfBl3qebhS9mwZrA8OwBSw-RZCPJT9ZoX00BNxSUB90f9SK2FyJha-RQb-e/s800/BoF4-093.jpg)
+![フォウル (Fou-Lu) sees that this is the beast that his power has changed, near ほこら (the shrine). The text: "You are... the beast that received my divine spirit..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCglwfuCJST02108R_WFn58Tki8L_Q6icukvErGD5WIDsoLelPRiK-ZqP314OIH1H7jntFzLRUH6do1xppIhfBl3qebhS9mwZrA8OwBSw-RZCPJT9ZoX00BNxSUB90f9SK2FyJha-RQb-e/s800/BoF4-093.jpg)
 
-*フォウル (Fou-Lu) sees that this is the beast that his power has changed, near ほこら (the shrine).*
+*フォウル (Fou-Lu) sees that this is the beast that his power has changed, near ほこら (the shrine). The text: "You are... the beast that received my divine spirit..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 17). [Source](https://sol-rappy.blogspot.com/2016/06/4-17.html).
 <!-- /illustration:bof4-journey-beast-follows-japanese -->
@@ -286,9 +286,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-no-women -->
 
 <!-- illustration:bof4-journey-harbor-japanese -->
-![カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor.](https://stat.ameba.jp/user_images/20230708/05/sfc-2020/9f/87/j/o1024071015309522669.jpg?caw=800)
+![カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor. Kahn only says べふっ, a sound of pain.](https://stat.ameba.jp/user_images/20230708/05/sfc-2020/9f/87/j/o1024071015309522669.jpg?caw=800)
 
-*カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor.*
+*カーン (Kahn) goes down with a cry. The sailors, リュウ (Ryu), ニーナ (Nina), アースラ (Ursula) and クレイ (Cray) stand at the harbor. Kahn only says べふっ, a sound of pain.*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811582599.html).
 <!-- /illustration:bof4-journey-harbor-japanese -->
@@ -478,9 +478,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-hairy -->
 
 <!-- illustration:bof4-journey-beyd-visitors-japanese -->
-![ベイト (Beyd) is surprised to have visitors in パブパブ. リュウ (Ryu) and ニーナ (Nina) stand behind the leaves at the right.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguelivWGnb-vKgsdULUNzNuseQGagQ-IFHhwlzJ3UrOXPnF9sNrJVAmV78hiJei3mkXblzf6iDDXEJLTkxUc41NFFsSD1kD_OGqNiB4I1xA4jTCTJErX6AJJovmfHEnHKQGvVPfhr1IQuk/s800/BoF4-112.jpg)
+![ベイト (Beyd) is surprised to have visitors in パブパブ. リュウ (Ryu) and ニーナ (Nina) stand behind the leaves at the right. The text: "Well... So we have guests!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguelivWGnb-vKgsdULUNzNuseQGagQ-IFHhwlzJ3UrOXPnF9sNrJVAmV78hiJei3mkXblzf6iDDXEJLTkxUc41NFFsSD1kD_OGqNiB4I1xA4jTCTJErX6AJJovmfHEnHKQGvVPfhr1IQuk/s800/BoF4-112.jpg)
 
-*ベイト (Beyd) is surprised to have visitors in パブパブ. リュウ (Ryu) and ニーナ (Nina) stand behind the leaves at the right.*
+*ベイト (Beyd) is surprised to have visitors in パブパブ. リュウ (Ryu) and ニーナ (Nina) stand behind the leaves at the right. The text: "Well... So we have guests!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
 <!-- /illustration:bof4-journey-beyd-visitors-japanese -->
@@ -560,9 +560,9 @@ He shares his name with a man in Breath of Fire III. He knows the way to the mai
 One of the villagers is ill, and the herb for it, モズ草, grows on an island in the east.
 
 <!-- illustration:bof4-journey-sailing-japanese -->
-![The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jHtH4AFRVEN1rlb7BFqEdUOfhsVrWHW_J8ZDObWrGnyJloQ2-IXIq3rmaNig7NMLm7yUgrE3nzfxmIZ7TJOIHCHY0_OPCsfrR0gGIAWtexQjI38fJIonYpZUpV38Mq8DZfpX3toZ-GaM/s800/BoF4-113.jpg)
+![The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1. The menu at the lower left reads row, set the sail and search.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jHtH4AFRVEN1rlb7BFqEdUOfhsVrWHW_J8ZDObWrGnyJloQ2-IXIq3rmaNig7NMLm7yUgrE3nzfxmIZ7TJOIHCHY0_OPCsfrR0gGIAWtexQjI38fJIonYpZUpV38Mq8DZfpX3toZ-GaM/s800/BoF4-113.jpg)
 
-*The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1.*
+*The ship near the island with the purple flag. The wind comes from the northeast with a strength of 1. The menu at the lower left reads row, set the sail and search.*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html).
 <!-- /illustration:bof4-journey-sailing-japanese -->
@@ -582,9 +582,9 @@ The ship sails with the wind and is rowed without it. Supplies run down all the 
 The party sets out on foot, but the sun goes down before they reach land.
 
 <!-- illustration:bof4-journey-sunset-japanese -->
-![ニーナ (Nina) sees that it is getting dark before they have reached land.](https://stat.ameba.jp/user_images/20230708/21/sfc-2020/4d/a9/j/o1080081015309844549.jpg?caw=800)
+![ニーナ (Nina) sees that it is getting dark before they have reached land. The text: "Oh no... It has become dark...!"](https://stat.ameba.jp/user_images/20230708/21/sfc-2020/4d/a9/j/o1080081015309844549.jpg?caw=800)
 
-*ニーナ (Nina) sees that it is getting dark before they have reached land.*
+*ニーナ (Nina) sees that it is getting dark before they have reached land. The text: "Oh no... It has become dark...!"*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811582599.html).
 <!-- /illustration:bof4-journey-sunset-japanese -->
@@ -658,9 +658,9 @@ A chest holds the さおDX (Deluxe Rod), and リュウ (Ryu) has to catch a fish
 アーター (A-Tur) guards the way to 皇城 (the Imperial Castle) and serves フォウル (Fou-Lu).
 
 <!-- illustration:bof4-journey-a-tur-greets-japanese -->
-![アーター (A-Tur) is glad that フォウル (Fou-Lu) has come back.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKFXx9tsejgqLUgwqvw-AlPj7f02cM1nGW6gkzbewCCGXcjkNE9piGGMdFafNRCt8eWJ05BtdYrnuYa3wdKN5pGwxZYDeY6PRzjTBFl9puLJ2X4TWaDuT5rTR4FsbSPb2k-4G_Zsty-hGW/s800/BoF4-118.jpg)
+![アーター (A-Tur) is glad that フォウル (Fou-Lu) has come back. The text: "Your divine majesty! You have come back!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKFXx9tsejgqLUgwqvw-AlPj7f02cM1nGW6gkzbewCCGXcjkNE9piGGMdFafNRCt8eWJ05BtdYrnuYa3wdKN5pGwxZYDeY6PRzjTBFl9puLJ2X4TWaDuT5rTR4FsbSPb2k-4G_Zsty-hGW/s800/BoF4-118.jpg)
 
-*アーター (A-Tur) is glad that フォウル (Fou-Lu) has come back.*
+*アーター (A-Tur) is glad that フォウル (Fou-Lu) has come back. The text: "Your divine majesty! You have come back!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 21). [Source](https://sol-rappy.blogspot.com/2016/06/4-21.html).
 <!-- /illustration:bof4-journey-a-tur-greets-japanese -->
@@ -680,9 +680,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 フォウル (Fou-Lu) has reached the castle, and ヨム (Yohm) cannot stop him.
 
 <!-- illustration:bof4-journey-yohm-end-japanese -->
-![ヨム (Yohm) gives his life in the fire in the castle of the emperor. フォウル (Fou-Lu) stands by.](https://stat.ameba.jp/user_images/20230708/21/sfc-2020/ce/4b/j/o1080081015309844552.jpg?caw=800)
+![ヨム (Yohm) gives his life in the fire in the castle of the emperor. フォウル (Fou-Lu) stands by. The text: "People and times are things that pass, and so...!"](https://stat.ameba.jp/user_images/20230708/21/sfc-2020/ce/4b/j/o1080081015309844552.jpg?caw=800)
 
-*ヨム (Yohm) gives his life in the fire in the castle of the emperor. フォウル (Fou-Lu) stands by.*
+*ヨム (Yohm) gives his life in the fire in the castle of the emperor. フォウル (Fou-Lu) stands by. The text: "People and times are things that pass, and so...!"*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に帝国のある大陸へ…ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12811582599.html).
 <!-- /illustration:bof4-journey-yohm-end-japanese -->

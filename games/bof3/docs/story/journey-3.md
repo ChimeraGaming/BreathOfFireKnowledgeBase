@@ -59,9 +59,9 @@ In the town they ask about レイ (Rei) and ティーポ (Teepo) and hear of a b
 The brothers bring the two to 闘都 (Genmel), the town of the arena.
 
 <!-- illustration:bof3-journey-fahl-japanese -->
-![バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
+![バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right. The text: "...I am counting on you, Fahl. Those brats..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
 
-*バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
+*バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right. The text: "...I am counting on you, Fahl. Those brats..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
 <!-- /illustration:bof3-journey-fahl-japanese -->
@@ -129,9 +129,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-lift -->
 
 <!-- illustration:bof3-journey-summit-japanese -->
-![サント (Sunder) has caught up with リュウ (Ryu) and ニーナ (Nina) on the edge of ボウモウ山 (Mt. Boumore).](https://assets.st-note.com/img/1770534544-JUYdDbmnPIxeuoaBF4c2iMkR.png?width=1200)
+![サント (Sunder) has caught up with リュウ (Ryu) and ニーナ (Nina) on the edge of ボウモウ山 (Mt. Boumore). The text: "That is how the world is."](https://assets.st-note.com/img/1770534544-JUYdDbmnPIxeuoaBF4c2iMkR.png?width=1200)
 
-*サント (Sunder) has caught up with リュウ (Ryu) and ニーナ (Nina) on the edge of ボウモウ山 (Mt. Boumore).*
+*サント (Sunder) has caught up with リュウ (Ryu) and ニーナ (Nina) on the edge of ボウモウ山 (Mt. Boumore). The text: "That is how the world is."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-summit-japanese -->
@@ -215,9 +215,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-momo-status -->
 
 <!-- illustration:bof3-journey-rocket-japanese -->
-![モモ (Momo) is proud of her father. The rocket he hid stands in his room at the top of 塔 (Tower).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358689641)
+![モモ (Momo) is proud of her father. The rocket he hid stands in his room at the top of 塔 (Tower). The text: "Amazing! That is my father for you..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358689641)
 
-*モモ (Momo) is proud of her father. The rocket he hid stands in his room at the top of 塔 (Tower).*
+*モモ (Momo) is proud of her father. The rocket he hid stands in his room at the top of 塔 (Tower). The text: "Amazing! That is my father for you..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 5日目 「ゴーストメカニックモモ」). [Source](https://labyrinthwalk.no-mania.com/Entry/756/).
 <!-- /illustration:bof3-journey-rocket-japanese -->
@@ -247,9 +247,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-launch -->
 
 <!-- illustration:bof3-journey-crash-japanese -->
-![The rocket has come down headfirst. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) lie on the grass.](https://assets.st-note.com/img/1770534544-r8Wkf4T7Ci9mqtbdl3PpX6M0.png?width=1200)
+![The rocket has come down headfirst. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) lie on the grass. The text: "Ah... mm..."](https://assets.st-note.com/img/1770534544-r8Wkf4T7Ci9mqtbdl3PpX6M0.png?width=1200)
 
-*The rocket has come down headfirst. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) lie on the grass.*
+*The rocket has come down headfirst. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) lie on the grass. The text: "Ah... mm..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-crash-japanese -->

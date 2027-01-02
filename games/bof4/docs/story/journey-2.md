@@ -56,9 +56,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-nina-small -->
 
 <!-- illustration:bof4-journey-faeries-seen-japanese -->
-![The faeries notice that リュウ (Ryu) has 竜眼 (the Dragon's Eye), so he can see them. マスター (Ershin) and サイアス (Scias) are beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgirqHeQ5XZ8yqgtROoDtPNWorRZlXCLvRw6Sv9EfSCWnKRb0KoBKEKleKLY9FPCTntdJdU-L82avW0kVb0YC3y7VXRj0AwMU5uh-zZwN-segPj6-aky2MuYxpvBpWZJWQLS6LeeWCvL_Tv/s800/BoF4-051.jpg)
+![The faeries notice that リュウ (Ryu) has 竜眼 (the Dragon's Eye), so he can see them. マスター (Ershin) and サイアス (Scias) are beside him. The text: "So we were found because of the Dragon's Eye..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgirqHeQ5XZ8yqgtROoDtPNWorRZlXCLvRw6Sv9EfSCWnKRb0KoBKEKleKLY9FPCTntdJdU-L82avW0kVb0YC3y7VXRj0AwMU5uh-zZwN-segPj6-aky2MuYxpvBpWZJWQLS6LeeWCvL_Tv/s800/BoF4-051.jpg)
 
-*The faeries notice that リュウ (Ryu) has 竜眼 (the Dragon's Eye), so he can see them. マスター (Ershin) and サイアス (Scias) are beside him.*
+*The faeries notice that リュウ (Ryu) has 竜眼 (the Dragon's Eye), so he can see them. マスター (Ershin) and サイアス (Scias) are beside him. The text: "So we were found because of the Dragon's Eye..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
 <!-- /illustration:bof4-journey-faeries-seen-japanese -->
@@ -118,9 +118,9 @@ A bird carries her off to its nest. She gets away and is big again when she fall
 Nobody in the party can ride a horse, so they borrow a オーム (whelk) in フーレンの里 (Worent).
 
 <!-- illustration:bof4-journey-whelk-japanese -->
-![リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) may use the オーム (whelk) in フーレンの里 (Worent). A horse stands by the fence.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS_hAEsFYWcQww4Berol9lXBEbYXZZYkACq0YZ0PRu3Oz6EBNfc7gy3Wefc74Yjs0EepuSgtS6oIAtiZmPmUJwnliIM96Ck-6ziS7TQDEf5ecb4rSG7NDbLguAKabSQZqutOe15Rf-CtVA/s800/BoF4-055.jpg)
+![リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) may use the オーム (whelk) in フーレンの里 (Worent). A horse stands by the fence. The text: "You may use the whelk..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS_hAEsFYWcQww4Berol9lXBEbYXZZYkACq0YZ0PRu3Oz6EBNfc7gy3Wefc74Yjs0EepuSgtS6oIAtiZmPmUJwnliIM96Ck-6ziS7TQDEf5ecb4rSG7NDbLguAKabSQZqutOe15Rf-CtVA/s800/BoF4-055.jpg)
 
-*リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) may use the オーム (whelk) in フーレンの里 (Worent). A horse stands by the fence.*
+*リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) may use the オーム (whelk) in フーレンの里 (Worent). A horse stands by the fence. The text: "You may use the whelk..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 10). [Source](https://sol-rappy.blogspot.com/2016/06/4-10.html).
 <!-- /illustration:bof4-journey-whelk-japanese -->
@@ -194,9 +194,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-tarhn -->
 
 <!-- illustration:bof4-journey-ryu-strange-japanese -->
-![ニーナ (Nina) tries to comfort リュウ (Ryu) after calling him strange. クレイ (Cray) and ターボ (Tarhn) listen at the fire.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJiJZPeo1yJZDXQoQvUPdsYFAZvMs0jW3hOebFP6oxXjG9QNzNo0AIIEShH1SU9-knn1iE9lxGdXzGmSvi3j6RrimVNVCAhouZjI4t3Mj7VxNCL4Gwr-MeiDifEzLC3Idjiuvtb9PWFxdI/s800/BoF4-066.jpg)
+![ニーナ (Nina) tries to comfort リュウ (Ryu) after calling him strange. クレイ (Cray) and ターボ (Tarhn) listen at the fire. The text: "No, um... I do not mean that it is bad, or that I do not like it..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJiJZPeo1yJZDXQoQvUPdsYFAZvMs0jW3hOebFP6oxXjG9QNzNo0AIIEShH1SU9-knn1iE9lxGdXzGmSvi3j6RrimVNVCAhouZjI4t3Mj7VxNCL4Gwr-MeiDifEzLC3Idjiuvtb9PWFxdI/s800/BoF4-066.jpg)
 
-*ニーナ (Nina) tries to comfort リュウ (Ryu) after calling him strange. クレイ (Cray) and ターボ (Tarhn) listen at the fire.*
+*ニーナ (Nina) tries to comfort リュウ (Ryu) after calling him strange. クレイ (Cray) and ターボ (Tarhn) listen at the fire. The text: "No, um... I do not mean that it is bad, or that I do not like it..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 12). [Source](https://sol-rappy.blogspot.com/2016/06/4-12.html).
 <!-- /illustration:bof4-journey-ryu-strange-japanese -->
@@ -238,9 +238,9 @@ He needs a rare metal, フェアリドロップ (Faerie Drop), which is found on
 Only マスター (Ershin) can see where the faeries hide.
 
 <!-- illustration:bof4-journey-faeries-japanese -->
-![A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin.](https://stat.ameba.jp/user_images/20230704/21/sfc-2020/7c/a9/j/o1080081015308208699.jpg?caw=800)
+![A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin. The text: "Th-this one... It is looking this way!?"](https://stat.ameba.jp/user_images/20230704/21/sfc-2020/7c/a9/j/o1080081015308208699.jpg?caw=800)
 
-*A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin.*
+*A faerie sees that マスター (Ershin) is looking this way. リュウ (Ryu) and サイアス (Scias) stand beside Ershin. The text: "Th-this one... It is looking this way!?"*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
 <!-- /illustration:bof4-journey-faeries-japanese -->
@@ -324,9 +324,9 @@ Later the faeries come to リュウ (Ryu) at night. They are back in their home,
 The smith makes the sword from the フェアリドロップ (Faerie Drop).
 
 <!-- illustration:bof4-journey-kings-sword-japanese -->
-![The smith admires the フェアリドロップ (Faerie Drop) that リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) have brought.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdGn89XVJS0NUf1cmFFI0MX_M4d0dxy9BHIzeJxOc3pmFZTZ8R1wUCU-5TNUn16Eswm58upOPKqekWycsyiJdd9OF4jnLksT_JjnsZYgt_wQGcMhiF6lhtRskGa5-21hYKm7UtZYkPFjSK/s800/BoF4-064.jpg)
+![The smith admires the フェアリドロップ (Faerie Drop) that リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) have brought. The text: "What a splendid Faerie Drop this is!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdGn89XVJS0NUf1cmFFI0MX_M4d0dxy9BHIzeJxOc3pmFZTZ8R1wUCU-5TNUn16Eswm58upOPKqekWycsyiJdd9OF4jnLksT_JjnsZYgt_wQGcMhiF6lhtRskGa5-21hYKm7UtZYkPFjSK/s800/BoF4-064.jpg)
 
-*The smith admires the フェアリドロップ (Faerie Drop) that リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) have brought.*
+*The smith admires the フェアリドロップ (Faerie Drop) that リュウ (Ryu), ニーナ (Nina) and マスター (Ershin) have brought. The text: "What a splendid Faerie Drop this is!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 12). [Source](https://sol-rappy.blogspot.com/2016/06/4-12.html).
 <!-- /illustration:bof4-journey-kings-sword-japanese -->
@@ -584,9 +584,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-dream-answer -->
 
 <!-- illustration:bof4-journey-dream-wakes-japanese -->
-![ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0I8Z61D26oznir2_7hyphenhyphenQ4GsUKpBl8b89Wvz8ikoq1KYY1gs-aBbRRO91DQf35e_JFrNHNu2lIktt2fCIKV0dCVYFT03ZwUb9dE-tNyveIkHxvJO20zGOAaEZa8hjdTAY5euz5hn2wdgCX/s640/BoF4-079.jpg)
+![ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream. The text: "And I was having such a good dream... People really are shameless."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0I8Z61D26oznir2_7hyphenhyphenQ4GsUKpBl8b89Wvz8ikoq1KYY1gs-aBbRRO91DQf35e_JFrNHNu2lIktt2fCIKV0dCVYFT03ZwUb9dE-tNyveIkHxvJO20zGOAaEZa8hjdTAY5euz5hn2wdgCX/s640/BoF4-079.jpg)
 
-*ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream.*
+*ディース (Deis) is annoyed that ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) have broken into her good dream. The text: "And I was having such a good dream... People really are shameless."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15). [Source](https://sol-rappy.blogspot.com/2016/06/4-15.html).
 <!-- /illustration:bof4-journey-dream-wakes-japanese -->
@@ -666,9 +666,9 @@ Mami holds the door shut. She had hoped that he might live a normal life there w
 The armor that held ディース (Deis) moves and thinks on its own now, and it stays behind in チェクの村 (Chek).
 
 <!-- illustration:bof4-journey-rasso-chek-japanese -->
-![ラッソ (Rasso) leaves the armor lying in チェクの村 (Chek).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4oQLUtcl1Kx761McBxMwLYvzycKXHT8Io_vQUkidsgiET0bMNmoNWYlj6fJq2JJeHspmhXl3fF4FJxy9qYN03V63Jn24L4IEtHwaVStdJ95TNlpH9hsY1MeH6SDC-b4zrNZgspgucrOuS/s800/BoF4-086.jpg)
+![ラッソ (Rasso) leaves the armor lying in チェクの村 (Chek). The text: "Stay dead there."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4oQLUtcl1Kx761McBxMwLYvzycKXHT8Io_vQUkidsgiET0bMNmoNWYlj6fJq2JJeHspmhXl3fF4FJxy9qYN03V63Jn24L4IEtHwaVStdJ95TNlpH9hsY1MeH6SDC-b4zrNZgspgucrOuS/s800/BoF4-086.jpg)
 
-*ラッソ (Rasso) leaves the armor lying in チェクの村 (Chek).*
+*ラッソ (Rasso) leaves the armor lying in チェクの村 (Chek). The text: "Stay dead there."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html).
 <!-- /illustration:bof4-journey-rasso-chek-japanese -->
@@ -720,9 +720,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 アースラ (Ursula) wants to take リュウ (Ryu) along, but she agrees to look for the villagers first.
 
 <!-- illustration:bof4-journey-ursula-japanese -->
-![アースラ (Ursula) of the フォウ帝国 (Fou Empire) has surrounded the camp of リュウ (Ryu), ニーナ (Nina), クレイ (Cray) and サイアス (Scias).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQmtl_1GWzWu0ekH2GOzM-bi66jyrVmCYPIq2biU-F4z4bEVQvR4IEm5Yx6ER-Jk81OxmYeZbdwdHgvECb6H-Nxz_MCiXS9DFBOEwclEqosqL1UozFhy6q-yQ4f3QdmjL__uipCaIy-Rdv/s800/BoF4-088.jpg)
+![アースラ (Ursula) of the フォウ帝国 (Fou Empire) has surrounded the camp of リュウ (Ryu), ニーナ (Nina), クレイ (Cray) and サイアス (Scias). The text: "I am Ursula of the army of the Fou Empire..."](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQmtl_1GWzWu0ekH2GOzM-bi66jyrVmCYPIq2biU-F4z4bEVQvR4IEm5Yx6ER-Jk81OxmYeZbdwdHgvECb6H-Nxz_MCiXS9DFBOEwclEqosqL1UozFhy6q-yQ4f3QdmjL__uipCaIy-Rdv/s800/BoF4-088.jpg)
 
-*アースラ (Ursula) of the フォウ帝国 (Fou Empire) has surrounded the camp of リュウ (Ryu), ニーナ (Nina), クレイ (Cray) and サイアス (Scias).*
+*アースラ (Ursula) of the フォウ帝国 (Fou Empire) has surrounded the camp of リュウ (Ryu), ニーナ (Nina), クレイ (Cray) and サイアス (Scias). The text: "I am Ursula of the army of the Fou Empire..."*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html).
 <!-- /illustration:bof4-journey-ursula-japanese -->
@@ -782,9 +782,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-kaiser -->
 
 <!-- illustration:bof4-journey-ryu-scream-japanese -->
-![リュウ (Ryu) cries out below the dragon. アースラ (Ursula) and クレイ (Cray) are beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLQYqFGkB7kgw2rWz4dK_2ZT8UXhdXPfcomq_GgUHj-T8Y8d3YurTmNytZ0b8bI1-RoZ_nHiXmcTmhyphenhyphenRerbTBvG7TVBav4uOUebFYSJSeTYnTgeq_YHvWzQM2UM393rjUct7ePIktvtX8M/s800/BoF4-092.jpg)
+![リュウ (Ryu) cries out below the dragon. アースラ (Ursula) and クレイ (Cray) are beside him. The text: "Gaaaaah!!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLQYqFGkB7kgw2rWz4dK_2ZT8UXhdXPfcomq_GgUHj-T8Y8d3YurTmNytZ0b8bI1-RoZ_nHiXmcTmhyphenhyphenRerbTBvG7TVBav4uOUebFYSJSeTYnTgeq_YHvWzQM2UM393rjUct7ePIktvtX8M/s800/BoF4-092.jpg)
 
-*リュウ (Ryu) cries out below the dragon. アースラ (Ursula) and クレイ (Cray) are beside him.*
+*リュウ (Ryu) cries out below the dragon. アースラ (Ursula) and クレイ (Cray) are beside him. The text: "Gaaaaah!!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 16). [Source](https://sol-rappy.blogspot.com/2016/06/4-16.html).
 <!-- /illustration:bof4-journey-ryu-scream-japanese -->

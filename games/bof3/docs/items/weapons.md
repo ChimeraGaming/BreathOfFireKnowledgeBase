@@ -200,9 +200,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-gear-ghostbuster -->
 
 <!-- illustration:bof3-pu2014-92937-02-japanese -->
-![A faerie has brought a ゴーストバスター (Ghostbuster) back from the last expedition and shows it to リュウ (Ryu).](https://stat.ameba.jp/user_images/20140906/23/pu2014/78/8d/j/o0480027213058678998.jpg)
+![A faerie has brought a ゴーストバスター (Ghostbuster) back from the last expedition and shows it to リュウ (Ryu). The text: "This is the Ghostbuster we got on this expedition!"](https://stat.ameba.jp/user_images/20140906/23/pu2014/78/8d/j/o0480027213058678998.jpg)
 
-*A faerie has brought a ゴーストバスター (Ghostbuster) back from the last expedition and shows it to リュウ (Ryu).*
+*A faerie has brought a ゴーストバスター (Ghostbuster) back from the last expedition and shows it to リュウ (Ryu). The text: "This is the Ghostbuster we got on this expedition!"*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_青年期彼の地と開通). [Source](https://ameblo.jp/pu2014/entry-11921092937.html).
 <!-- /illustration:bof3-pu2014-92937-02-japanese -->

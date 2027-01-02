@@ -84,9 +84,9 @@ A guard recognizes ニーナ (Nina), and ガーランド (Garr) calls her his da
 No ship is coming, because the lighthouse is broken.
 
 <!-- illustration:bof3-journey-harbor-japanese -->
-![At the harbor of ラパラ (Rhapala), シャッド (Shadis) scolds ベイト (Beyd) in front of ガーランド (Garr) and ニーナ (Nina).](https://assets.st-note.com/img/1770534546-2aA09kDpdHVRl4uKJBnr1gOc.png?width=1200)
+![At the harbor of ラパラ (Rhapala), シャッド (Shadis) scolds ベイト (Beyd) in front of ガーランド (Garr) and ニーナ (Nina). The text: "...Whose fault do you think it is, you stupid Beyd!?"](https://assets.st-note.com/img/1770534546-2aA09kDpdHVRl4uKJBnr1gOc.png?width=1200)
 
-*At the harbor of ラパラ (Rhapala), シャッド (Shadis) scolds ベイト (Beyd) in front of ガーランド (Garr) and ニーナ (Nina).*
+*At the harbor of ラパラ (Rhapala), シャッド (Shadis) scolds ベイト (Beyd) in front of ガーランド (Garr) and ニーナ (Nina). The text: "...Whose fault do you think it is, you stupid Beyd!?"*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-harbor-japanese -->
@@ -170,9 +170,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 Whoever repairs the lighthouse will be seen as the best man for シャッド (Shadis), so ベイト (Beyd) asks the party to train him.
 
 <!-- illustration:bof3-journey-ready-japanese -->
-![ベイト (Beyd) has put on the equipment that リュウ (Ryu) gave him. Now he at least looks the part.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359287208)
+![ベイト (Beyd) has put on the equipment that リュウ (Ryu) gave him. Now he at least looks the part. The text: "With this I somehow look all right."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359287208)
 
-*ベイト (Beyd) has put on the equipment that リュウ (Ryu) gave him. Now he at least looks the part.*
+*ベイト (Beyd) has put on the equipment that リュウ (Ryu) gave him. Now he at least looks the part. The text: "With this I somehow look all right."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 8日目 「人とねこと鳥とふなむし」). [Source](https://labyrinthwalk.no-mania.com/Entry/763/).
 <!-- /illustration:bof3-journey-ready-japanese -->
@@ -218,9 +218,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-duel -->
 
 <!-- illustration:bof3-journey-beyd-wins-japanese -->
-![ベイト (Beyd) has won. ジグ (Zig) lies on the ground beside ツネキチ (Iggy).](https://assets.st-note.com/img/1770534546-I3bxVDJ2BplhnN7ARXj05aty.png?width=1200)
+![ベイト (Beyd) has won. ジグ (Zig) lies on the ground beside ツネキチ (Iggy). The text: "I... I won."](https://assets.st-note.com/img/1770534546-I3bxVDJ2BplhnN7ARXj05aty.png?width=1200)
 
-*ベイト (Beyd) has won. ジグ (Zig) lies on the ground beside ツネキチ (Iggy).*
+*ベイト (Beyd) has won. ジグ (Zig) lies on the ground beside ツネキチ (Iggy). The text: "I... I won."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-beyd-wins-japanese -->
@@ -296,9 +296,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-lighthouse-map -->
 
 <!-- illustration:bof3-journey-something-japanese -->
-![Something with four arms and no head to be seen stands in 灯台 (Lighthouse).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170924/20170924165541.jpg)
+![Something with four arms and no head to be seen stands in 灯台 (Lighthouse). The text: "Something is there..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170924/20170924165541.jpg)
 
-*Something with four arms and no head to be seen stands in 灯台 (Lighthouse).*
+*Something with four arms and no head to be seen stands in 灯台 (Lighthouse). The text: "Something is there..."*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/09/24/170701).
 <!-- /illustration:bof3-journey-something-japanese -->
@@ -328,9 +328,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-whats-that -->
 
 <!-- illustration:bof3-journey-gazer-japanese -->
-![ニーナ (Nina) finds it very strange. It is ゲイザー (Gazer), a boss full of eyes.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715298)
+![ニーナ (Nina) finds it very strange. It is ゲイザー (Gazer), a boss full of eyes. The text: "It is strange... This is strange for sure..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715298)
 
-*ニーナ (Nina) finds it very strange. It is ゲイザー (Gazer), a boss full of eyes.*
+*ニーナ (Nina) finds it very strange. It is ゲイザー (Gazer), a boss full of eyes. The text: "It is strange... This is strange for sure..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
 <!-- /illustration:bof3-journey-gazer-japanese -->
@@ -360,9 +360,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-turn-off -->
 
 <!-- illustration:bof3-journey-tiara-japanese -->
-![The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715305)
+![The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies. The text: "You got the Faerie Tiara."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359715305)
 
-*The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies.*
+*The fairy leaves the フェアリーティア (Faerie Tiara), which opens the way to the village of the fairies. The text: "You got the Faerie Tiara."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 9日目 「灯台妖精活火山」). [Source](https://labyrinthwalk.no-mania.com/Entry/768/).
 <!-- /illustration:bof3-journey-tiara-japanese -->

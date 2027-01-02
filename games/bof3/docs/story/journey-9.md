@@ -112,9 +112,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-gaist-duel -->
 
 <!-- illustration:bof3-journey-gaist-falls-japanese -->
-![ガーランド (Garr) finds ガイスト (Gaist) on the ground after the fight. リュウ (Ryu) and レイ (Rei) stand beside them.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213013.jpg)
+![ガーランド (Garr) finds ガイスト (Gaist) on the ground after the fight. リュウ (Ryu) and レイ (Rei) stand beside them. The text: "Gaist...!?"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213013.jpg)
 
-*ガーランド (Garr) finds ガイスト (Gaist) on the ground after the fight. リュウ (Ryu) and レイ (Rei) stand beside them.*
+*ガーランド (Garr) finds ガイスト (Gaist) on the ground after the fight. リュウ (Ryu) and レイ (Rei) stand beside them. The text: "Gaist...!?"*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/11/12/214824).
 <!-- /illustration:bof3-journey-gaist-falls-japanese -->
@@ -128,9 +128,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-gaist-falls -->
 
 <!-- illustration:bof3-journey-sand-japanese -->
-![Only sand is left of ガイスト (Gaist). リュウ (Ryu), ガーランド (Garr) and レイ (Rei) stand around it.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213039.jpg)
+![Only sand is left of ガイスト (Gaist). リュウ (Ryu), ガーランド (Garr) and レイ (Rei) stand around it. The text: "...It is sand."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171112/20171112213039.jpg)
 
-*Only sand is left of ガイスト (Gaist). リュウ (Ryu), ガーランド (Garr) and レイ (Rei) stand around it.*
+*Only sand is left of ガイスト (Gaist). リュウ (Ryu), ガーランド (Garr) and レイ (Rei) stand around it. The text: "...It is sand."*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/11/12/214824).
 <!-- /illustration:bof3-journey-sand-japanese -->
@@ -150,9 +150,9 @@ He says that the 竜族 (Brood) did not start the war: the Guardians hunted them
 ディース (Deis) is angry with ガーランド (Garr), who shut her in for 500 years, and calls the party to the shrine at ズブロ火山 (Mt. Zublo).
 
 <!-- illustration:bof3-journey-eye-of-god-japanese -->
-![In the shrine at ズブロ火山 (Mt. Zublo), ディース (Deis) gives リュウ (Ryu) the 神の目 (Eye of God), a light that shows the way. ガーランド (Garr) watches.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694849)
+![In the shrine at ズブロ火山 (Mt. Zublo), ディース (Deis) gives リュウ (Ryu) the 神の目 (Eye of God), a light that shows the way. ガーランド (Garr) watches. The text: "That is the Eye of God, Ryu dear..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694849)
 
-*In the shrine at ズブロ火山 (Mt. Zublo), ディース (Deis) gives リュウ (Ryu) the 神の目 (Eye of God), a light that shows the way. ガーランド (Garr) watches.*
+*In the shrine at ズブロ火山 (Mt. Zublo), ディース (Deis) gives リュウ (Ryu) the 神の目 (Eye of God), a light that shows the way. ガーランド (Garr) watches. The text: "That is the Eye of God, Ryu dear..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
 <!-- /illustration:bof3-journey-eye-of-god-japanese -->
@@ -188,9 +188,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-junk-map -->
 
 <!-- illustration:bof3-journey-beyd-here-japanese -->
-![ベイト (Beyd) has come to ジャンク村 (Junk Town) to fetch his ship. リュウ (Ryu), ガーランド (Garr) and モモ (Momo) are behind him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694855)
+![ベイト (Beyd) has come to ジャンク村 (Junk Town) to fetch his ship. リュウ (Ryu), ガーランド (Garr) and モモ (Momo) are behind him. The text: "I am Beyd of Rhapala, and I have come to fetch the ship..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1363694855)
 
-*ベイト (Beyd) has come to ジャンク村 (Junk Town) to fetch his ship. リュウ (Ryu), ガーランド (Garr) and モモ (Momo) are behind him.*
+*ベイト (Beyd) has come to ジャンク村 (Junk Town) to fetch his ship. リュウ (Ryu), ガーランド (Garr) and モモ (Momo) are behind him. The text: "I am Beyd of Rhapala, and I have come to fetch the ship..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 16日目 「ガーディアン・ガイスト」). [Source](https://labyrinthwalk.no-mania.com/Entry/800/).
 <!-- /illustration:bof3-journey-beyd-here-japanese -->
@@ -306,9 +306,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-mutant-gene -->
 
 <!-- illustration:bof3-journey-scrawny-japanese -->
-![The チーフ (Foreman) of 機械浜 (Steel Beach) finds リュウ (Ryu) too small for the work. ガーランド (Garr) stands beside them.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524601)
+![The チーフ (Foreman) of 機械浜 (Steel Beach) finds リュウ (Ryu) too small for the work. ガーランド (Garr) stands beside them. The text: "...Hmm. I worry about a little fellow like you."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524601)
 
-*The チーフ (Foreman) of 機械浜 (Steel Beach) finds リュウ (Ryu) too small for the work. ガーランド (Garr) stands beside them.*
+*The チーフ (Foreman) of 機械浜 (Steel Beach) finds リュウ (Ryu) too small for the work. ガーランド (Garr) stands beside them. The text: "...Hmm. I worry about a little fellow like you."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/).
 <!-- /illustration:bof3-journey-scrawny-japanese -->
@@ -322,9 +322,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-scrawny -->
 
 <!-- illustration:bof3-journey-salvage-japanese -->
-![The チーフ (Foreman) and ガーランド (Garr) pull a machine out of the sea at 機械浜 (Steel Beach). A man with flags gives the signal.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524605)
+![The チーフ (Foreman) and ガーランド (Garr) pull a machine out of the sea at 機械浜 (Steel Beach). A man with flags gives the signal. The text: "What you will do now is salvage work..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524605)
 
-*The チーフ (Foreman) and ガーランド (Garr) pull a machine out of the sea at 機械浜 (Steel Beach). A man with flags gives the signal.*
+*The チーフ (Foreman) and ガーランド (Garr) pull a machine out of the sea at 機械浜 (Steel Beach). A man with flags gives the signal. The text: "What you will do now is salvage work..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/).
 <!-- /illustration:bof3-journey-salvage-japanese -->
@@ -432,9 +432,9 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記10\_�
 <!-- /illustration:bof3-pu2014-89868-00-japanese -->
 
 <!-- illustration:bof3-pu2014-89868-01-japanese -->
-![When モモ (Momo) has all she needs, six parts are left over: two B, one E, one F and two G.](https://stat.ameba.jp/user_images/20140831/22/pu2014/b2/78/j/o0480027213052577676.jpg)
+![When モモ (Momo) has all she needs, six parts are left over: two B, one E, one F and two G. The text: "Choose the parts that you will give to Momo."](https://stat.ameba.jp/user_images/20140831/22/pu2014/b2/78/j/o0480027213052577676.jpg)
 
-*When モモ (Momo) has all she needs, six parts are left over: two B, one E, one F and two G.*
+*When モモ (Momo) has all she needs, six parts are left over: two B, one E, one F and two G. The text: "Choose the parts that you will give to Momo."*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記10\_青年期スシに満足まで). [Source](https://ameblo.jp/pu2014/entry-11918089868.html).
 <!-- /illustration:bof3-pu2014-89868-01-japanese -->

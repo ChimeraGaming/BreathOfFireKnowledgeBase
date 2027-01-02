@@ -126,9 +126,9 @@ In the middle of the town the party turns the reflectors so that the laser hits 
 The portal leads to a tower near 機械浜 (Steel Beach), back on the side they came from.
 
 <!-- illustration:bof3-journey-back-at-beach-japanese -->
-![ニーナ (Nina) looks out of the tower and sees 機械浜 (Steel Beach), in the land of the ウルカン.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895419)
+![ニーナ (Nina) looks out of the tower and sees 機械浜 (Steel Beach), in the land of the ウルカン. The text: "Is that not Steel Beach? In the Urkan region...!?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895419)
 
-*ニーナ (Nina) looks out of the tower and sees 機械浜 (Steel Beach), in the land of the ウルカン.*
+*ニーナ (Nina) looks out of the tower and sees 機械浜 (Steel Beach), in the land of the ウルカン. The text: "Is that not Steel Beach? In the Urkan region...!?"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
 <!-- /illustration:bof3-journey-back-at-beach-japanese -->
@@ -158,9 +158,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-antenna -->
 
 <!-- illustration:bof3-journey-antenna-done-japanese -->
-![The antenna on top of the tower points the right way, and the portal can be steered now.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895428)
+![The antenna on top of the tower points the right way, and the portal can be steered now. The text: "The antenna has been turned the right way. The port driver is now in interactive mode."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366895428)
 
-*The antenna on top of the tower points the right way, and the portal can be steered now.*
+*The antenna on top of the tower points the right way, and the portal can be steered now. The text: "The antenna has been turned the right way. The port driver is now in interactive mode."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 21日目 「竜の少年 故郷へ帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/833/).
 <!-- /illustration:bof3-journey-antenna-done-japanese -->

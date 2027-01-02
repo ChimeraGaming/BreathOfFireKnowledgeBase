@@ -160,9 +160,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-elina-farewell -->
 
 <!-- illustration:bof4-journey-cray-cries-japanese -->
-![クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF8lck7Khhq4frJZZv6EYcv0KFkKS3JhB97XgCYRQMPsi5iVYTtpDGtTSa9X-ls4c2PmcaFqMSzQh5hmN6hbRAZhnTC3NqB8pKI_vSncMon6BVIk6F_GrSOMLbOH7AemPKEHDRUxajQkY6/s640/BoF4-134.jpg)
+![クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket. The text: "Uwaaah...!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF8lck7Khhq4frJZZv6EYcv0KFkKS3JhB97XgCYRQMPsi5iVYTtpDGtTSa9X-ls4c2PmcaFqMSzQh5hmN6hbRAZhnTC3NqB8pKI_vSncMon6BVIk6F_GrSOMLbOH7AemPKEHDRUxajQkY6/s640/BoF4-134.jpg)
 
-*クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket.*
+*クレイ (Cray) cries out beside the bed of エリーナ (Elina) after he has done what she asked. The 神鉄の剣 (Dragonslayer) lies on the blanket. The text: "Uwaaah...!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 23). [Source](https://sol-rappy.blogspot.com/2016/06/4-23.html).
 <!-- /illustration:bof4-journey-cray-cries-japanese -->
@@ -190,9 +190,9 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_10\_�
 The chapter is called うつろうもの in Japanese and That Which Passes in English.
 
 <!-- illustration:bof4-journey-last-chapter-japanese -->
-![The title of the last chapter, 終章 うつろうもの.](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/f1/44/j/o1080081015310856437.jpg?caw=800)
+![The title of the last chapter, 終章 うつろうもの. The title means "Final Chapter: Things That Pass".](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/f1/44/j/o1080081015310856437.jpg?caw=800)
 
-*The title of the last chapter, 終章 うつろうもの.*
+*The title of the last chapter, 終章 うつろうもの. The title means "Final Chapter: Things That Pass".*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
 <!-- /illustration:bof4-journey-last-chapter-japanese -->

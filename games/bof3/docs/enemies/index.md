@@ -75,9 +75,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof3-rpgfan-gisshan-charyb-scylla -->
 
 <!-- illustration:bof3-labyrinth-zublo-old-man -->
-![The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803528)
+![The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava. The text: "Gihihihi! Die, die!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803528)
 
-*The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.*
+*The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava. The text: "Gihihihi! Die, die!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
 <!-- /illustration:bof3-labyrinth-zublo-old-man -->

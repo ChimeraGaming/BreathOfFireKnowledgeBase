@@ -75,9 +75,9 @@ He is glad to be rid of them, because then nobody learns about the mutant. The c
 The first two matches are against the teams of パトリオ (Patrio) and エミタイ (Emitai).
 
 <!-- illustration:bof3-journey-claw-japanese -->
-![The announcer opens the first match: クロー (Claw) against リュウ (Ryu), on stone platforms above the lava.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816071)
+![The announcer opens the first match: クロー (Claw) against リュウ (Ryu), on stone platforms above the lava. The text: "We now begin the match of Claw against Ryu!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816071)
 
-*The announcer opens the first match: クロー (Claw) against リュウ (Ryu), on stone platforms above the lava.*
+*The announcer opens the first match: クロー (Claw) against リュウ (Ryu), on stone platforms above the lava. The text: "We now begin the match of Claw against Ryu!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 6日目 「タマネギと漢羅狂烈大武会」). [Source](https://labyrinthwalk.no-mania.com/Entry/757/).
 <!-- /illustration:bof3-journey-claw-japanese -->
@@ -91,9 +91,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-claw -->
 
 <!-- illustration:bof3-journey-emitai-japanese -->
-![エミタイ (Emitai) will only watch and leave the fight to his two golems. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) face them.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816076)
+![エミタイ (Emitai) will only watch and leave the fight to his two golems. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) face them. The text: "I will leave it to the little ones and watch..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816076)
 
-*エミタイ (Emitai) will only watch and leave the fight to his two golems. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) face them.*
+*エミタイ (Emitai) will only watch and leave the fight to his two golems. リュウ (Ryu), ニーナ (Nina) and モモ (Momo) face them. The text: "I will leave it to the little ones and watch..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 6日目 「タマネギと漢羅狂烈大武会」). [Source](https://labyrinthwalk.no-mania.com/Entry/757/).
 <!-- /illustration:bof3-journey-emitai-japanese -->
@@ -107,9 +107,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-emitai -->
 
 <!-- illustration:bof3-journey-no-joy-japanese -->
-![ニーナ (Nina) does not feel good about the win over エミタイ (Emitai).](https://assets.st-note.com/img/1770534545-tk9YqLdrXEbQ1m6K2upROeH3.png?width=1200)
+![ニーナ (Nina) does not feel good about the win over エミタイ (Emitai). The text: "Somehow... I do not like this any more..."](https://assets.st-note.com/img/1770534545-tk9YqLdrXEbQ1m6K2upROeH3.png?width=1200)
 
-*ニーナ (Nina) does not feel good about the win over エミタイ (Emitai).*
+*ニーナ (Nina) does not feel good about the win over エミタイ (Emitai). The text: "Somehow... I do not like this any more..."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-no-joy-japanese -->
@@ -123,9 +123,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-no-joy -->
 
 <!-- illustration:bof3-journey-act-japanese -->
-![エミタイ (Emitai) admits that his story was an act, and is surprised that they did not fall for it.](https://assets.st-note.com/img/1770534545-veZ9IR6DnNufEOpPmKxt5Xsj.png?width=1200)
+![エミタイ (Emitai) admits that his story was an act, and is surprised that they did not fall for it. The text: "...You do not flinch at my act. You are quite good, are you not?"](https://assets.st-note.com/img/1770534545-veZ9IR6DnNufEOpPmKxt5Xsj.png?width=1200)
 
-*エミタイ (Emitai) admits that his story was an act, and is surprised that they did not fall for it.*
+*エミタイ (Emitai) admits that his story was an act, and is surprised that they did not fall for it. The text: "...You do not flinch at my act. You are quite good, are you not?"*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-act-japanese -->
@@ -177,9 +177,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-final -->
 
 <!-- illustration:bof3-journey-prize-japanese -->
-![The announcer gives リュウ (Ryu) and his friends to ガーランド (Garr) as his prize. バリオ (Balio) is at his side.](https://assets.st-note.com/img/1770534545-QuXf8LBCv1jJPm6wHb2TyFoe.png?width=1200)
+![The announcer gives リュウ (Ryu) and his friends to ガーランド (Garr) as his prize. バリオ (Balio) is at his side. The announcer uses the name that the player chose for Ryu, オボカタ.](https://assets.st-note.com/img/1770534545-QuXf8LBCv1jJPm6wHb2TyFoe.png?width=1200)
 
-*The announcer gives リュウ (Ryu) and his friends to ガーランド (Garr) as his prize. バリオ (Balio) is at his side.*
+*The announcer gives リュウ (Ryu) and his friends to ガーランド (Garr) as his prize. バリオ (Balio) is at his side. The announcer uses the name that the player chose for Ryu, オボカタ.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-prize-japanese -->
@@ -215,9 +215,9 @@ This fight cannot be won. As his prize ガーランド asks for リュウ and hi
 The brothers do not let them go and wait at メーカース峡谷 (Maekyss Gorge) with all their men.
 
 <!-- illustration:bof3-journey-gang-japanese -->
-![バリオ (Balio) and サント (Sunder) wait at メーカース峡谷 (Maekyss Gorge) with all their men.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816091)
+![バリオ (Balio) and サント (Sunder) wait at メーカース峡谷 (Maekyss Gorge) with all their men. The text: "You really are quite a kid..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358816091)
 
-*バリオ (Balio) and サント (Sunder) wait at メーカース峡谷 (Maekyss Gorge) with all their men.*
+*バリオ (Balio) and サント (Sunder) wait at メーカース峡谷 (Maekyss Gorge) with all their men. The text: "You really are quite a kid..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 6日目 「タマネギと漢羅狂烈大武会」). [Source](https://labyrinthwalk.no-mania.com/Entry/757/).
 <!-- /illustration:bof3-journey-gang-japanese -->
@@ -327,9 +327,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-utmost -->
 
 <!-- illustration:bof3-journey-harsh-japanese -->
-![ニーナ (Nina) scolds ガーランド (Garr) for the way he puts it. リュウ (Ryu) is in tears.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170910/20170910160647.jpg)
+![ニーナ (Nina) scolds ガーランド (Garr) for the way he puts it. リュウ (Ryu) is in tears. The text: "Mr. Garr! How can you put it like that..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20170910/20170910160647.jpg)
 
-*ニーナ (Nina) scolds ガーランド (Garr) for the way he puts it. リュウ (Ryu) is in tears.*
+*ニーナ (Nina) scolds ガーランド (Garr) for the way he puts it. リュウ (Ryu) is in tears. The text: "Mr. Garr! How can you put it like that..."*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/09/10/161708).
 <!-- /illustration:bof3-journey-harsh-japanese -->
@@ -349,9 +349,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 The king thanks リュウ (Ryu) and gives the party a passport for the east, and ニーナ (Nina) has to stay behind.
 
 <!-- illustration:bof3-journey-safe-japanese -->
-![The guard at the castle of ウインディア (Wyndia) is surprised to see ニーナ (Nina) safe.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359206882)
+![The guard at the castle of ウインディア (Wyndia) is surprised to see ニーナ (Nina) safe. The text: "Princess Nina...!? Y-you are safe!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359206882)
 
-*The guard at the castle of ウインディア (Wyndia) is surprised to see ニーナ (Nina) safe.*
+*The guard at the castle of ウインディア (Wyndia) is surprised to see ニーナ (Nina) safe. The text: "Princess Nina...!? Y-you are safe!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 7日目 「スタリオンは星に帰る」). [Source](https://labyrinthwalk.no-mania.com/Entry/762/).
 <!-- /illustration:bof3-journey-safe-japanese -->
@@ -397,9 +397,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-bedroom -->
 
 <!-- illustration:bof3-journey-honey-japanese -->
-![On the grass below the castle of ウインディア (Wyndia), ニーナ (Nina) finds that ハニー (Honey) does not move.](https://assets.st-note.com/img/1770534546-yezfLKAj7IcUP8hOXTliVQdn.png?width=1200)
+![On the grass below the castle of ウインディア (Wyndia), ニーナ (Nina) finds that ハニー (Honey) does not move. The text: "...It is no good. It does not move."](https://assets.st-note.com/img/1770534546-yezfLKAj7IcUP8hOXTliVQdn.png?width=1200)
 
-*On the grass below the castle of ウインディア (Wyndia), ニーナ (Nina) finds that ハニー (Honey) does not move.*
+*On the grass below the castle of ウインディア (Wyndia), ニーナ (Nina) finds that ハニー (Honey) does not move. The text: "...It is no good. It does not move."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-honey-japanese -->

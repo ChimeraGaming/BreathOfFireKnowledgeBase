@@ -35,9 +35,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-zig-ready -->
 
 <!-- illustration:bof3-journey-turn-back-japanese -->
-![ジグ (Zig) turns back, because the ship would break in the waves of the outer sea.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422865)
+![ジグ (Zig) turns back, because the ship would break in the waves of the outer sea. The text: "The ship is going to break! We turn back for now!!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422865)
 
-*ジグ (Zig) turns back, because the ship would break in the waves of the outer sea.*
+*ジグ (Zig) turns back, because the ship would break in the waves of the outer sea. The text: "The ship is going to break! We turn back for now!!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」). [Source](https://labyrinthwalk.no-mania.com/Entry/820/).
 <!-- /illustration:bof3-journey-turn-back-japanese -->
@@ -153,9 +153,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-mackerel -->
 
 <!-- illustration:bof3-journey-shaly-seeds-japanese -->
-![ペコロス (Peco) has shaken シャーリィの実 (shaly seeds) out of the tree behind the house. He sits on the head of リュウ (Ryu), and ニーナ (Nina) stands behind them.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422893)
+![ペコロス (Peco) has shaken シャーリィの実 (shaly seeds) out of the tree behind the house. He sits on the head of リュウ (Ryu), and ニーナ (Nina) stands behind them. The text: "You got the shaly seeds."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422893)
 
-*ペコロス (Peco) has shaken シャーリィの実 (shaly seeds) out of the tree behind the house. He sits on the head of リュウ (Ryu), and ニーナ (Nina) stands behind them.*
+*ペコロス (Peco) has shaken シャーリィの実 (shaly seeds) out of the tree behind the house. He sits on the head of リュウ (Ryu), and ニーナ (Nina) stands behind them. The text: "You got the shaly seeds."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」). [Source](https://labyrinthwalk.no-mania.com/Entry/820/).
 <!-- /illustration:bof3-journey-shaly-seeds-japanese -->
@@ -185,9 +185,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-vinegar -->
 
 <!-- illustration:bof3-journey-shisu-works-japanese -->
-![In パーチ (Parch), the シースー (Shisu) of リュウ (Ryu) has opened the heart of the mayor. レイ (Rei) and ガーランド (Garr) watch.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422899)
+![In パーチ (Parch), the シースー (Shisu) of リュウ (Ryu) has opened the heart of the mayor. レイ (Rei) and ガーランド (Garr) watch. The text: "The Shisu that Ryu made with all his heart has opened the heart of the mayor!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422899)
 
-*In パーチ (Parch), the シースー (Shisu) of リュウ (Ryu) has opened the heart of the mayor. レイ (Rei) and ガーランド (Garr) watch.*
+*In パーチ (Parch), the シースー (Shisu) of リュウ (Ryu) has opened the heart of the mayor. レイ (Rei) and ガーランド (Garr) watch. The text: "The Shisu that Ryu made with all his heart has opened the heart of the mayor!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」). [Source](https://labyrinthwalk.no-mania.com/Entry/820/).
 <!-- /illustration:bof3-journey-shisu-works-japanese -->
@@ -293,9 +293,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-chase-ship -->
 
 <!-- illustration:bof3-journey-caught-ship-japanese -->
-![ジグ (Zig) sits on the floor of the bridge. He has caught the 黒い船 (Black Ship). リュウ (Ryu) and ニーナ (Nina) come to see him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457378)
+![ジグ (Zig) sits on the floor of the bridge. He has caught the 黒い船 (Black Ship). リュウ (Ryu) and ニーナ (Nina) come to see him. The text: "I did it! I have caught the Black Ship!"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457378)
 
-*ジグ (Zig) sits on the floor of the bridge. He has caught the 黒い船 (Black Ship). リュウ (Ryu) and ニーナ (Nina) come to see him.*
+*ジグ (Zig) sits on the floor of the bridge. He has caught the 黒い船 (Black Ship). リュウ (Ryu) and ニーナ (Nina) come to see him. The text: "I did it! I have caught the Black Ship!"*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
 <!-- /illustration:bof3-journey-caught-ship-japanese -->
@@ -309,9 +309,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-caught-ship -->
 
 <!-- illustration:bof3-journey-dizzy-japanese -->
-![After the crash, ペコロス (Peco) has stars around his head, and モモ (Momo) lies on the floor. リュウ (Ryu) looks after them.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171119/20171119213829.jpg)
+![After the crash, ペコロス (Peco) has stars around his head, and モモ (Momo) lies on the floor. リュウ (Ryu) looks after them. ペコロス only squeaks: くるくるくるきゅー.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20171119/20171119213829.jpg)
 
-*After the crash, ペコロス (Peco) has stars around his head, and モモ (Momo) lies on the floor. リュウ (Ryu) looks after them.*
+*After the crash, ペコロス (Peco) has stars around his head, and モモ (Momo) lies on the floor. リュウ (Ryu) looks after them. ペコロス only squeaks: くるくるくるきゅー.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2017/11/19/220039).
 <!-- /illustration:bof3-journey-dizzy-japanese -->
@@ -363,9 +363,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-boost -->
 
 <!-- illustration:bof3-journey-the-course-japanese -->
-![ガーランド (Garr) notices that the 黒い船 (Black Ship) is going where the light points. ニーナ (Nina), リュウ (Ryu), レイ (Rei), モモ (Momo) and ペコロス (Peco) are on the bridge.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457402)
+![ガーランド (Garr) notices that the 黒い船 (Black Ship) is going where the light points. ニーナ (Nina), リュウ (Ryu), レイ (Rei), モモ (Momo) and ペコロス (Peco) are on the bridge. The text: "The ship seems to be heading that way..."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1366457402)
 
-*ガーランド (Garr) notices that the 黒い船 (Black Ship) is going where the light points. ニーナ (Nina), リュウ (Ryu), レイ (Rei), モモ (Momo) and ペコロス (Peco) are on the bridge.*
+*ガーランド (Garr) notices that the 黒い船 (Black Ship) is going where the light points. ニーナ (Nina), リュウ (Ryu), レイ (Rei), モモ (Momo) and ペコロス (Peco) are on the bridge. The text: "The ship seems to be heading that way..."*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 20日目 「機械船シージャック事件」). [Source](https://labyrinthwalk.no-mania.com/Entry/828/).
 <!-- /illustration:bof3-journey-the-course-japanese -->

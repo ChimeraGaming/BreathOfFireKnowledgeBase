@@ -22,9 +22,9 @@ In the Japanese version she looks down at his hand and then stares at him until 
 After the night in the hold, ジグ (Zig) has one more demand before women may sail on his ship.
 
 <!-- illustration:bof4-journey-zig-gives-in-japanese -->
-![ジグ (Zig) gives in to アースラ (Ursula) at the harbor of シューク (Shikk). ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand behind her.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL9HybLACMzTeP5VKMGXbj-6shBkqFK9Q6wgx-AewwYJZH2Dpdh7Ptj_Ca3vv9OoPueVAp0rQgfLXWGk4N_f5XoOxhJzo-JckNqCv6mSkFUtwUJKJf6_LNntRxvWJURDbl7Y2InrCFkP7v/s640/BoF4-107.jpg)
+![ジグ (Zig) gives in to アースラ (Ursula) at the harbor of シューク (Shikk). ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand behind her. The text: "A-all right!"](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL9HybLACMzTeP5VKMGXbj-6shBkqFK9Q6wgx-AewwYJZH2Dpdh7Ptj_Ca3vv9OoPueVAp0rQgfLXWGk4N_f5XoOxhJzo-JckNqCv6mSkFUtwUJKJf6_LNntRxvWJURDbl7Y2InrCFkP7v/s640/BoF4-107.jpg)
 
-*ジグ (Zig) gives in to アースラ (Ursula) at the harbor of シューク (Shikk). ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand behind her.*
+*ジグ (Zig) gives in to アースラ (Ursula) at the harbor of シューク (Shikk). ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand behind her. The text: "A-all right!"*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 19). [Source](https://sol-rappy.blogspot.com/2016/06/4-19.html).
 <!-- /illustration:bof4-journey-zig-gives-in-japanese -->

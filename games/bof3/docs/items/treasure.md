@@ -11,9 +11,9 @@ Contents: [Cedar Woods to McNeil Manor](#31387), [Mt. Myrneg to Mt. Boumore](#31
 McNeil Manor can only be entered once, so what is left there is lost.
 
 <!-- illustration:bof3-journey-woods-in-31387-japanese -->
-![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left.](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
+![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left. The text: "Well, well... This is fun."](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
 
-*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left.*
+*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left. The text: "Well, well... This is fun."*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-woods-in-31387-japanese -->
