@@ -5869,6 +5869,64 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: 海底, the sea floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap02.html) |
 | Breath of Fire I: The world in the dream of モグ (Mogu) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap04.html) |
 | Breath of Fire I: The world in the nightmare | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap05.html) |
+| Breath of Fire I: 湖畔の洞窟 (Lake Cave), from the south exit to the lake | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/24.html) |
+| Breath of Fire I: The cave in the lake: first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: first and second basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: third basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: the waterfalls, from the first to the fourth basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: fifth basement, east side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: fifth basement, west side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: second to fourth basement, east side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: The cave in the lake: third and fourth basement, west side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/25.html) |
+| Breath of Fire I: 妖精の森 (Fairy Woods) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/27.html) |
+| Breath of Fire I: The flower field | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/28.html) |
+| Breath of Fire I: 岬の洞窟 (Cape Cave) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/29.html) |
+| Breath of Fire I: 光と闇の洞窟 (L & D Cave): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/31.html) |
+| Breath of Fire I: 光と闇の洞窟 (L & D Cave): Basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/31.html) |
+| Breath of Fire I: 砂漠の洞窟 (Desert Cave): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/33.html) |
+| Breath of Fire I: 砂漠の洞窟 (Desert Cave): Basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/33.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): First basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): Second basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): Third basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): Fourth basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): Fifth basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): Sixth basement, in two parts | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 盗人の墓 (Krypt): Seventh basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/35.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Fourth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Fifth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Sixth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Seventh floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: 光と闇の塔 (Tower of Darkness): Eighth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/36.html) |
+| Breath of Fire I: The north cape and the ship of the 黒竜族 (Dark Dragons): The cape | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/37.html) |
+| Breath of Fire I: The north cape and the ship of the 黒竜族 (Dark Dragons): Inside the hut | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/37.html) |
+| Breath of Fire I: The north cape and the ship of the 黒竜族 (Dark Dragons): The deck of the ship | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/37.html) |
+| Breath of Fire I: The north cape and the ship of the 黒竜族 (Dark Dragons): Inside the ship, on three floors | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/37.html) |
+| Breath of Fire I: The hidden fort of the 黒竜族 (Dark Dragons): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/41.html) |
+| Breath of Fire I: The hidden fort of the 黒竜族 (Dark Dragons): Basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/41.html) |
+| Breath of Fire I: The hidden fort of the 黒竜族 (Dark Dragons): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/41.html) |
+| Breath of Fire I: コカトリスの森, the forest of コカトリス (GrimFowl): The forest | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/43.html) |
+| Breath of Fire I: ナバルの城 (Nabal Castle): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/44.html) |
+| Breath of Fire I: ナバルの城 (Nabal Castle): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/44.html) |
+| Breath of Fire I: ナバルの城 (Nabal Castle): Basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/44.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): The town from outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): Inside the houses | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): First basement, south side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): Second basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): First basement, north side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): Second basement, north side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 彷徨える町 (Wisdon): Inside the palace | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/45.html) |
+| Breath of Fire I: 海底火山, the undersea volcano: First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/46.html) |
+| Breath of Fire I: 海底火山, the undersea volcano: Second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/46.html) |
+| Breath of Fire I: 海底火山, the undersea volcano: Third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/46.html) |
+| Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: The valley | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
+| Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: first floor, south side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
+| Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
+| Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: first floor, north side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
+| Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: the mouse hole on the second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
 <!-- illustrations:end -->
 
 ## Record details

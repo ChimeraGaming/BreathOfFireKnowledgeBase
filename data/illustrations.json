@@ -169083,5 +169083,1571 @@
       "The world in the nightmare"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-floor-24-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "湖畔の洞窟 (Lake Cave), from the south exit to the lake",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/24-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/24.html",
+    "width": 1072,
+    "height": 848,
+    "alt": "湖畔の洞窟 (Lake Cave), from the south exit to the lake.",
+    "caption": "湖畔の洞窟 (Lake Cave), from the south exit to the lake.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: first floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 768,
+    "height": 688,
+    "alt": "The cave in the lake: first floor with the locked door.",
+    "caption": "The cave in the lake: first floor with the locked door.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: first and second basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 768,
+    "height": 320,
+    "alt": "The cave in the lake: first and second basement.",
+    "caption": "The cave in the lake: first and second basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: third basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 832,
+    "height": 512,
+    "alt": "The cave in the lake: third basement.",
+    "caption": "The cave in the lake: third basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: the waterfalls, from the first to the fourth basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 1072,
+    "height": 1600,
+    "alt": "The cave in the lake: the waterfalls, from the first to the fourth basement.",
+    "caption": "The cave in the lake: the waterfalls, from the first to the fourth basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: fifth basement, east side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-05.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 832,
+    "height": 528,
+    "alt": "The cave in the lake: fifth basement, east side.",
+    "caption": "The cave in the lake: fifth basement, east side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: fifth basement, west side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-06.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 832,
+    "height": 832,
+    "alt": "The cave in the lake: fifth basement, west side.",
+    "caption": "The cave in the lake: fifth basement, west side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: second to fourth basement, east side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-07.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 768,
+    "height": 320,
+    "alt": "The cave in the lake: second to fourth basement, east side.",
+    "caption": "The cave in the lake: second to fourth basement, east side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-25-08",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10967",
+    "title": "The cave in the lake: third and fourth basement, west side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/25-08.png",
+    "sourcePage": "https://bof1.pidlio.com/map/25.html",
+    "width": 768,
+    "height": 320,
+    "alt": "The cave in the lake: third and fourth basement, west side.",
+    "caption": "The cave in the lake: third and fourth basement, west side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "湖畔の洞窟 (Lake Cave) and the cave in the lake"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-27-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10968",
+    "title": "妖精の森 (Fairy Woods)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/27-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/27.html",
+    "width": 768,
+    "height": 416,
+    "alt": "妖精の森 (Fairy Woods) with the fairies in the clearing.",
+    "caption": "妖精の森 (Fairy Woods) with the fairies in the clearing.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "妖精の森 (Fairy Woods), the flower field and 岬の洞窟 (Cape Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-28-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10968",
+    "title": "The flower field",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/28-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/28.html",
+    "width": 768,
+    "height": 352,
+    "alt": "The flower field with the spinning man.",
+    "caption": "The flower field with the spinning man.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "妖精の森 (Fairy Woods), the flower field and 岬の洞窟 (Cape Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-29-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10968",
+    "title": "岬の洞窟 (Cape Cave)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/29-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/29.html",
+    "width": 1232,
+    "height": 1696,
+    "alt": "岬の洞窟 (Cape Cave). The exit at the left leads to the north cape, the one at the bottom to 光の町 (Auria).",
+    "caption": "岬の洞窟 (Cape Cave). The exit at the left leads to the north cape, the one at the bottom to 光の町 (Auria).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "妖精の森 (Fairy Woods), the flower field and 岬の洞窟 (Cape Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-31-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10969",
+    "title": "光と闇の洞窟 (L & D Cave): First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/31-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/31.html",
+    "width": 912,
+    "height": 672,
+    "alt": "光と闇の洞窟 (L & D Cave): first floor with both exits.",
+    "caption": "光と闇の洞窟 (L & D Cave): first floor with both exits.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の洞窟 (L & D Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-31-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10969",
+    "title": "光と闇の洞窟 (L & D Cave): Basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/31-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/31.html",
+    "width": 768,
+    "height": 1088,
+    "alt": "光と闇の洞窟 (L & D Cave): basement.",
+    "caption": "光と闇の洞窟 (L & D Cave): basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の洞窟 (L & D Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-33-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10970",
+    "title": "砂漠の洞窟 (Desert Cave): First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/33-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/33.html",
+    "width": 768,
+    "height": 624,
+    "alt": "砂漠の洞窟 (Desert Cave): first floor with both exits.",
+    "caption": "砂漠の洞窟 (Desert Cave): first floor with both exits.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "砂漠の洞窟 (Desert Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-33-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10970",
+    "title": "砂漠の洞窟 (Desert Cave): Basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/33-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/33.html",
+    "width": 832,
+    "height": 512,
+    "alt": "砂漠の洞窟 (Desert Cave): basement.",
+    "caption": "砂漠の洞窟 (Desert Cave): basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "砂漠の洞窟 (Desert Cave)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 768,
+    "height": 448,
+    "alt": "盗人の墓 (Krypt): first floor.",
+    "caption": "盗人の墓 (Krypt): first floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): First basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 1136,
+    "height": 704,
+    "alt": "盗人の墓 (Krypt): first basement with the pitfalls.",
+    "caption": "盗人の墓 (Krypt): first basement with the pitfalls.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): Second basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 1136,
+    "height": 704,
+    "alt": "盗人の墓 (Krypt): second basement.",
+    "caption": "盗人の墓 (Krypt): second basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): Third basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 768,
+    "height": 928,
+    "alt": "盗人の墓 (Krypt): third basement, where バックベアード (EyeSpy) waits.",
+    "caption": "盗人の墓 (Krypt): third basement, where バックベアード (EyeSpy) waits.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): Fourth basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-05.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 768,
+    "height": 464,
+    "alt": "盗人の墓 (Krypt): fourth basement with the blue chest.",
+    "caption": "盗人の墓 (Krypt): fourth basement with the blue chest.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): Fifth basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-06.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 880,
+    "height": 960,
+    "alt": "盗人の墓 (Krypt): fifth basement.",
+    "caption": "盗人の墓 (Krypt): fifth basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): Sixth basement, in two parts",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-07.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 768,
+    "height": 720,
+    "alt": "盗人の墓 (Krypt): sixth basement, in two parts.",
+    "caption": "盗人の墓 (Krypt): sixth basement, in two parts.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-35-08",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10971",
+    "title": "盗人の墓 (Krypt): Seventh basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/35-08.png",
+    "sourcePage": "https://bof1.pidlio.com/map/35.html",
+    "width": 880,
+    "height": 960,
+    "alt": "盗人の墓 (Krypt): seventh basement with the coffins.",
+    "caption": "盗人の墓 (Krypt): seventh basement with the coffins.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "盗人の墓 (Krypt)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): first floor.",
+    "caption": "光と闇の塔 (Tower of Darkness): first floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Second floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): second floor with the old man.",
+    "caption": "光と闇の塔 (Tower of Darkness): second floor with the old man.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Third floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): third floor.",
+    "caption": "光と闇の塔 (Tower of Darkness): third floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Fourth floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): fourth floor.",
+    "caption": "光と闇の塔 (Tower of Darkness): fourth floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Fifth floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-05.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): fifth floor.",
+    "caption": "光と闇の塔 (Tower of Darkness): fifth floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Sixth floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-06.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): sixth floor.",
+    "caption": "光と闇の塔 (Tower of Darkness): sixth floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Seventh floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-07.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 448,
+    "alt": "光と闇の塔 (Tower of Darkness): seventh floor.",
+    "caption": "光と闇の塔 (Tower of Darkness): seventh floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-36-08",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10972",
+    "title": "光と闇の塔 (Tower of Darkness): Eighth floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/36-08.png",
+    "sourcePage": "https://bof1.pidlio.com/map/36.html",
+    "width": 768,
+    "height": 320,
+    "alt": "光と闇の塔 (Tower of Darkness): eighth floor with the pillar of the やみのかぎ (DkKey).",
+    "caption": "光と闇の塔 (Tower of Darkness): eighth floor with the pillar of the やみのかぎ (DkKey).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光と闇の塔 (Tower of Darkness)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-37-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10973",
+    "title": "The north cape and the ship of the 黒竜族 (Dark Dragons): The cape",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/37-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/37.html",
+    "width": 944,
+    "height": 640,
+    "alt": "The north cape and the ship of the 黒竜族 (Dark Dragons): the cape with the ship and the hut.",
+    "caption": "The north cape and the ship of the 黒竜族 (Dark Dragons): the cape with the ship and the hut.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The north cape and the ship of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-37-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10973",
+    "title": "The north cape and the ship of the 黒竜族 (Dark Dragons): Inside the hut",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/37-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/37.html",
+    "width": 768,
+    "height": 336,
+    "alt": "The north cape and the ship of the 黒竜族 (Dark Dragons): inside the hut.",
+    "caption": "The north cape and the ship of the 黒竜族 (Dark Dragons): inside the hut.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The north cape and the ship of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-37-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10973",
+    "title": "The north cape and the ship of the 黒竜族 (Dark Dragons): The deck of the ship",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/37-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/37.html",
+    "width": 768,
+    "height": 576,
+    "alt": "The north cape and the ship of the 黒竜族 (Dark Dragons): the deck of the ship.",
+    "caption": "The north cape and the ship of the 黒竜族 (Dark Dragons): the deck of the ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The north cape and the ship of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-37-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10973",
+    "title": "The north cape and the ship of the 黒竜族 (Dark Dragons): Inside the ship, on three floors",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/37-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/37.html",
+    "width": 768,
+    "height": 752,
+    "alt": "The north cape and the ship of the 黒竜族 (Dark Dragons): inside the ship, on three floors.",
+    "caption": "The north cape and the ship of the 黒竜族 (Dark Dragons): inside the ship, on three floors.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The north cape and the ship of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-41-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10974",
+    "title": "The hidden fort of the 黒竜族 (Dark Dragons): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/41-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/41.html",
+    "width": 768,
+    "height": 464,
+    "alt": "The hidden fort of the 黒竜族 (Dark Dragons): outside.",
+    "caption": "The hidden fort of the 黒竜族 (Dark Dragons): outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The hidden fort of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-41-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10974",
+    "title": "The hidden fort of the 黒竜族 (Dark Dragons): Basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/41-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/41.html",
+    "width": 768,
+    "height": 320,
+    "alt": "The hidden fort of the 黒竜族 (Dark Dragons): basement. The cell is at the right.",
+    "caption": "The hidden fort of the 黒竜族 (Dark Dragons): basement. The cell is at the right.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The hidden fort of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-41-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10974",
+    "title": "The hidden fort of the 黒竜族 (Dark Dragons): First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/41-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/41.html",
+    "width": 768,
+    "height": 832,
+    "alt": "The hidden fort of the 黒竜族 (Dark Dragons): first floor with the cracked walls.",
+    "caption": "The hidden fort of the 黒竜族 (Dark Dragons): first floor with the cracked walls.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The hidden fort of the 黒竜族 (Dark Dragons)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-43-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10975",
+    "title": "コカトリスの森, the forest of コカトリス (GrimFowl): The forest",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/43-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/43.html",
+    "width": 768,
+    "height": 1312,
+    "alt": "コカトリスの森, the forest of コカトリス (GrimFowl): the forest with the nest in the middle.",
+    "caption": "コカトリスの森, the forest of コカトリス (GrimFowl): the forest with the nest in the middle.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "コカトリスの森, the forest of コカトリス (GrimFowl)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-44-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10976",
+    "title": "ナバルの城 (Nabal Castle): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/44-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/44.html",
+    "width": 768,
+    "height": 592,
+    "alt": "ナバルの城 (Nabal Castle): outside with the ship.",
+    "caption": "ナバルの城 (Nabal Castle): outside with the ship.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ナバルの城 (Nabal Castle)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-44-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10976",
+    "title": "ナバルの城 (Nabal Castle): First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/44-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/44.html",
+    "width": 768,
+    "height": 576,
+    "alt": "ナバルの城 (Nabal Castle): first floor.",
+    "caption": "ナバルの城 (Nabal Castle): first floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ナバルの城 (Nabal Castle)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-44-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10976",
+    "title": "ナバルの城 (Nabal Castle): Basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/44-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/44.html",
+    "width": 768,
+    "height": 944,
+    "alt": "ナバルの城 (Nabal Castle): basement with the cells.",
+    "caption": "ナバルの城 (Nabal Castle): basement with the cells.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ナバルの城 (Nabal Castle)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): The town from outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 768,
+    "height": 688,
+    "alt": "彷徨える町 (Wisdon): the town from outside.",
+    "caption": "彷徨える町 (Wisdon): the town from outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): Inside the houses",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 768,
+    "height": 528,
+    "alt": "彷徨える町 (Wisdon): inside the houses.",
+    "caption": "彷徨える町 (Wisdon): inside the houses.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): First basement, south side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 832,
+    "height": 832,
+    "alt": "彷徨える町 (Wisdon): first basement, south side.",
+    "caption": "彷徨える町 (Wisdon): first basement, south side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): Second basement",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 768,
+    "height": 800,
+    "alt": "彷徨える町 (Wisdon): second basement.",
+    "caption": "彷徨える町 (Wisdon): second basement.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): First basement, north side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-05.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 880,
+    "height": 704,
+    "alt": "彷徨える町 (Wisdon): first basement, north side.",
+    "caption": "彷徨える町 (Wisdon): first basement, north side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): Second basement, north side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-06.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 768,
+    "height": 560,
+    "alt": "彷徨える町 (Wisdon): second basement, north side.",
+    "caption": "彷徨える町 (Wisdon): second basement, north side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-45-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10977",
+    "title": "彷徨える町 (Wisdon): Inside the palace",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/45-07.png",
+    "sourcePage": "https://bof1.pidlio.com/map/45.html",
+    "width": 768,
+    "height": 1088,
+    "alt": "彷徨える町 (Wisdon): inside the palace, where ディース (Bleu) sleeps.",
+    "caption": "彷徨える町 (Wisdon): inside the palace, where ディース (Bleu) sleeps.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "彷徨える町 (Wisdon)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-46-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10978",
+    "title": "海底火山, the undersea volcano: First floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/46-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/46.html",
+    "width": 1504,
+    "height": 1184,
+    "alt": "海底火山, the undersea volcano: first floor.",
+    "caption": "海底火山, the undersea volcano: first floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "海底火山, the undersea volcano"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-46-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10978",
+    "title": "海底火山, the undersea volcano: Second floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/46-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/46.html",
+    "width": 960,
+    "height": 800,
+    "alt": "海底火山, the undersea volcano: second floor.",
+    "caption": "海底火山, the undersea volcano: second floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "海底火山, the undersea volcano"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-46-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10978",
+    "title": "海底火山, the undersea volcano: Third floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/46-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/46.html",
+    "width": 992,
+    "height": 816,
+    "alt": "海底火山, the undersea volcano: third floor with the crater.",
+    "caption": "海底火山, the undersea volcano: third floor with the crater.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "海底火山, the undersea volcano"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-50-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10979",
+    "title": "The valley north of 風の村 (Gust) and the laboratory: The valley",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/50-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/50.html",
+    "width": 1040,
+    "height": 832,
+    "alt": "The valley north of 風の村 (Gust) and the laboratory: the valley with the bridge.",
+    "caption": "The valley north of 風の村 (Gust) and the laboratory: the valley with the bridge.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The valley north of 風の村 (Gust) and the laboratory"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-50-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10979",
+    "title": "The valley north of 風の村 (Gust) and the laboratory: Laboratory: first floor, south side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/50-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/50.html",
+    "width": 832,
+    "height": 816,
+    "alt": "The valley north of 風の村 (Gust) and the laboratory: laboratory: first floor, south side.",
+    "caption": "The valley north of 風の村 (Gust) and the laboratory: laboratory: first floor, south side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The valley north of 風の村 (Gust) and the laboratory"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-50-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10979",
+    "title": "The valley north of 風の村 (Gust) and the laboratory: Laboratory: second floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/50-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/50.html",
+    "width": 768,
+    "height": 320,
+    "alt": "The valley north of 風の村 (Gust) and the laboratory: laboratory: second floor, where キュラ (Cort) waits.",
+    "caption": "The valley north of 風の村 (Gust) and the laboratory: laboratory: second floor, where キュラ (Cort) waits.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The valley north of 風の村 (Gust) and the laboratory"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-50-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10979",
+    "title": "The valley north of 風の村 (Gust) and the laboratory: Laboratory: first floor, north side",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/50-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/50.html",
+    "width": 768,
+    "height": 832,
+    "alt": "The valley north of 風の村 (Gust) and the laboratory: laboratory: first floor, north side.",
+    "caption": "The valley north of 風の村 (Gust) and the laboratory: laboratory: first floor, north side.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The valley north of 風の村 (Gust) and the laboratory"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-floor-50-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/dungeons-2.md",
+    "section": "10979",
+    "title": "The valley north of 風の村 (Gust) and the laboratory: Laboratory: the mouse hole on the second floor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/50-05.png",
+    "sourcePage": "https://bof1.pidlio.com/map/50.html",
+    "width": 1056,
+    "height": 1120,
+    "alt": "The valley north of 風の村 (Gust) and the laboratory: laboratory: the mouse hole on the second floor.",
+    "caption": "The valley north of 風の村 (Gust) and the laboratory: laboratory: the mouse hole on the second floor.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The valley north of 風の村 (Gust) and the laboratory"
+    ],
+    "language": "none"
   }
 ]

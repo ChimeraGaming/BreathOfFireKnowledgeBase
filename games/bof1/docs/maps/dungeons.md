@@ -436,4 +436,4 @@ Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [
 | Fourth floor | **1** やくそう (Herb); **2** せいどうのかぶと (BronzHT) |
 | Fifth floor | **1** ちりょくのみ (Acorn); **2** ばんのうやく (Life2); **3** かいしんたん (Mrbl1) |
 
-[Maps](index.md) | [Ways through the mazes](mazes.md) | [Treasure](../items/treasure.md) | [Walkthrough](../playing/walkthrough.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)
+[Dungeon maps, part 2](dungeons-2.md) | [Maps](index.md) | [Ways through the mazes](mazes.md) | [Treasure](../items/treasure.md) | [Walkthrough](../playing/walkthrough.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

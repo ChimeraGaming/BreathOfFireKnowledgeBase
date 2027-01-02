@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.224 - 2027-01-02
+
+- Breath of Fire I: added a second page of dungeon maps with every chest, from the Lake Cave to the laboratory near Gust.
+
 ## 0.3.223 - 2027-01-02
 
 - Breath of Fire I: added a page with floor maps of the first eleven dungeons and every chest, and maps of the sea floor and the two dream worlds.
