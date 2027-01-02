@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.200 - 2027-01-02
+
+- Add the best equipment for every character of Breath of Fire II, III and IV and where it comes from, what can be missed in II, the hidden values of III, and three Japanese guides.
+
 ## 0.3.199 - 2027-01-02
 
 - Add a walkthrough of Dragon Quarter from start to end, and what the Wonder Box and the Pandora Box leave.

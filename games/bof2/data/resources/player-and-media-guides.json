@@ -3180,5 +3180,37 @@
     "evidence": [
       "https://videogameartarchive.com/tagged/breath+of+fire+ii"
     ]
+  },
+  {
+    "id": "bof2-shinkouryakuen",
+    "name": "ブレスオブファイア２ 攻略 真攻略園 華板口",
+    "author": "真攻略園 華板口",
+    "originalUrl": "http://infinifyashsoft.web.fc2.com/buresu2...index.htm",
+    "canonicalUrl": "http://infinifyashsoft.web.fc2.com/buresu2...index.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "Super Famicom"
+    ],
+    "description": "A whole Japanese guide: the story in three parts, every weapon and piece of armor, all residents of 共同体 (TownShip), fishing, events that can be missed and the best equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://infinifyashsoft.web.fc2.com/buresu2...index.htm",
+    "limitations": [
+      "In Japanese.",
+      "Text only, without pictures of the game.",
+      "Some names are spelled differently from the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://infinifyashsoft.web.fc2.com/buresu2...index.htm"
+    ]
   }
 ]

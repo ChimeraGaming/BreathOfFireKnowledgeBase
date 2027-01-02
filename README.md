@@ -798,7 +798,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 游民部落 (credited byline); Sina Games (host) | [Chinese PC launch reports](https://games.sina.com.cn/newgames/0105/05295149.shtml) |
 | 滑川けいと (writer); Dengeki Online / KADOKAWA Game Linkage (publication) | [『ブレス オブ ファイア 6』の序盤を攻略！ 新米ムラオサに伝えたい4つのポイント (four tips for new players)](https://dengekionline.com/elem/000/001/228/1228366/) |
 | 滝沢修 (report); GAME Watch / Impress (publication); Capcom (game publisher). Identifies an existing phase2 edition and the new phase3 edition. | [EZweb Java phase3 edition report, October 13, 2004](https://game.watch.impress.co.jp/docs/20041013/capk.htm) |
-| 真攻略園 華板口 | [ブレスオブファイア５ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu5...index.htm) |
+| 真攻略園 華板口 | [ブレスオブファイア２ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu2...index.htm), [ブレスオブファイア３ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu3...index.htm), [ブレスオブファイア４ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu4...index.htm), [ブレスオブファイア５ 攻略 真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu5...index.htm) |
 | 石田賀津男 (report); GAME Watch / Impress (publication); Capcom (announced lineup). | [Capcom mobile lineup and third IV action RPG announcement, April 28, 2011](https://game.watch.impress.co.jp/docs/news/443123.html) |
 | 第0惑星 | [ブレスオブファイア【画像多めなプレイ日記】](https://planet0.website/game-diary/breath-of-fire-play1/) |
 | 笹本勇人 (writer); 清川一郎 (interviewee) | [July developer interview](https://games.app-liv.jp/archives/153084/) |

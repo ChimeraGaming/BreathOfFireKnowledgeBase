@@ -4580,5 +4580,37 @@
     "evidence": [
       "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/"
     ]
+  },
+  {
+    "id": "bof4-shinkouryakuen",
+    "name": "ブレスオブファイア４ 攻略 真攻略園 華板口",
+    "author": "真攻略園 華板口",
+    "originalUrl": "http://infinifyashsoft.web.fc2.com/buresu4...index.htm",
+    "canonicalUrl": "http://infinifyashsoft.web.fc2.com/buresu4...index.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A whole Japanese guide: the four chapters, all masters, skills and equipment, fishing around the world, side events, the faerie village and how to get the rarest items.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://infinifyashsoft.web.fc2.com/buresu4...index.htm",
+    "limitations": [
+      "In Japanese.",
+      "Text only, without pictures of the game.",
+      "Some names are spelled differently from the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://infinifyashsoft.web.fc2.com/buresu4...index.htm"
+    ]
   }
 ]
