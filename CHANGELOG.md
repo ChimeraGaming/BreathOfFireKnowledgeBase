@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.180 - 2027-01-01
+
+- Six more moving pictures: Rudra against BlazeX and Bo hunting in Breath of Fire I, and Nina pulling in items, three Eye Goos, D-Charge and a note in the Fairy Colony in V.
+
 ## 0.3.179 - 2027-01-01
 
 - Nine more moving pictures: title screens of Breath of Fire I and V, a battle and fishing in I, and the duel on the ship, Fantam, the Astral dragon and the changes of Ryu and Fou-Lu in IV.

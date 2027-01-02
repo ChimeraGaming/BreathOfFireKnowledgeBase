@@ -221,11 +221,11 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-lp-d-dash -->
 
 <!-- illustration:bof5-lp-item-vacuum -->
-![Nina raises her staff and pulls in the items around her.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/44-044.png)
+![Nina raises her glowing staff, and zenny and crates come to her from all sides. An item without a name is among them. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Nina-Item-Vacuum.gif)
 
-*Nina raises her staff and pulls in the items around her.*
+*Nina raises her glowing staff, and zenny and crates come to her from all sides. An item without a name is among them. The picture moves.*
 
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/).
+PlayStation 2 version; region not stated. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/).
 <!-- /illustration:bof5-lp-item-vacuum -->
 
 | Character | Action | What it does |
@@ -238,7 +238,7 @@ The Japanese names and effects come from the [October 2002 report](https://game.
 
 ## [51208] Battles in motion
 
-These moving pictures are from Scintilla's playthrough, and the effects below are as it gives them.
+Most of these moving pictures are from Scintilla's playthrough, and the effects below are as it gives them. The last two are from Dragnier.
 
 <!-- illustration:bof5-gif-first-strike -->
 ![Bosch walks up to a Duke on the freight line to BioCorp and kicks it, which starts the battle. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/22-022.gif)
@@ -359,6 +359,22 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 
 Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery); クロートー (ブレスオブファイア５ ドラゴンクォーター　攻略ガイドライン？（戦闘編）). [Source](https://plaza.rakuten.co.jp/guendren/diary/201103240000/).
 <!-- /illustration:bof5-kuroto-24-4-japanese -->
+
+<!-- illustration:bof5-gif-eye-goo -->
+![Nina, Ryu and Lin face a yellow, a red and a blue goo with eyes that wobble. The gallery calls them Eye Goo. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Eye-Goo-Trio-1.gif)
+
+*Nina, Ryu and Lin face a yellow, a red and a blue goo with eyes that wobble. The gallery calls them Eye Goo. The picture moves.*
+
+PlayStation 2 version; region not stated. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/).
+<!-- /illustration:bof5-gif-eye-goo -->
+
+<!-- illustration:bof5-gif-d-charge -->
+![Ryu in dragon form gathers power with D-Charge, and POW. UP! appears. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-D-Charge-1.gif)
+
+*Ryu in dragon form gathers power with D-Charge, and POW. UP! appears. The picture moves.*
+
+PlayStation 2 version; region not stated. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/).
+<!-- /illustration:bof5-gif-d-charge -->
 
 | Skill | Used by | What it does |
 | --- | --- | --- |

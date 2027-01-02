@@ -173,6 +173,14 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-hero-53460-10 -->
 
+<!-- illustration:bof1-gif-bo-boar -->
+![Bo shoots a boar with his bow on the world map, and the party takes the Meat. Nina, Ryu and Karn follow him. The picture moves.](https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Bo-Hunts-Meat-4X-DAR-BIL.gif)
+
+*Bo shoots a boar with his bow on the world map, and the party takes the Meat. Nina, Ryu and Karn follow him. The picture moves.*
+
+SNES version, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/).
+<!-- /illustration:bof1-gif-bo-boar -->
+
 - **On the map:** 狩り (hunting) and a way through forests. After a battle on the map an animal appears with a chance of 15 in 64. He has to lead the party to shoot it.
 - **In battle:** Seven spells from the start, and he never learns more. They help in the early boss fights.
 - **Note:** Most bows do 1.5 times the damage to flying enemies. The strongest bow needs both hands, the second strongest only one, which leaves room for a shield. In the end he serves best as part of a [fusion](../combat/dragons-and-fusions.md#11299).

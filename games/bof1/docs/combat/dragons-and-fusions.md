@@ -307,6 +307,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリ
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
 <!-- /illustration:bof1-chihaya-e-70-japanese -->
 
+<!-- illustration:bof1-gif-rudra -->
+![Ryu turns into Rudra and beats BlazeX with Slam for 640 damage, beside Nina, Bleu and the fused Karn. The picture moves and has bright flashes.](https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Ryu-Rudra-Dragon-Destroys-BlazeX-4X-DAR-BIL.gif)
+
+*Ryu turns into Rudra and beats BlazeX with Slam for 640 damage, beside Nina, Bleu and the fused Karn. The picture moves and has bright flashes.*
+
+SNES version, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/).
+<!-- /illustration:bof1-gif-rudra -->
+
 | Dragon | AP | Defense | Damage |
 | --- | --- | --- | --- |
 | カイザードラゴン (Rudra) | 50 | 140% | 320 earth, all enemies |

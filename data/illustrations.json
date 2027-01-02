@@ -129525,14 +129525,14 @@
     "section": "51207",
     "title": "Nina gathers items",
     "kind": "screenshot",
-    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/44-044.png",
-    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2005/",
-    "width": 696,
-    "height": 524,
-    "alt": "Nina raises her staff and pulls in the items around her.",
-    "caption": "Nina raises her staff and pulls in the items around her.",
-    "version": "English screenshot from a playthrough; region and revision not stated",
-    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Nina-Item-Vacuum.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "Nina raises her glowing staff, and zenny and crates come to her from all sides. An item without a name is among them. The picture moves.",
+    "caption": "Nina raises her glowing staff, and zenny and crates come to her from all sides. An item without a name is among them. The picture moves.",
+    "version": "PlayStation 2 version; region not stated",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
@@ -161207,5 +161207,153 @@
       "Astral"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-gif-rudra",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/dragons-and-fusions.md",
+    "section": "11298",
+    "title": "Rudra against BlazeX",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Ryu-Rudra-Dragon-Destroys-BlazeX-4X-DAR-BIL.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Ryu turns into Rudra and beats BlazeX with Slam for 640 damage, beside Nina, Bleu and the fused Karn. The picture moves and has bright flashes.",
+    "caption": "Ryu turns into Rudra and beats BlazeX with Slam for 640 damage, beside Nina, Bleu and the fused Karn. The picture moves and has bright flashes.",
+    "version": "SNES version, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Rudra",
+      "BlazeX",
+      "Nina",
+      "Bleu",
+      "Karn"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-eye-goo",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "Three Eye Goos",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Eye-Goo-Trio-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "Nina, Ryu and Lin face a yellow, a red and a blue goo with eyes that wobble. The gallery calls them Eye Goo. The picture moves.",
+    "caption": "Nina, Ryu and Lin face a yellow, a red and a blue goo with eyes that wobble. The gallery calls them Eye Goo. The picture moves.",
+    "version": "PlayStation 2 version; region not stated",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Eye Goo",
+      "Ryu",
+      "Nina",
+      "Lin"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-gif-d-charge",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/index.md",
+    "section": "51208",
+    "title": "D-Charge",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-D-Charge-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu in dragon form gathers power with D-Charge, and POW. UP! appears. The picture moves.",
+    "caption": "Ryu in dragon form gathers power with D-Charge, and POW. UP! appears. The picture moves.",
+    "version": "PlayStation 2 version; region not stated",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "abilities"
+    ],
+    "subjects": [
+      "Ryu",
+      "D-Charge"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-gif-antz",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/fairy-colony/index.md",
+    "section": "51800",
+    "title": "A note from the leader of the colony",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Those-antz-sure-are-uppity.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "A note signed By Leader says: Those antz sure are uppity! A small fairy beside it is angry. The picture moves.",
+    "caption": "A note signed By Leader says: Those antz sure are uppity! A small fairy beside it is angry. The picture moves.",
+    "version": "PlayStation 2 version; English text",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "Fairy Colony",
+      "By Leader"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-gif-bo-boar",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12313",
+    "title": "Bo hunts a boar",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Bo-Hunts-Meat-4X-DAR-BIL.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Bo shoots a boar with his bow on the world map, and the party takes the Meat. Nina, Ryu and Karn follow him. The picture moves.",
+    "caption": "Bo shoots a boar with his bow on the world map, and the party takes the Meat. Nina, Ryu and Karn follow him. The picture moves.",
+    "version": "SNES version, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters",
+      "world-maps"
+    ],
+    "subjects": [
+      "Bo",
+      "Nina",
+      "Ryu",
+      "Karn",
+      "Meat"
+    ],
+    "language": "english"
   }
 ]
