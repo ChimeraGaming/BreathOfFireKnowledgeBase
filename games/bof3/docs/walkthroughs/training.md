@@ -438,5 +438,36 @@ Only the explorers of the faerie village bring these, says YU: 女神のぞう (
 - Steal the 皮のこしまき (Waistcloth) from the ゴブリンエリート (BossGbln) at the start, and パワーフード (Power Food) from every ホブゴブリン (Hobgobln).
 - Have a まどわずのゆびわ (Balance Ring) for the last boss. ホッパ (Hopper) can leave one.
 - After each catch, leave the fishing spot so that the fish are placed anew. In the end that brought more fish.
+## [32557] What a fast run shows
+
+みるきぃ finished the Japanese PlayStation version with the good ending in 7:06:54 on June 23 and 24, 2021, and wrote a [log](https://github.com/gagamilky-hub/BOF3/blob/main/rta-20210624-7h06m54s.md) and a [chart](https://github.com/gagamilky-hub/BOF3/blob/main/gagamilky-bof3-chart.txt). The times show how long each part takes for someone who knows the game by heart.
+
+| Point of the story | Time |
+| --- | --- |
+| ぬえ (Nue) beaten | 0:26:24 |
+| コンガーマリト (Amalgam) beaten | 0:57:36 |
+| モモの塔 (Momo's Tower) done | 1:30:04 |
+| スタリオン (Stallion) beaten | 2:22:46 |
+| ギシャボルゴ (Gisshan) beaten | 3:05:00 |
+| ガーランド (Garr) beaten, end of the childhood | 3:11:06 |
+| ミクバ (Mikba) beaten | 3:41:38 |
+| ガイスト (Gaist) beaten | 4:29:55 |
+| アンモナイカ (Ammonites) beaten | 5:28:13 |
+| エルダードラゴン (Elder) beaten | 5:56:41 |
+| マンモ (Manmo) beaten | 6:14:18 |
+| ドラゴンロード (Dragon Lord) beaten | 6:45:12 |
+| ミリア (Myria) beaten | 7:06:54 |
+
+Some of its tricks help in any game:
+
+- **Walk to meet fewer enemies.** In ズブロ火山 (Mt. Zublo), タイドパレス (Tidal Caves) and 機械墓場 (Steel Grave) the run had no random fight at all. Our page on [encounters](../combat/encounters-and-escape.md#31261) shows why: while walking, steps count only 70%.
+- **The guards of マクニール邸 (McNeil Manor).** Press Start to pause, and run in the moment the light goes out.
+- **Fishing.** With the fish on the hook, press ○ fast and hold left or down. That pulls the fish quickly to the left.
+- **The valve of 灯台 (Lighthouse).** Press when the top of the fifth wave is in the middle.
+- **The boost counter of 黒い船 (Black Ship).** モモ (Momo) accepts 98, 99 and 100. The counter has a slow and a fast speed, about 30 seconds apart.
+- **死せる砂漠 (Desert of Death).** Walk north-northeast through five stretches and then northeast through three. The chart makes camp after about 100 steps when it starts at night, and after about 200 steps when it starts by day.
+
+The run found one difference between the languages: in the English version a random fight can carry the party past the blocks of 天使の塔 (Angel Tower). In the Japanese version this does not work. We have not tried these tips.
+
 
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Masters](../masters/index.md) | [Steals and drops](../items/steal-and-drops.md) | [Monsters](../enemies/monsters-adult.md) | [Master index](../master-index.md)

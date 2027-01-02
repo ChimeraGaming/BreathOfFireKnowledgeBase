@@ -167836,5 +167836,64 @@
     ],
     "language": "english",
     "scene": "bof3-botaoka-boss-mikba-in-31461-japanese"
+  },
+  {
+    "id": "bof3-journey-a-part-in-32569-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32569",
+    "title": "A part in the freighter",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524612",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/809/",
+    "width": 640,
+    "height": 427,
+    "alt": "リュウ (Ryu) has found a part in the freighter at 機械浜 (Steel Beach) and compares it with the drawing. レイ (Rei) is with him.",
+    "caption": "リュウ (Ryu) has found a part in the freighter at 機械浜 (Steel Beach) and compares it with the drawing. レイ (Rei) is with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "レイ",
+      "機械浜"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-a-part-in-32569-japanese"
+  },
+  {
+    "id": "bof3-journey-a-part-in-32569-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/puzzles.md",
+    "section": "32569",
+    "title": "A part in the freighter",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/41-SLUS_004.22_29012013_114339_0635.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "Ryu next to a part on a crate in the freighter at Steel Beach.",
+    "caption": "Ryu next to a part on a crate in the freighter at Steel Beach.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Ryu",
+      "Steel Beach"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-a-part-in-32569-japanese"
   }
 ]

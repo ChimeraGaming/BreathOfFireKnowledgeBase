@@ -5823,6 +5823,8 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: Dragon Lord | Guide image labeled ULES00193; executable revision unverified | Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-41.html) |
 | Breath of Fire III: ミクバ | Japanese PlayStation version | Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16) |
 | Breath of Fire III: Mikba | Guide image labeled ULES00193; executable revision unverified | Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-25.html) |
+| Breath of Fire III: A part in the freighter | Japanese PlayStation version; photo of the screen | Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/) |
+| Breath of Fire III: A part in the freighter | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/) |
 <!-- illustrations:end -->
 
 ## Record details

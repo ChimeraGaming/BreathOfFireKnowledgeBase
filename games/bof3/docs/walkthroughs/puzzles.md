@@ -464,5 +464,39 @@ The damage is small, so walking through also works.
 5. Hear the voice of Ryu himself. The fight with ヘルライダー (Arwan) follows.
 
 **The last way down.** At the forks go upper right, upper left and lower left. Among the samples go upper left, upper left again, and then always upper right. This way meets only [samples](../enemies/bosses.md#31437) 8 and 100 to 102. Near the door at the end are the last diary for saving and a bed. ([RRPG, chapter 7](https://rrpg.jp/breath_of_fire_3/chart_7.html))
+## [32569] The ten parts for the ship at 機械浜 (Steel Beach)
+
+モモ (Momo) needs ten parts for the ship of ベイト (Beyd): three of C, two each of A, D and H, and one F. The [speedrun chart](https://github.com/gagamilky-hub/BOF3/blob/main/gagamilky-bof3-chart.txt) of みるきぃ gives this way with レイ (Rei) in front. Six more parts lie around and stay left over: two B, one E, a second F and two G.
+
+<!-- illustration:bof3-journey-a-part-in-32569-japanese -->
+![リュウ (Ryu) has found a part in the freighter at 機械浜 (Steel Beach) and compares it with the drawing. レイ (Rei) is with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364524612)
+
+*リュウ (Ryu) has found a part in the freighter at 機械浜 (Steel Beach) and compares it with the drawing. レイ (Rei) is with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 17日目 「アングラピープルサマーホリディ」). [Source](https://labyrinthwalk.no-mania.com/Entry/809/).
+<!-- /illustration:bof3-journey-a-part-in-32569-japanese -->
+
+<!-- illustration:bof3-journey-a-part-in-32569-english -->
+![Ryu next to a part on a crate in the freighter at Steel Beach.](https://lparchive.org/Breath-of-Fire-III/Update%2018/41-SLUS_004.22_29012013_114339_0635.png)
+
+*Ryu next to a part on a crate in the freighter at Steel Beach.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
+<!-- /illustration:bof3-journey-a-part-in-32569-english -->
+
+| Part | Where |
+| --- | --- |
+| A | In plain sight, close to the start |
+| H | South of it, on the near side, out of sight |
+| F | Out of sight, between the door of the freighter and the shore |
+| D | In the freighter, along the near wall from the entrance |
+| C | Go down, pull the lever right there two times and climb up. It is in plain sight |
+| D | To the left of that C |
+| H | Pull the lever near the D two times. It is behind the lever |
+| C | Pull the upper lever two times. Hidden, on the left side of the lever. A 風衣 (Robe of Wind) is near |
+| A, then C | Climb up and cross the steel beams |
+
+Bring all of them to モモ (Momo) in the dock.
+
 
 [Walkthroughs](index.md) | [Playing Breath of Fire III](playing.md) | [Training and rare items](training.md) | [Guests from other Capcom games](guests.md) | [Treasure](../items/treasure.md) | [Bosses](../enemies/bosses.md) | [Master index](../master-index.md)

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.221 - 2027-01-02
+
+- Breath of Fire III: added where the ten parts for the ship are at Steel Beach, and the times and tricks of a Japanese speedrun.
+
 ## 0.3.220 - 2027-01-02
 
 - Breath of Fire III: added a page that shows how often each boss uses each attack and when that changes, and how speedrunners keep a boss in its first turn.
