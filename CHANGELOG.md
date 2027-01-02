@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.209 - 2027-01-02
+
+- Breath of Fire II: added how to get through sixteen more places, from Mt. Rocco to the last dungeon.
+
 ## 0.3.208 - 2027-01-02
 
 - Breath of Fire III: added solutions for the riddles of Momo's Tower, the Antenna Tower, the Factory, the Laboratory and the way through the mind, how Beyd's training works, and the best mix for Shisu.

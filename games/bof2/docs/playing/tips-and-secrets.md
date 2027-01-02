@@ -893,5 +893,27 @@ Choose one of the three ways to be cooked before the fight. Whoever chooses noth
 
 The [color of the dragon's tear](index.md#22308) decides what he teaches: パダーマ (Flame) for orange and yellow, レイギル (Freeze) for yellow green and emerald green, and ドメガ (Missile) for anything above. RRPG would give ドメガ (Missile) to アスパー (Spar), who has many AP but few attacks, and to ニーナ (Nina), who learns it only at level 57. Our [list of magic](../combat/spells.md) follows another guide, which says four times and names a fourth spell. ([RRPG, 習得イベント](https://rrpg.jp/breath_of_fire_2/learn.html))
 
+## [22386] More ways through, place by place
+
+RRPG goes through the whole game in seven charts. These are the points that our [walkthrough](walkthrough.md) and the [places above](#22370) do not tell. They are in the order of the story.
+
+| Place | What to do |
+| --- | --- |
+| ロッコ山 (Mt. Rocco) | The name of the nephew is ペイン. A wrong answer starts a fight with a したっぱ (Hood). At the bars there is only one way: put the hand into the hole and let the spider bite ([RRPG, 攻略チャート２](https://rrpg.jp/breath_of_fire_2/chart_2.html)) |
+| 魔女の塔 (Witch's Tower), third floor | Of the lines on the floor, the one on the far left is right. Whoever falls lands among chests with 1,503 zenny in all. Each chest opens another pitfall ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| 魔女の塔 (Witch's Tower), fourth floor | The statue at the lower right lets the party out for half of its money. On the fifth floor a jump down on the right side leads out for free ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| 魔女の塔 (Witch's Tower), after the boss | The line on the far right of the third floor leads up to the shaman of water ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| 山猫亭, the ring | The witches have a reunion. ニムフ (Nimufu) is in the toilet. Jump into it to find the おうけのゆびわ (Royal R.). One witch at the counter starts a fight when spoken to ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| スイマー城 (SimaFort), the roof | Free タタ, who is tied up there, and tell フィオリーナ near the pond. Then go back to the roof, and タタ gives the key ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| スイマー城 (SimaFort), the windmill | There is money in three places of the wall in front. Take it before the ride down in the bucket ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| スイマー城 (SimaFort), below | The first fight with the きんバエ (GoldFly) ends after five turns, so only defend ([RRPG, 攻略チャート３](https://rrpg.jp/breath_of_fire_2/chart_3.html)) |
+| Inside the whale | To get out, leave the screen and come back to the water. The dolphins are there again and carry the party to the beach ([RRPG, 攻略チャート４](https://rrpg.jp/breath_of_fire_2/chart_4.html)) |
+| ウパの洞窟, the cave of the ウパルパ (Uparupa) | Put an アルのみ (OwlFruit) in front of a hole and step back two or three squares. Block the way when the animal goes back with it. Only the second hole from the left and the right one of the two at the back count ([RRPG, 攻略チャート４](https://rrpg.jp/breath_of_fire_2/chart_4.html)) |
+| ハイランド城 (Highfort) | The party can neither leave nor change before the end, so keep a second save. The lever to the right in front of the throne leads back to where the others met ステン (Sten) ([RRPG, 攻略チャート５](https://rrpg.jp/breath_of_fire_2/chart_5.html)) |
+| マオリ山 (Mt. Maori) | The right mushroom is the one on the far right of the small island that ステン (Sten) reaches ([RRPG, 攻略チャート５](https://rrpg.jp/breath_of_fire_2/chart_5.html)) |
+| Inside the queen of 音楽の国 (Tunlan) | The ジジのかがみ (Mirror) leads out. There are no chests and no boss ([RRPG, 攻略チャート５](https://rrpg.jp/breath_of_fire_2/chart_5.html)) |
+| 天の塔 (Sky Tower) | The party has three minutes under water. The time stops in the menu, but not in battle. Go left and up to the sixth floor for the shaman of wind. To the right are a weapon shop and two chests, but no air after the shop ([RRPG, 攻略チャート５](https://rrpg.jp/breath_of_fire_2/chart_5.html)) |
+| Looking for パティ (Patty) | After the news in コットの砦 (Kotto) she is already at home: second floor of 共同体 (TownShip), the room in the middle. The other places can be left out ([RRPG, 攻略チャート７](https://rrpg.jp/breath_of_fire_2/chart_7.html)) |
+| 無限の塔 (Infinity) | デルダン (Exit) leads to ドラグニール (Dologany) from the lower part, and outside from the upper part. ヒュール (Warp) does not know ドラグニール ([RRPG, 攻略チャート７](https://rrpg.jp/breath_of_fire_2/chart_7.html)) |
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)
