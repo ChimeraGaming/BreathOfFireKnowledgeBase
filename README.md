@@ -873,6 +873,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | 原孝則 (interview/structure); 御簾納直彦 (writer); 杉浦一徳 and 清川一郎 (interviewees); Social Game Info/gamebiz (publisher) | [EXE client and Android image-selection interview](https://gamebiz.jp/news/157095) |
 | 原聖司; rpgkessaku.com | [【ブレスオブファイアⅡ攻略】カタペタの村から進めない人へ (what to do after the well)](https://rpgkessaku.com/jissenjyoho/bress-2.html) |
 | 和尚油/しゃけ (site maintainer); 攻略大作戦 | [攻略大作戦: Breath of Fire I status and combat](https://way78.com/sfc/1993/bof1/battle.html), [攻略大作戦: Breath of Fire GBA controls and menus](https://way78.com/gba/2001/bof1/start.html) |
+| 和尚油; 攻略大作戦 | [ブレスオブファイア1 機種別の違いについて](https://way78.com/gba/2001/bof1/compare.html), [GBA版ブレス１ 通信機能について](https://way78.com/gba/2001/bof1/word01.html) |
 | 喜一 (report); Capcom (portal site); Dengeki Online (publication) | [『ブレス オブ ファイア』ポータルサイトが更新。シリーズ作品の名場面が掲載 (story scenes)](https://dengekionline.com/elem/000/001/120/1120904/), [『ブレス オブ ファイア』ポータルサイトでシリーズの名場面を掲載する“たびのきろく”が更新](https://dengekionline.com/elem/000/001/141/1141618/) |
 | 坂本ビス太 (report); Famitsu.com (publication); Capcom (event) | [February event report and prerelease mobile requirements](https://www.famitsu.com/news/201602/04098795.html) |
 | 大友の闇鍋 | [ブレスオブファイア４をやってみた](https://plaza.rakuten.co.jp/otomoyami/diary/200511210000/), [ブレスオブファイア４日記（第六回目）](https://plaza.rakuten.co.jp/otomoyami/diary/200511270000/) |

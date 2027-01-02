@@ -70,7 +70,7 @@ Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Upda
 | 太刀 | Taegum | 36 | 4 | +1 hit | Scias | Faerie village, arms shop with a normal faerie |
 | ブロードソード | Broad Sword | 38 | 8 | Defense +5 | Ryu, Scias | Fish trade in シェド (Shyde) |
 | サビた刀 | Rusted Sword | 40 | 2 | Turns into 千人斬り (Slayer) after 1,000 beaten enemies. [One player](https://ameblo.jp/pu2014/entry-12236022389.html) needed about 200 battles | Ryu, Scias | Shop of レイ (Rei) in the abandoned village |
-| バスタードソード | BastardSword | 42 |  |  |  | Shop in ウインディア (Wyndia) |
+| バスタードソード | BastardSword | 42 | 6 |  | Ryu ([Desmond Xie](https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html)) | Shop in ウインディア (Wyndia) |
 | しこみドス | HiddenDagger | 42 | 2 | Can cause sudden death | Ryu, Scias | Faerie village, arms shop with a lazy faerie |
 | 夢氷剣 | Ice Blade | 50 | 8 | Water, can put to sleep | Scias | Faerie village, arms shop with a serious faerie |
 | 羅刹覇王剣 | Render | 50 | 8 | Water, +1 hit. Stronger the more battles you have fought | Scias | Stamp cards at a マニーロ屋 (Manillo shop) |

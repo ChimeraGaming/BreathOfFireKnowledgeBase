@@ -3493,5 +3493,67 @@
     "evidence": [
       "https://mukucell.livedoor.blog/archives/15982867.html"
     ]
+  },
+  {
+    "id": "bof1-way78-gba-trading",
+    "name": "GBA版ブレス１ 通信機能について",
+    "author": "和尚油; 攻略大作戦",
+    "originalUrl": "https://way78.com/gba/2001/bof1/word01.html",
+    "canonicalUrl": "https://way78.com/gba/2001/bof1/word01.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Game Boy Advance version"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "description": "What trading over the link cable does on the Game Boy Advance, how often each extra item comes, and the four Soul pieces. Lists of weapons, armor, shops, chests and every dungeon of this version are on the same site.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://way78.com/gba/2001/bof1/word01.html",
+    "limitations": [
+      "In Japanese.",
+      "How often an item comes is given in words, not in numbers."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://way78.com/gba/2001/bof1/word01.html"
+    ]
+  },
+  {
+    "id": "bof1-way78-compare",
+    "name": "ブレスオブファイア1 機種別の違いについて",
+    "author": "和尚油; 攻略大作戦",
+    "originalUrl": "https://way78.com/gba/2001/bof1/compare.html",
+    "canonicalUrl": "https://way78.com/gba/2001/bof1/compare.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese Super Famicom and Game Boy Advance versions"
+    ],
+    "platforms": [
+      "Super Famicom and Game Boy Advance"
+    ],
+    "description": "The Super Famicom and Game Boy Advance versions compared: screens, new pictures, health of the enemies, dropped items, trading and new equipment.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://way78.com/gba/2001/bof1/compare.html",
+    "limitations": [
+      "In Japanese.",
+      "It does not give the lower health of each enemy."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://way78.com/gba/2001/bof1/compare.html"
+    ]
   }
 ]

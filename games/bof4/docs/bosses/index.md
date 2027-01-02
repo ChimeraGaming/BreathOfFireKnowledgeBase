@@ -539,7 +539,16 @@ This enemy is not part of the story. The playthrough calls it the strongest enem
 
 It casts ベネディクション on the party when the party is almost beaten.
 
-A Japanese page by [miyacom](http://miyacom.s6.xrea.com/game/bof4.htm) describes the same enemy as ペイルライダー, on the floor of ムクトの岩壁 with the 竜の涙. It advises about level 40. The author gives a full plan in which マスター (Ershin) draws the attacks with 目立ちすぎ and guards, while リュウ (Ryu) uses バトルソング and サイアス (Scias) gets stronger for one big combo.
+A Japanese page by [miyacom](http://miyacom.s6.xrea.com/game/bof4.htm) describes the same enemy as ペイルライダー, on the floor of ムクトの岩壁 with the 竜の涙. It advises about level 40. The same page has a full plan. マスター (Ershin) draws all attacks, and サイアス (Scias) gets stronger for one big combo. It needs the 覇王のよろい (King's Armor), stolen from ペイルライダー in an earlier fight that you run from, and マスター with a speed of about 140. サイアス holds the 羅刹覇王剣 (Render).
+
+| Turn | マスター (Ershin) | リュウ (Ryu) | サイアス (Scias) | クレイ (Cray) |
+| --- | --- | --- | --- | --- |
+| 1 | 目立ちすぎ (Stand Out) | バトルソング (War Shout) | はいすいの陣 (Last Resort) | |
+| 2 | 大防御 (Resist) | バトルソング (War Shout) | Uses the 覇王のよろい (King's Armor) | |
+| 3 | 大防御 (Resist) | 気合ため (Focus) | | カテクト (Protect) on サイアス |
+| From 4 | 大防御 (Resist) | | | カテクト (Protect) on サイアス, until his defense is at its limit |
+
+If マスター falls in the first turn, bring マスター back and begin again. Enough hired soldiers let two バトルソング raise the attack to its limit. リュウ keeps using 気合ため until it reaches its last stage. ニーナ (Nina) heals and casts おまじない. The last blow is シャドウウォーク (Shadowwalk) together with 斬光剣 (ShiningBlade). We have not tried this plan.
 
 ## [41307] Tactics from the Japanese walkthroughs
 

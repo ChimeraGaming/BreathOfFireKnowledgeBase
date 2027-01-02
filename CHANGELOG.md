@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.248 - 2027-01-02
+
+- Added the four Soul pieces of Breath of Fire, which exist only on the Game Boy Advance and come only from trading, with the other items that a trade can bring.
+- Added what else the Game Boy Advance version of Breath of Fire changes: less health for the enemies and other dropped items.
+- Added to Breath of Fire IV where and how to catch the hard fish, how the last two fishing places appear, the full turn plan against ペイルライダー (Rider), and the weight of the BastardSword.
+
 ## 0.3.247 - 2027-01-02
 
 - Added a page on building and running the faerie village of Breath of Fire III: first steps, births and food, all 60 faeries with their values in English and Japanese, every job, what explorers find, copying and the casino.

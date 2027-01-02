@@ -4,7 +4,7 @@ All 30 fish of Breath of Fire IV with size, points, lures, places and what each 
 
 Sizes, points, lures and places follow [bof4.kouryaku.red](https://bof4.kouryaku.red/entry19.html). The English names and the item effects come from [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/fish/). Both lists have the same average size for every fish, which shows that the names belong together. The English list gives other largest sizes.
 
-Contents: [the fish](#41711), [the fishing places](#41712).
+Contents: [the fish](#41711), [the fishing places](#41712), [where to cast for the hard fish](#41713).
 
 ## [41711] The fish
 
@@ -59,6 +59,29 @@ Most places appear on the world map only after the right step.
 | Sea 2 | Search the blue flag in the sea シオの海 |
 | Sea 3 | Enter the ? between the checkpoint ダンの関 and the highway and read the sign |
 
-サルディン (Saldine) and チャンバ (Chamba) are fishing places too. The guide does not say how they appear.
+サルディン (Saldine) and チャンバ (Chamba) are fishing places too. The guide does not say how they appear. The [walkthrough by Desmond Xie](https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html) does:
+
+- **サルディン (Saldine):** You come to it on the way across the flats in chapter 3.
+- **チャンバ (Chamba):** In chapter 3, go back to North Chamba by the back entrance and beat ヘテロアングラ (Angler), a [boss](../bosses/index.md) that you can also leave alone. After that you can fish there.
+
+
+## [41713] Where to cast for the hard fish
+
+The player miyacom wrote down where the hard fish bite, for a score of 9,999 points. The advice is to move the lure with Tec.3 or better.
+
+| Fish | Place | Lure | Depth | Where to aim |
+| --- | --- | --- | --- | --- |
+| ブルキャット (Bullcat) | North of チャンバ (Chamba) | Worm | Bottom | Between the houses on the right. Hard to hit |
+| スタージョン (Sturgeon) | River 3 | Worm | Bottom | Downstream, near the driftwood |
+| ドラード (Dorado) | Lake 2 | Worm | Bottom | The driftwood at the far left. It takes a cast of almost 40 m, so bring the とびまるのさお (Angling Rod) |
+| バラムンディ (Barandy) | Lake 3 | Frog or Worm | Any | The water plants beside the rock nearest the pier, from the land to the left of the pier |
+| ホーンドマリーナ (Spearfish) | Sea 2 | Spinner | Shallow | On the left, where two rocks stand. The たけざお (Bamboo Rod) just reaches it |
+| いさな (Whale) | Sea 2 | Minnow | Bottom | Anywhere far out. The たけざお (Bamboo Rod) is enough |
+| ガンチ (Angler) | Sea 3 | Minnow | Bottom | The buoy furthest left. It takes the きわめのさお (Master's Rod) or the とびまるのさお (Angling Rod) |
+| チヌーク (Black Porgy) | サルディン (Saldine) | Frog or Topper | Any | Around the rock at the far right, or the rock off the shore on the left |
+
+Other players name other spots for some of these fish. Theirs are under [Casting and the four Tecs](rods-and-lures.md#41723). We have not compared them in the game.
+
+Source: [miyacom](http://miyacom.s6.xrea.com/game/bof4.htm), in Japanese.
 
 [Fishing](index.md) | [Rods, lures and ranks](rods-and-lures.md) | [Masters and trades](../playing/index.md) | [Master index](../master-index.md)

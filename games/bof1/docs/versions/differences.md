@@ -158,7 +158,10 @@ European Game Boy Advance version with three languages, named by Dragnier. Capco
 | Battle | Name and health of the enemy at the bottom | Health above the enemy, name at the top right. L opens CHNG, R opens DFND. Holding B hides everything but the battle |
 | Spells | No text in battle | A text at the top. Cura is now called Cura1 |
 | Walking | One speed | B runs. An option makes it automatic |
-| Trading | None | EXCHANGE, with a link cable |
+| Trading | None | EXCHANGE, with a link cable. Now and then a trade brings an extra item ([list](../items/list.md#11334)) |
+| Equipment | | Four new pieces that come only from trading: ソウルアームズ, ソウルクロス, ソウルシールド and ソウルヘルム ([攻略大作戦](https://way78.com/gba/2001/bof1/compare.html)) |
+| Enemies | | Less health, for ordinary enemies and bosses. Their other values and their behavior stay the same ([攻略大作戦](https://way78.com/gba/2001/bof1/compare.html)) |
+| Items dropped by enemies | パラクーダ can leave an うに (Urchin) | Only healing items, so the うに from パラクーダ is gone ([攻略大作戦](https://way78.com/gba/2001/bof1/compare.html)) |
 | Sound | | Lower quality, and some instruments differ |
 | The three soldiers on the way to カーマの塔 (Karma) | No names. Two go with ニーナ (Nina), the third with リュウ (Ryu) | ライ, ジーク and エノン in the Japanese version ([RRPG](https://rrpg.jp/breath_of_fire/character.html)) |
 | After the end | The end | A screen To be Continued with Ryu from Breath of Fire II |

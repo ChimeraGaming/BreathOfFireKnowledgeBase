@@ -308,6 +308,7 @@ SLTE writes that the グミオウの剣 (GooKingSword) comes only from the secon
 - [Faerie Village Guide](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html) by SLTE, in English: the bars, jobs and prizes.
 - [妖精の村　発展の軌跡](https://ameblo.jp/tulonnote/entry-12593167115.html) by ッォｎ, in Japanese: a full run of 134 battles.
 - [共同体](https://rrpg.jp/breath_of_fire_3/community.html) and [仕事](https://rrpg.jp/breath_of_fire_3/work.html) at RRPG, in Japanese: the values of the faeries, the jobs and old things.
+- [共同体](https://game.daihouko.com/bof/3/bof3.kyoudoutai.htm) at GAME大宝庫, in Japanese: how to start.
 - [Faerie village](https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIII/FaerieVillage/) at Almar's Guides, in English: weak faeries and explorers.
 - [The program of the American version](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/commu/commu00/00/fairy_events.c#L714-L861) by Raúl Correia and contributors: the faeries and finds.
 

@@ -6,7 +6,7 @@ The tables follow 攻略大作戦 ([items](https://way78.com/sfc/1993/bof1/item4
 
 ふつかよいぐすり is medicine against a hangover. The Japanese guides only say that it cures poison or that one man needs it. The English lists call it Vitamn and say that it raises all stats for one battle. かっちゅうふぐ is not in the English lists.
 
-Contents: [items](#11331), [battle items](#11332), [key items](#11333).
+Contents: [items](#11331), [battle items](#11332), [key items](#11333), [items from trading](#11334).
 
 ## [11331] Items
 
@@ -157,5 +157,33 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | ときのかぎ | TmKey | Key to the seal of the goddess | Found in みなみのしろ (southern castle) |
 | まほうのちず | Map | Shows the world map with the Start button | Found in ロメロむら (Romero) |
 | すなどけい | HrGlas | Used on the map it switches day and night | Found in ガンツ (Gant) |
+
+
+## [11334] Items that come from trading on the Game Boy Advance
+
+Only the Game Boy Advance version can trade items with a second copy of the game, over a link cable. 攻略大作戦 writes that a trade now and then brings an extra item. Key items cannot be traded.
+
+Four pieces of equipment exist in no other version and come only this way:
+
+| Japanese | Kind | Attack or defense | Weight | Sell | Who can use it |
+| --- | --- | ---: | ---: | ---: | --- |
+| ソウルアームズ | Weapon | 255 attack | 1 | 54 | All |
+| ソウルクロス | Clothes | 90 defense | 0 | 54 | All |
+| ソウルシールド | Shield | 70 defense | 0 | 54 | All |
+| ソウルヘルム | Helmet | 64 defense | 0 | 54 | All |
+
+How often the extra items come, in the words of the guide. It gives no numbers.
+
+| How often | Items |
+| --- | --- |
+| Very often | やくそう (Herb), どくけし (Antdt), ちりょくのみ (Acorn), ベムのなみだ (T.Drop), おふだ (Charm) |
+| Often | リフルエキス (Cure), リフラルエキス (Cure2), りんご (Apple), しろしかのつの (W.Ant), かいしんたん (Mrbl1) |
+| Sometimes | ばんのうやく (Life2), つきのしずく (M.Drop) |
+| Rarely | ぶしんのたましい (S.Ptn), スタミナのもと (V.Ptn), すばやくそう (A.Ptn), みそのもと (W.Ptn), ラッきのえだ (L.Ptn) |
+| Very rarely | ソウルアームズ, ソウルクロス, ソウルシールド, ソウルヘルム, きんののべぼう (G.Bar) |
+
+The guide warns that the four Soul pieces take a lot of patience. Because the items that raise values can come again and again, trading can in theory bring every value of a character to its limit. We have not tried any of this, and we have not found the English names of the four pieces in a source that we could open.
+
+Sources: [通信機能について](https://way78.com/gba/2001/bof1/word01.html), [weapons](https://way78.com/gba/2001/bof1/item01.html), [armor](https://way78.com/gba/2001/bof1/item02.html) and [the versions compared](https://way78.com/gba/2001/bof1/compare.html).
 
 [Weapons](weapons.md) | [Armor](armor.md) | [Shops](shops.md) | [Equipment and items](index.md) | [Master index](../master-index.md)
