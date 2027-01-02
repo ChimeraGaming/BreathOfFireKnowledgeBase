@@ -6,6 +6,8 @@ The tables follow 攻略大作戦 ([abilities](https://way78.com/sfc/1993/bof1/s
 
 RRPG has other values for マガ (8 AP), デスプ (120 damage), ハデス (180 damage) and ゾハデス (46 AP). It also gives other levels for リフル (20), ヤクリ (5), リバル (10), リリフ (5) and カテクト (5), and writes ミカテクト where 攻略大作戦 has ミナカテクト. Magic always does the same damage. It does half as much again when the element is a weakness of the enemy.
 
+表裏一体 gives the magic against the undead as 120, 180 and 300, and the ホーリードラゴン (GldDgn) as [375](https://omoteura.com/breath-of-fire/character01.html). Each is exactly half as much again as in our tables, so we conclude that these numbers already count the weakness of the undead. What the screen says for each spell is on [The words on the battle screen](../playing/battle-words-and-field-skills.md#12336).
+
 Contents: [attack](#11288), [healing](#11289), [support](#11296), [other abilities](#11297).
 
 ## [11288] Attack magic

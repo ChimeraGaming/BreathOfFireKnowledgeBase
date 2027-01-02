@@ -421,6 +421,8 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | ランクル (Doof) | 25 | ギリアム (Bo), ビルダー (Ox) | 2.5 times | Moves heavy obstacles. Cannot be formed under water |
 | ぷかぎゅる (Puka) | 40 | ギリアム (Bo), マニーロ (Gobi), ビルダー (Ox) | 2.5 times | Cries, which opens the three dragon plates. In battle it sometimes rams an enemy for twice the damage |
 
+A fused ダンク (Karn) has the HP of all who joined him. His other values stay as they are, and only his own equipment counts. On the Super Famicom he fuses at the end of the turn, and only from the first or second place in the party. From the third place nothing happens, and from the fourth he has to change places first. On the Game Boy Advance he fuses when his turn comes ([表裏一体](https://omoteura.com/breath-of-fire/character04.html)).
+
 Where the men live:
 
 | Fusion | Place | Way |

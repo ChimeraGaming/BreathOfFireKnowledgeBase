@@ -192524,5 +192524,181 @@
       "カンタベル"
     ],
     "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-c-51-in-12336",
+    "file": "games/bof1/docs/playing/battle-words-and-field-skills.md",
+    "section": "12336",
+    "title": "コカトリス (GrimFowl) and the words つよくなれ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/8e/b1/j/o1080072615708978592.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+    "width": 1080,
+    "height": 726,
+    "alt": "The words つよくなれ, \"become strong\", stand over the fight against コカトリス (GrimFowl) in コカトリスの森. ビルダー (Ox), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) fight.",
+    "caption": "The words つよくなれ, \"become strong\", stand over the fight against コカトリス (GrimFowl) in コカトリスの森. ビルダー (Ox), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) fight.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "コカトリス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-journey-digspot-in-12337-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/battle-words-and-field-skills.md",
+    "section": "12337",
+    "title": "掘れる場所",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/dc87fa878a2dbcaf653f690974f2abd1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "モグ (Mogu) can dig in the patch of soil north of ナナイ王国 (Nanai).",
+    "caption": "モグ (Mogu) can dig in the patch of soil north of ナナイ王国 (Nanai).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "モグ",
+      "ナナイ王国"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-digspot-in-12337-english"
+  },
+  {
+    "id": "bof1-journey-digspot-in-12337-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/battle-words-and-field-skills.md",
+    "section": "12337",
+    "title": "The patch of soil",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/52-039.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mogu has dug a hole in the patch of soil north of Nanai.",
+    "caption": "Mogu has dug a hole in the patch of soil north of Nanai.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Mogu",
+      "Nanai"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-digspot-in-12337-english"
+  },
+  {
+    "id": "bof1-journey-cnut-in-12338-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/battle-words-and-field-skills.md",
+    "section": "12338",
+    "title": "わだヤシの実",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/a009a1b0cad544814479bc3e5834812b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55451/",
+    "width": 256,
+    "height": 224,
+    "alt": "ビルダー (Ox), モグ (Mogu) and ディース (Bleu) get a わだヤシの実 (C.Nut) from the palm.",
+    "caption": "ビルダー (Ox), モグ (Mogu) and ディース (Bleu) get a わだヤシの実 (C.Nut) from the palm.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "わだヤシの実",
+      "ビルダー (Ox)",
+      "モグ (Mogu)",
+      "ディース (Bleu)"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-cnut-in-12338-english"
+  },
+  {
+    "id": "bof1-journey-cnut-in-12338-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/battle-words-and-field-skills.md",
+    "section": "12338",
+    "title": "C.Nut",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2039/28-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2039/",
+    "width": 480,
+    "height": 320,
+    "alt": "Bleu, Ryu, Mogu and Ox get a C.Nut from the palm.",
+    "caption": "Bleu, Ryu, Mogu and Ox get a C.Nut from the palm.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "C.Nut",
+      "Bleu",
+      "Ryu",
+      "Mogu",
+      "Ox"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-cnut-in-12338-english"
+  },
+  {
+    "id": "bof1-gear-warp-list-in-12339",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/battle-words-and-field-skills.md",
+    "section": "12339",
+    "title": "ヒュール",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5b3f386e50aedc94367bd586cd048e3b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54871/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).",
+    "caption": "ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "ヒュール",
+      "ニーナ"
+    ],
+    "language": "japanese"
   }
 ]

@@ -6,7 +6,7 @@ Everything in the tables follows the [boss page](https://omoteura.com/breath-of-
 
 - **Level** is the level at which the writer of the guide won, with everybody in the back row. The party ran from ordinary battles, so these levels are low.
 - **Damage** is given for magic only, as the guide has it. Armor against an element lowers it. For plain attacks the guide gives no number.
-- **Names of magic:** The guide has the Japanese names only. We put the English names beside them where the English playthrough on our boss page sees the same boss cast the same thing: いかずち (T.Bolt), こおりつけ (Freeze), もえつきろ (Burnout), ふぶき (Blizzard), げんきになれ (Recover) and ショック！！ (Shock). Where we have no English name, the meaning stands in quotation marks.
+- **Names of magic:** The guide has the Japanese names only. We put the English names beside them where the English playthrough on our boss page sees the same boss cast the same thing: いかずち (T.Bolt), こおりつけ (Freeze), もえつきろ (Burnout), ふぶき (Blizzard), げんきになれ (Recover) and ショック！！ (Shock). The magic of the party shows the [same words](../playing/battle-words-and-field-skills.md#12336). Where we have no English name, the meaning stands in quotation marks.
 
 Contents: [From Camlon to the fort](#11249), [From Agua to the Tower of Darkness](#11258), [From Auria to Nabal](#11259), [From Wisdon to Gust](#11267), [From the dream of Mogu to Scande](#11268), [The last four](#11269).
 

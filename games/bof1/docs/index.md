@@ -112,6 +112,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Playing the game](playing/index.md) | Menus, battle, ailments, field skills and characters |
 | [Walkthrough](playing/walkthrough.md) | The way through the whole game in order |
 | [The eight heroes](playing/heroes.md) | What each hero can do on the map and in battle, with the best equipment |
+| [Battle words and field skills](playing/battle-words-and-field-skills.md) | What the Japanese battle screen says for each spell, where モグ (Mogu) digs things up, fruit from trees, and where Warp does not go |
 | [Tips and secrets](playing/tips-and-secrets.md) | The rules of battle, useful tricks, Chun-Li in Bleak and other secrets |
 | [Party and equipment for the bosses](items/best-equipment.md) | Who should fight when, what to wear at the end, and things to use in battle |
 | [Items that run out](items/limited.md) | What exists only once or is sold only for a time |

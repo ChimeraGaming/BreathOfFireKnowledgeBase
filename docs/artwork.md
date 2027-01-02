@@ -6686,6 +6686,12 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: 火口の巨人 | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/) |
 | Breath of Fire I: Into the volcano | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2011/) |
 | Breath of Fire I: The statue for the hero in カンタベル (Camlon) | Japanese version on Nintendo Switch | Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/) |
+| Breath of Fire I: コカトリス (GrimFowl) and the words つよくなれ | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html) |
+| Breath of Fire I: 掘れる場所 | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/) |
+| Breath of Fire I: The patch of soil | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/) |
+| Breath of Fire I: わだヤシの実 | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/) |
+| Breath of Fire I: C.Nut | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/) |
+| Breath of Fire I: ヒュール | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/) |
 <!-- illustrations:end -->
 
 ## Record details

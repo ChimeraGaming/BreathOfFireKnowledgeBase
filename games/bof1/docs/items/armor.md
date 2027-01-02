@@ -10,7 +10,7 @@ Contents: [shields](#11361), [clothes and armor](#11362), [helmets](#11363), [ac
 
 ## [11361] Shields and gloves
 
-Nobody can hold a shield together with a weapon for two hands.
+Nobody can hold a shield together with a weapon for two hands. When several pieces protect against magic, only one counts: the shield goes before the armor and the armor before the helmet. Taking magic in goes before half damage, and half before a quarter less ([表裏一体](https://omoteura.com/breath-of-fire/character01.html)).
 
 <!-- illustration:bof1-journey-dragonsh-in-11361-japanese -->
 ![Ryu fishes the ドラゴンシールド (DragonSH) out of a well among the mountains.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/8ea9067a83730eb52db3cae82e7750bc.png)

@@ -445,7 +445,7 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
 <!-- /illustration:bof1-hero-55504-06 -->
 
-- **On the map:** あなほり (digging). On sand he finds random items such as herbs. At the four places with a dragon mark he digs the way to hidden rooms.
+- **On the map:** あなほり (digging). On sand he finds random items such as herbs ([list by place](battle-words-and-field-skills.md#12337)). At the four places with a dragon mark he digs the way to hidden rooms.
 - **In battle:** あなほり (Dig) gets the party out of any fight except with a boss. It costs less than the spell エスカペ (Flee), but fails on the hard floor of castles and towers.
 - **Note:** The なぞのつめ (MystCW) is his best weapon and the only claw for one hand, so with it he can carry a shield.
 
@@ -460,4 +460,4 @@ Best equipment:
 
 Source: [モグ](https://way78.com/sfc/1993/bof1/chara08.html).
 
-[Playing the game](index.md) | [Tips and secrets](tips-and-secrets.md) | [Dragons and fusions](../combat/dragons-and-fusions.md) | [Magic and abilities](../combat/spells.md) | [Weapons](../items/weapons.md) | [Armor](../items/armor.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)
+[Playing the game](index.md) | [Battle words and field skills](battle-words-and-field-skills.md) | [Tips and secrets](tips-and-secrets.md) | [Dragons and fusions](../combat/dragons-and-fusions.md) | [Magic and abilities](../combat/spells.md) | [Weapons](../items/weapons.md) | [Armor](../items/armor.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)
