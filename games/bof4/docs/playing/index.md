@@ -937,4 +937,14 @@ Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam com
 
 What they say changes with the story. サイアス (Scias), for example, talks about money: he has dropped some small change, or he thinks about work that would pay. Screenshots of the Steam version by [houtarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081347) and [Vanacutt](https://steamcommunity.com/sharedfiles/filedetails/?id=3779494710) show this in both languages.
 
+## [42329] Hunting in the ? areas
+
+Some of the ? areas on the world map turn into a hunt, in which an animal runs about and leaves meat. [bof4.kouryaku.red](https://bof4.kouryaku.red/entry37.html) explains how to catch it without a pitfall. We have not tried this ourselves.
+
+1. Follow the animal in a straight line near the edge of the map.
+2. It runs into the wall and stops for a moment. Step diagonally to its open side.
+3. It now stands in a corner, with two walls and your hero around it, and cannot get away.
+
+The meat does not lose quality this way, and the writer got マンモにく (Loins). The gun of アースラ (Ursula) is useful in a hunt, and the attack of マスター (Ershin) works too. The writer guesses that the number of faeries who hunt changes how often a hunt appears.
+
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

@@ -649,4 +649,29 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 
 The source gives the numbers 50 and 30 in the item fields of カウントグミ (GooCount), which is the same as its experience and zenny, so its items are left out here. The two lists differ in five places: the Mage Goo has 12 experience and 11 zenny in the English list, the MaskCrab 160 zenny, the MorphGoo 300 zenny, the BlackGoo 550 zenny and the Mimic 1,000 experience and 500 zenny.
 
+## [41278] Enemies that need a trick or change in a fight
+
+[GAME大宝庫, special monsters](https://game.daihouko.com/bof/4/bof4.monster.tokusyu.htm) describes enemies that do not simply take damage.
+
+| Enemy | What happens |
+| --- | --- |
+| リビングアーマー (Armor), ギデオンアーマー (BttlSuit) | The thick armor lets almost no damage through until it cracks |
+| サンドスクラッチ (Sandclaw), スイミングラブ (Krabby), しをまねき (SaltClaw) | The big claw stops the damage until it is gone |
+| ハチ (BeeTroop), ファイアクイーン (FireAnt) | The shield stops the damage until it breaks |
+| サイクロプス (Cyclops), アームストロング | The huge club stops the damage. When it breaks, the attacks, the values and the experience change |
+| The nut soldiers of 黄金平野 (Golden Plains), the bolt soldiers of 運河 (the canal) | They dodge almost every physical attack. Magic hits |
+| バンデット (Bandit), シャドウ (Shadow) | They dodge almost everything too. シャドウ soon runs away |
+| ウド (Wyd) | A fire attack turns it into a ファイアウド (Firewyd). A ファイアウド does the same to ウド on its own side, with パダーマ (Fireblast) |
+| クリエイター (Morph) | The element of your attack decides which part for the smith it carries |
+| サイクルグミ (MorphGoo) | It takes on the element that hits it |
+| ムツバ (Kolpum) | It answers with the element that hits it, 烈火撃 (Flame Strike) after fire and 烈砂撃 after earth |
+| カウントグミ (GooCount) | Its skill depends on the number of hits in your combo |
+| グミオウ (Goo King) | Weak until its リンゴ (apple) is stolen or a グミナース (GooNurse) or こどもグミ (Baby Goo) is beaten. Then it gets angry |
+| ミミック (Mimic) | Resists everything. More hits give more experience and zenny, but it runs away more often with each turn |
+| きんのたまご (GoldGang) | Each hit chips a piece off and halves its money. It often runs away |
+| チョパムプレート (Chopam) | Nothing hurts it for three turns. In the fourth turn it can be hurt, but then it runs away |
+| ディムキン (Poppy), ランプキン (Lampkin) | They appear with every status problem. Awake, they attack. A しずく (Croc Tear) makes ディムキン use 呪縛 and ランプキン use ヤプリフ (Palliate) |
+
+The [strong enemies outside the story](../bosses/index.md#41308) have their own table.
+
 [All skills](skills.md) | [Rewards](rewards.md) | [Learning enemy skills](learning.md) | [Bosses](../bosses/index.md) | [Combat](index.md) | [Master index](../master-index.md)

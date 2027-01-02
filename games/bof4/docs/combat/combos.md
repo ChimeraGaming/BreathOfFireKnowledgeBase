@@ -252,6 +252,34 @@ pu2014 tested both on モクジン (Trean) with サイアス (Scias) at level 70
 
 Source: [diary part 13](https://ameblo.jp/pu2014/entry-12236340550.html).
 
+## [41289] The longest combo and the highest damage
+
+These are the results of players, not limits read from the game. We have not tried them.
+
+**Hits.** GAME大宝庫 builds the longest combo in this order, on six モクヅン (Trunked) or モクジン (Trean):
+
+1. リュウ (Ryu) or サイアス (Scias) uses 散烈拳 with a weapon of two hits. ババデル (Bunyan) as master makes every hit land: 36 hits.
+2. ばくげき (FaerieAttack) with 20 faerie soldiers: 40 hits.
+3. ダンスマカブル (FaerieCharge) with 20 faerie soldiers: 60 hits.
+
+| Result | Source |
+| --- | --- |
+| 136 hits | The author of GAME大宝庫, after 5,082 fights |
+| 137 hits, and 144 when アースラ (Ursula) and リュウ (Ryu) attack again after the combo | bof4.kouryaku.red |
+| 147 hits | What GAME大宝庫 takes to be the limit, with every possible extra hit after the combo |
+
+**Damage.** The author of GAME大宝庫 reached 890,603 in one combo. It ends with 散烈拳 and then 逆転撃 (Reversal) from アースラ (Ursula), who has 1 HP and the 神火飛矢 (Mortar). Before that, ニーナ (Nina) uses あぶら (Douse) on all six モクジン (Trean), one in each turn. They cure status problems each turn, but the weakness to fire from あぶら stays. Used on all of them in one combo, あぶら did nothing.
+
+**For one big hit** the same site uses リュウ (Ryu) with the ドラゴンブレード (Dragon Blade) on a めだまグミ (Eye Goo):
+
+1. Raise attack and defense as far as they go, with バトルソング (War Shout), ギガート (Might) and カテクト (Protect).
+2. はいすいの陣 (Last Resort) turns the defense into attack.
+3. Use 気合ため (Focus) until it is full, then シャドウウォーク (Shadowwalk). The other way is みねうち (Backhand) down to 1 HP, then 逆転撃 (Reversal).
+
+**Healing in a combo.** Spells of help work in a chain too. After a second spell, one fifth of the effect of the first one comes again. カテクト (Protect) raises defense by 20%, so リリフ (Heal) after it adds another 4%. Attacks of one element in a row add one fifth of their damage in the same way. bof4.kouryaku.red gets AP back with おやすみなさい (Snooze), then やすむ (Rest), then リフラル (Vitalize). The 夢のクラウン (Dream Ring) keeps the user of おやすみなさい awake.
+
+Sources: [GAME大宝庫, combos](https://game.daihouko.com/bof/4/bof4.konbo.htm), [GAME大宝庫, questions](https://game.daihouko.com/bof/4/bof4.situmon.htm), [GAME大宝庫, masters](https://game.daihouko.com/bof/4/bof4.densyousi.htm), [GAME大宝庫, tests](https://game.daihouko.com/bof/4/bof4.iroiro.htm), [results of the author](https://game.daihouko.com/bof/4/bof4.kanrininjoukyou.htm), and [bof4.kouryaku.red](https://bof4.kouryaku.red/entry37.html).
+
 [Combat](index.md) | [Skill learning](learning.md) | [Status effects](status.md) | [Master index](../master-index.md)
 
 [battle]: https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md

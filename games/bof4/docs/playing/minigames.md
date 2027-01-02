@@ -223,4 +223,28 @@ pu2014 kept a list of things that cannot be taken back. None of them stops the s
 
 Sources: [pu2014, how to play](https://ameblo.jp/pu2014/entry-12232690031.html), [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html) and [chapter 2](https://ameblo.jp/pu2014/entry-12233188856.html).
 
+## [42328] Points from the minigames
+
+The game adds up the points of all minigames, and the dragons of リュウ (Ryu) [grow with them](../dragons/forms.md). GAME大宝庫 wrote down what each game pays. We have not tried the numbers ourselves.
+
+| Game | Once only | Points and prizes | Advice |
+| --- | --- | --- | --- |
+| サライの町 (Sarai), treating the eating man | Yes | 1,000 points and a ばんのう薬 (Panacea) | Order light food, light drink, rich food, strong drink, light food, light drink. Order the next dish as soon as he is done, or he becomes less content |
+| サライの町 (Sarai), the price of the informant | Yes | 1,000 points and a 特攻薬 (Ginseng) | 123 zenny gives the full prize |
+| チャンバ (Chamba), running over the breaking bridge | Yes | Not known. Faster tapping pays more | Tap ○ as fast as you can |
+| The dam, turning the flywheel | Yes | 0 to 1,500 points and a lure, a better one for more speed | Turn the directional buttons the way that is easier for you. Press ○ when the wheel is at its fastest |
+| さんばし (Sandflier Wharf), the storeroom | Yes | 3,800 points and up to 1,500 more for speed | An old barrel pays 50 points when マスター (Ershin) breaks it. A good one pays 50 too, but takes points off the result |
+| さんばし (Sandflier Wharf), the crane | Yes | 100 points for a load on the blue part, 200 on the light blue part | Left and right move the crane, down makes it longer, up makes it shorter, and ○ lowers the arm |
+| ラフト山 (the raft mountain), the raft | No | More for each bag and for a ride without bumps | The other guide got about 480 points for a ride without a mistake |
+| The great desert, the sandflier race | No | More for a fast ride | Turn the directional buttons in the air for a bonus. ○ speeds up, × slows down |
+| The plain west of パウク (Pauk), catching wild pigs | No | More for each extra pig in the pen | The game ends when the brown parent pig is in, so drive the others in first |
+| The faerie village, ケチャ | No | More for each button pressed on the line | Press the button that matches the picture when it reaches the middle |
+| The faerie village, rock, paper, scissors | No | 300 zenny for a game. The points are traded for items | In the normal game you hold two cards of each kind, in the other one six random cards |
+
+**The bonus in the storeroom.** Put the things at the four corners around the sign, as in the drawing of GAME大宝庫, for another 1,000 points. Until all of them are in place you can walk out and start again.
+
+**Growing the dragons fast.** bof4.kouryaku.red names two more ways. The place where the chickens were caught pays up to 690 points each time. The sandflier race alone is good for about 20,000 points, but a ride counts only when both its time and its score are new records. Fights add a few points too.
+
+Sources: [GAME大宝庫, minigames](https://game.daihouko.com/bof/4/bof4.minigame.htm) and [bof4.kouryaku.red](https://bof4.kouryaku.red/entry37.html).
+
 [Playing the Game](index.md) | [Fishing](../fishing/index.md) | [Key items](../items/key-items.md) | [Master index](../master-index.md)

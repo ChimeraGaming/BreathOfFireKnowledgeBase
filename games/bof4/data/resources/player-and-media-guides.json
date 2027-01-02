@@ -4891,5 +4891,222 @@
     "evidence": [
       "https://steamcommunity.com/app/4249150/screenshots/"
     ]
+  },
+  {
+    "id": "bof4-daihouko-combos",
+    "name": "コンボについて (about combos)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.konbo.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.konbo.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese explanation of how combos work, with the extra damage and effect of each step and the order for the most hits.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.konbo.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.konbo.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-questions",
+    "name": "ありそうな質問まとめ (likely questions)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.situmon.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.situmon.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese answers to common questions: rare enemies, the last bosses, good places for experience and the limit of hits.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.situmon.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.situmon.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-minigames",
+    "name": "ミニゲーム各種 (minigames)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.minigame.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.minigame.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese list of eleven minigames with controls, points and prizes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.minigame.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.minigame.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-masters",
+    "name": "伝承師データ (data of the masters)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.densyousi.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.densyousi.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese tables of the masters, where they are, their skills and conditions, with advice for the biggest hit and the longest combo.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.densyousi.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.densyousi.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-special-monsters",
+    "name": "特殊なモンスターに関してあれこれ (special monsters)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.monster.tokusyu.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.monster.tokusyu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of enemies that change in a fight, with plans for モクヅン and モクジン and hints for ペイルライダー.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.monster.tokusyu.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.monster.tokusyu.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-tests",
+    "name": "色々検証してみる (trying things out)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.iroiro.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.iroiro.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese test of the highest combo damage on モクジン, with equipment, skills and nine turns.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.iroiro.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.iroiro.htm"
+    ]
+  },
+  {
+    "id": "bof4-kouryaku-red-tips",
+    "name": "役に立つ小ネタとその他の情報！ (useful tips and other information)",
+    "author": "Not named",
+    "originalUrl": "https://bof4.kouryaku.red/entry37.html",
+    "canonicalUrl": "https://bof4.kouryaku.red/entry37.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese collection of tips on combos, hunting, dragon changes, game points and the last fights.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof4.kouryaku.red/entry37.html",
+    "limitations": [
+      "In Japanese.",
+      "The writer says that some tips are not checked."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://bof4.kouryaku.red/entry37.html"
+    ]
   }
 ]

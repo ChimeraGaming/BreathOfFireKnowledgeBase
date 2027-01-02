@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.242 - 2027-01-02
+
+- Breath of Fire IV: added the points and prizes of every minigame, how to corner an animal in a hunt, the longest combos and highest damage of Japanese players, and a table of enemies that change or need a trick.
+
 ## 0.3.241 - 2027-01-02
 
 - Breath of Fire III: added what a cleared file gives after the ending, and a note on the two different values for the HP of Berserker.
