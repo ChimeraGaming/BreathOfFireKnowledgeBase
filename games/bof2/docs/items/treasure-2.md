@@ -122,9 +122,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-find-71-007 -->
 
 <!-- illustration:bof2-find-74-023 -->
-![The king lets the party into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.](https://lparchive.org/Breath-of-Fire-II/Update%2074/23-Breath_of_Fire_II_%28USA%29020.png)
+![The king lets Nina and Ryu into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.](https://lparchive.org/Breath-of-Fire-II/Update%2074/23-Breath_of_Fire_II_%28USA%29020.png)
 
-*The king lets the party into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.*
+*The king lets Nina and Ryu into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
 <!-- /illustration:bof2-find-74-023 -->
@@ -186,9 +186,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-find-77-109 -->
 
 <!-- illustration:bof2-find-82-023 -->
-![The party in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.](https://lparchive.org/Breath-of-Fire-II/Update%2082/19-Breath_of_Fire_II_%28USA%29013.png)
+![ディース (Bleu), ボッシュ (Bow), ランド (Rand) and リュウ (Ryu) in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.](https://lparchive.org/Breath-of-Fire-II/Update%2082/19-Breath_of_Fire_II_%28USA%29013.png)
 
-*The party in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.*
+*ディース (Bleu), ボッシュ (Bow), ランド (Rand) and リュウ (Ryu) in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2082/).
 <!-- /illustration:bof2-find-82-023 -->
@@ -255,9 +255,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 The armor and sword of the dragons lie in the lower part of 無限の塔 (Infinity).
 
 <!-- illustration:bof2-find-88-044 -->
-![The party in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).](https://lparchive.org/Breath-of-Fire-II/Update%2088/33-Breath_of_Fire_II_%28USA%29027.png)
+![ディース (Bleu), ボッシュ (Bow), リンプー (Katt) and リュウ (Ryu) in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).](https://lparchive.org/Breath-of-Fire-II/Update%2088/33-Breath_of_Fire_II_%28USA%29027.png)
 
-*The party in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).*
+*ディース (Bleu), ボッシュ (Bow), リンプー (Katt) and リュウ (Ryu) in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 <!-- /illustration:bof2-find-88-044 -->

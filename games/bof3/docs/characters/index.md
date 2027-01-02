@@ -23,9 +23,9 @@ The numerical tables below describe the US PlayStation reconstruction at `b88c9b
 ## [31101] Party roles and field actions
 
 <!-- illustration:bof3-peco-yggdrasil -->
-![Peco faces the large tree while Ryu and Momo stand behind him; the dialogue names Yggdrasil.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDKvcB-P0kxMxAweyIJoZ7UQfkFNa-rQxWI5mh6qAEVGkzaGpuhp59HWqNU5WBRI0_5MzxI4s0o-Lxddh-o5VSHZiZZ7XHQ6iA8MAT0SNkH1wKph8HyJGz2RKH89lZz58scyBhar72N0SddUHOfKD0QHrBlqIqhIPJwUE96daww-4hHuEmuyPu45cFPcA/s1280/Snapshot_20260818_134451.jpg)
+![Peco walks in front of Ryu and Momo as the dialogue names Yggdrasil.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDKvcB-P0kxMxAweyIJoZ7UQfkFNa-rQxWI5mh6qAEVGkzaGpuhp59HWqNU5WBRI0_5MzxI4s0o-Lxddh-o5VSHZiZZ7XHQ6iA8MAT0SNkH1wKph8HyJGz2RKH89lZz58scyBhar72N0SddUHOfKD0QHrBlqIqhIPJwUE96daww-4hHuEmuyPu45cFPcA/s1280/Snapshot_20260818_134451.jpg)
 
-*Peco at the front of the party as the dialogue names Yggdrasil. Ryu and Momo stand behind him.*
+*Peco walks in front of Ryu and Momo as the dialogue names Yggdrasil.*
 
 English-language guide capture; platform, region and executable revision unidentified. Capcom (game imagery); KatanaSoul (guide author); Shaded Resolve / Blogger (publication and image host). Individual screenshot capturer not separately identified. [Source](https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html).
 <!-- /illustration:bof3-peco-yggdrasil -->

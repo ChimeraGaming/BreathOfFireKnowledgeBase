@@ -21,9 +21,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-18-20-in-21331-japanese -->
 
 <!-- illustration:bof2-find-22-034-in-21331-english -->
-![The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).](https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png)
+![リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).](https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png)
 
-*The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).*
+*リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2022/).
 <!-- /illustration:bof2-find-22-034-in-21331-english -->
@@ -166,25 +166,25 @@ English fan translation, shown in a playthrough; not the official English text. 
 These have a list of their own in the menu, とっておき.
 
 <!-- illustration:bof2-erio-12-13-japanese -->
-![ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure269.jpg)
+![ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them リュウ (Ryu), ランド (Rand) and リンプー (Katt) can breathe under water.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure269.jpg)
 
-*ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.*
+*ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them リュウ (Ryu), ランド (Rand) and リンプー (Katt) can breathe under water.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話). [Source](https://eriomura.com/blog/5450).
 <!-- /illustration:bof2-erio-12-13-japanese -->
 
 <!-- illustration:bof2-erio-13-01-japanese -->
-![タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure284.jpg)
+![タペタ (Jean) tells リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure284.jpg)
 
-*タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).*
+*タペタ (Jean) tells リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
 <!-- /illustration:bof2-erio-13-01-japanese -->
 
 <!-- illustration:bof2-journey-whalebell-in-21336-english -->
-![The old man gives the Whale Bell to the party in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
+![The old man gives the Whale Bell to Ryu and Katt in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
 
-*The old man gives the Whale Bell to the party in his cave.*
+*The old man gives the Whale Bell to Ryu and Katt in his cave.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 <!-- /illustration:bof2-journey-whalebell-in-21336-english -->

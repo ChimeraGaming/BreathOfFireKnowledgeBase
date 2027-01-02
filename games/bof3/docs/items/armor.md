@@ -29,17 +29,17 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記19\_�
 <!-- /illustration:bof3-gear-burglar-garb -->
 
 <!-- illustration:bof3-gear-diana-dress -->
-![The party gets 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).](https://stat.ameba.jp/user_images/20141125/00/pu2014/41/e9/j/o0480027213139483704.jpg)
+![ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).](https://stat.ameba.jp/user_images/20141125/00/pu2014/41/e9/j/o0480027213139483704.jpg)
 
-*The party gets 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).*
+*ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
 <!-- /illustration:bof3-gear-diana-dress -->
 
 <!-- illustration:bof3-gear-phantom-dress -->
-![The party gets 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.](https://stat.ameba.jp/user_images/20141125/00/pu2014/50/72/j/o0480027213139481865.jpg)
+![ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.](https://stat.ameba.jp/user_images/20141125/00/pu2014/50/72/j/o0480027213139481865.jpg)
 
-*The party gets 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.*
+*ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
 <!-- /illustration:bof3-gear-phantom-dress -->

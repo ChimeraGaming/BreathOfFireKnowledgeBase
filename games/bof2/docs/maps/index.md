@@ -3,9 +3,9 @@
 Contents: [scene metadata](#20901), [layout and actors](#20902), [encounters](#20903), [remaining questions](#20904).
 
 <!-- illustration:bof2-rpgfan-town-shops -->
-![The party walks through HomeTown, between the buildings marked INN and SHOP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif)
+![Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-01.gif)
 
-*The party walks through HomeTown, between the buildings marked INN and SHOP.*
+*Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-shops -->
@@ -19,9 +19,9 @@ Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム�
 <!-- /illustration:bof2-kessaku-hometown -->
 
 <!-- illustration:bof2-rpgfan-world-map -->
-![The party crosses the world map just south of Coursair, the round building on the raised area.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif)
+![Ryu, Bow, Sten and Spar cross the world map just south of Coursair, the round building on the raised area.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-09.gif)
 
-*The party crosses the world map just south of Coursair, the round building on the raised area.*
+*Ryu, Bow, Sten and Spar cross the world map just south of Coursair, the round building on the raised area.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: World (Start). [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-world-map -->
@@ -35,17 +35,17 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-coursair-map -->
 
 <!-- illustration:bof2-rpgfan-town-pub -->
-![The party walks behind the PUB in Coursair. The INN is the next building.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif)
+![Ryu, Bow and Spar walk behind the PUB in Coursair. The INN is the next building.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-010.gif)
 
-*The party walks behind the PUB in Coursair. The INN is the next building.*
+*Ryu, Bow and Spar walk behind the PUB in Coursair. The INN is the next building.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-town-pub -->
 
 <!-- illustration:bof2-rpgfan-arena-front -->
-![The party stands at the entrance of the round arena in Coursair.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif)
+![Bow and Ryu stand at the entrance of the round arena in Coursair.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-011.gif)
 
-*The party stands at the entrance of the round arena in Coursair.*
+*Bow and Ryu stand at the entrance of the round arena in Coursair.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
 <!-- /illustration:bof2-rpgfan-arena-front -->
@@ -67,9 +67,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof2-rpgfan-town-night -->
 
 <!-- illustration:bof2-rpgkessaku-town-night -->
-![Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.](https://rpgkessaku.com/wp-content/uploads/2020/06/2020060710294800-80F923768D742848D9C9A08632967120.jpg)
+![Lit windows show in カペタン at night. A woman in front of the INN asks ステン (Sten), リンプー (Katt), リュウ (Ryu) and ランド (Rand) to take her along. The source names the place カペタン村.](https://rpgkessaku.com/wp-content/uploads/2020/06/2020060710294800-80F923768D742848D9C9A08632967120.jpg)
 
-*Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.*
+*Lit windows show in カペタン at night. A woman in front of the INN asks ステン (Sten), リンプー (Katt), リュウ (Ryu) and ランド (Rand) to take her along. The source names the place カペタン村.*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress-2.html).
 <!-- /illustration:bof2-rpgkessaku-town-night -->
@@ -135,9 +135,9 @@ The [live atlas](https://github.com/ChimeraGaming/PixelNavigator/blob/183ef1b58c
 Almar's [SNES walkthrough](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/) shows Sten reaching between posts to cross a world-map gap.
 
 <!-- illustration:bof2-original-sten-gap -->
-![Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
+![Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
 
-*Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.*
+*Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.*
 
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
 <!-- /illustration:bof2-original-sten-gap -->
@@ -179,9 +179,9 @@ SNES guide image; exact region and revision unverified. Capcom: game imagery. Al
 <!-- /illustration:bof2-original-township-buildings -->
 
 <!-- illustration:bof2-kiroe-township -->
-![The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240907/20240907165027.jpg)
+![リュウ (Ryu), ランド (Rand), アスパー (Spar) and ニーナ (Nina) read the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240907/20240907165027.jpg)
 
-*The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.*
+*リュウ (Ryu), ランド (Rand), アスパー (Spar) and ニーナ (Nina) read the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/07/170323).
 <!-- /illustration:bof2-kiroe-township -->

@@ -15,9 +15,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-side-houses -->
 
 <!-- illustration:bof2-side-heckler -->
-![Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.](https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png)
+![Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.](https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png)
 
-*Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.*
+*Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
 <!-- /illustration:bof2-side-heckler -->
@@ -130,9 +130,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-side-sugar -->
 
 <!-- illustration:bof2-almar-breath-of-fire-2-cooking -->
-![The kitchen in TownShip. The wife of the carpenter cooks for the party.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Cooking.png)
+![The kitchen in TownShip. The wife of the carpenter cooks for Ryu, Katt, Spar and Nina.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Breath%20of%20Fire%202%20Cooking.png)
 
-*The kitchen in TownShip. The wife of the carpenter cooks for the party.*
+*The kitchen in TownShip. The wife of the carpenter cooks for Ryu, Katt, Spar and Nina.*
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/cooking/).
 <!-- /illustration:bof2-almar-breath-of-fire-2-cooking -->
@@ -193,9 +193,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-side-spot-life-japanese -->
 
 <!-- illustration:bof2-side-spot-life -->
-![Ryu and the party at the fishing spot near Gate. The chest here holds the Life Armor.](https://lparchive.org/Breath-of-Fire-II/Update%2074/18-Breath_of_Fire_II_%28USA%29016.png)
+![Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.](https://lparchive.org/Breath-of-Fire-II/Update%2074/18-Breath_of_Fire_II_%28USA%29016.png)
 
-*Ryu and the party at the fishing spot near Gate. The chest here holds the Life Armor.*
+*Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
 <!-- /illustration:bof2-side-spot-life -->
@@ -263,9 +263,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-side-maniro -->
 
 <!-- illustration:bof2-pu2014-12931-02-japanese -->
-![The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).](https://stat.ameba.jp/user_images/20140924/23/pu2014/87/c6/p/o0360024013077373317.png)
+![リュウ (Ryu), ステン (Sten) and ランド (Rand) at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).](https://stat.ameba.jp/user_images/20140924/23/pu2014/87/c6/p/o0360024013077373317.png)
 
-*The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).*
+*リュウ (Ryu), ステン (Sten) and ランド (Rand) at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記05\_魔女の呪いを解いた). [Source](https://ameblo.jp/pu2014/entry-11929812931.html).
 <!-- /illustration:bof2-pu2014-12931-02-japanese -->
@@ -373,9 +373,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-spoona-in-22339-japanese -->
 
 <!-- illustration:bof2-almar-spoor-wind-shaman -->
-![Spoor, the Wind Shaman, is surprised to see the party.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Spoor%20Wind%20Shaman.png)
+![Spoor, the Wind Shaman, is surprised to see Ryu, Spar, Bow and Jean.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/Shamans/Spoor%20Wind%20Shaman.png)
 
-*Spoor, the Wind Shaman, is surprised to see the party.*
+*Spoor, the Wind Shaman, is surprised to see Ryu, Spar, Bow and Jean.*
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/).
 <!-- /illustration:bof2-almar-spoor-wind-shaman -->
@@ -413,9 +413,9 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 <!-- /illustration:bof2-almar-in-route-to-holy-shaman -->
 
 <!-- illustration:bof2-journey-saynie-in-22339-japanese -->
-![セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg)
+![セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg)
 
-*セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.*
+*セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
 <!-- /illustration:bof2-journey-saynie-in-22339-japanese -->
@@ -470,17 +470,17 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 <!-- /illustration:bof2-almar-bleu-location-on-map -->
 
 <!-- illustration:bof2-pu2014-92182-02-in-22344-japanese -->
-![The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png)
+![リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png)
 
-*The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).*
+*リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-pu2014-92182-02-in-22344-japanese -->
 
 <!-- illustration:bof2-almar-bleu-desert-location -->
-![Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Desert%20Location.png)
+![Ryu, Spar, Bow and Jean on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Bleu/Bleu%20Desert%20Location.png)
 
-*Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.*
+*Ryu, Spar, Bow and Jean on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.*
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/).
 <!-- /illustration:bof2-almar-bleu-desert-location -->

@@ -428,9 +428,9 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 <!-- /illustration:bof4-journey-apple-japanese -->
 
 <!-- illustration:bof4-journey-apple -->
-![A beast smells the apple on the tree stump in the woods near Kyria, while the party hides behind a tree.](https://lparchive.org/Breath-of-Fire-IV/Update%2012/27-Breath_of_Fire_IV_00631.jpg)
+![A beast smells the apple on the tree stump in the woods near Kyria, while Nina and Ershin hide behind a tree.](https://lparchive.org/Breath-of-Fire-IV/Update%2012/27-Breath_of_Fire_IV_00631.jpg)
 
-*A beast smells the apple on the tree stump in the woods near Kyria, while the party hides behind a tree.*
+*A beast smells the apple on the tree stump in the woods near Kyria, while Nina and Ershin hide behind a tree.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2012/).
 <!-- /illustration:bof4-journey-apple -->
@@ -464,17 +464,17 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 The way through the tunnel ends in a well in the middle of セネスタ (Synesta).
 
 <!-- illustration:bof4-journey-synesta-japanese -->
-![クレイ (Cray) looks at セネスタ (Synesta) after the party has climbed out of the well.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3gA3neR8JsLN1kNOuOSjyYuKVbGp8BOPdQmzzuMEeydSNDHuK6XdWcF9tS643G9_iJOPUYEraiR990smEzEFesLSC0qNz4RC10AWASqLcvofBZkxUw3worrkARfybfgKnSwN12sOG_fqA/s800/BoF4-030.jpg)
+![クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3gA3neR8JsLN1kNOuOSjyYuKVbGp8BOPdQmzzuMEeydSNDHuK6XdWcF9tS643G9_iJOPUYEraiR990smEzEFesLSC0qNz4RC10AWASqLcvofBZkxUw3worrkARfybfgKnSwN12sOG_fqA/s800/BoF4-030.jpg)
 
-*クレイ (Cray) looks at セネスタ (Synesta) after the party has climbed out of the well.*
+*クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu).*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
 <!-- /illustration:bof4-journey-synesta-japanese -->
 
 <!-- illustration:bof4-journey-synesta -->
-![Cray looks at Synesta after the party has climbed out of the well.](https://lparchive.org/Breath-of-Fire-IV/Update%2013/16-Breath_of_Fire_IV_00680.jpg)
+![Cray looks at Synesta after he has climbed out of the well with Nina and Ryu.](https://lparchive.org/Breath-of-Fire-IV/Update%2013/16-Breath_of_Fire_IV_00680.jpg)
 
-*Cray looks at Synesta after the party has climbed out of the well.*
+*Cray looks at Synesta after he has climbed out of the well with Nina and Ryu.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
 <!-- /illustration:bof4-journey-synesta -->
@@ -508,17 +508,17 @@ The boy Chino hides in an old cell down here. [sfc-2020, part 1](https://ameblo.
 マーロック (Marlok) took エリーナ (Elina) to the empire on his sandflier, and he wants something in return for his help.
 
 <!-- illustration:bof4-journey-marlok-japanese -->
-![マーロック (Marlok) praises the party for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4iOKQheSOy2wCayibZwuYlzkIfa3DLGTOx-55Sa_HM4nR_7kj8gPxwX4NC1PLvVXIZYzAAO5Acn81YEP1bbeo-7t-HepqlD_oeJgBGTacvUfpDAcAojPmQ5QlSjq76yvlKn91Z0LHFKtH/s800/BoF4-032.jpg)
+![マーロック (Marlok) praises ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4iOKQheSOy2wCayibZwuYlzkIfa3DLGTOx-55Sa_HM4nR_7kj8gPxwX4NC1PLvVXIZYzAAO5Acn81YEP1bbeo-7t-HepqlD_oeJgBGTacvUfpDAcAojPmQ5QlSjq76yvlKn91Z0LHFKtH/s800/BoF4-032.jpg)
 
-*マーロック (Marlok) praises the party for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).*
+*マーロック (Marlok) praises ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7). [Source](https://sol-rappy.blogspot.com/2016/06/4-7.html).
 <!-- /illustration:bof4-journey-marlok-japanese -->
 
 <!-- illustration:bof4-journey-marlok -->
-![Marlok praises the party for beating Kahn, who sits beside the door in Synesta.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/25-Breath_of_Fire_IV_00739.jpg)
+![Marlok praises Cray, Ryu and Nina for beating Kahn, who sits beside the door in Synesta.](https://lparchive.org/Breath-of-Fire-IV/Update%2014/25-Breath_of_Fire_IV_00739.jpg)
 
-*Marlok praises the party for beating Kahn, who sits beside the door in Synesta.*
+*Marlok praises Cray, Ryu and Nina for beating Kahn, who sits beside the door in Synesta.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2014/).
 <!-- /illustration:bof4-journey-marlok -->

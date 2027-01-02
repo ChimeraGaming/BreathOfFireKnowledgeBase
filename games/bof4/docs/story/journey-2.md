@@ -698,17 +698,17 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-armor-thanks -->
 
 <!-- illustration:bof4-journey-armor-follows-japanese -->
-![The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicj8CirRi8vpVTdLFxd4HPsf_VdBcH6Z2tTLxWcjoVa1FsIR7ujStt9Q0gQInzHk4I3QhYw-zp4LZ9BzRxx3u17-GCl2ZiaCcGcL1X1hJU_s9MKf9txGdyOxU62iuo4F6I844TFmKL1ZQH/s640/BoF4-081.jpg)
+![The armor has come after リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) and asks where they are going without マスター. The three turn around.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicj8CirRi8vpVTdLFxd4HPsf_VdBcH6Z2tTLxWcjoVa1FsIR7ujStt9Q0gQInzHk4I3QhYw-zp4LZ9BzRxx3u17-GCl2ZiaCcGcL1X1hJU_s9MKf9txGdyOxU62iuo4F6I844TFmKL1ZQH/s640/BoF4-081.jpg)
 
-*The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.*
+*The armor has come after リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) and asks where they are going without マスター. The three turn around.*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15). [Source](https://sol-rappy.blogspot.com/2016/06/4-15.html).
 <!-- /illustration:bof4-journey-armor-follows-japanese -->
 
 <!-- illustration:bof4-journey-armor-follows -->
-![The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.](https://lparchive.org/Breath-of-Fire-IV/Update%2026/57-Breath_of_Fire_IV_01420.jpg)
+![The armor has come after Ryu, Cray and Nina and calls itself Ershin. The three turn around.](https://lparchive.org/Breath-of-Fire-IV/Update%2026/57-Breath_of_Fire_IV_01420.jpg)
 
-*The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.*
+*The armor has come after Ryu, Cray and Nina and calls itself Ershin. The three turn around.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2026/).
 <!-- /illustration:bof4-journey-armor-follows -->

@@ -19,17 +19,17 @@ English Super NES version. Capcom (game imagery); Legends of Localization (Breat
 <!-- /illustration:bof2-legends-bow-church -->
 
 <!-- illustration:bof2-capcom-scene-first-fusion -->
-![Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.](https://www.4gamer.net/games/227/G022777/20150831057/SS/001.jpg)
+![Capcom uses this scene for 初めての合体. A woman speaks to ランド (Rand), リンプー (Katt) and リュウ (Ryu) near an INN and a SHOP.](https://www.4gamer.net/games/227/G022777/20150831057/SS/001.jpg)
 
-*Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.*
+*Capcom uses this scene for 初めての合体. A woman speaks to ランド (Rand), リンプー (Katt) and リュウ (Ryu) near an INN and a SHOP.*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof2-capcom-scene-first-fusion -->
 
 <!-- illustration:bof2-lp-first-fusion -->
-![The woman beside the INN speaks to the party, the scene that leads to the first fusion.](https://lparchive.org/Breath-of-Fire-II/Update%2020/2-Breath_of_Fire_II_%28USA%29001.png)
+![The woman beside the INN speaks to Nina, Sten, Rand and Ryu, the scene that leads to the first fusion.](https://lparchive.org/Breath-of-Fire-II/Update%2020/2-Breath_of_Fire_II_%28USA%29001.png)
 
-*The woman beside the INN speaks to the party, the scene that leads to the first fusion.*
+*The woman beside the INN speaks to Nina, Sten, Rand and Ryu, the scene that leads to the first fusion.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2020/).
 <!-- /illustration:bof2-lp-first-fusion -->

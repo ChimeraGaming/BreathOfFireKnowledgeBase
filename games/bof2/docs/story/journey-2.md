@@ -47,17 +47,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-petape -->
 
 <!-- illustration:bof2-erio-12-06-japanese -->
-![ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure262.jpg)
+![ペタペ tells リュウ (Ryu), ランド (Rand) and リンプー (Katt) in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure262.jpg)
 
-*ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.*
+*ペタペ tells リュウ (Ryu), ランド (Rand) and リンプー (Katt) in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話). [Source](https://eriomura.com/blog/5450).
 <!-- /illustration:bof2-erio-12-06-japanese -->
 
 <!-- illustration:bof2-journey-worms-japanese -->
-![The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140044.jpg)
+![リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140044.jpg)
 
-*The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).*
+*リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
 <!-- /illustration:bof2-journey-worms-japanese -->
@@ -93,9 +93,9 @@ His own soldiers arrest him. Only his sister ペタペ knows the truth. She give
 The royal ring can prove who the real prince is, but タペタ (Jean) gave it to ニムフ (Nimufu).
 
 <!-- illustration:bof2-journey-witchparty-japanese -->
-![A drunk witch fights the party in the やまねこレストラン. The owner stands behind the counter.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140047.jpg)
+![A drunk witch fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) in the やまねこレストラン. The owner stands behind the counter.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140047.jpg)
 
-*A drunk witch fights the party in the やまねこレストラン. The owner stands behind the counter.*
+*A drunk witch fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) in the やまねこレストラン. The owner stands behind the counter.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
 <!-- /illustration:bof2-journey-witchparty-japanese -->
@@ -179,9 +179,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-14-12-japanese -->
 
 <!-- illustration:bof2-erio-14-17-japanese -->
-![The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.](https://eriomura.sakura.ne.jp/images/games/burefai2/14/bure328.jpg)
+![リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) hear in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.](https://eriomura.sakura.ne.jp/images/games/burefai2/14/bure328.jpg)
 
-*The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.*
+*リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) hear in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第14話). [Source](https://eriomura.com/blog/5466).
 <!-- /illustration:bof2-erio-14-17-japanese -->
@@ -353,17 +353,17 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-kiroe-240818-1-japanese -->
 
 <!-- illustration:bof2-journey-kilgore-japanese -->
-![キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164829.jpg)
+![キルゴア stops リュウ (Ryu) and ランド (Rand) in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164829.jpg)
 
-*キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.*
+*キルゴア stops リュウ (Ryu) and ランド (Rand) in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
 <!-- /illustration:bof2-journey-kilgore-japanese -->
 
 <!-- illustration:bof2-journey-kilgore -->
-![The man called Kilgore in this translation stops the party in front of the mansion of Trout and asks if Bow was caught.](https://lparchive.org/Breath-of-Fire-II/Update%2037/36-Breath_of_Fire_II_%28USA%29026.png)
+![The man called Kilgore in this translation stops Ryu and Rand in front of the mansion of Trout and asks if Bow was caught.](https://lparchive.org/Breath-of-Fire-II/Update%2037/36-Breath_of_Fire_II_%28USA%29026.png)
 
-*The man called Kilgore in this translation stops the party in front of the mansion of Trout and asks if Bow was caught.*
+*The man called Kilgore in this translation stops Ryu and Rand in front of the mansion of Trout and asks if Bow was caught.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2037/).
 <!-- /illustration:bof2-journey-kilgore -->
@@ -449,9 +449,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-19-23-japanese -->
 
 <!-- illustration:bof2-erio-19-28-japanese -->
-![キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure487.jpg)
+![キルゴア lets リュウ (Ryu), リンプー (Katt), ランド (Rand) and ボッシュ (Bow) keep the ききみみずきん (M.Hood), as thanks for doing what he asked.](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure487.jpg)
 
-*キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.*
+*キルゴア lets リュウ (Ryu), リンプー (Katt), ランド (Rand) and ボッシュ (Bow) keep the ききみみずきん (M.Hood), as thanks for doing what he asked.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話). [Source](https://eriomura.com/blog/6756).
 <!-- /illustration:bof2-erio-19-28-japanese -->
@@ -581,17 +581,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 The party falls through a hole at くじら岬 and lands in the mouth of a whale.
 
 <!-- illustration:bof2-journey-whalebuns-japanese -->
-![The children in the shop at くじら岬 ask the party to buy くじらまんじゅう. They eat them every day.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163406.jpg)
+![The children in the shop at くじら岬 ask リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) to buy くじらまんじゅう. They eat them every day.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163406.jpg)
 
-*The children in the shop at くじら岬 ask the party to buy くじらまんじゅう. They eat them every day.*
+*The children in the shop at くじら岬 ask リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) to buy くじらまんじゅう. They eat them every day.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-whalebuns-japanese -->
 
 <!-- illustration:bof2-journey-whalebuns -->
-![In the shop at Whale Cape the party hears from someone who eats nothing but Bunwhales every day.](https://lparchive.org/Breath-of-Fire-II/Update%2041/22-Breath_of_Fire_II_%28USA%29017.png)
+![In the shop at Whale Cape Ryu, Bow, Jean and Nina hear from someone who eats nothing but Bunwhales every day.](https://lparchive.org/Breath-of-Fire-II/Update%2041/22-Breath_of_Fire_II_%28USA%29017.png)
 
-*In the shop at Whale Cape the party hears from someone who eats nothing but Bunwhales every day.*
+*In the shop at Whale Cape Ryu, Bow, Jean and Nina hear from someone who eats nothing but Bunwhales every day.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2041/).
 <!-- /illustration:bof2-journey-whalebuns -->
@@ -701,9 +701,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-inscription -->
 
 <!-- illustration:bof2-journey-happyface-japanese -->
-![ムマ (Munmar) complains before the fight that the party looks as if they had no worries.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163433.jpg)
+![ムマ (Munmar) complains before the fight that リュウ (Ryu) and ランド (Rand) look as if they had no worries.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163433.jpg)
 
-*ムマ (Munmar) complains before the fight that the party looks as if they had no worries.*
+*ムマ (Munmar) complains before the fight that リュウ (Ryu) and ランド (Rand) look as if they had no worries.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-happyface-japanese -->
@@ -749,9 +749,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-whalebell-japanese -->
 
 <!-- illustration:bof2-journey-whalebell -->
-![The old man gives the Whale Bell to the party in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
+![The old man gives the Whale Bell to Ryu and Katt in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
 
-*The old man gives the Whale Bell to the party in his cave.*
+*The old man gives the Whale Bell to Ryu and Katt in his cave.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 <!-- /illustration:bof2-journey-whalebell -->
@@ -771,9 +771,9 @@ He has slept ever since he swallowed a stone doll. After the fight with ムマ (
 With the whale the party can look for ディース from the first game, who is not needed for the story.
 
 <!-- illustration:bof2-pu2014-92182-02-japanese -->
-![The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png)
+![リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/43/ba/p/o0360024013087347966.png)
 
-*The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).*
+*リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-pu2014-92182-02-japanese -->

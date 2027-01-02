@@ -184,9 +184,9 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 <!-- /illustration:bof2-nintendo-rand-roll -->
 
 <!-- illustration:bof2-original-sten-gap-in-22305-english -->
-![Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
+![Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Sten%20Special%20Power.png)
 
-*Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.*
+*Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.*
 
 SNES guide image; exact region and revision unverified. Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/).
 <!-- /illustration:bof2-original-sten-gap-in-22305-english -->
@@ -207,9 +207,9 @@ The last two are from Nintendo's [Wii U manual](https://www.nintendo.co.jp/data/
 The 共同体 (TownShip) is the party's base and grows during the story. One of three carpenters builds it, and the choice changes what can be done there. People from around the world can move in, and some open a shop.
 
 <!-- illustration:bof2-nintendo-carpenter -->
-![The party asks a carpenter to build a house for the 共同体 (TownShip).](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_a.gif)
+![ニーナ (Nina), リンプー (Katt), ステン (Sten) and リュウ (Ryu) ask a carpenter to build a house for the 共同体 (TownShip).](https://www.nintendo.co.jp/wii/vc/vc_bof2/img/page_08/08_ph_a.gif)
 
-*The party asks a carpenter to build a house for the 共同体 (TownShip).*
+*ニーナ (Nina), リンプー (Katt), ステン (Sten) and リュウ (Ryu) ask a carpenter to build a house for the 共同体 (TownShip).*
 
 Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子). [Source](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html).
 <!-- /illustration:bof2-nintendo-carpenter -->
@@ -231,9 +231,9 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 <!-- /illustration:bof2-nintendo-township-union -->
 
 <!-- illustration:bof2-side-heckler-in-22306-english -->
-![Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.](https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png)
+![Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.](https://lparchive.org/Breath-of-Fire-II/Update%2035/37-Breath_of_Fire_II_%28USA%29036.png)
 
-*Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.*
+*Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
 <!-- /illustration:bof2-side-heckler-in-22306-english -->

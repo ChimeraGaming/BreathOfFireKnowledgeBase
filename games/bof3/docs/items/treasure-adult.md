@@ -255,9 +255,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-find-19-157 -->
 
 <!-- illustration:bof3-find-19-158 -->
-![The party finds the hidden Speed Boots in Steel Grave.](https://lparchive.org/Breath-of-Fire-III/Update%2019/125-SLUS_004.22_03022013_103330_0605.png)
+![Rei and Ryu find the hidden Speed Boots in Steel Grave.](https://lparchive.org/Breath-of-Fire-III/Update%2019/125-SLUS_004.22_03022013_103330_0605.png)
 
-*The party finds the hidden Speed Boots in Steel Grave.*
+*Rei and Ryu find the hidden Speed Boots in Steel Grave.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
 <!-- /illustration:bof3-find-19-158 -->

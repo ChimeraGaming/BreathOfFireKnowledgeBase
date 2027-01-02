@@ -67,17 +67,17 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 <!-- /illustration:bof3-labyrinth-piyochan -->
 
 <!-- illustration:bof3-rpgfan-gisshan-charyb-scylla -->
-![The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg)
+![Nina, Momo and Ryu fight Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-060.jpg)
 
-*The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.*
+*Nina, Momo and Ryu fight Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 13 of the Breath of Fire III playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-gisshan-charyb-scylla -->
 
 <!-- illustration:bof3-labyrinth-zublo-old-man -->
-![The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803528)
+![The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359803528)
 
-*The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.*
+*The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」). [Source](https://labyrinthwalk.no-mania.com/Entry/769/).
 <!-- /illustration:bof3-labyrinth-zublo-old-man -->
@@ -205,9 +205,9 @@ The loader copies drops, stats and resistances, initializes current stats from b
 Ordinary attack application skips direct HP changes when enemy HP equals `65535`. This sentinel alone establishes neither effective boss HP nor whether a scripted fight can be won. The relevant boss handler and ending conditions need separate examination. [Source: `Battle_ApplyDamage`][apply-damage]. The [Bosses](bosses.md) page lists the fights in story order with places, HP and items.
 
 <!-- illustration:bof3-gameplay-01027 -->
-![Myria faces the party on a raised platform near the end of the story.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4V_wBeELLGqkpHc-lEoPzH0ahDMBaPPQ50C6YodvCewI-Da2UQzJ_ssMORRvWgBb46IG-LG4F6Yyp2McJBESHbWZr8zv3DSn97OWayb2RWd4O5QCSUakkKJoGuL3hRS_QVYnIKqD5ABrpy-E-kdievFlS9ZGIDSgPFEiNQfTcctRfuFw3_izD-0uT/s1440/ULES00193_01027.jpg)
+![Myria faces Momo, Ryu and Peco on a raised platform near the end of the story.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4V_wBeELLGqkpHc-lEoPzH0ahDMBaPPQ50C6YodvCewI-Da2UQzJ_ssMORRvWgBb46IG-LG4F6Yyp2McJBESHbWZr8zv3DSn97OWayb2RWd4O5QCSUakkKJoGuL3hRS_QVYnIKqD5ABrpy-E-kdievFlS9ZGIDSgPFEiNQfTcctRfuFw3_izD-0uT/s1440/ULES00193_01027.jpg)
 
-*Myria faces the party on a raised platform near the end of the story.*
+*Myria faces Momo, Ryu and Peco on a raised platform near the end of the story.*
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html).
 <!-- /illustration:bof3-gameplay-01027 -->

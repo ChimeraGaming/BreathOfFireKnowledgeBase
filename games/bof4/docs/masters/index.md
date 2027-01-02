@@ -41,17 +41,17 @@ The source comments identify a visit dispatcher at `0x800F8A30` and a first-talk
 The [Fairy Village reference](../fairy-village/index.md) follows crop workers at the same documented faerie-record base while keeping those production rules separate from this population-count reader.
 
 <!-- illustration:bof4-rpgfan-master-combo-goal -->
-![Rwolf, a master, tells the party to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
+![Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
 
-*Rwolf, a master, tells the party to aim for a combo of five hits or more next.*
+*Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.*
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-rpgfan-master-combo-goal -->
 
 <!-- illustration:bof4-english-master-combo-goal -->
-![Rwolf, a master, talks to the party at Kurok.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg)
+![Rwolf, a master, talks to Ryu and Nina at Kurok.](https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg)
 
-*Rwolf, a master, talks to the party at Kurok.*
+*Rwolf, a master, talks to Ryu and Nina at Kurok.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2009/).
 <!-- /illustration:bof4-english-master-combo-goal -->
@@ -89,9 +89,9 @@ Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom
 <!-- /illustration:bof4-rpgfan-una-lesson -->
 
 <!-- illustration:bof4-english-una-lesson -->
-![Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.](https://lparchive.org/Breath-of-Fire-IV/Update%2018/32-Breath_of_Fire_IV_00983.jpg)
+![Una blames Nina, Ryu and Scias because Kahn has gone. This is the same house as in the Japanese picture.](https://lparchive.org/Breath-of-Fire-IV/Update%2018/32-Breath_of_Fire_IV_00983.jpg)
 
-*Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.*
+*Una blames Nina, Ryu and Scias because Kahn has gone. This is the same house as in the Japanese picture.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2018/).
 <!-- /illustration:bof4-english-una-lesson -->

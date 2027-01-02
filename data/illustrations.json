@@ -47279,8 +47279,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/",
     "width": 741,
     "height": 647,
-    "alt": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
-    "caption": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
+    "alt": "Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.",
+    "caption": "Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.",
     "version": "SNES guide image; exact region and revision unverified",
     "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47294,7 +47294,10 @@
     "subjects": [
       "Sten",
       "Gap crossing",
-      "Windia"
+      "Windia",
+      "Ryu",
+      "Nina",
+      "Katt"
     ],
     "language": "english",
     "scene": "bof2-original-sten-gap"
@@ -47369,8 +47372,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/07/170323",
     "width": 1024,
     "height": 768,
-    "alt": "The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.",
-    "caption": "The party reads the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.",
+    "alt": "リュウ (Ryu), ランド (Rand), アスパー (Spar) and ニーナ (Nina) read the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.",
+    "caption": "リュウ (Ryu), ランド (Rand), アスパー (Spar) and ニーナ (Nina) read the sign 「勇者のぞう」 between the houses of 共同体 (TownShip). It names サルバドル as the maker.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47383,7 +47386,11 @@
     "subjects": [
       "共同体",
       "TownShip",
-      "サルバドル"
+      "サルバドル",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "アスパー (Spar)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese",
     "scene": "bof2-original-township-buildings"
@@ -47452,8 +47459,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks through HomeTown, between the buildings marked INN and SHOP.",
-    "caption": "The party walks through HomeTown, between the buildings marked INN and SHOP.",
+    "alt": "Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.",
+    "caption": "Spar, Sten, Bow and Ryu walk through HomeTown, between the buildings marked INN and SHOP.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47465,7 +47472,11 @@
     "subjects": [
       "Inn",
       "Shop",
-      "HomeTown"
+      "HomeTown",
+      "Spar",
+      "Sten",
+      "Bow",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof2-rpgfan-town-shops"
@@ -47511,8 +47522,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party crosses the world map just south of Coursair, the round building on the raised area.",
-    "caption": "The party crosses the world map just south of Coursair, the round building on the raised area.",
+    "alt": "Ryu, Bow, Sten and Spar cross the world map just south of Coursair, the round building on the raised area.",
+    "caption": "Ryu, Bow, Sten and Spar cross the world map just south of Coursair, the round building on the raised area.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: World (Start).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47523,7 +47534,11 @@
     ],
     "subjects": [
       "World map",
-      "Coursair"
+      "Coursair",
+      "Ryu",
+      "Bow",
+      "Sten",
+      "Spar"
     ],
     "language": "english",
     "scene": "bof2-rpgfan-world-map"
@@ -47726,8 +47741,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 540,
     "height": 405,
-    "alt": "Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.",
-    "caption": "Capcom uses this scene for 初めての合体. A woman speaks to the party near an INN and a SHOP.",
+    "alt": "Capcom uses this scene for 初めての合体. A woman speaks to ランド (Rand), リンプー (Katt) and リュウ (Ryu) near an INN and a SHOP.",
+    "caption": "Capcom uses this scene for 初めての合体. A woman speaks to ランド (Rand), リンプー (Katt) and リュウ (Ryu) near an INN and a SHOP.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47739,7 +47754,10 @@
     ],
     "subjects": [
       "合体",
-      "Ryu"
+      "Ryu",
+      "ランド (Rand)",
+      "リンプー (Katt)",
+      "リュウ (Ryu)"
     ],
     "language": "japanese",
     "scene": "bof2-capcom-scene-first-fusion"
@@ -47755,8 +47773,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2020/",
     "width": 512,
     "height": 448,
-    "alt": "The woman beside the INN speaks to the party, the scene that leads to the first fusion.",
-    "caption": "The woman beside the INN speaks to the party, the scene that leads to the first fusion.",
+    "alt": "The woman beside the INN speaks to Nina, Sten, Rand and Ryu, the scene that leads to the first fusion.",
+    "caption": "The woman beside the INN speaks to Nina, Sten, Rand and Ryu, the scene that leads to the first fusion.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47770,7 +47788,11 @@
       "Shaman",
       "INN",
       "SHOP",
-      "Fusion"
+      "Fusion",
+      "Nina",
+      "Sten",
+      "Rand",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof2-capcom-scene-first-fusion"
@@ -47872,8 +47894,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party walks behind the PUB in Coursair. The INN is the next building.",
-    "caption": "The party walks behind the PUB in Coursair. The INN is the next building.",
+    "alt": "Ryu, Bow and Spar walk behind the PUB in Coursair. The INN is the next building.",
+    "caption": "Ryu, Bow and Spar walk behind the PUB in Coursair. The INN is the next building.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47885,7 +47907,10 @@
     "subjects": [
       "Pub",
       "Inn",
-      "Coursair"
+      "Coursair",
+      "Ryu",
+      "Bow",
+      "Spar"
     ],
     "language": "english"
   },
@@ -47900,8 +47925,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
     "width": 256,
     "height": 223,
-    "alt": "The party stands at the entrance of the round arena in Coursair.",
-    "caption": "The party stands at the entrance of the round arena in Coursair.",
+    "alt": "Bow and Ryu stand at the entrance of the round arena in Coursair.",
+    "caption": "Bow and Ryu stand at the entrance of the round arena in Coursair.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Coursair.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -47912,7 +47937,9 @@
     ],
     "subjects": [
       "Arena",
-      "Coursair"
+      "Coursair",
+      "Bow",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof2-rpgfan-arena-front"
@@ -47988,8 +48015,8 @@
     "sourcePage": "https://rpgkessaku.com/jissenjyoho/bress-2.html",
     "width": 1280,
     "height": 720,
-    "alt": "Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.",
-    "caption": "Lit windows show in カペタン at night. A woman in front of the INN asks the party to take her along. The source names the place カペタン村.",
+    "alt": "Lit windows show in カペタン at night. A woman in front of the INN asks ステン (Sten), リンプー (Katt), リュウ (Ryu) and ランド (Rand) to take her along. The source names the place カペタン村.",
+    "caption": "Lit windows show in カペタン at night. A woman in front of the INN asks ステン (Sten), リンプー (Katt), リュウ (Ryu) and ランド (Rand) to take her along. The source names the place カペタン村.",
     "version": "Japanese version on Nintendo Switch",
     "credit": "Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48002,7 +48029,11 @@
       "カペタン",
       "INN",
       "SHOP",
-      "Night"
+      "Night",
+      "ステン (Sten)",
+      "リンプー (Katt)",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese",
     "scene": "bof2-rpgfan-town-night"
@@ -48525,8 +48556,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2021/",
     "width": 512,
     "height": 448,
-    "alt": "The giant frog greets the party and says it is sorry for the trouble.",
-    "caption": "The giant frog greets the party and says it is sorry for the trouble.",
+    "alt": "The giant frog greets Nina, Sten, Rand and Ryu and says it is sorry for the trouble.",
+    "caption": "The giant frog greets Nina, Sten, Rand and Ryu and says it is sorry for the trouble.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48538,7 +48569,11 @@
       "story"
     ],
     "subjects": [
-      "Tapeta"
+      "Tapeta",
+      "Nina",
+      "Sten",
+      "Rand",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof2-memory-frog"
@@ -48731,8 +48766,8 @@
     "sourcePage": "https://dengekionline.com/elem/000/001/120/1120904/",
     "width": 700,
     "height": 519,
-    "alt": "タペタ joins the party again in front of the king of スイマー城.",
-    "caption": "タペタ joins the party again in front of the king of スイマー城.",
+    "alt": "タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城.",
+    "caption": "タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城.",
     "version": "Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated",
     "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48745,7 +48780,10 @@
     ],
     "subjects": [
       "タペタ",
-      "スイマー城"
+      "スイマー城",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "リンプー (Katt)"
     ],
     "language": "japanese",
     "scene": "bof2-memory-tapeta-joins"
@@ -48761,8 +48799,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2034/",
     "width": 512,
     "height": 448,
-    "alt": "Tapeta joins the party again in front of the king.",
-    "caption": "Tapeta joins the party again in front of the king.",
+    "alt": "Tapeta joins Ryu and Katt again in front of the king.",
+    "caption": "Tapeta joins Ryu and Katt again in front of the king.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48774,7 +48812,9 @@
       "story"
     ],
     "subjects": [
-      "Tapeta"
+      "Tapeta",
+      "Ryu",
+      "Katt"
     ],
     "language": "english",
     "scene": "bof2-memory-tapeta-joins"
@@ -48905,8 +48945,8 @@
     "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
     "width": 700,
     "height": 543,
-    "alt": "アスパー (Spar) joins the party beside the cage in the 見世物小屋.",
-    "caption": "アスパー (Spar) joins the party beside the cage in the 見世物小屋.",
+    "alt": "アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋.",
+    "caption": "アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋.",
     "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
     "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48919,7 +48959,9 @@
     ],
     "subjects": [
       "アスパー",
-      "見世物小屋"
+      "見世物小屋",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese",
     "scene": "bof2-memory-spar"
@@ -48935,8 +48977,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2047/",
     "width": 512,
     "height": 448,
-    "alt": "アスパー (Spar), called Aspara in this translation, joins the party beside the cage.",
-    "caption": "アスパー (Spar), called Aspara in this translation, joins the party beside the cage.",
+    "alt": "アスパー (Spar), called Aspara in this translation, joins リュウ (Ryu) and ランド (Rand) beside the cage.",
+    "caption": "アスパー (Spar), called Aspara in this translation, joins リュウ (Ryu) and ランド (Rand) beside the cage.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -48948,7 +48990,9 @@
       "story"
     ],
     "subjects": [
-      "Spar"
+      "Spar",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "english",
     "scene": "bof2-memory-spar"
@@ -49429,8 +49473,8 @@
     "sourcePage": "https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html",
     "width": 256,
     "height": 192,
-    "alt": "The party asks a carpenter to build a house for the 共同体 (TownShip).",
-    "caption": "The party asks a carpenter to build a house for the 共同体 (TownShip).",
+    "alt": "ニーナ (Nina), リンプー (Katt), ステン (Sten) and リュウ (Ryu) ask a carpenter to build a house for the 共同体 (TownShip).",
+    "caption": "ニーナ (Nina), リンプー (Katt), ステン (Sten) and リュウ (Ryu) ask a carpenter to build a house for the 共同体 (TownShip).",
     "version": "Japanese Wii Virtual Console version",
     "credit": "Capcom (game imagery); Nintendo (VC ブレス オブ ファイアII 使命の子).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -49442,7 +49486,11 @@
     "subjects": [
       "共同体",
       "TownShip",
-      "Carpenter"
+      "Carpenter",
+      "ニーナ (Nina)",
+      "リンプー (Katt)",
+      "ステン (Sten)",
+      "リュウ (Ryu)"
     ],
     "language": "japanese"
   },
@@ -50334,8 +50382,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2017/",
     "width": 512,
     "height": 448,
-    "alt": "A villager of Capitan attacks the party in the well, with a parasite on his head.",
-    "caption": "A villager of Capitan attacks the party in the well, with a parasite on his head.",
+    "alt": "A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.",
+    "caption": "A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -50368,8 +50416,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/28/174732",
     "width": 1024,
     "height": 768,
-    "alt": "A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.",
-    "caption": "A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.",
+    "alt": "A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.",
+    "caption": "A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -50386,7 +50434,11 @@
       "リンプー",
       "ステン",
       "ニーナ",
-      "カペタン村"
+      "カペタン村",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ステン (Sten)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-chiroru"
@@ -50436,8 +50488,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/04/164741",
     "width": 1024,
     "height": 768,
-    "alt": "ニムフ (Nimufu) fights the party in 魔女の塔 (Witch's Tower).",
-    "caption": "ニムフ (Nimufu) fights the party in 魔女の塔 (Witch's Tower).",
+    "alt": "ニムフ (Nimufu) fights リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) in 魔女の塔 (Witch's Tower).",
+    "caption": "ニムフ (Nimufu) fights リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) in 魔女の塔 (Witch's Tower).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -50452,7 +50504,11 @@
       "ニムフ",
       "リュウ",
       "ニーナ",
-      "魔女の塔"
+      "魔女の塔",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "ランド (Rand)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-nimufu"
@@ -50501,8 +50557,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/04/164741",
     "width": 1024,
     "height": 768,
-    "alt": "ヤマネコ (Wildcat) fights the party on the grill of his restaurant.",
-    "caption": "ヤマネコ (Wildcat) fights the party on the grill of his restaurant.",
+    "alt": "ヤマネコ (Wildcat) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and リンプー (Katt) on the grill of his restaurant.",
+    "caption": "ヤマネコ (Wildcat) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and リンプー (Katt) on the grill of his restaurant.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -50515,7 +50571,11 @@
     ],
     "subjects": [
       "ヤマネコ",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "ステン (Sten)",
+      "リンプー (Katt)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-wildcat"
@@ -50781,8 +50841,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/15/164633",
     "width": 1024,
     "height": 768,
-    "alt": "The small 金バエ (GoldFly) fights the party under スイマー城 (SimaFort).",
-    "caption": "The small 金バエ (GoldFly) fights the party under スイマー城 (SimaFort).",
+    "alt": "The small 金バエ (GoldFly) fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) under スイマー城 (SimaFort).",
+    "caption": "The small 金バエ (GoldFly) fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) under スイマー城 (SimaFort).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -50796,7 +50856,11 @@
     "subjects": [
       "金バエ",
       "リュウ",
-      "スイマー城"
+      "スイマー城",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "リンプー (Katt)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-goldfly"
@@ -51000,8 +51064,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/25/164822",
     "width": 1024,
     "height": 768,
-    "alt": "ムマ (Munmar) fights the party inside the whale グランパ.",
-    "caption": "ムマ (Munmar) fights the party inside the whale グランパ.",
+    "alt": "ムマ (Munmar) fights リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) inside the whale グランパ.",
+    "caption": "ムマ (Munmar) fights リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) inside the whale グランパ.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51015,7 +51079,11 @@
     "subjects": [
       "ムマ",
       "リュウ",
-      "グランパ"
+      "グランパ",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "タペタ (Jean)",
+      "リンプー (Katt)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-munmar"
@@ -51064,8 +51132,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
     "width": 1024,
     "height": 768,
-    "alt": "アルジャーノン (Algernon) and two helpers fight the party in a forest.",
-    "caption": "アルジャーノン (Algernon) and two helpers fight the party in a forest.",
+    "alt": "アルジャーノン (Algernon) and two helpers fight リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in a forest.",
+    "caption": "アルジャーノン (Algernon) and two helpers fight リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in a forest.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51078,7 +51146,11 @@
     ],
     "subjects": [
       "アルジャーノン",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "タペタ (Jean)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-algernon"
@@ -51127,8 +51199,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
     "width": 1024,
     "height": 768,
-    "alt": "ウパルパ (Uparupa) fights the party in its cave.",
-    "caption": "ウパルパ (Uparupa) fights the party in its cave.",
+    "alt": "ウパルパ (Uparupa) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in its cave.",
+    "caption": "ウパルパ (Uparupa) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in its cave.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51141,7 +51213,11 @@
     ],
     "subjects": [
       "ウパルパ",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "タペタ (Jean)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-uparupa"
@@ -51190,8 +51266,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/06/175849",
     "width": 1024,
     "height": 768,
-    "alt": "The head of the circus (M-C-Tusk) fights the party, who came to save アスパー (Spar).",
-    "caption": "The head of the circus (M-C-Tusk) fights the party, who came to save アスパー (Spar).",
+    "alt": "The head of the circus (M-C-Tusk) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow), who came to save アスパー (Spar).",
+    "caption": "The head of the circus (M-C-Tusk) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow), who came to save アスパー (Spar).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51205,7 +51281,11 @@
     "subjects": [
       "団長",
       "リュウ",
-      "アスパー"
+      "アスパー",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "タペタ (Jean)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-mctusk"
@@ -51385,8 +51465,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/08/160946",
     "width": 1024,
     "height": 768,
-    "alt": "シュプケー (Shupukay) fights the party in ハイランド城 (Highfort).",
-    "caption": "シュプケー (Shupukay) fights the party in ハイランド城 (Highfort).",
+    "alt": "シュプケー (Shupukay) fights リュウ (Ryu), ステン (Sten), ボッシュ (Bow) and アスパー (Spar) in ハイランド城 (Highfort).",
+    "caption": "シュプケー (Shupukay) fights リュウ (Ryu), ステン (Sten), ボッシュ (Bow) and アスパー (Spar) in ハイランド城 (Highfort).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51400,7 +51480,11 @@
     "subjects": [
       "シュプケー",
       "リュウ",
-      "ハイランド城"
+      "ハイランド城",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "ボッシュ (Bow)",
+      "アスパー (Spar)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-shupukay"
@@ -51449,8 +51533,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/23/172408",
     "width": 1024,
     "height": 768,
-    "alt": "アルハメル (Aruhamel) fights the party inside the mind of 大賢樹.",
-    "caption": "アルハメル (Aruhamel) fights the party inside the mind of 大賢樹.",
+    "alt": "アルハメル (Aruhamel) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and アスパー (Spar) inside the mind of 大賢樹.",
+    "caption": "アルハメル (Aruhamel) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and アスパー (Spar) inside the mind of 大賢樹.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51464,7 +51548,11 @@
     "subjects": [
       "アルハメル",
       "リュウ",
-      "大賢樹"
+      "大賢樹",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "ステン (Sten)",
+      "アスパー (Spar)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-aruhamel"
@@ -51483,8 +51571,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
     "width": 360,
     "height": 240,
-    "alt": "アルハメル (Aruhamel) tells the party to forget its magic. リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) fight him.",
-    "caption": "アルハメル (Aruhamel) tells the party to forget its magic. リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) fight him.",
+    "alt": "アルハメル (Aruhamel) tells リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) in the fight to forget their magic.",
+    "caption": "アルハメル (Aruhamel) tells リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) in the fight to forget their magic.",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
     "topics": [
@@ -51493,7 +51581,11 @@
     ],
     "subjects": [
       "リュウ",
-      "アルハメル"
+      "アルハメル",
+      "リュウ (Ryu)",
+      "ボッシュ (Bow)",
+      "タペタ (Jean)",
+      "アスパー (Spar)"
     ],
     "language": "japanese"
   },
@@ -51729,8 +51821,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2025/01/12/175717",
     "width": 1024,
     "height": 768,
-    "alt": "ネクロマンサー (Necroman) fights the party under バンドオ教会 (Bando).",
-    "caption": "ネクロマンサー (Necroman) fights the party under バンドオ教会 (Bando).",
+    "alt": "ネクロマンサー (Necroman) fights リュウ (Ryu), タペタ (Jean), ディース (Bleu) and ボッシュ (Bow) under バンドオ教会 (Bando). タペタ has joined with shamans and is a slim knight with a large sword.",
+    "caption": "ネクロマンサー (Necroman) fights リュウ (Ryu), タペタ (Jean), ディース (Bleu) and ボッシュ (Bow) under バンドオ教会 (Bando). タペタ has joined with shamans and is a slim knight with a large sword.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51744,7 +51836,11 @@
     "subjects": [
       "ネクロマンサー",
       "リュウ",
-      "バンドオ教会"
+      "バンドオ教会",
+      "リュウ (Ryu)",
+      "ボッシュ (Bow)",
+      "タペタ (Jean)",
+      "ディース (Bleu)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-necroman"
@@ -51793,8 +51889,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2025/02/11/190153",
     "width": 1024,
     "height": 768,
-    "alt": "レイ (Ray) has turned into a dragon against the party.",
-    "caption": "レイ (Ray) has turned into a dragon against the party.",
+    "alt": "レイ (Ray) has turned into a dragon against リュウ (Ryu), ランド (Rand), タペタ (Jean) and アスパー (Spar). タペタ has joined with shamans and is a slim knight.",
+    "caption": "レイ (Ray) has turned into a dragon against リュウ (Ryu), ランド (Rand), タペタ (Jean) and アスパー (Spar). タペタ has joined with shamans and is a slim knight.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51807,7 +51903,11 @@
     ],
     "subjects": [
       "レイ",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "タペタ (Jean)",
+      "アスパー (Spar)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-ray"
@@ -51979,8 +52079,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2025/07/21/172248",
     "width": 1024,
     "height": 768,
-    "alt": "ハバルク (Babaruku) fights the party in ゲイト村 (Gate).",
-    "caption": "ハバルク (Babaruku) fights the party in ゲイト村 (Gate).",
+    "alt": "ハバルク (Babaruku) fights リュウ (Ryu), ランド (Rand), アスパー (Spar) and ディース (Bleu) in ゲイト村 (Gate). ランド has joined with shamans and is a beast with horns and a long tail.",
+    "caption": "ハバルク (Babaruku) fights リュウ (Ryu), ランド (Rand), アスパー (Spar) and ディース (Bleu) in ゲイト村 (Gate). ランド has joined with shamans and is a beast with horns and a long tail.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -51994,7 +52094,11 @@
     "subjects": [
       "ハバルク",
       "リュウ",
-      "ゲイト村"
+      "ゲイト村",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "アスパー (Spar)",
+      "ディース (Bleu)"
     ],
     "language": "japanese",
     "scene": "bof2-boss-babaruku"
@@ -52189,8 +52293,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
     "width": 512,
     "height": 448,
-    "alt": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
-    "caption": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
+    "alt": "Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.",
+    "caption": "Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -52203,7 +52307,10 @@
       "Heckler",
       "HomeTown",
       "TownShip",
-      "Jean"
+      "Jean",
+      "Ryu",
+      "Katt",
+      "Nina"
     ],
     "language": "english"
   },
@@ -52449,8 +52556,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
     "width": 512,
     "height": 448,
-    "alt": "Ryu and the party at the fishing spot near Gate. The chest here holds the Life Armor.",
-    "caption": "Ryu and the party at the fishing spot near Gate. The chest here holds the Life Armor.",
+    "alt": "Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.",
+    "caption": "Ryu, Rand, Sten and Nina at the fishing spot near Gate. The chest here holds the Life Armor.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -52463,7 +52570,10 @@
     "subjects": [
       "Ryu",
       "Fishing",
-      "Gate"
+      "Gate",
+      "Nina",
+      "Rand",
+      "Sten"
     ],
     "language": "english",
     "scene": "bof2-side-spot-life"
@@ -55233,8 +55343,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2021/",
     "width": 512,
     "height": 448,
-    "alt": "The party visits the house of a carpenter in Capitan.",
-    "caption": "The party visits the house of a carpenter in Capitan.",
+    "alt": "Nina, Sten, Rand and Ryu visit the house of a carpenter in Capitan.",
+    "caption": "Nina, Sten, Rand and Ryu visit the house of a carpenter in Capitan.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -55246,7 +55356,11 @@
     ],
     "subjects": [
       "Carpenter",
-      "Capitan"
+      "Capitan",
+      "Nina",
+      "Sten",
+      "Rand",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof2-journey-carpenter"
@@ -55679,8 +55793,8 @@
     "sourcePage": "https://eriomura.com/blog/5426",
     "width": 435,
     "height": 323,
-    "alt": "The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.",
-    "caption": "The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.",
+    "alt": "The giant frog in シャロンの森 asks リンプー (Katt), ステン (Sten) and リュウ (Ryu) to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.",
+    "caption": "The giant frog in シャロンの森 asks リンプー (Katt), ステン (Sten) and リュウ (Ryu) to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話).",
     "topics": [
@@ -55688,7 +55802,10 @@
       "characters"
     ],
     "subjects": [
-      "タペタ"
+      "タペタ",
+      "リンプー (Katt)",
+      "ステン (Sten)",
+      "リュウ (Ryu)"
     ],
     "language": "japanese"
   },
@@ -55733,8 +55850,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
     "width": 512,
     "height": 448,
-    "alt": "The party finds the only statue of a woman in the Witch's Tower.",
-    "caption": "The party finds the only statue of a woman in the Witch's Tower.",
+    "alt": "Nina, Sten, Rand and Ryu find the only statue of a woman in the Witch's Tower.",
+    "caption": "Nina, Sten, Rand and Ryu find the only statue of a woman in the Witch's Tower.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -55747,7 +55864,10 @@
     "subjects": [
       "Statue",
       "Ryu",
-      "Witch's Tower"
+      "Witch's Tower",
+      "Nina",
+      "Sten",
+      "Rand"
     ],
     "language": "english",
     "scene": "bof2-journey-statue"
@@ -56034,8 +56154,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2025/",
     "width": 512,
     "height": 448,
-    "alt": "The party stands at the door of the restaurant. This translation calls it the Wildcat Café.",
-    "caption": "The party stands at the door of the restaurant. This translation calls it the Wildcat Café.",
+    "alt": "Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.",
+    "caption": "Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -56047,7 +56167,10 @@
     ],
     "subjects": [
       "Wildcat Café",
-      "Ryu"
+      "Ryu",
+      "Katt",
+      "Sten",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof2-journey-catdoor"
@@ -56329,8 +56452,8 @@
     "sourcePage": "https://eriomura.com/blog/5450",
     "width": 435,
     "height": 323,
-    "alt": "ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.",
-    "caption": "ペタペ tells the party in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.",
+    "alt": "ペタペ tells リュウ (Ryu), ランド (Rand) and リンプー (Katt) in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.",
+    "caption": "ペタペ tells リュウ (Ryu), ランド (Rand) and リンプー (Katt) in スイマー城 (SimaFort) that the false prince looks just like her brother, and that he tricked her father and took over the country.",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話).",
     "topics": [
@@ -56338,7 +56461,10 @@
       "characters"
     ],
     "subjects": [
-      "ペタペ"
+      "ペタペ",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "リンプー (Katt)"
     ],
     "language": "japanese"
   },
@@ -56353,8 +56479,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/12/141436",
     "width": 1024,
     "height": 768,
-    "alt": "The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).",
-    "caption": "The party stands at a pen full of worms in the kitchens of スイマー城 (SimaFort).",
+    "alt": "リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort).",
+    "caption": "リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -56366,7 +56492,9 @@
     ],
     "subjects": [
       "スイマー城",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-worms"
@@ -56474,8 +56602,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/12/141436",
     "width": 1024,
     "height": 768,
-    "alt": "A drunk witch fights the party in the やまねこレストラン. The owner stands behind the counter.",
-    "caption": "A drunk witch fights the party in the やまねこレストラン. The owner stands behind the counter.",
+    "alt": "A drunk witch fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) in the やまねこレストラン. The owner stands behind the counter.",
+    "caption": "A drunk witch fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) in the やまねこレストラン. The owner stands behind the counter.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -56488,7 +56616,11 @@
     "subjects": [
       "魔女",
       "やまねこレストラン",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "リンプー (Katt)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-witchparty"
@@ -56775,8 +56907,8 @@
     "sourcePage": "https://eriomura.com/blog/5466",
     "width": 435,
     "height": 323,
-    "alt": "The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.",
-    "caption": "The party hears in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.",
+    "alt": "リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) hear in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.",
+    "caption": "リュウ (Ryu), リンプー (Katt) and ニーナ (Nina) hear in the kitchen of スイマー城 (SimaFort) that the legendary 金ばえ (GoldFly), which once escaped from the castle, is said to live underground.",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第14話).",
     "topics": [
@@ -56784,7 +56916,10 @@
       "characters"
     ],
     "subjects": [
-      "金ばえ"
+      "金ばえ",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese"
   },
@@ -57290,8 +57425,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/18/171118",
     "width": 1024,
     "height": 768,
-    "alt": "キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.",
-    "caption": "キルゴア stops the party in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.",
+    "alt": "キルゴア stops リュウ (Ryu) and ランド (Rand) in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.",
+    "caption": "キルゴア stops リュウ (Ryu) and ランド (Rand) in front of the house of トラウト (Trout) and asks if ボッシュ (Bow) was caught.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -57305,7 +57440,9 @@
       "キルゴア",
       "リュウ",
       "ボッシュ",
-      "トラウト"
+      "トラウト",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-kilgore"
@@ -57321,8 +57458,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2037/",
     "width": 512,
     "height": 448,
-    "alt": "The man called Kilgore in this translation stops the party in front of the mansion of Trout and asks if Bow was caught.",
-    "caption": "The man called Kilgore in this translation stops the party in front of the mansion of Trout and asks if Bow was caught.",
+    "alt": "The man called Kilgore in this translation stops Ryu and Rand in front of the mansion of Trout and asks if Bow was caught.",
+    "caption": "The man called Kilgore in this translation stops Ryu and Rand in front of the mansion of Trout and asks if Bow was caught.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -57336,7 +57473,8 @@
       "Kilgore",
       "Ryu",
       "Bow",
-      "Trout"
+      "Trout",
+      "Rand"
     ],
     "language": "english",
     "scene": "bof2-journey-kilgore"
@@ -57646,8 +57784,8 @@
     "sourcePage": "https://eriomura.com/blog/6756",
     "width": 435,
     "height": 323,
-    "alt": "キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.",
-    "caption": "キルゴア lets the party keep the ききみみずきん (M.Hood), as thanks for doing what he asked.",
+    "alt": "キルゴア lets リュウ (Ryu), リンプー (Katt), ランド (Rand) and ボッシュ (Bow) keep the ききみみずきん (M.Hood), as thanks for doing what he asked.",
+    "caption": "キルゴア lets リュウ (Ryu), リンプー (Katt), ランド (Rand) and ボッシュ (Bow) keep the ききみみずきん (M.Hood), as thanks for doing what he asked.",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話).",
     "topics": [
@@ -57655,7 +57793,11 @@
       "items"
     ],
     "subjects": [
-      "キルゴア"
+      "キルゴア",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ランド (Rand)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese"
   },
@@ -58048,8 +58190,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/25/164822",
     "width": 1024,
     "height": 768,
-    "alt": "The children in the shop at くじら岬 ask the party to buy くじらまんじゅう. They eat them every day.",
-    "caption": "The children in the shop at くじら岬 ask the party to buy くじらまんじゅう. They eat them every day.",
+    "alt": "The children in the shop at くじら岬 ask リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) to buy くじらまんじゅう. They eat them every day.",
+    "caption": "The children in the shop at くじら岬 ask リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) to buy くじらまんじゅう. They eat them every day.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -58062,7 +58204,11 @@
     "subjects": [
       "くじらまんじゅう",
       "くじら岬",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "タペタ (Jean)",
+      "リンプー (Katt)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-whalebuns"
@@ -58078,8 +58224,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2041/",
     "width": 512,
     "height": 448,
-    "alt": "In the shop at Whale Cape the party hears from someone who eats nothing but Bunwhales every day.",
-    "caption": "In the shop at Whale Cape the party hears from someone who eats nothing but Bunwhales every day.",
+    "alt": "In the shop at Whale Cape Ryu, Bow, Jean and Nina hear from someone who eats nothing but Bunwhales every day.",
+    "caption": "In the shop at Whale Cape Ryu, Bow, Jean and Nina hear from someone who eats nothing but Bunwhales every day.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -58092,7 +58238,10 @@
     "subjects": [
       "Bunwhale",
       "Whale Cape",
-      "Ryu"
+      "Ryu",
+      "Bow",
+      "Jean",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof2-journey-whalebuns"
@@ -58494,8 +58643,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/25/164822",
     "width": 1024,
     "height": 768,
-    "alt": "ムマ (Munmar) complains before the fight that the party looks as if they had no worries.",
-    "caption": "ムマ (Munmar) complains before the fight that the party looks as if they had no worries.",
+    "alt": "ムマ (Munmar) complains before the fight that リュウ (Ryu) and ランド (Rand) look as if they had no worries.",
+    "caption": "ムマ (Munmar) complains before the fight that リュウ (Ryu) and ランド (Rand) look as if they had no worries.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -58507,7 +58656,9 @@
     ],
     "subjects": [
       "ムマ",
-      "リュウ"
+      "リュウ",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-happyface"
@@ -58667,8 +58818,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2044/",
     "width": 512,
     "height": 448,
-    "alt": "The old man gives the Whale Bell to the party in his cave.",
-    "caption": "The old man gives the Whale Bell to the party in his cave.",
+    "alt": "The old man gives the Whale Bell to Ryu and Katt in his cave.",
+    "caption": "The old man gives the Whale Bell to Ryu and Katt in his cave.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -58681,7 +58832,8 @@
     "subjects": [
       "Malliol",
       "Ryu",
-      "Grandpa"
+      "Grandpa",
+      "Katt"
     ],
     "language": "english",
     "scene": "bof2-journey-whalebell"
@@ -58700,8 +58852,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
     "width": 360,
     "height": 240,
-    "alt": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
-    "caption": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "alt": "リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "caption": "リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
     "topics": [
@@ -58709,7 +58861,11 @@
       "world-maps"
     ],
     "subjects": [
-      "ディース"
+      "ディース",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "タペタ (Jean)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese"
   },
@@ -60198,8 +60354,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2054/",
     "width": 512,
     "height": 448,
-    "alt": "Torubo welcomes the party to the control room.",
-    "caption": "Torubo welcomes the party to the control room.",
+    "alt": "Torubo welcomes Sten, Jean and Nina to the control room.",
+    "caption": "Torubo welcomes Sten, Jean and Nina to the control room.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -60212,7 +60368,10 @@
     "subjects": [
       "Torubo",
       "Ryu",
-      "Highfort"
+      "Highfort",
+      "Sten",
+      "Jean",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof2-journey-control"
@@ -61214,8 +61373,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2065/",
     "width": 512,
     "height": 448,
-    "alt": "Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks the party and says goodbye.",
-    "caption": "Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks the party and says goodbye.",
+    "alt": "Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks Ryu, Jean and Rand and says goodbye.",
+    "caption": "Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks Ryu, Jean and Rand and says goodbye.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -61228,7 +61387,9 @@
     "subjects": [
       "Spoona",
       "Ryu",
-      "Heaven Tower"
+      "Heaven Tower",
+      "Jean",
+      "Rand"
     ],
     "language": "english",
     "scene": "bof2-journey-spoona"
@@ -61397,8 +61558,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2067/",
     "width": 512,
     "height": 448,
-    "alt": "Daisy sends the party out to clear the field by nightfall.",
-    "caption": "Daisy sends the party out to clear the field by nightfall.",
+    "alt": "Daisy sends Nina, Ryu, Rand and Spar out to clear the field by nightfall.",
+    "caption": "Daisy sends Nina, Ryu, Rand and Spar out to clear the field by nightfall.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -61411,7 +61572,10 @@
     "subjects": [
       "Daisy",
       "Ryu",
-      "FarmTown"
+      "FarmTown",
+      "Nina",
+      "Rand",
+      "Spar"
     ],
     "language": "english",
     "scene": "bof2-journey-getwork"
@@ -61613,8 +61777,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/09/29/184401",
     "width": 1024,
     "height": 768,
-    "alt": "ランド (Rand) leads the party through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.",
-    "caption": "ランド (Rand) leads the party through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.",
+    "alt": "ランド (Rand) leads タペタ (Jean), リンプー (Katt) and リュウ (Ryu) through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.",
+    "caption": "ランド (Rand) leads タペタ (Jean), リンプー (Katt) and リュウ (Ryu) through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -61627,7 +61791,11 @@
     "subjects": [
       "デイジイ",
       "ランド",
-      "ファマ村"
+      "ファマ村",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ランド (Rand)",
+      "タペタ (Jean)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-sowing"
@@ -61643,8 +61811,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2067/",
     "width": 512,
     "height": 448,
-    "alt": "Daisy stands in the field that the party has cleared. She wants to sow it today.",
-    "caption": "Daisy stands in the field that the party has cleared. She wants to sow it today.",
+    "alt": "Daisy stands in the field that Ryu, Nina, Rand and Spar have cleared. She wants to sow it today.",
+    "caption": "Daisy stands in the field that Ryu, Nina, Rand and Spar have cleared. She wants to sow it today.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -61657,7 +61825,10 @@
     "subjects": [
       "Daisy",
       "Ryu",
-      "FarmTown"
+      "FarmTown",
+      "Nina",
+      "Rand",
+      "Spar"
     ],
     "language": "english",
     "scene": "bof2-journey-sowing"
@@ -63523,8 +63694,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2025/01/12/175717",
     "width": 1024,
     "height": 768,
-    "alt": "セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.",
-    "caption": "セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.",
+    "alt": "セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).",
+    "caption": "セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -63537,7 +63708,9 @@
     "subjects": [
       "セイニィ",
       "リュウ",
-      "バンドオ教会"
+      "バンドオ教会",
+      "リュウ (Ryu)",
+      "タペタ (Jean)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-saynie"
@@ -63642,8 +63815,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2025/01/12/175717",
     "width": 1024,
     "height": 768,
-    "alt": "マンソン thanks the party for giving death to those he sent against it.",
-    "caption": "マンソン thanks the party for giving death to those he sent against it.",
+    "alt": "マンソン thanks リュウ (Ryu) and ランド (Rand) for giving death to those he sent against them.",
+    "caption": "マンソン thanks リュウ (Ryu) and ランド (Rand) for giving death to those he sent against them.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -63656,7 +63829,9 @@
     "subjects": [
       "マンソン",
       "リュウ",
-      "バンドオ教会"
+      "バンドオ教会",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese",
     "scene": "bof2-journey-minions"
@@ -63672,8 +63847,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2077/",
     "width": 512,
     "height": 448,
-    "alt": "Manson tells the party to go on killing his minions.",
-    "caption": "Manson tells the party to go on killing his minions.",
+    "alt": "Manson tells Ryu, Rand and Bleu to go on killing his minions.",
+    "caption": "Manson tells Ryu, Rand and Bleu to go on killing his minions.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -63686,7 +63861,9 @@
     "subjects": [
       "Manson",
       "Ryu",
-      "Bando"
+      "Bando",
+      "Rand",
+      "Bleu"
     ],
     "language": "english",
     "scene": "bof2-journey-minions"
@@ -64059,8 +64236,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2083/",
     "width": 512,
     "height": 448,
-    "alt": "The old man in the machine asks the party to kill him, because the machine feeds the Dark God.",
-    "caption": "The old man in the machine asks the party to kill him, because the machine feeds the Dark God.",
+    "alt": "The old man in the machine asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.",
+    "caption": "The old man in the machine asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -64073,7 +64250,9 @@
     "subjects": [
       "Ganer",
       "Ryu",
-      "Cathedral"
+      "Cathedral",
+      "Bow",
+      "Bleu"
     ],
     "language": "english",
     "scene": "bof2-journey-machineman"
@@ -64874,8 +65053,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
     "width": 512,
     "height": 448,
-    "alt": "The party remembers that one of the dragon people has to die to open the gate.",
-    "caption": "The party remembers that one of the dragon people has to die to open the gate.",
+    "alt": "Bow, Katt, Ryu and Nina remember that one of the dragon people has to die to open the gate.",
+    "caption": "Bow, Katt, Ryu and Nina remember that one of the dragon people has to die to open the gate.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -67749,8 +67928,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2062/",
     "width": 512,
     "height": 448,
-    "alt": "Spar and the party in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.",
-    "caption": "Spar and the party in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.",
+    "alt": "Spar, Bow, Nina and Ryu in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.",
+    "caption": "Spar, Bow, Nina and Ryu in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -67761,7 +67940,11 @@
       "settlements"
     ],
     "subjects": [
-      "Shop in the memory of the tree"
+      "Shop in the memory of the tree",
+      "Ryu",
+      "Nina",
+      "Bow",
+      "Spar"
     ],
     "language": "english"
   },
@@ -70222,8 +70405,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
     "width": 360,
     "height": 240,
-    "alt": "Three アムドキャンサー (Cancer) have beaten the party near the hideout of ディース (Bleu).",
-    "caption": "Three アムドキャンサー (Cancer) have beaten the party near the hideout of ディース (Bleu).",
+    "alt": "Three アムドキャンサー (Cancer) have beaten リュウ (Ryu), タペタ (Jean), リンプー (Katt) and ボッシュ (Bow) near the hideout of ディース (Bleu).",
+    "caption": "Three アムドキャンサー (Cancer) have beaten リュウ (Ryu), タペタ (Jean), リンプー (Katt) and ボッシュ (Bow) near the hideout of ディース (Bleu).",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -70234,7 +70417,11 @@
       "combat"
     ],
     "subjects": [
-      "アムドキャンサー"
+      "アムドキャンサー",
+      "リュウ (Ryu)",
+      "タペタ (Jean)",
+      "リンプー (Katt)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese"
   },
@@ -71227,8 +71414,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11936362053.html",
     "width": 360,
     "height": 240,
-    "alt": "ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.",
-    "caption": "ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.",
+    "alt": "ネクロマンサー (Necroman) faces リュウ (Ryu), ニーナ (Nina), ステン (Sten) and アスパー (Spar).",
+    "caption": "ネクロマンサー (Necroman) faces リュウ (Ryu), ニーナ (Nina), ステン (Sten) and アスパー (Spar).",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記13_エブライへの道).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -71239,7 +71426,11 @@
       "combat"
     ],
     "subjects": [
-      "ネクロマンサー"
+      "ネクロマンサー",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "ステン (Sten)",
+      "アスパー (Spar)"
     ],
     "language": "japanese"
   },
@@ -71254,8 +71445,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11930989422.html",
     "width": 360,
     "height": 240,
-    "alt": "ムンマー (Munmar) inside the whale puts the party to sleep.",
-    "caption": "ムンマー (Munmar) inside the whale puts the party to sleep.",
+    "alt": "ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep.",
+    "caption": "ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep.",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記08_くじらベルを鳴らしました).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -71266,7 +71457,11 @@
       "combat"
     ],
     "subjects": [
-      "ムンマー"
+      "ムンマー",
+      "リュウ (Ryu)",
+      "ボッシュ (Bow)",
+      "リンプー (Katt)",
+      "タペタ (Jean)"
     ],
     "language": "japanese",
     "scene": "bof2-monster-munmar"
@@ -71860,8 +72055,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
     "width": 512,
     "height": 448,
-    "alt": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
-    "caption": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "alt": "リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "caption": "リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -71872,7 +72067,11 @@
       "locations"
     ],
     "subjects": [
-      "Chest with the Panacea"
+      "Chest with the Panacea",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "ステン (Sten)",
+      "ニーナ (Nina)"
     ],
     "language": "english"
   },
@@ -71914,8 +72113,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
     "width": 512,
     "height": 448,
-    "alt": "The party at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).",
-    "caption": "The party at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).",
+    "alt": "リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).",
+    "caption": "リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -71926,7 +72125,11 @@
       "locations"
     ],
     "subjects": [
-      "Statue of the witch"
+      "Statue of the witch",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "ステン (Sten)",
+      "ニーナ (Nina)"
     ],
     "language": "english"
   },
@@ -71968,8 +72171,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2025/",
     "width": 512,
     "height": 448,
-    "alt": "Jean as a giant frog brought the party behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).",
-    "caption": "Jean as a giant frog brought the party behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).",
+    "alt": "Jean as a giant frog brought Nina, Ryu and Rand behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).",
+    "caption": "Jean as a giant frog brought Nina, Ryu and Rand behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -71980,7 +72183,11 @@
       "locations"
     ],
     "subjects": [
-      "Room behind the waterfall"
+      "Room behind the waterfall",
+      "Ryu",
+      "Nina",
+      "Rand",
+      "Jean"
     ],
     "language": "english"
   },
@@ -71998,8 +72205,8 @@
     "sourcePage": "https://eriomura.com/blog/6723",
     "width": 435,
     "height": 323,
-    "alt": "The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.",
-    "caption": "The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.",
+    "alt": "リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) get the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.",
+    "caption": "リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) get the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話).",
     "topics": [
@@ -72007,7 +72214,11 @@
       "equipment"
     ],
     "subjects": [
-      "ソルブレイド"
+      "ソルブレイド",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ニーナ (Nina)",
+      "ランド (Rand)"
     ],
     "language": "japanese"
   },
@@ -72754,8 +72965,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
     "width": 512,
     "height": 448,
-    "alt": "The king lets the party into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.",
-    "caption": "The king lets the party into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.",
+    "alt": "The king lets Nina and Ryu into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.",
+    "caption": "The king lets Nina and Ryu into the treasury. It holds a Vitalizer, a Silver Tiara and a Moon Drop.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -72766,7 +72977,9 @@
       "locations"
     ],
     "subjects": [
-      "The treasury of Windia"
+      "The treasury of Windia",
+      "Nina",
+      "Ryu"
     ],
     "language": "english"
   },
@@ -72970,8 +73183,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2082/",
     "width": 512,
     "height": 448,
-    "alt": "The party in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.",
-    "caption": "The party in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.",
+    "alt": "ディース (Bleu), ボッシュ (Bow), ランド (Rand) and リュウ (Ryu) in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.",
+    "caption": "ディース (Bleu), ボッシュ (Bow), ランド (Rand) and リュウ (Ryu) in St. Eva Church. The chests hold the Gale Band, the ふうまのこう (ElemntAR), and 1000 Zenny.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -72982,7 +73195,11 @@
       "locations"
     ],
     "subjects": [
-      "Two chests in St. Eva Church"
+      "Two chests in St. Eva Church",
+      "ディース (Bleu)",
+      "ボッシュ (Bow)",
+      "ランド (Rand)",
+      "リュウ (Ryu)"
     ],
     "language": "english"
   },
@@ -73078,8 +73295,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2088/",
     "width": 512,
     "height": 448,
-    "alt": "The party in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).",
-    "caption": "The party in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).",
+    "alt": "ディース (Bleu), ボッシュ (Bow), リンプー (Katt) and リュウ (Ryu) in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).",
+    "caption": "ディース (Bleu), ボッシュ (Bow), リンプー (Katt) and リュウ (Ryu) in Infinity. The chest on the right holds the Light Brace, the ひかりのうでわ (ShinyBR).",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -73090,7 +73307,11 @@
       "locations"
     ],
     "subjects": [
-      "Chest with the Light Brace"
+      "Chest with the Light Brace",
+      "ディース (Bleu)",
+      "ボッシュ (Bow)",
+      "リンプー (Katt)",
+      "リュウ (Ryu)"
     ],
     "language": "english"
   },
@@ -73726,8 +73947,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2074/",
     "width": 512,
     "height": 448,
-    "alt": "The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.",
-    "caption": "The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.",
+    "alt": "The priest of the church in Colossea, コルセア (Coursair), gives リュウ (Ryu) and ランド (Rand) a present for their many donations.",
+    "caption": "The priest of the church in Colossea, コルセア (Coursair), gives リュウ (Ryu) and ランド (Rand) a present for their many donations.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -73737,7 +73958,9 @@
       "locations"
     ],
     "subjects": [
-      "Thanks for the donations"
+      "Thanks for the donations",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "english"
   },
@@ -73967,8 +74190,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
     "width": 512,
     "height": 448,
-    "alt": "The party visits one of the first residents of Township, who stands behind a counter.",
-    "caption": "The party visits one of the first residents of Township, who stands behind a counter.",
+    "alt": "Ryu, Jean, Katt and Nina visit one of the first residents of Township, who stands behind a counter.",
+    "caption": "Ryu, Jean, Katt and Nina visit one of the first residents of Township, who stands behind a counter.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -73978,7 +74201,11 @@
       "locations"
     ],
     "subjects": [
-      "Three residents"
+      "Three residents",
+      "Ryu",
+      "Jean",
+      "Katt",
+      "Nina"
     ],
     "language": "english"
   },
@@ -74058,8 +74285,8 @@
     "sourcePage": "https://www.shadedresolve.net/2026/08/breath-of-fire-iii-chapter-4-contests.html",
     "width": 1280,
     "height": 720,
-    "alt": "Peco faces the large tree while Ryu and Momo stand behind him; the dialogue names Yggdrasil.",
-    "caption": "Peco at the front of the party as the dialogue names Yggdrasil. Ryu and Momo stand behind him.",
+    "alt": "Peco walks in front of Ryu and Momo as the dialogue names Yggdrasil.",
+    "caption": "Peco walks in front of Ryu and Momo as the dialogue names Yggdrasil.",
     "version": "English-language guide capture; platform, region and executable revision unidentified",
     "credit": "Capcom (game imagery); KatanaSoul (guide author); Shaded Resolve / Blogger (publication and image host). Individual screenshot capturer not separately identified.",
     "topics": [
@@ -74214,8 +74441,8 @@
     "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html",
     "width": 1440,
     "height": 816,
-    "alt": "The Form menu lists Normal, Attack and Defense layouts beside the party portraits.",
-    "caption": "The Form menu lists Normal, Attack and Defense layouts beside the party portraits.",
+    "alt": "The Form menu lists Normal, Attack and Defense layouts beside the portraits of Rei, Teepo and Ryu.",
+    "caption": "The Form menu lists Normal, Attack and Defense layouts beside the portraits of Rei, Teepo and Ryu.",
     "version": "Guide image labeled ULES00193; executable revision unverified",
     "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -74428,8 +74655,8 @@
     "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-42.html",
     "width": 1440,
     "height": 816,
-    "alt": "Myria faces the party on a raised platform near the end of the story.",
-    "caption": "Myria faces the party on a raised platform near the end of the story.",
+    "alt": "Myria faces Momo, Ryu and Peco on a raised platform near the end of the story.",
+    "caption": "Myria faces Momo, Ryu and Peco on a raised platform near the end of the story.",
     "version": "Guide image labeled ULES00193; executable revision unverified",
     "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -74441,7 +74668,10 @@
       "combat"
     ],
     "subjects": [
-      "Myria"
+      "Myria",
+      "Momo",
+      "Ryu",
+      "Peco"
     ],
     "language": "english",
     "scene": "bof3-gameplay-01027"
@@ -74609,8 +74839,8 @@
     "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
     "width": 1440,
     "height": 816,
-    "alt": "A merchant greets the party inside one of the village rooms.",
-    "caption": "A merchant greets the party inside one of the village rooms.",
+    "alt": "A faerie who runs a shop greets Momo and Ryu in one of the village rooms and says that she has nothing but the best.",
+    "caption": "A faerie who runs a shop greets Momo and Ryu in one of the village rooms and says that she has nothing but the best.",
     "version": "Guide image labeled ULES00193; executable revision unverified",
     "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -74622,7 +74852,9 @@
     ],
     "subjects": [
       "Fairy Village",
-      "Merchant"
+      "Merchant",
+      "Ryu",
+      "Momo"
     ],
     "language": "english",
     "scene": "bof3-gameplay-01086"
@@ -74638,8 +74870,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11952839257.html",
     "width": 480,
     "height": 272,
-    "alt": "A faerie in the village room tells the party to sort its belongings and come back, because it is carrying too much.",
-    "caption": "A faerie in the village room tells the party to sort its belongings and come back, because it is carrying too much.",
+    "alt": "A faerie in the village room tells Momo, Ryu and Garr to sort their belongings and come back, because they are carrying too much.",
+    "caption": "A faerie in the village room tells Momo, Ryu and Garr to sort their belongings and come back, because they are carrying too much.",
     "version": "Japanese PSP version",
     "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記18_レベル上げとレアアイテム).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -74650,7 +74882,10 @@
       "settlements"
     ],
     "subjects": [
-      "Faerie Village"
+      "Faerie Village",
+      "Momo",
+      "Ryu",
+      "Garr"
     ],
     "language": "japanese",
     "scene": "bof3-gameplay-01086"
@@ -74779,8 +75014,8 @@
     "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html",
     "width": 1440,
     "height": 816,
-    "alt": "The party receives Demonsbane from a chest in Myria Station.",
-    "caption": "The party receives Demonsbane from a chest in Myria Station.",
+    "alt": "Momo, Rei and Ryu receive Demonsbane from a chest in Myria Station.",
+    "caption": "Momo, Rei and Ryu receive Demonsbane from a chest in Myria Station.",
     "version": "Guide image labeled ULES00193; executable revision unverified",
     "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -74793,7 +75028,10 @@
     ],
     "subjects": [
       "Demonsbane",
-      "Myria Station"
+      "Myria Station",
+      "Momo",
+      "Rei",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof3-gameplay-00935"
@@ -74926,8 +75164,8 @@
     "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-masters.html",
     "width": 1440,
     "height": 816,
-    "alt": "The party meets Mygas beside a stump in his woodland clearing.",
-    "caption": "The party meets Mygas beside a stump in his woodland clearing.",
+    "alt": "Teepo, Rei and Ryu meet Mygas beside a stump in his woodland clearing.",
+    "caption": "Teepo, Rei and Ryu meet Mygas beside a stump in his woodland clearing.",
     "version": "Guide image labeled ULES00193; executable revision unverified",
     "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -74939,7 +75177,10 @@
       "locations"
     ],
     "subjects": [
-      "Mygas"
+      "Mygas",
+      "Teepo",
+      "Rei",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof3-gameplay-00099"
@@ -75288,8 +75529,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 320,
     "height": 240,
-    "alt": "Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.",
-    "caption": "Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.",
+    "alt": "Ryu fights in dragon form beside Garr and Rei against Egg Gang. The move name Magic Ball is on screen.",
+    "caption": "Ryu fights in dragon form beside Garr and Rei against Egg Gang. The move name Magic Ball is on screen.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -75303,7 +75544,9 @@
     "subjects": [
       "Egg Gang",
       "Magic Ball",
-      "Ryu"
+      "Ryu",
+      "Rei",
+      "Garr"
     ],
     "language": "english",
     "scene": "bof3-rpgfan-dragon-egg-gang"
@@ -75784,8 +76027,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
     "width": 960,
     "height": 540,
-    "alt": "The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.",
-    "caption": "The party fights Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.",
+    "alt": "Nina, Momo and Ryu fight Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.",
+    "caption": "Nina, Momo and Ryu fight Gisshan, Charyb and Scylla among the lava at Mount Zublo. Ryu is in dragon form, and Nina has 0 HP.",
     "version": "English screenshot from an RPGFan gallery; version and region not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 13 of the Breath of Fire III playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -75800,7 +76043,10 @@
       "Gisshan",
       "Charyb",
       "Scylla",
-      "Mount Zublo"
+      "Mount Zublo",
+      "Nina",
+      "Momo",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof3-rpgfan-gisshan-charyb-scylla"
@@ -75816,8 +76062,8 @@
     "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/769/",
     "width": 639,
     "height": 399,
-    "alt": "The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.",
-    "caption": "The old man ギシャボルゴ threatens the party at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.",
+    "alt": "The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.",
+    "caption": "The old man ギシャボルゴ threatens モモ (Momo), リュウ (Ryu) and ペコロス (Peco) at the deepest part of ズブロ火山 (Mount Zublo), just before the battle. アービィー and ルーファス rise from the lava.",
     "version": "Japanese PlayStation version; photo of the screen",
     "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 10日目 「ズブロ火山の死闘」).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -75834,7 +76080,10 @@
       "アービィー",
       "ルーファス",
       "ズブロ火山",
-      "Mount Zublo"
+      "Mount Zublo",
+      "モモ (Momo)",
+      "リュウ (Ryu)",
+      "ペコロス (Peco)"
     ],
     "language": "japanese",
     "scene": "bof3-rpgfan-gisshan-charyb-scylla"
@@ -76137,8 +76386,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 540,
     "height": 405,
-    "alt": "Capcom titles this scene マクニール邸への侵入. The party stands near a man sitting beside a bed.",
-    "caption": "Capcom titles this scene マクニール邸への侵入. The party stands near a man sitting beside a bed.",
+    "alt": "Capcom titles this scene マクニール邸への侵入. レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) stand near a man sitting beside a bed.",
+    "caption": "Capcom titles this scene マクニール邸への侵入. レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) stand near a man sitting beside a bed.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -76149,7 +76398,10 @@
       "locations"
     ],
     "subjects": [
-      "マクニール邸"
+      "マクニール邸",
+      "レイ (Rei)",
+      "ティーポ (Teepo)",
+      "リュウ (Ryu)"
     ],
     "language": "japanese",
     "scene": "bof3-capcom-scene-mcneil-manor"
@@ -77012,8 +77264,8 @@
     "sourcePage": "https://dengekionline.com/elem/000/001/141/1141618/",
     "width": 700,
     "height": 525,
-    "alt": "バリオ (Balio) agrees to let the party enter the contest.",
-    "caption": "バリオ (Balio) agrees to let the party enter the contest.",
+    "alt": "バリオ (Balio) agrees to let ニーナ (Nina), リュウ (Ryu) and モモ (Momo) enter the contest.",
+    "caption": "バリオ (Balio) agrees to let ニーナ (Nina), リュウ (Ryu) and モモ (Momo) enter the contest.",
     "version": "Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated",
     "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -77027,7 +77279,10 @@
     "subjects": [
       "バリオ",
       "サント",
-      "闘都"
+      "闘都",
+      "ニーナ (Nina)",
+      "リュウ (Ryu)",
+      "モモ (Momo)"
     ],
     "language": "japanese",
     "scene": "bof3-memory-contest"
@@ -77043,8 +77298,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
     "width": 512,
     "height": 384,
-    "alt": "Balio talks to the party in the room with the cage.",
-    "caption": "Balio talks to the party in the room with the cage.",
+    "alt": "Balio talks to Momo and Ryu in the room with the cage.",
+    "caption": "Balio talks to Momo and Ryu in the room with the cage.",
     "version": "North American PlayStation version, SLUS-00422, named in the picture file",
     "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -77057,7 +77312,9 @@
     ],
     "subjects": [
       "Balio",
-      "Sunder"
+      "Sunder",
+      "Momo",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof3-memory-contest"
@@ -86011,8 +86268,8 @@
     "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/750/",
     "width": 639,
     "height": 414,
-    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. The party loses this fight.",
-    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. The party loses this fight.",
+    "alt": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. They lose this fight.",
+    "caption": "レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. They lose this fight.",
     "version": "Japanese PlayStation version; photo of the screen",
     "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -86027,7 +86284,10 @@
       "リュウ",
       "ティーポ",
       "サント",
-      "バリオ"
+      "バリオ",
+      "リュウ (Ryu)",
+      "レイ (Rei)",
+      "ティーポ (Teepo)"
     ],
     "language": "japanese",
     "scene": "bof3-journey-lost"
@@ -86043,8 +86303,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2006/",
     "width": 512,
     "height": 384,
-    "alt": "Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. The party loses this fight.",
-    "caption": "Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. The party loses this fight.",
+    "alt": "Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. They lose this fight.",
+    "caption": "Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. They lose this fight.",
     "version": "North American PlayStation version, SLUS-00422, named in the picture file",
     "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -86645,8 +86905,8 @@
     "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
     "width": 1200,
     "height": 675,
-    "alt": "After the brothers have gone, ニーナ (Nina) joins the party.",
-    "caption": "After the brothers have gone, ニーナ (Nina) joins the party.",
+    "alt": "After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu).",
+    "caption": "After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu).",
     "version": "Japanese PlayStation version",
     "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -86659,7 +86919,8 @@
     "subjects": [
       "ニーナ",
       "リュウ",
-      "Prison"
+      "Prison",
+      "リュウ (Ryu)"
     ],
     "language": "japanese",
     "scene": "bof3-journey-join"
@@ -89119,8 +89380,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2010/",
     "width": 512,
     "height": 384,
-    "alt": "Garr stands on the bridge, where he has dealt with the men behind the party.",
-    "caption": "Garr stands on the bridge, where he has dealt with the men behind the party.",
+    "alt": "Garr stands on the bridge, where he has dealt with the men behind Nina, Momo and Ryu.",
+    "caption": "Garr stands on the bridge, where he has dealt with the men behind Nina, Momo and Ryu.",
     "version": "North American PlayStation version, SLUS-00422, named in the picture file",
     "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -90676,8 +90937,8 @@
     "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/763/",
     "width": 640,
     "height": 413,
-    "alt": "The party gets the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.",
-    "caption": "The party gets the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.",
+    "alt": "モモ (Momo) and リュウ (Ryu) get the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.",
+    "caption": "モモ (Momo) and リュウ (Ryu) get the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.",
     "version": "Japanese PlayStation version; photo of the screen",
     "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 8日目 「人とねこと鳥とふなむし」).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -90692,7 +90953,9 @@
       "ベイト",
       "シャッド",
       "ニーナ",
-      "モモ"
+      "モモ",
+      "モモ (Momo)",
+      "リュウ (Ryu)"
     ],
     "language": "japanese",
     "scene": "bof3-journey-badge"
@@ -91574,8 +91837,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
     "width": 512,
     "height": 384,
-    "alt": "The party finds the Miracle Gene in Mt. Zublo.",
-    "caption": "The party finds the Miracle Gene in Mt. Zublo.",
+    "alt": "Momo, Ryu and Peco find the Miracle Gene in Mt. Zublo.",
+    "caption": "Momo, Ryu and Peco find the Miracle Gene in Mt. Zublo.",
     "version": "North American PlayStation version, SLUS-00422, named in the picture file",
     "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -91589,7 +91852,8 @@
       "Miracle",
       "Momo",
       "Peco",
-      "Mt. Zublo"
+      "Mt. Zublo",
+      "Ryu"
     ],
     "language": "english",
     "scene": "bof3-journey-wonder"
@@ -105509,8 +105773,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
     "width": 480,
     "height": 272,
-    "alt": "The party gets 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).",
-    "caption": "The party gets 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).",
+    "alt": "ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).",
+    "caption": "ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 2,850 zenny, two デスおじや (Belladonna) and ディアナのドレス (Diana'sDress).",
     "version": "Japanese PSP version",
     "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -105521,7 +105785,10 @@
       "items"
     ],
     "subjects": [
-      "ディアナのドレス (Diana'sDress) after the battle"
+      "ディアナのドレス (Diana'sDress) after the battle",
+      "ガーランド (Garr)",
+      "リュウ (Ryu)",
+      "モモ (Momo)"
     ],
     "language": "japanese"
   },
@@ -105536,8 +105803,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
     "width": 480,
     "height": 272,
-    "alt": "The party gets 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.",
-    "caption": "The party gets 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.",
+    "alt": "ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.",
+    "caption": "ガーランド (Garr), リュウ (Ryu) and モモ (Momo) get 1,215 zenny and ファントムドレス (PhantomDress), which makes the wearer undead.",
     "version": "Japanese PSP version",
     "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -105548,7 +105815,10 @@
       "items"
     ],
     "subjects": [
-      "ファントムドレス (PhantomDress) after the battle"
+      "ファントムドレス (PhantomDress) after the battle",
+      "ガーランド (Garr)",
+      "リュウ (Ryu)",
+      "モモ (Momo)"
     ],
     "language": "japanese"
   },
@@ -111968,8 +112238,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
     "width": 512,
     "height": 384,
-    "alt": "The party finds the hidden Speed Boots in Steel Grave.",
-    "caption": "The party finds the hidden Speed Boots in Steel Grave.",
+    "alt": "Rei and Ryu find the hidden Speed Boots in Steel Grave.",
+    "caption": "Rei and Ryu find the hidden Speed Boots in Steel Grave.",
     "version": "North American PlayStation version, SLUS-00422, named in the picture file",
     "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -111980,7 +112250,9 @@
       "locations"
     ],
     "subjects": [
-      "Speed Boots"
+      "Speed Boots",
+      "Rei",
+      "Ryu"
     ],
     "language": "english"
   },
@@ -113736,8 +114008,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
     "width": 640,
     "height": 480,
-    "alt": "In Marlok's house, Marlok tells the party that they are asking the wrong person.",
-    "caption": "In Marlok's house, Marlok tells the party that they are asking the wrong person.",
+    "alt": "In Marlok's house, Marlok tells Nina, Cray and Ryu that they are asking the wrong person.",
+    "caption": "In Marlok's house, Marlok tells Nina, Cray and Ryu that they are asking the wrong person.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114252,8 +114524,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 145,
     "height": 105,
-    "alt": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
-    "caption": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
+    "alt": "Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.",
+    "caption": "Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.",
     "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114265,7 +114537,9 @@
     ],
     "subjects": [
       "Combo",
-      "Rwolf"
+      "Rwolf",
+      "Ryu",
+      "Nina"
     ],
     "language": "japanese",
     "scene": "bof4-rpgfan-master-combo-goal"
@@ -114281,8 +114555,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
     "width": 640,
     "height": 480,
-    "alt": "Rwolf, a master, talks to the party at Kurok.",
-    "caption": "Rwolf, a master, talks to the party at Kurok.",
+    "alt": "Rwolf, a master, talks to Ryu and Nina at Kurok.",
+    "caption": "Rwolf, a master, talks to Ryu and Nina at Kurok.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114294,7 +114568,9 @@
     ],
     "subjects": [
       "Rwolf",
-      "Kurok"
+      "Kurok",
+      "Ryu",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof4-rpgfan-master-combo-goal"
@@ -114340,8 +114616,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2018/",
     "width": 640,
     "height": 480,
-    "alt": "Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.",
-    "caption": "Una blames the party because Kahn has gone. This is the same house as in the Japanese picture.",
+    "alt": "Una blames Nina, Ryu and Scias because Kahn has gone. This is the same house as in the Japanese picture.",
+    "caption": "Una blames Nina, Ryu and Scias because Kahn has gone. This is the same house as in the Japanese picture.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114353,7 +114629,10 @@
     ],
     "subjects": [
       "Una",
-      "Kahn"
+      "Kahn",
+      "Nina",
+      "Ryu",
+      "Scias"
     ],
     "language": "english",
     "scene": "bof4-rpgfan-una-lesson"
@@ -114578,8 +114857,8 @@
     "sourcePage": "https://www.4gamer.net/games/227/G022777/20150831057/",
     "width": 540,
     "height": 405,
-    "alt": "Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.",
-    "caption": "Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.",
+    "alt": "Capcom titles this scene セネスタの町で情報収集. ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) listen to マーロック, whose portrait is beside the text.",
+    "caption": "Capcom titles this scene セネスタの町で情報収集. ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) listen to マーロック, whose portrait is beside the text.",
     "version": "Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified",
     "credit": "Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -114591,7 +114870,10 @@
     ],
     "subjects": [
       "マーロック",
-      "セネスタ"
+      "セネスタ",
+      "ニーナ (Nina)",
+      "クレイ (Cray)",
+      "リュウ (Ryu)"
     ],
     "language": "japanese",
     "scene": "bof4-capcom-scene-senesta"
@@ -116097,8 +116379,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
     "width": 640,
     "height": 480,
-    "alt": "Yuna finds the party and says that he cannot have this.",
-    "caption": "Yuna finds the party and says that he cannot have this.",
+    "alt": "Yuna finds Ryu, Cray and Nina and says that he cannot have this.",
+    "caption": "Yuna finds Ryu, Cray and Nina and says that he cannot have this.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -116109,7 +116391,10 @@
       "story"
     ],
     "subjects": [
-      "Yuna"
+      "Yuna",
+      "Ryu",
+      "Cray",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof4-memory-yuna"
@@ -116125,8 +116410,8 @@
     "sourcePage": "https://dengekionline.com/elem/000/001/130/1130105/",
     "width": 700,
     "height": 525,
-    "alt": "サイアス (Scias) asks where the party is going and says he will come along.",
-    "caption": "サイアス (Scias) asks where the party is going and says he will come along.",
+    "alt": "サイアス (Scias) asks where ニーナ (Nina), リュウ (Ryu) and マスター (Ershin) are going and says he will come along.",
+    "caption": "サイアス (Scias) asks where ニーナ (Nina), リュウ (Ryu) and マスター (Ershin) are going and says he will come along.",
     "version": "Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated",
     "credit": "Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -116137,7 +116422,10 @@
       "story"
     ],
     "subjects": [
-      "サイアス"
+      "サイアス",
+      "ニーナ (Nina)",
+      "リュウ (Ryu)",
+      "マスター (Ershin)"
     ],
     "language": "japanese",
     "scene": "bof4-memory-scias"
@@ -116153,8 +116441,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2016/",
     "width": 640,
     "height": 480,
-    "alt": "Scias asks where the party is going and says he will come along.",
-    "caption": "Scias asks where the party is going and says he will come along.",
+    "alt": "Scias asks where Nina, Ryu and Ershin are going and says he will come along.",
+    "caption": "Scias asks where Nina, Ryu and Ershin are going and says he will come along.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -116165,7 +116453,10 @@
       "story"
     ],
     "subjects": [
-      "Scias"
+      "Scias",
+      "Nina",
+      "Ryu",
+      "Ershin"
     ],
     "language": "english",
     "scene": "bof4-memory-scias"
@@ -117259,8 +117550,8 @@
     "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
     "width": 145,
     "height": 105,
-    "alt": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
-    "caption": "Rwolf, a master, tells the party to aim for a combo of five hits or more next.",
+    "alt": "Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.",
+    "caption": "Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.",
     "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
     "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -117272,7 +117563,9 @@
     ],
     "subjects": [
       "Combo",
-      "Rwolf"
+      "Rwolf",
+      "Ryu",
+      "Nina"
     ],
     "language": "japanese",
     "scene": "bof4-play-rwolf"
@@ -117383,8 +117676,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/",
     "width": 640,
     "height": 480,
-    "alt": "Njomo, a faerie, offers to teach faerie magic to the party in her house.",
-    "caption": "Njomo, a faerie, offers to teach faerie magic to the party in her house.",
+    "alt": "Njomo, a faerie, offers to teach faerie magic to Cray, Ryu and Nina in her house.",
+    "caption": "Njomo, a faerie, offers to teach faerie magic to Cray, Ryu and Nina in her house.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -117682,8 +117975,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2033/",
     "width": 640,
     "height": 480,
-    "alt": "A child at the orphanage in Synesta has traded the Tin Ball to the party.",
-    "caption": "A child at the orphanage in Synesta has traded the Tin Ball to the party.",
+    "alt": "A child at the orphanage in Synesta has traded the Tin Ball to Nina, Ryu and Ursula.",
+    "caption": "A child at the orphanage in Synesta has traded the Tin Ball to Nina, Ryu and Ursula.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -119884,8 +120177,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
     "width": 640,
     "height": 480,
-    "alt": "The wounded General Rhun talks to Ursula and the party in the ruins of Chedo.",
-    "caption": "The wounded General Rhun talks to Ursula and the party in the ruins of Chedo.",
+    "alt": "The wounded General Rhun talks to Ursula, Ryu, Nina, Ershin, Scias and Cray in the ruins of Chedo.",
+    "caption": "The wounded General Rhun talks to Ursula, Ryu, Nina, Ershin, Scias and Cray in the ruins of Chedo.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -119900,7 +120193,10 @@
       "Ursula",
       "Ryu",
       "Nina",
-      "Chedo"
+      "Chedo",
+      "Cray",
+      "Scias",
+      "Ershin"
     ],
     "language": "english",
     "scene": "bof4-journey-rhun"
@@ -119947,8 +120243,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
     "width": 640,
     "height": 480,
-    "alt": "Ursula shows the party the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.",
-    "caption": "Ursula shows the party the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.",
+    "alt": "Ursula shows the others the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.",
+    "caption": "Ursula shows the others the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -124553,8 +124849,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2012/",
     "width": 640,
     "height": 480,
-    "alt": "A beast smells the apple on the tree stump in the woods near Kyria, while the party hides behind a tree.",
-    "caption": "A beast smells the apple on the tree stump in the woods near Kyria, while the party hides behind a tree.",
+    "alt": "A beast smells the apple on the tree stump in the woods near Kyria, while Nina and Ershin hide behind a tree.",
+    "caption": "A beast smells the apple on the tree stump in the woods near Kyria, while Nina and Ershin hide behind a tree.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -124567,7 +124863,8 @@
     "subjects": [
       "Apple",
       "Kyria",
-      "Ershin"
+      "Ershin",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof4-journey-apple"
@@ -124583,8 +124880,8 @@
     "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-7.html",
     "width": 800,
     "height": 600,
-    "alt": "クレイ (Cray) looks at セネスタ (Synesta) after the party has climbed out of the well.",
-    "caption": "クレイ (Cray) looks at セネスタ (Synesta) after the party has climbed out of the well.",
+    "alt": "クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu).",
+    "caption": "クレイ (Cray) looks at セネスタ (Synesta) after he has climbed out of the well with ニーナ (Nina) and リュウ (Ryu).",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -124596,7 +124893,10 @@
     ],
     "subjects": [
       "セネスタ",
-      "クレイ"
+      "クレイ",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "クレイ (Cray)"
     ],
     "language": "japanese",
     "scene": "bof4-journey-synesta"
@@ -124612,8 +124912,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2013/",
     "width": 640,
     "height": 480,
-    "alt": "Cray looks at Synesta after the party has climbed out of the well.",
-    "caption": "Cray looks at Synesta after the party has climbed out of the well.",
+    "alt": "Cray looks at Synesta after he has climbed out of the well with Nina and Ryu.",
+    "caption": "Cray looks at Synesta after he has climbed out of the well with Nina and Ryu.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -124625,7 +124925,9 @@
     ],
     "subjects": [
       "Synesta",
-      "Cray"
+      "Cray",
+      "Ryu",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof4-journey-synesta"
@@ -124705,8 +125007,8 @@
     "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-7.html",
     "width": 800,
     "height": 600,
-    "alt": "マーロック (Marlok) praises the party for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).",
-    "caption": "マーロック (Marlok) praises the party for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).",
+    "alt": "マーロック (Marlok) praises ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).",
+    "caption": "マーロック (Marlok) praises ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) for beating カーン (Kahn), who sits beside the door in セネスタ (Synesta).",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 7).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -124719,7 +125021,10 @@
     "subjects": [
       "マーロック",
       "カーン",
-      "セネスタ"
+      "セネスタ",
+      "ニーナ (Nina)",
+      "リュウ (Ryu)",
+      "クレイ (Cray)"
     ],
     "language": "japanese",
     "scene": "bof4-journey-marlok"
@@ -124735,8 +125040,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2014/",
     "width": 640,
     "height": 480,
-    "alt": "Marlok praises the party for beating Kahn, who sits beside the door in Synesta.",
-    "caption": "Marlok praises the party for beating Kahn, who sits beside the door in Synesta.",
+    "alt": "Marlok praises Cray, Ryu and Nina for beating Kahn, who sits beside the door in Synesta.",
+    "caption": "Marlok praises Cray, Ryu and Nina for beating Kahn, who sits beside the door in Synesta.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -124749,7 +125054,10 @@
     "subjects": [
       "Marlok",
       "Kahn",
-      "Synesta"
+      "Synesta",
+      "Cray",
+      "Ryu",
+      "Nina"
     ],
     "language": "english",
     "scene": "bof4-journey-marlok"
@@ -127311,8 +127619,8 @@
     "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-15.html",
     "width": 640,
     "height": 480,
-    "alt": "The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.",
-    "caption": "The armor has come after the party and asks where they are going without マスター. リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) turn around.",
+    "alt": "The armor has come after リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) and asks where they are going without マスター. The three turn around.",
+    "caption": "The armor has come after リュウ (Ryu), クレイ (Cray) and ニーナ (Nina) and asks where they are going without マスター. The three turn around.",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 15).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -127325,7 +127633,10 @@
     "subjects": [
       "マスター",
       "リュウ",
-      "ニーナ"
+      "ニーナ",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "クレイ (Cray)"
     ],
     "language": "japanese",
     "scene": "bof4-journey-armor-follows"
@@ -127341,8 +127652,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2026/",
     "width": 640,
     "height": 480,
-    "alt": "The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.",
-    "caption": "The armor has come after the party and calls itself Ershin. Ryu, Cray and Nina turn around.",
+    "alt": "The armor has come after Ryu, Cray and Nina and calls itself Ershin. The three turn around.",
+    "caption": "The armor has come after Ryu, Cray and Nina and calls itself Ershin. The three turn around.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -127355,7 +127666,8 @@
     "subjects": [
       "Ershin",
       "Ryu",
-      "Nina"
+      "Nina",
+      "Cray"
     ],
     "language": "english",
     "scene": "bof4-journey-armor-follows"
@@ -128012,8 +128324,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2032/",
     "width": 640,
     "height": 480,
-    "alt": "Marlok says that the party has found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.",
-    "caption": "Marlok says that the party has found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.",
+    "alt": "Marlok says that Ryu and the others have found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.",
+    "caption": "Marlok says that Ryu and the others have found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -129797,8 +130109,8 @@
     "sourcePage": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
     "width": 640,
     "height": 480,
-    "alt": "Ryu attacks while the command list shows AP costs and a combo bonus beneath the party HUD.",
-    "caption": "The command list displays AP costs while the party HUD remains visible. The publication image uses 999 statistics; these do not establish normal values or caps.",
+    "alt": "The list of attacks shows what each one costs in AP. Above are the HP and AP of リュウ (Ryu), ニーナ (Nina) and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.",
+    "caption": "The list of attacks shows what each one costs in AP. Above are the HP and AP of リュウ (Ryu), ニーナ (Nina) and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.",
     "version": "Japanese promotional image published February 17, 2016; capture build unidentified",
     "credit": "Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -129810,7 +130122,10 @@
     ],
     "subjects": [
       "Ryu",
-      "AP command list"
+      "AP command list",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "リン (Lin)"
     ],
     "language": "japanese",
     "scene": "bof5-ap-command-list"
@@ -129885,8 +130200,8 @@
     "sourcePage": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
     "width": 640,
     "height": 480,
-    "alt": "Nina casts lightning while the party HP/AP bars and the D-Counter remain at the top of the screen.",
-    "caption": "The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.",
+    "alt": "ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.",
+    "caption": "ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.",
     "version": "Japanese promotional image published February 17, 2016; capture build unidentified",
     "credit": "Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -129899,7 +130214,10 @@
     "subjects": [
       "Nina",
       "D-Counter",
-      "Magic"
+      "Magic",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "リン (Lin)"
     ],
     "language": "japanese",
     "scene": "bof5-battle-hud"
@@ -129915,8 +130233,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/",
     "width": 696,
     "height": 524,
-    "alt": "Nina casts Jolt below the HP and AP displays of the party.",
-    "caption": "Nina casts Jolt below the HP and AP displays of the party.",
+    "alt": "Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.",
+    "caption": "Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -129928,7 +130246,9 @@
     ],
     "subjects": [
       "Nina",
-      "Jolt"
+      "Jolt",
+      "Ryu",
+      "Lin"
     ],
     "language": "english",
     "scene": "bof5-battle-hud"
@@ -130461,8 +130781,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/",
     "width": 696,
     "height": 524,
-    "alt": "The English message shows that one Dynamite was picked up. Bosch is leading the party.",
-    "caption": "The English message shows that one Dynamite was picked up. Bosch is leading the party.",
+    "alt": "The English message shows that one Dynamite was picked up. Bosch walks in front.",
+    "caption": "The English message shows that one Dynamite was picked up. Bosch walks in front.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -130779,8 +131099,8 @@
     "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
     "width": 696,
     "height": 524,
-    "alt": "Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.",
-    "caption": "Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.",
+    "alt": "Ryu throws Fresh Meat in front of a Duke. The genic forgets Ryu and goes for the meat.",
+    "caption": "Ryu throws Fresh Meat in front of a Duke. The genic forgets Ryu and goes for the meat.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -131800,8 +132120,8 @@
     "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
     "width": 696,
     "height": 524,
-    "alt": "A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.",
-    "caption": "A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.",
+    "alt": "A Death Cow pushes Bosch and Ryu back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.",
+    "caption": "A Death Cow pushes Bosch and Ryu back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -131815,7 +132135,9 @@
     "subjects": [
       "Death Cow",
       "Push",
-      "Steal"
+      "Steal",
+      "Bosch",
+      "Ryu"
     ],
     "language": "english"
   },
@@ -137265,8 +137587,8 @@
     "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-11.html",
     "width": 512,
     "height": 448,
-    "alt": "ジェズイット (Jezuit) has watched the party from the stairs and talks about the Dragon and those who travel with him.",
-    "caption": "ジェズイット (Jezuit) has watched the party from the stairs and talks about the Dragon and those who travel with him.",
+    "alt": "ジェズイット (Jezuit) has watched リュウ (Ryu), ニーナ (Nina) and リン (Lin) from the stairs and talks about the Dragon and those who travel with him.",
+    "caption": "ジェズイット (Jezuit) has watched リュウ (Ryu), ニーナ (Nina) and リン (Lin) from the stairs and talks about the Dragon and those who travel with him.",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -137277,7 +137599,10 @@
       "characters"
     ],
     "subjects": [
-      "ジェズイット"
+      "ジェズイット",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "リン (Lin)"
     ],
     "language": "japanese",
     "scene": "bof5-journey-jezuit-watches"
@@ -137293,8 +137618,8 @@
     "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/",
     "width": 696,
     "height": 524,
-    "alt": "Jezuit sits at the foot of the stairs and has watched the party pass.",
-    "caption": "Jezuit sits at the foot of the stairs and has watched the party pass.",
+    "alt": "Jezuit sits at the foot of the stairs and has watched Ryu, Nina and Lin pass.",
+    "caption": "Jezuit sits at the foot of the stairs and has watched Ryu, Nina and Lin pass.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -137305,7 +137630,10 @@
       "characters"
     ],
     "subjects": [
-      "Jezuit"
+      "Jezuit",
+      "Ryu",
+      "Nina",
+      "Lin"
     ],
     "language": "english",
     "scene": "bof5-journey-jezuit-watches"
@@ -138307,8 +138635,8 @@
     "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-14.html",
     "width": 512,
     "height": 448,
-    "alt": "ジェズイット (Jezuit) tells the party his name beside a pool table in 中央省庁区 (Centre).",
-    "caption": "ジェズイット (Jezuit) tells the party his name beside a pool table in 中央省庁区 (Centre).",
+    "alt": "ジェズイット (Jezuit) tells リュウ (Ryu), ニーナ (Nina) and リン (Lin) his name beside a pool table in 中央省庁区 (Centre).",
+    "caption": "ジェズイット (Jezuit) tells リュウ (Ryu), ニーナ (Nina) and リン (Lin) his name beside a pool table in 中央省庁区 (Centre).",
     "version": "Japanese version; release not stated",
     "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -138320,7 +138648,10 @@
     ],
     "subjects": [
       "ジェズイット",
-      "中央省庁区"
+      "中央省庁区",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "リン (Lin)"
     ],
     "language": "japanese",
     "scene": "bof5-journey-jezuit-name"
@@ -148778,8 +149109,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
     "width": 640,
     "height": 480,
-    "alt": "Faeries heal the party with みんなげんき (FaerieBreath).",
-    "caption": "Faeries heal the party with みんなげんき (FaerieBreath).",
+    "alt": "Faeries heal サイアス (Scias), ニーナ (Nina), クレイ (Cray), リュウ (Ryu), アースラ (Ursula) and マスター (Ershin) with みんなげんき (FaerieBreath).",
+    "caption": "Faeries heal サイアス (Scias), ニーナ (Nina), クレイ (Cray), リュウ (Ryu), アースラ (Ursula) and マスター (Ershin) with みんなげんき (FaerieBreath).",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -148790,7 +149121,13 @@
     ],
     "subjects": [
       "FaerieBreath",
-      "Faeries"
+      "Faeries",
+      "サイアス (Scias)",
+      "ニーナ (Nina)",
+      "クレイ (Cray)",
+      "リュウ (Ryu)",
+      "アースラ (Ursula)",
+      "マスター (Ershin)"
     ],
     "language": "english"
   },
@@ -150365,8 +150702,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2022/",
     "width": 512,
     "height": 448,
-    "alt": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
-    "caption": "The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "alt": "リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
+    "caption": "リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -150377,7 +150714,11 @@
       "locations"
     ],
     "subjects": [
-      "Chest with the Panacea"
+      "Chest with the Panacea",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "ステン (Sten)",
+      "ニーナ (Nina)"
     ],
     "language": "english"
   },
@@ -150395,8 +150736,8 @@
     "sourcePage": "https://eriomura.com/blog/5450",
     "width": 435,
     "height": 323,
-    "alt": "ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.",
-    "caption": "ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them the party can breathe under water.",
+    "alt": "ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them リュウ (Ryu), ランド (Rand) and リンプー (Katt) can breathe under water.",
+    "caption": "ペタペ, the sister of タペタ (Jean), explains the つけえら (Gills). With them リュウ (Ryu), ランド (Rand) and リンプー (Katt) can breathe under water.",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話).",
     "topics": [
@@ -150404,7 +150745,10 @@
       "characters"
     ],
     "subjects": [
-      "つけえら"
+      "つけえら",
+      "リュウ (Ryu)",
+      "ランド (Rand)",
+      "リンプー (Katt)"
     ],
     "language": "japanese"
   },
@@ -150422,8 +150766,8 @@
     "sourcePage": "https://eriomura.com/blog/5455",
     "width": 435,
     "height": 323,
-    "alt": "タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).",
-    "caption": "タペタ (Jean) tells the party in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).",
+    "alt": "タペタ (Jean) tells リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).",
+    "caption": "タペタ (Jean) tells リュウ (Ryu), ニーナ (Nina), リンプー (Katt) and ランド (Rand) in his cell that he gave the 王家のゆびわ (Royal R.) to the witch ニムフ (Nimufu).",
     "version": "Japanese version on Nintendo Switch Online",
     "credit": "Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話).",
     "topics": [
@@ -150431,7 +150775,11 @@
       "characters"
     ],
     "subjects": [
-      "おうけのゆびわ"
+      "おうけのゆびわ",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "リンプー (Katt)",
+      "ランド (Rand)"
     ],
     "language": "japanese"
   },
@@ -150446,8 +150794,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2044/",
     "width": 512,
     "height": 448,
-    "alt": "The old man gives the Whale Bell to the party in his cave.",
-    "caption": "The old man gives the Whale Bell to the party in his cave.",
+    "alt": "The old man gives the Whale Bell to Ryu and Katt in his cave.",
+    "caption": "The old man gives the Whale Bell to Ryu and Katt in his cave.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -150460,7 +150808,8 @@
     "subjects": [
       "Malliol",
       "Ryu",
-      "Grandpa"
+      "Grandpa",
+      "Katt"
     ],
     "language": "english"
   },
@@ -151440,8 +151789,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11937549200.html",
     "width": 360,
     "height": 240,
-    "alt": "The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).",
-    "caption": "The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).",
+    "alt": "The 魔のシャーマン shyly thanks リュウ (Ryu) and ランド (Rand), who found her in the hill behind ゲイト村 (Gate).",
+    "caption": "The 魔のシャーマン shyly thanks リュウ (Ryu) and ランド (Rand), who found her in the hill behind ゲイト村 (Gate).",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記15_ノーマルエンディング).",
     "topics": [
@@ -151450,7 +151799,9 @@
     ],
     "subjects": [
       "リュウ",
-      "シャーマン"
+      "シャーマン",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
     ],
     "language": "japanese"
   },
@@ -153324,8 +153675,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11935032983.html",
     "width": 360,
     "height": 240,
-    "alt": "The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.",
-    "caption": "The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.",
+    "alt": "The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu), アスパー (Spar) and ステン (Sten) for their help. ステン has joined with shamans, so his hair is fire.",
+    "caption": "The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu), アスパー (Spar) and ステン (Sten) for their help. ステン has joined with shamans, so his hair is fire.",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記12_しろいーつばさー).",
     "topics": [
@@ -153334,7 +153685,10 @@
     ],
     "subjects": [
       "リュウ",
-      "ナマンダ寺院"
+      "ナマンダ寺院",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "アスパー (Spar)"
     ],
     "language": "japanese"
   },
@@ -153380,8 +153734,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11929812931.html",
     "width": 360,
     "height": 240,
-    "alt": "The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).",
-    "caption": "The party at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).",
+    "alt": "リュウ (Ryu), ステン (Sten) and ランド (Rand) at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).",
+    "caption": "リュウ (Ryu), ステン (Sten) and ランド (Rand) at the fishing spot near 山猫亭 (the Wildcat restaurant), beside a waterfall. pu2014 fishes for マニーロ here before the 魔女の塔 (Witch's Tower).",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記05_魔女の呪いを解いた).",
     "topics": [
@@ -153389,7 +153743,10 @@
       "locations"
     ],
     "subjects": [
-      "マニーロ"
+      "マニーロ",
+      "リュウ (Ryu)",
+      "ステン (Sten)",
+      "ランド (Rand)"
     ],
     "language": "japanese"
   },
@@ -153458,8 +153815,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/cooking/",
     "width": 1076,
     "height": 992,
-    "alt": "The kitchen in TownShip. The wife of the carpenter cooks for the party.",
-    "caption": "The kitchen in TownShip. The wife of the carpenter cooks for the party.",
+    "alt": "The kitchen in TownShip. The wife of the carpenter cooks for Ryu, Katt, Spar and Nina.",
+    "caption": "The kitchen in TownShip. The wife of the carpenter cooks for Ryu, Katt, Spar and Nina.",
     "version": "English Super NES version, as the guide states; revision not stated",
     "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -153473,7 +153830,8 @@
       "Ryu",
       "Katt",
       "Nina",
-      "TownShip"
+      "TownShip",
+      "Spar"
     ],
     "language": "english"
   },
@@ -153689,8 +154047,8 @@
     "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
     "width": 360,
     "height": 240,
-    "alt": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
-    "caption": "The party on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "alt": "リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
+    "caption": "リュウ (Ryu), リンプー (Katt), タペタ (Jean) and ボッシュ (Bow) on the world map, near the cave of ディース (Bleu) at the southeastern tip of the continent of 共同体 (TownShip).",
     "version": "Japanese Game Boy Advance version",
     "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
     "topics": [
@@ -153698,7 +154056,11 @@
       "characters"
     ],
     "subjects": [
-      "ディース"
+      "ディース",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "タペタ (Jean)",
+      "ボッシュ (Bow)"
     ],
     "language": "japanese",
     "scene": "bof2-pu2014-92182-02-in-22344"
@@ -153714,8 +154076,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/bleu/",
     "width": 1134,
     "height": 984,
-    "alt": "Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.",
-    "caption": "Ryu and the party on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.",
+    "alt": "Ryu, Spar, Bow and Jean on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.",
+    "caption": "Ryu, Spar, Bow and Jean on the coast east of the mountains, close to the mark in the desert that leads to the cave of Bleu.",
     "version": "English Super NES version, as the guide states; revision not stated",
     "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -153727,7 +154089,10 @@
     ],
     "subjects": [
       "Bleu",
-      "Ryu"
+      "Ryu",
+      "Bow",
+      "Jean",
+      "Spar"
     ],
     "language": "english",
     "scene": "bof2-pu2014-92182-02-in-22344"
@@ -153916,8 +154281,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/shamans/",
     "width": 1119,
     "height": 987,
-    "alt": "Spoor, the Wind Shaman, is surprised to see the party.",
-    "caption": "Spoor, the Wind Shaman, is surprised to see the party.",
+    "alt": "Spoor, the Wind Shaman, is surprised to see Ryu, Spar, Bow and Jean.",
+    "caption": "Spoor, the Wind Shaman, is surprised to see Ryu, Spar, Bow and Jean.",
     "version": "English Super NES version, as the guide states; revision not stated",
     "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -153929,7 +154294,10 @@
     ],
     "subjects": [
       "Spoor",
-      "Ryu"
+      "Ryu",
+      "Spar",
+      "Bow",
+      "Jean"
     ],
     "language": "english",
     "scene": "bof2-journey-spoona-in-22339"
@@ -154061,8 +154429,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2025/01/12/175717",
     "width": 1024,
     "height": 768,
-    "alt": "セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.",
-    "caption": "セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.",
+    "alt": "セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).",
+    "caption": "セイニィ (Seny), the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -156013,8 +156381,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/",
     "width": 1122,
     "height": 981,
-    "alt": "Ryu and the party speak to one of the villagers in the dry well of Capitan.",
-    "caption": "Ryu and the party speak to one of the villagers in the dry well of Capitan.",
+    "alt": "Ryu, Katt, Sten and Nina speak to one of the villagers in the dry well of Capitan.",
+    "caption": "Ryu, Katt, Sten and Nina speak to one of the villagers in the dry well of Capitan.",
     "version": "English Super NES version, as the guide states; revision not stated",
     "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -156044,8 +156412,8 @@
     "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/28/174732",
     "width": 1024,
     "height": 768,
-    "alt": "A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.",
-    "caption": "A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.",
+    "alt": "A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.",
+    "caption": "A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.",
     "version": "Japanese Game Boy Advance version; photo of the screen",
     "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -156061,7 +156429,11 @@
       "リンプー",
       "ステン",
       "ニーナ",
-      "カペタン村"
+      "カペタン村",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ステン (Sten)",
+      "ニーナ (Nina)"
     ],
     "language": "japanese",
     "scene": "bof2-kiroe-boss-chiroru-in-22373"
@@ -156429,8 +156801,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/",
     "width": 739,
     "height": 648,
-    "alt": "An old man in the Memory Tower offers to lead the party for 100 coins.",
-    "caption": "An old man in the Memory Tower offers to lead the party for 100 coins.",
+    "alt": "An old man in the Memory Tower offers to lead Jean, Sten, Ryu and Spar for 100 coins.",
+    "caption": "An old man in the Memory Tower offers to lead Jean, Sten, Ryu and Spar for 100 coins.",
     "version": "English Super NES version, as the guide states; revision not stated",
     "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -156444,7 +156816,8 @@
       "Ryu",
       "Spar",
       "Jean",
-      "Memory Tower"
+      "Memory Tower",
+      "Sten"
     ],
     "language": "english"
   },
@@ -156749,8 +157122,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/",
     "width": 1138,
     "height": 985,
-    "alt": "House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.",
-    "caption": "House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.",
+    "alt": "House 3: Azusa in the cave of Mt. Fubi. He takes Ryu, Spar, Bow and Jean to a hunting ground.",
+    "caption": "House 3: Azusa in the cave of Mt. Fubi. He takes Ryu, Spar, Bow and Jean to a hunting ground.",
     "version": "English Super NES version, as the guide states; revision not stated",
     "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire II guide).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -156763,7 +157136,10 @@
     "subjects": [
       "Azusa",
       "Ryu",
-      "Mt. Fubi"
+      "Mt. Fubi",
+      "Spar",
+      "Bow",
+      "Jean"
     ],
     "language": "english"
   },
@@ -158330,8 +158706,8 @@
     "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
     "width": 800,
     "height": 600,
-    "alt": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).",
-    "caption": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).",
+    "alt": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).",
+    "caption": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).",
     "version": "Japanese version; photo of the screen",
     "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -158342,7 +158718,9 @@
     ],
     "subjects": [
       "グミオウ",
-      "グミナース"
+      "グミナース",
+      "リュウ (Ryu)",
+      "クレイ (Cray)"
     ],
     "language": "japanese"
   },
@@ -158666,8 +159044,8 @@
     "sourcePage": "https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter1/",
     "width": 741,
     "height": 647,
-    "alt": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
-    "caption": "Sten stretches between posts to carry the party across the gap on the world map, southeast of Windia.",
+    "alt": "Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.",
+    "caption": "Sten stretches between posts so that Nina, Katt and Ryu can cross the gap on the world map, southeast of Windia.",
     "version": "SNES guide image; exact region and revision unverified",
     "credit": "Capcom: game imagery. Almar's Guides: original guide publication; individual capture author/full personal name not separately identified. Place identified by matching the VGMaps map: World (Start).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -158681,7 +159059,10 @@
     "subjects": [
       "Sten",
       "Gap crossing",
-      "Windia"
+      "Windia",
+      "Ryu",
+      "Nina",
+      "Katt"
     ],
     "language": "english"
   },
@@ -158696,8 +159077,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2035/",
     "width": 512,
     "height": 448,
-    "alt": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
-    "caption": "Heckler in HomeTown asks the party if he can open a weapon shop in TownShip.",
+    "alt": "Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.",
+    "caption": "Heckler in HomeTown asks Ryu, Jean, Katt and Nina if he can open a weapon shop in TownShip.",
     "version": "English fan translation, shown in a playthrough; not the official English text",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -158710,7 +159091,10 @@
       "Heckler",
       "HomeTown",
       "TownShip",
-      "Jean"
+      "Jean",
+      "Ryu",
+      "Katt",
+      "Nina"
     ],
     "language": "english"
   },
@@ -160291,8 +160675,8 @@
     "sourcePage": "https://blog.ja.playstation.com/2016/02/17/20160217-bof/",
     "width": 640,
     "height": 480,
-    "alt": "The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.",
-    "caption": "The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.",
+    "alt": "ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.",
+    "caption": "ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.",
     "version": "Japanese promotional image published February 17, 2016; capture build unidentified",
     "credit": "Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -160305,7 +160689,10 @@
     "subjects": [
       "Nina",
       "D-Counter",
-      "Magic"
+      "Magic",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)",
+      "リン (Lin)"
     ],
     "language": "japanese",
     "scene": "bof5-making-counter"
@@ -160321,8 +160708,8 @@
     "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/",
     "width": 696,
     "height": 524,
-    "alt": "Nina casts Jolt below the HP and AP displays of the party.",
-    "caption": "Nina casts Jolt below the HP and AP displays of the party.",
+    "alt": "Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.",
+    "caption": "Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.",
     "version": "English screenshot from a playthrough; region and revision not stated",
     "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -160334,7 +160721,9 @@
     ],
     "subjects": [
       "Nina",
-      "Jolt"
+      "Jolt",
+      "Ryu",
+      "Lin"
     ],
     "language": "english",
     "scene": "bof5-making-counter"

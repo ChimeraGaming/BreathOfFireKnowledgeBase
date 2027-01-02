@@ -99,9 +99,9 @@ The duel can be avoided with the answers to his two questions. Whoever fights al
 The believers are taken to エブライ (Evrai) from this church, which the fan translation calls Rhode Chapel.
 
 <!-- illustration:bof2-journey-saynie-japanese -->
-![セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg)
+![セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163207.jpg)
 
-*セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with the party.*
+*セイニィ, the holy shaman, waits in a hidden room under バンドオ教会 (Bando) and agrees to join with リュウ (Ryu) and タペタ (Jean).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
 <!-- /illustration:bof2-journey-saynie-japanese -->
@@ -131,17 +131,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-lockedup -->
 
 <!-- illustration:bof2-journey-minions-japanese -->
-![マンソン thanks the party for giving death to those he sent against it.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163148.jpg)
+![マンソン thanks リュウ (Ryu) and ランド (Rand) for giving death to those he sent against them.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163148.jpg)
 
-*マンソン thanks the party for giving death to those he sent against it.*
+*マンソン thanks リュウ (Ryu) and ランド (Rand) for giving death to those he sent against them.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
 <!-- /illustration:bof2-journey-minions-japanese -->
 
 <!-- illustration:bof2-journey-minions -->
-![Manson tells the party to go on killing his minions.](https://lparchive.org/Breath-of-Fire-II/Update%2077/76-Breath_of_Fire_II_%28USA%29064.png)
+![Manson tells Ryu, Rand and Bleu to go on killing his minions.](https://lparchive.org/Breath-of-Fire-II/Update%2077/76-Breath_of_Fire_II_%28USA%29064.png)
 
-*Manson tells the party to go on killing his minions.*
+*Manson tells Ryu, Rand and Bleu to go on killing his minions.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2077/).
 <!-- /illustration:bof2-journey-minions -->
@@ -269,9 +269,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-machineman-japanese -->
 
 <!-- illustration:bof2-journey-machineman -->
-![The old man in the machine asks the party to kill him, because the machine feeds the Dark God.](https://lparchive.org/Breath-of-Fire-II/Update%2083/50-Breath_of_Fire_II_%28USA%29043.png)
+![The old man in the machine asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.](https://lparchive.org/Breath-of-Fire-II/Update%2083/50-Breath_of_Fire_II_%28USA%29043.png)
 
-*The old man in the machine asks the party to kill him, because the machine feeds the Dark God.*
+*The old man in the machine asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2083/).
 <!-- /illustration:bof2-journey-machineman -->

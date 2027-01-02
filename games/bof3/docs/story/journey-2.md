@@ -313,17 +313,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-brothers -->
 
 <!-- illustration:bof3-journey-lost-japanese -->
-![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. The party loses this fight.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173627)
+![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. They lose this fight.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173627)
 
-*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. The party loses this fight.*
+*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight サント (Sunder) and バリオ (Balio) at the bridge. They lose this fight.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-journey-lost-japanese -->
 
 <!-- illustration:bof3-journey-lost -->
-![Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. The party loses this fight.](https://lparchive.org/Breath-of-Fire-III/Update%2006/81-SLUS_004.22_29122012_145841_0433.png)
+![Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. They lose this fight.](https://lparchive.org/Breath-of-Fire-III/Update%2006/81-SLUS_004.22_29122012_145841_0433.png)
 
-*Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. The party loses this fight.*
+*Rei, Ken (Ryu) and Teepo fight Sunder and Balio at the bridge. They lose this fight.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
 <!-- /illustration:bof3-journey-lost -->
@@ -499,9 +499,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-nina -->
 
 <!-- illustration:bof3-journey-join-japanese -->
-![After the brothers have gone, ニーナ (Nina) joins the party.](https://assets.st-note.com/img/1770534544-dvHjDL0aCgh7kM942ZWIw5zR.png?width=1200)
+![After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu).](https://assets.st-note.com/img/1770534544-dvHjDL0aCgh7kM942ZWIw5zR.png?width=1200)
 
-*After the brothers have gone, ニーナ (Nina) joins the party.*
+*After the brothers have gone, ニーナ (Nina) joins リュウ (Ryu).*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-join-japanese -->

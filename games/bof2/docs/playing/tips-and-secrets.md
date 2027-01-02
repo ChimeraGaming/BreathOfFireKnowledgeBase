@@ -119,9 +119,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-lastshow-in-22363-japanese -->
 
 <!-- illustration:bof2-secret-74-029 -->
-![The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.](https://lparchive.org/Breath-of-Fire-II/Update%2074/29-Breath_of_Fire_II_%28USA%29026.png)
+![The priest of the church in Colossea, コルセア (Coursair), gives リュウ (Ryu) and ランド (Rand) a present for their many donations.](https://lparchive.org/Breath-of-Fire-II/Update%2074/29-Breath_of_Fire_II_%28USA%29026.png)
 
-*The priest of the church in Colossea, コルセア (Coursair), gives the party a present for its many donations.*
+*The priest of the church in Colossea, コルセア (Coursair), gives リュウ (Ryu) and ランド (Rand) a present for their many donations.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2074/).
 <!-- /illustration:bof2-secret-74-029 -->
@@ -206,9 +206,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-secret-35-052 -->
 
 <!-- illustration:bof2-secret-35-050 -->
-![The party visits one of the first residents of Township, who stands behind a counter.](https://lparchive.org/Breath-of-Fire-II/Update%2035/50-Breath_of_Fire_II_%28USA%29049.png)
+![Ryu, Jean, Katt and Nina visit one of the first residents of Township, who stands behind a counter.](https://lparchive.org/Breath-of-Fire-II/Update%2035/50-Breath_of_Fire_II_%28USA%29049.png)
 
-*The party visits one of the first residents of Township, who stands behind a counter.*
+*Ryu, Jean, Katt and Nina visit one of the first residents of Township, who stands behind a counter.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
 <!-- /illustration:bof2-secret-35-050 -->
@@ -398,9 +398,9 @@ The lone island can be reached with the flying town. In the Game Boy Advance ver
 After デイジイ has been taken away, the party can play a music game in ナマンダ寺院 (Namanda), and the prize is the spell ド・ブンバ・ラ (Boombada).
 
 <!-- illustration:bof2-pu2014-32983-02-japanese -->
-![The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.](https://stat.ameba.jp/user_images/20141005/23/pu2014/ca/ea/p/o0360024013088884650.png)
+![The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu), アスパー (Spar) and ステン (Sten) for their help. ステン has joined with shamans, so his hair is fire.](https://stat.ameba.jp/user_images/20141005/23/pu2014/ca/ea/p/o0360024013088884650.png)
 
-*The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu) and the party for their help.*
+*The bells of ナマンダ寺院 (Namanda) have told the time. A monk thanks リュウ (Ryu), アスパー (Spar) and ステン (Sten) for their help. ステン has joined with shamans, so his hair is fire.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記12\_しろいーつばさー). [Source](https://ameblo.jp/pu2014/entry-11935032983.html).
 <!-- /illustration:bof2-pu2014-32983-02-japanese -->
@@ -472,9 +472,9 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 <!-- /illustration:bof2-almar-leminton-township-resident -->
 
 <!-- illustration:bof2-almar-azusa-township-resident -->
-![House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Azusa%20TownShip%20Resident.png)
+![House 3: Azusa in the cave of Mt. Fubi. He takes Ryu, Spar, Bow and Jean to a hunting ground.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/TownShip/Azusa%20TownShip%20Resident.png)
 
-*House 3: Azusa in the cave of Mt. Fubi. He takes the party to a hunting ground.*
+*House 3: Azusa in the cave of Mt. Fubi. He takes Ryu, Spar, Bow and Jean to a hunting ground.*
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/township/residents/).
 <!-- /illustration:bof2-almar-azusa-township-resident -->
@@ -649,9 +649,9 @@ English Super NES version, as the guide states; revision not stated. Capcom (gam
 <!-- /illustration:bof2-almar-mt-maori-mushroom -->
 
 <!-- illustration:bof2-almar-memory-tower-escort -->
-![An old man in the Memory Tower offers to lead the party for 100 coins.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Memory%20Tower%20Escort.png)
+![An old man in the Memory Tower offers to lead Jean, Sten, Ryu and Spar for 100 coins.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/FullPlaythrough/Memory%20Tower%20Escort.png)
 
-*An old man in the Memory Tower offers to lead the party for 100 coins.*
+*An old man in the Memory Tower offers to lead Jean, Sten, Ryu and Spar for 100 coins.*
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/fullplaythrough/chapter2/).
 <!-- /illustration:bof2-almar-memory-tower-escort -->
@@ -787,17 +787,17 @@ The numbers of グミチャンピオン are from our [list of monsters](monsters
 レイ (Ray) asks the party to save the people in the dry well of カペタン村 (Capitan) after the fight with ゴンチャロヴ (Terapin).
 
 <!-- illustration:bof2-almar-villagers-in-well -->
-![Ryu and the party speak to one of the villagers in the dry well of Capitan.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Villagers%20in%20well.png)
+![Ryu, Katt, Sten and Nina speak to one of the villagers in the dry well of Capitan.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/SNES/BreathofFire2/General/Villagers%20in%20well.png)
 
-*Ryu and the party speak to one of the villagers in the dry well of Capitan.*
+*Ryu, Katt, Sten and Nina speak to one of the villagers in the dry well of Capitan.*
 
 English Super NES version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire II guide). [Source](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/rayrenew/).
 <!-- /illustration:bof2-almar-villagers-in-well -->
 
 <!-- illustration:bof2-kiroe-boss-chiroru-in-22373-japanese -->
-![A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg)
+![A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg)
 
-*A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.*
+*A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
 <!-- /illustration:bof2-kiroe-boss-chiroru-in-22373-japanese -->

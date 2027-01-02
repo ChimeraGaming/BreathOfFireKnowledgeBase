@@ -147,17 +147,17 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-87544-00-japanese -->
 
 <!-- illustration:bof2-boss-chiroru -->
-![A villager of Capitan attacks the party in the well, with a parasite on his head.](https://lparchive.org/Breath-of-Fire-II/Update%2017/39-Breath_of_Fire_II_%28USA%29032.png)
+![A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.](https://lparchive.org/Breath-of-Fire-II/Update%2017/39-Breath_of_Fire_II_%28USA%29032.png)
 
-*A villager of Capitan attacks the party in the well, with a parasite on his head.*
+*A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2017/).
 <!-- /illustration:bof2-boss-chiroru -->
 
 <!-- illustration:bof2-kiroe-boss-chiroru -->
-![A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg)
+![A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg)
 
-*A villager of カペタン村 (Capitan) attacks the party in the well, with チロル (Chiroru) on his head.*
+*A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
 <!-- /illustration:bof2-kiroe-boss-chiroru -->
@@ -171,9 +171,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-nimufu -->
 
 <!-- illustration:bof2-kiroe-boss-nimufu -->
-![ニムフ (Nimufu) fights the party in 魔女の塔 (Witch's Tower).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163515.jpg)
+![ニムフ (Nimufu) fights リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) in 魔女の塔 (Witch's Tower).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163515.jpg)
 
-*ニムフ (Nimufu) fights the party in 魔女の塔 (Witch's Tower).*
+*ニムフ (Nimufu) fights リュウ (Ryu), ステン (Sten), ランド (Rand) and ニーナ (Nina) in 魔女の塔 (Witch's Tower).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/04/164741).
 <!-- /illustration:bof2-kiroe-boss-nimufu -->
@@ -187,9 +187,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-wildcat -->
 
 <!-- illustration:bof2-kiroe-boss-wildcat -->
-![ヤマネコ (Wildcat) fights the party on the grill of his restaurant.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163532.jpg)
+![ヤマネコ (Wildcat) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and リンプー (Katt) on the grill of his restaurant.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163532.jpg)
 
-*ヤマネコ (Wildcat) fights the party on the grill of his restaurant.*
+*ヤマネコ (Wildcat) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and リンプー (Katt) on the grill of his restaurant.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/04/164741).
 <!-- /illustration:bof2-kiroe-boss-wildcat -->
@@ -259,9 +259,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-goldfly -->
 
 <!-- illustration:bof2-kiroe-boss-goldfly -->
-![The small 金バエ (GoldFly) fights the party under スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163251.jpg)
+![The small 金バエ (GoldFly) fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) under スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163251.jpg)
 
-*The small 金バエ (GoldFly) fights the party under スイマー城 (SimaFort).*
+*The small 金バエ (GoldFly) fights リュウ (Ryu), ランド (Rand), リンプー (Katt) and ニーナ (Nina) under スイマー城 (SimaFort).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
 <!-- /illustration:bof2-kiroe-boss-goldfly -->
@@ -331,9 +331,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-munmar -->
 
 <!-- illustration:bof2-kiroe-boss-munmar -->
-![ムマ (Munmar) fights the party inside the whale グランパ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163422.jpg)
+![ムマ (Munmar) fights リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) inside the whale グランパ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163422.jpg)
 
-*ムマ (Munmar) fights the party inside the whale グランパ.*
+*ムマ (Munmar) fights リュウ (Ryu), ランド (Rand), タペタ (Jean) and リンプー (Katt) inside the whale グランパ.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-kiroe-boss-munmar -->
@@ -347,9 +347,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-algernon -->
 
 <!-- illustration:bof2-kiroe-boss-algernon -->
-![アルジャーノン (Algernon) and two helpers fight the party in a forest.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173807.jpg)
+![アルジャーノン (Algernon) and two helpers fight リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in a forest.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173807.jpg)
 
-*アルジャーノン (Algernon) and two helpers fight the party in a forest.*
+*アルジャーノン (Algernon) and two helpers fight リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in a forest.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
 <!-- /illustration:bof2-kiroe-boss-algernon -->
@@ -363,9 +363,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-uparupa -->
 
 <!-- illustration:bof2-kiroe-boss-uparupa -->
-![ウパルパ (Uparupa) fights the party in its cave.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173834.jpg)
+![ウパルパ (Uparupa) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in its cave.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173834.jpg)
 
-*ウパルパ (Uparupa) fights the party in its cave.*
+*ウパルパ (Uparupa) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow) in its cave.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
 <!-- /illustration:bof2-kiroe-boss-uparupa -->
@@ -379,9 +379,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-mctusk -->
 
 <!-- illustration:bof2-kiroe-boss-mctusk -->
-![The head of the circus (M-C-Tusk) fights the party, who came to save アスパー (Spar).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173818.jpg)
+![The head of the circus (M-C-Tusk) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow), who came to save アスパー (Spar).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173818.jpg)
 
-*The head of the circus (M-C-Tusk) fights the party, who came to save アスパー (Spar).*
+*The head of the circus (M-C-Tusk) fights リュウ (Ryu), ステン (Sten), タペタ (Jean) and ボッシュ (Bow), who came to save アスパー (Spar).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
 <!-- /illustration:bof2-kiroe-boss-mctusk -->
@@ -441,9 +441,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-shupukay -->
 
 <!-- illustration:bof2-kiroe-boss-shupukay -->
-![シュプケー (Shupukay) fights the party in ハイランド城 (Highfort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154213.jpg)
+![シュプケー (Shupukay) fights リュウ (Ryu), ステン (Sten), ボッシュ (Bow) and アスパー (Spar) in ハイランド城 (Highfort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154213.jpg)
 
-*シュプケー (Shupukay) fights the party in ハイランド城 (Highfort).*
+*シュプケー (Shupukay) fights リュウ (Ryu), ステン (Sten), ボッシュ (Bow) and アスパー (Spar) in ハイランド城 (Highfort).*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/08/160946).
 <!-- /illustration:bof2-kiroe-boss-shupukay -->
@@ -457,17 +457,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-aruhamel -->
 
 <!-- illustration:bof2-kiroe-boss-aruhamel -->
-![アルハメル (Aruhamel) fights the party inside the mind of 大賢樹.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171039.jpg)
+![アルハメル (Aruhamel) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and アスパー (Spar) inside the mind of 大賢樹.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171039.jpg)
 
-*アルハメル (Aruhamel) fights the party inside the mind of 大賢樹.*
+*アルハメル (Aruhamel) fights リュウ (Ryu), ランド (Rand), ステン (Sten) and アスパー (Spar) inside the mind of 大賢樹.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/23/172408).
 <!-- /illustration:bof2-kiroe-boss-aruhamel -->
 
 <!-- illustration:bof2-pu2014-26924-03-japanese -->
-![アルハメル (Aruhamel) tells the party to forget its magic. リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) fight him.](https://stat.ameba.jp/user_images/20141005/20/pu2014/6c/a0/p/o0360024013088603264.png)
+![アルハメル (Aruhamel) tells リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) in the fight to forget their magic.](https://stat.ameba.jp/user_images/20141005/20/pu2014/6c/a0/p/o0360024013088603264.png)
 
-*アルハメル (Aruhamel) tells the party to forget its magic. リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) fight him.*
+*アルハメル (Aruhamel) tells リュウ (Ryu), アスパー (Spar), ボッシュ (Bow) and タペタ (Jean) in the fight to forget their magic.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
 <!-- /illustration:bof2-pu2014-26924-03-japanese -->
@@ -543,9 +543,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-necroman -->
 
 <!-- illustration:bof2-kiroe-boss-necroman -->
-![ネクロマンサー (Necroman) fights the party under バンドオ教会 (Bando).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163138.jpg)
+![ネクロマンサー (Necroman) fights リュウ (Ryu), タペタ (Jean), ディース (Bleu) and ボッシュ (Bow) under バンドオ教会 (Bando). タペタ has joined with shamans and is a slim knight with a large sword.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163138.jpg)
 
-*ネクロマンサー (Necroman) fights the party under バンドオ教会 (Bando).*
+*ネクロマンサー (Necroman) fights リュウ (Ryu), タペタ (Jean), ディース (Bleu) and ボッシュ (Bow) under バンドオ教会 (Bando). タペタ has joined with shamans and is a slim knight with a large sword.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
 <!-- /illustration:bof2-kiroe-boss-necroman -->
@@ -559,9 +559,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-ray -->
 
 <!-- illustration:bof2-kiroe-boss-ray -->
-![レイ (Ray) has turned into a dragon against the party.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172614.jpg)
+![レイ (Ray) has turned into a dragon against リュウ (Ryu), ランド (Rand), タペタ (Jean) and アスパー (Spar). タペタ has joined with shamans and is a slim knight.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172614.jpg)
 
-*レイ (Ray) has turned into a dragon against the party.*
+*レイ (Ray) has turned into a dragon against リュウ (Ryu), ランド (Rand), タペタ (Jean) and アスパー (Spar). タペタ has joined with shamans and is a slim knight.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/02/11/190153).
 <!-- /illustration:bof2-kiroe-boss-ray -->
@@ -607,9 +607,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-boss-babaruku -->
 
 <!-- illustration:bof2-kiroe-boss-babaruku -->
-![ハバルク (Babaruku) fights the party in ゲイト村 (Gate).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170036.jpg)
+![ハバルク (Babaruku) fights リュウ (Ryu), ランド (Rand), アスパー (Spar) and ディース (Bleu) in ゲイト村 (Gate). ランド has joined with shamans and is a beast with horns and a long tail.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170036.jpg)
 
-*ハバルク (Babaruku) fights the party in ゲイト村 (Gate).*
+*ハバルク (Babaruku) fights リュウ (Ryu), ランド (Rand), アスパー (Spar) and ディース (Bleu) in ゲイト村 (Gate). ランド has joined with shamans and is a beast with horns and a long tail.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
 <!-- /illustration:bof2-kiroe-boss-babaruku -->

@@ -236,9 +236,9 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終�
 <!-- /illustration:bof4-journey-rhun-japanese -->
 
 <!-- illustration:bof4-journey-rhun -->
-![The wounded General Rhun talks to Ursula and the party in the ruins of Chedo.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/52-Breath_of_Fire_IV_02584.jpg)
+![The wounded General Rhun talks to Ursula, Ryu, Nina, Ershin, Scias and Cray in the ruins of Chedo.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/52-Breath_of_Fire_IV_02584.jpg)
 
-*The wounded General Rhun talks to Ursula and the party in the ruins of Chedo.*
+*The wounded General Rhun talks to Ursula, Ryu, Nina, Ershin, Scias and Cray in the ruins of Chedo.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 <!-- /illustration:bof4-journey-rhun -->
@@ -252,9 +252,9 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 <!-- /illustration:bof4-journey-rhun-nina-japanese -->
 
 <!-- illustration:bof4-journey-rhun-nina -->
-![Ursula shows the party the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/58-Breath_of_Fire_IV_02585.jpg)
+![Ursula shows the others the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.](https://lparchive.org/Breath-of-Fire-IV/Update%2048/58-Breath_of_Fire_IV_02585.jpg)
 
-*Ursula shows the party the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.*
+*Ursula shows the others the way to the castle. General Rhun sits behind Nina and Ryu, and Ershin, Scias and Cray stand in front, in Chedo.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 <!-- /illustration:bof4-journey-rhun-nina -->

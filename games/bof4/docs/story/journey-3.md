@@ -142,9 +142,9 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 <!-- /illustration:bof4-journey-marlok-caught-japanese -->
 
 <!-- illustration:bof4-journey-marlok-caught -->
-![Marlok says that the party has found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/58-Breath_of_Fire_IV_01696.jpg)
+![Marlok says that Ryu and the others have found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.](https://lparchive.org/Breath-of-Fire-IV/Update%2032/58-Breath_of_Fire_IV_01696.jpg)
 
-*Marlok says that the party has found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.*
+*Marlok says that Ryu and the others have found a new line of work. Ursula points her gun, and Scias, Cray, Ryu, Nina and Ershin stand around him.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2032/).
 <!-- /illustration:bof4-journey-marlok-caught -->

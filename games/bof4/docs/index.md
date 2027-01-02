@@ -27,9 +27,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-lp-sandflier-parts -->
 
 <!-- illustration:bof4-capcom-scene-senesta -->
-![Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.](https://www.4gamer.net/games/227/G022777/20150831057/SS/005.jpg)
+![Capcom titles this scene セネスタの町で情報収集. ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) listen to マーロック, whose portrait is beside the text.](https://www.4gamer.net/games/227/G022777/20150831057/SS/005.jpg)
 
-*Capcom titles this scene セネスタの町で情報収集. The party listens to マーロック, whose portrait is beside the text.*
+*Capcom titles this scene セネスタの町で情報収集. ニーナ (Nina), クレイ (Cray) and リュウ (Ryu) listen to マーロック, whose portrait is beside the text.*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof4-capcom-scene-senesta -->

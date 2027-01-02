@@ -97,9 +97,9 @@ Japanese picture from たびのきろく on the series site, published September
 <!-- /illustration:bof4-memory-yuna -->
 
 <!-- illustration:bof4-memory-yuna-english -->
-![Yuna finds the party and says that he cannot have this.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/35-Breath_of_Fire_IV_00869.jpg)
+![Yuna finds Ryu, Cray and Nina and says that he cannot have this.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/35-Breath_of_Fire_IV_00869.jpg)
 
-*Yuna finds the party and says that he cannot have this.*
+*Yuna finds Ryu, Cray and Nina and says that he cannot have this.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2016/).
 <!-- /illustration:bof4-memory-yuna-english -->
@@ -109,17 +109,17 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 サイアス (Scias) joins the party. [Report](https://dengekionline.com/elem/000/001/130/1130105/).
 
 <!-- illustration:bof4-memory-scias -->
-![サイアス (Scias) asks where the party is going and says he will come along.](https://dengekionline.com/elem/000/001/130/1130120/bof_014_cs1w1_700x525.jpg)
+![サイアス (Scias) asks where ニーナ (Nina), リュウ (Ryu) and マスター (Ershin) are going and says he will come along.](https://dengekionline.com/elem/000/001/130/1130120/bof_014_cs1w1_700x525.jpg)
 
-*サイアス (Scias) asks where the party is going and says he will come along.*
+*サイアス (Scias) asks where ニーナ (Nina), リュウ (Ryu) and マスター (Ershin) are going and says he will come along.*
 
 Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/130/1130105/).
 <!-- /illustration:bof4-memory-scias -->
 
 <!-- illustration:bof4-memory-scias-english -->
-![Scias asks where the party is going and says he will come along.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/53-Breath_of_Fire_IV_00885.jpg)
+![Scias asks where Nina, Ryu and Ershin are going and says he will come along.](https://lparchive.org/Breath-of-Fire-IV/Update%2016/53-Breath_of_Fire_IV_00885.jpg)
 
-*Scias asks where the party is going and says he will come along.*
+*Scias asks where Nina, Ryu and Ershin are going and says he will come along.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2016/).
 <!-- /illustration:bof4-memory-scias-english -->

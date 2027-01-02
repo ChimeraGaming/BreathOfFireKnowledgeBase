@@ -15,9 +15,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-spoona-japanese -->
 
 <!-- illustration:bof2-journey-spoona -->
-![Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks the party and says goodbye.](https://lparchive.org/Breath-of-Fire-II/Update%2065/55-Breath_of_Fire_II_%28USA%29047.png)
+![Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks Ryu, Jean and Rand and says goodbye.](https://lparchive.org/Breath-of-Fire-II/Update%2065/55-Breath_of_Fire_II_%28USA%29047.png)
 
-*Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks the party and says goodbye.*
+*Spoona, the Wind Shaman, made the fog in Heaven Tower. She thanks Ryu, Jean and Rand and says goodbye.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2065/).
 <!-- /illustration:bof2-journey-spoona -->
@@ -77,9 +77,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-getwork-japanese -->
 
 <!-- illustration:bof2-journey-getwork -->
-![Daisy sends the party out to clear the field by nightfall.](https://lparchive.org/Breath-of-Fire-II/Update%2067/39-Breath_of_Fire_II_%28USA%29033.png)
+![Daisy sends Nina, Ryu, Rand and Spar out to clear the field by nightfall.](https://lparchive.org/Breath-of-Fire-II/Update%2067/39-Breath_of_Fire_II_%28USA%29033.png)
 
-*Daisy sends the party out to clear the field by nightfall.*
+*Daisy sends Nina, Ryu, Rand and Spar out to clear the field by nightfall.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2067/).
 <!-- /illustration:bof2-journey-getwork -->
@@ -133,17 +133,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-stubborn -->
 
 <!-- illustration:bof2-journey-sowing-japanese -->
-![ランド (Rand) leads the party through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929174146.jpg)
+![ランド (Rand) leads タペタ (Jean), リンプー (Katt) and リュウ (Ryu) through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929174146.jpg)
 
-*ランド (Rand) leads the party through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.*
+*ランド (Rand) leads タペタ (Jean), リンプー (Katt) and リュウ (Ryu) through ファマ村 (FarmTown). デイジイ is at the edge of the picture, up in the field.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
 <!-- /illustration:bof2-journey-sowing-japanese -->
 
 <!-- illustration:bof2-journey-sowing -->
-![Daisy stands in the field that the party has cleared. She wants to sow it today.](https://lparchive.org/Breath-of-Fire-II/Update%2067/52-Breath_of_Fire_II_%28USA%29045.png)
+![Daisy stands in the field that Ryu, Nina, Rand and Spar have cleared. She wants to sow it today.](https://lparchive.org/Breath-of-Fire-II/Update%2067/52-Breath_of_Fire_II_%28USA%29045.png)
 
-*Daisy stands in the field that the party has cleared. She wants to sow it today.*
+*Daisy stands in the field that Ryu, Nina, Rand and Spar have cleared. She wants to sow it today.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2067/).
 <!-- /illustration:bof2-journey-sowing -->

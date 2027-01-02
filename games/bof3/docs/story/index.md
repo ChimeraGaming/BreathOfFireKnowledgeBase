@@ -129,17 +129,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 The party is taken back to 闘都 (Genmel). They make a deal with バリオ (Balio) and サント (Sunder): if they win the 漢羅狂烈大武会 (Contest of Champions), they will be safe. [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof3-memory-contest -->
-![バリオ (Balio) agrees to let the party enter the contest.](https://dengekionline.com/elem/000/001/141/1141724/bof_008_cs1w1_700x525.jpg)
+![バリオ (Balio) agrees to let ニーナ (Nina), リュウ (Ryu) and モモ (Momo) enter the contest.](https://dengekionline.com/elem/000/001/141/1141724/bof_008_cs1w1_700x525.jpg)
 
-*バリオ (Balio) agrees to let the party enter the contest.*
+*バリオ (Balio) agrees to let ニーナ (Nina), リュウ (Ryu) and モモ (Momo) enter the contest.*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof3-memory-contest -->
 
 <!-- illustration:bof3-memory-contest-english -->
-![Balio talks to the party in the room with the cage.](https://lparchive.org/Breath-of-Fire-III/Update%2010/26-SLUS_004.22_11012013_122802_0350.png)
+![Balio talks to Momo and Ryu in the room with the cage.](https://lparchive.org/Breath-of-Fire-III/Update%2010/26-SLUS_004.22_11012013_122802_0350.png)
 
-*Balio talks to the party in the room with the cage.*
+*Balio talks to Momo and Ryu in the room with the cage.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2010/).
 <!-- /illustration:bof3-memory-contest-english -->

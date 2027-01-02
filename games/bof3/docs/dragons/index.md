@@ -3,9 +3,9 @@
 Ryu uses Accession to combine genes and select a dragon form. This chapter separates player-reference information from implementation observations. Gene names differ between localizations, so compare the effect and acquisition context rather than assuming that translated names identify different mechanics.
 
 <!-- illustration:bof3-rpgfan-dragon-egg-gang -->
-![Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-033.jpg)
+![Ryu fights in dragon form beside Garr and Rei against Egg Gang. The move name Magic Ball is on screen.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-033.jpg)
 
-*Ryu fights in dragon form beside the party against Egg Gang. The move name Magic Ball is on screen.*
+*Ryu fights in dragon form beside Garr and Rei against Egg Gang. The move name Magic Ball is on screen.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
 <!-- /illustration:bof3-rpgfan-dragon-egg-gang -->

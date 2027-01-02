@@ -11,9 +11,9 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 <!-- /illustration:bof5-rpgfan-item-pickup -->
 
 <!-- illustration:bof5-english-item-pickup -->
-![The English message shows that one Dynamite was picked up. Bosch is leading the party.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/129-129.png)
+![The English message shows that one Dynamite was picked up. Bosch walks in front.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/129-129.png)
 
-*The English message shows that one Dynamite was picked up. Bosch is leading the party.*
+*The English message shows that one Dynamite was picked up. Bosch walks in front.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/).
 <!-- /illustration:bof5-english-item-pickup -->

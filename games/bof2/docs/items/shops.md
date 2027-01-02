@@ -43,9 +43,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-11-01-in-21341-japanese -->
 
 <!-- illustration:bof2-gear-memoryshop -->
-![Spar and the party in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.](https://lparchive.org/Breath-of-Fire-II/Update%2062/18-Breath_of_Fire_II_%28USA%29013.png)
+![Spar, Bow, Nina and Ryu in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.](https://lparchive.org/Breath-of-Fire-II/Update%2062/18-Breath_of_Fire_II_%28USA%29013.png)
 
-*Spar and the party in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.*
+*Spar, Bow, Nina and Ryu in the shop of the town in the memory of the tree. In this time both keepers are old, and only the one for weapons can sell anything.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2062/).
 <!-- /illustration:bof2-gear-memoryshop -->

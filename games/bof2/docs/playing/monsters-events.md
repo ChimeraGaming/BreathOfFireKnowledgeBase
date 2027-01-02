@@ -83,17 +83,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-32-009 -->
 
 <!-- illustration:bof2-monster-jp90 -->
-![ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.](https://stat.ameba.jp/user_images/20141008/21/pu2014/45/ac/p/o0360024013091783917.png)
+![ネクロマンサー (Necroman) faces リュウ (Ryu), ニーナ (Nina), ステン (Sten) and アスパー (Spar).](https://stat.ameba.jp/user_images/20141008/21/pu2014/45/ac/p/o0360024013091783917.png)
 
-*ネクロマンサー (Necroman) faces リュウ (Ryu) and the party.*
+*ネクロマンサー (Necroman) faces リュウ (Ryu), ニーナ (Nina), ステン (Sten) and アスパー (Spar).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
 <!-- /illustration:bof2-monster-jp90 -->
 
 <!-- illustration:bof2-monster-jp62 -->
-![ムンマー (Munmar) inside the whale puts the party to sleep.](https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png)
+![ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep.](https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png)
 
-*ムンマー (Munmar) inside the whale puts the party to sleep.*
+*ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
 <!-- /illustration:bof2-monster-jp62 -->

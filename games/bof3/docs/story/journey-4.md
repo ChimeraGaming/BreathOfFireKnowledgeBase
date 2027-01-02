@@ -271,9 +271,9 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 <!-- /illustration:bof3-journey-garr-bridge-japanese -->
 
 <!-- illustration:bof3-journey-garr-bridge -->
-![Garr stands on the bridge, where he has dealt with the men behind the party.](https://lparchive.org/Breath-of-Fire-III/Update%2010/103-SLUS_004.22_11012013_131002_0717.png)
+![Garr stands on the bridge, where he has dealt with the men behind Nina, Momo and Ryu.](https://lparchive.org/Breath-of-Fire-III/Update%2010/103-SLUS_004.22_11012013_131002_0717.png)
 
-*Garr stands on the bridge, where he has dealt with the men behind the party.*
+*Garr stands on the bridge, where he has dealt with the men behind Nina, Momo and Ryu.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2010/).
 <!-- /illustration:bof3-journey-garr-bridge -->

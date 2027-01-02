@@ -548,9 +548,9 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終�
 <!-- /illustration:bof4-monster-mantle-japanese -->
 
 <!-- illustration:bof4-monster-gooking-japanese -->
-![グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/22/90/j/o1080081015310856462.jpg?caw=800)
+![グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/22/90/j/o1080081015310856462.jpg?caw=800)
 
-*グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu) and the party in 皇城 (the imperial castle).*
+*グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).*
 
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
 <!-- /illustration:bof4-monster-gooking-japanese -->

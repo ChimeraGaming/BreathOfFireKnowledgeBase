@@ -151,9 +151,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-find-17-021 -->
 
 <!-- illustration:bof2-find-22-034 -->
-![The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).](https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png)
+![リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).](https://lparchive.org/Breath-of-Fire-II/Update%2022/25-Breath_of_Fire_II_%28USA%29019.png)
 
-*The party in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).*
+*リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) in the Witch's Tower. The chest holds a Panacea, the ばんのうやく (CureAl).*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2022/).
 <!-- /illustration:bof2-find-22-034 -->
@@ -167,9 +167,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-find-22-049 -->
 
 <!-- illustration:bof2-find-22-064 -->
-![The party at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).](https://lparchive.org/Breath-of-Fire-II/Update%2022/45-Breath_of_Fire_II_%28USA%29039.png)
+![リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).](https://lparchive.org/Breath-of-Fire-II/Update%2022/45-Breath_of_Fire_II_%28USA%29039.png)
 
-*The party at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).*
+*リュウ (Ryu), ランド (Rand), ステン (Sten) and ニーナ (Nina) at the statue of the witch, which sends people outside for half their money. The chest holds a Healing Herb, the やくそう (Herb).*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2022/).
 <!-- /illustration:bof2-find-22-064 -->
@@ -183,9 +183,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-find-22-069 -->
 
 <!-- illustration:bof2-find-25-008 -->
-![Jean as a giant frog brought the party behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).](https://lparchive.org/Breath-of-Fire-II/Update%2025/8-Breath_of_Fire_II_%28USA%29007.png)
+![Jean as a giant frog brought Nina, Ryu and Rand behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).](https://lparchive.org/Breath-of-Fire-II/Update%2025/8-Breath_of_Fire_II_%28USA%29007.png)
 
-*Jean as a giant frog brought the party behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).*
+*Jean as a giant frog brought Nina, Ryu and Rand behind the waterfall. The chests hold a Circlet (サークレット, SokletAR) and a Void Sphere (かみかぜだま, KmikzeBL).*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
 <!-- /illustration:bof2-find-25-008 -->
@@ -219,9 +219,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 The armory of スイマー城 (SimaFort) opens after the fight with クワドラ (Kuwadora).
 
 <!-- illustration:bof2-erio-17-30-japanese -->
-![The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg)
+![リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) get the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg)
 
-*The party gets the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.*
+*リュウ (Ryu), リンプー (Katt), ニーナ (Nina) and ランド (Rand) get the ソルブレイド (SoleSD) under スイマー城 (SimaFort), after クワドラ (Kuwadora) is beaten. Here the hero is called えりお.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
 <!-- /illustration:bof2-erio-17-30-japanese -->

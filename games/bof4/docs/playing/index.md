@@ -9,9 +9,9 @@ Answers for the mini-games and puzzles are on [Mini-games and puzzles](minigames
 A master changes what a pupil gains at each level up, gives a Will and teaches skills when a condition is met.
 
 <!-- illustration:bof4-play-rwolf-japanese -->
-![Rwolf, a master, tells the party to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
+![Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif)
 
-*Rwolf, a master, tells the party to aim for a combo of five hits or more next.*
+*Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.*
 
 Japanese-language screenshot from an RPGFan gallery; version not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/).
 <!-- /illustration:bof4-play-rwolf-japanese -->
@@ -41,9 +41,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-play-momo -->
 
 <!-- illustration:bof4-play-njomo -->
-![Njomo, a faerie, offers to teach faerie magic to the party in her house.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/13-Breath_of_Fire_IV_01722.jpg)
+![Njomo, a faerie, offers to teach faerie magic to Cray, Ryu and Nina in her house.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/13-Breath_of_Fire_IV_01722.jpg)
 
-*Njomo, a faerie, offers to teach faerie magic to the party in her house.*
+*Njomo, a faerie, offers to teach faerie magic to Cray, Ryu and Nina in her house.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
 <!-- /illustration:bof4-play-njomo -->
@@ -365,9 +365,9 @@ Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry21.html). The English
 One treasure can be traded for a better one at each of these places, in any order. Marlok teaches more when he is shown a better treasure. The Japanese names of the ten treasures are on [Key items](../items/key-items.md#41485).
 
 <!-- illustration:bof4-play-tin-ball -->
-![A child at the orphanage in Synesta has traded the Tin Ball to the party.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/26-Breath_of_Fire_IV_01731.jpg)
+![A child at the orphanage in Synesta has traded the Tin Ball to Nina, Ryu and Ursula.](https://lparchive.org/Breath-of-Fire-IV/Update%2033/26-Breath_of_Fire_IV_01731.jpg)
 
-*A child at the orphanage in Synesta has traded the Tin Ball to the party.*
+*A child at the orphanage in Synesta has traded the Tin Ball to Nina, Ryu and Ursula.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2033/).
 <!-- /illustration:bof4-play-tin-ball -->

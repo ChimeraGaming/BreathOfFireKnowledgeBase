@@ -31,9 +31,9 @@ What lies in chests, bags and dressers is listed by place for the [childhood](tr
 There are six equipment slots: weapon, shield, helmet, body armor and two accessories. Weapons add Power; shield, helmet and body rows add Defense. Each equipped row's weight subtracts from current Agility before its special bonuses apply, including accessory weight. The ordinary stat helper bounds adjusted values to `0..999`. Sources: [weapon/stat helpers][modifiers], [armor][armor], [accessories][accessories].
 
 <!-- illustration:bof3-gameplay-00935 -->
-![The party receives Demonsbane from a chest in Myria Station.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn8oF8yXYZQ9X-h2qD30xMYn1UglsgqWgWBryPMFuaFBmyf13lwRJsVPy1ISH7TN6MHCcGk2WKrlZV7nDfdggsvC-Wg1pTUy3-6WOznV96pk92MAg6S4tFXrmEfJlQgEa5jrJ_NXarpIglaQs93sx36w7R9gBwM6nZGg1woyyTPoqh2IWe0R4aea2J/s1440/ULES00193_00935.jpg)
+![Momo, Rei and Ryu receive Demonsbane from a chest in Myria Station.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn8oF8yXYZQ9X-h2qD30xMYn1UglsgqWgWBryPMFuaFBmyf13lwRJsVPy1ISH7TN6MHCcGk2WKrlZV7nDfdggsvC-Wg1pTUy3-6WOznV96pk92MAg6S4tFXrmEfJlQgEa5jrJ_NXarpIglaQs93sx36w7R9gBwM6nZGg1woyyTPoqh2IWe0R4aea2J/s1440/ULES00193_00935.jpg)
 
-*The party receives Demonsbane from a chest in Myria Station.*
+*Momo, Rei and Ryu receive Demonsbane from a chest in Myria Station.*
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-40.html).
 <!-- /illustration:bof3-gameplay-00935 -->

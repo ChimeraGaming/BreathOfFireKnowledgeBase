@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.192 - 2027-01-02
+
+- Name the heroes who can be seen in about 140 game pictures of Breath of Fire II, III, IV and Dragon Quarter that only said "the party".
+
 ## 0.3.191 - 2027-01-02
 
 - Name the heroes who can be seen in about 250 game pictures of Breath of Fire I that only said "the party".

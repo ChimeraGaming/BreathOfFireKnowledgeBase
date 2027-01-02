@@ -359,17 +359,17 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-journey-lin-startled -->
 
 <!-- illustration:bof5-journey-jezuit-watches-japanese -->
-![ジェズイット (Jezuit) has watched the party from the stairs and talks about the Dragon and those who travel with him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjroY8X7_Qm3GzmF-r2wYIHZPk3UtBssty0r1OZhAkrPrfsxZRSCTk6r4wUmtLqCNUaYBrmf95PlKSkOpfsn6fw9tqj89zoyAVUSuyc2zuk2Ddz-klizvtiwmKL2MX78CRi8SFapulQwZMU/s512/BoF5-50.jpg)
+![ジェズイット (Jezuit) has watched リュウ (Ryu), ニーナ (Nina) and リン (Lin) from the stairs and talks about the Dragon and those who travel with him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjroY8X7_Qm3GzmF-r2wYIHZPk3UtBssty0r1OZhAkrPrfsxZRSCTk6r4wUmtLqCNUaYBrmf95PlKSkOpfsn6fw9tqj89zoyAVUSuyc2zuk2Ddz-klizvtiwmKL2MX78CRi8SFapulQwZMU/s512/BoF5-50.jpg)
 
-*ジェズイット (Jezuit) has watched the party from the stairs and talks about the Dragon and those who travel with him.*
+*ジェズイット (Jezuit) has watched リュウ (Ryu), ニーナ (Nina) and リン (Lin) from the stairs and talks about the Dragon and those who travel with him.*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 11). [Source](https://sol-rappy.blogspot.com/2015/08/5-11.html).
 <!-- /illustration:bof5-journey-jezuit-watches-japanese -->
 
 <!-- illustration:bof5-journey-jezuit-watches -->
-![Jezuit sits at the foot of the stairs and has watched the party pass.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/58-055.png)
+![Jezuit sits at the foot of the stairs and has watched Ryu, Nina and Lin pass.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/58-055.png)
 
-*Jezuit sits at the foot of the stairs and has watched the party pass.*
+*Jezuit sits at the foot of the stairs and has watched Ryu, Nina and Lin pass.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2043/).
 <!-- /illustration:bof5-journey-jezuit-watches -->
@@ -683,9 +683,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 ジェズイット (Jezuit) is the man from the stairs, and he waits in a room with pool tables.
 
 <!-- illustration:bof5-journey-jezuit-name-japanese -->
-![ジェズイット (Jezuit) tells the party his name beside a pool table in 中央省庁区 (Centre).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKXjRcX8lQKT4NT4n3usziNRuNsKwvxfS6GqJuItNOPcSAZrCDa3yQmQt4ZiCWgCO-aUhlvtUHCkk7vT29spSzn5rYyw-E1zUDt7gEHWqIiAVsRx_TbU_feawtaH4iRc24fBM4faJS5jxz/s512/BoF5-68.jpg)
+![ジェズイット (Jezuit) tells リュウ (Ryu), ニーナ (Nina) and リン (Lin) his name beside a pool table in 中央省庁区 (Centre).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKXjRcX8lQKT4NT4n3usziNRuNsKwvxfS6GqJuItNOPcSAZrCDa3yQmQt4ZiCWgCO-aUhlvtUHCkk7vT29spSzn5rYyw-E1zUDt7gEHWqIiAVsRx_TbU_feawtaH4iRc24fBM4faJS5jxz/s512/BoF5-68.jpg)
 
-*ジェズイット (Jezuit) tells the party his name beside a pool table in 中央省庁区 (Centre).*
+*ジェズイット (Jezuit) tells リュウ (Ryu), ニーナ (Nina) and リン (Lin) his name beside a pool table in 中央省庁区 (Centre).*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 14). [Source](https://sol-rappy.blogspot.com/2015/08/5-14.html).
 <!-- /illustration:bof5-journey-jezuit-name-japanese -->

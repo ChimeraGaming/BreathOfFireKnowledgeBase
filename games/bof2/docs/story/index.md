@@ -17,9 +17,9 @@ Japanese picture from たびのきろく on the series site, published September
 <!-- /illustration:bof2-memory-frog -->
 
 <!-- illustration:bof2-memory-frog-english -->
-![The giant frog greets the party and says it is sorry for the trouble.](https://lparchive.org/Breath-of-Fire-II/Update%2021/44-Breath_of_Fire_II_%28USA%29038.png)
+![The giant frog greets Nina, Sten, Rand and Ryu and says it is sorry for the trouble.](https://lparchive.org/Breath-of-Fire-II/Update%2021/44-Breath_of_Fire_II_%28USA%29038.png)
 
-*The giant frog greets the party and says it is sorry for the trouble.*
+*The giant frog greets Nina, Sten, Rand and Ryu and says it is sorry for the trouble.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2021/).
 <!-- /illustration:bof2-memory-frog-english -->
@@ -89,17 +89,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 タペタ proves that he is the real prince and defeats the false one. He leaves his royal duties to his sister and travels with Ryu. [Report](https://dengekionline.com/elem/000/001/120/1120904/).
 
 <!-- illustration:bof2-memory-tapeta-joins -->
-![タペタ joins the party again in front of the king of スイマー城.](https://dengekionline.com/elem/000/001/120/1120918/blessoffire_012_cs1w1_700x519.jpg)
+![タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城.](https://dengekionline.com/elem/000/001/120/1120918/blessoffire_012_cs1w1_700x519.jpg)
 
-*タペタ joins the party again in front of the king of スイマー城.*
+*タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城.*
 
 Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/120/1120904/).
 <!-- /illustration:bof2-memory-tapeta-joins -->
 
 <!-- illustration:bof2-memory-tapeta-joins-english -->
-![Tapeta joins the party again in front of the king.](https://lparchive.org/Breath-of-Fire-II/Update%2034/60-Breath_of_Fire_II_%28USA%29049.png)
+![Tapeta joins Ryu and Katt again in front of the king.](https://lparchive.org/Breath-of-Fire-II/Update%2034/60-Breath_of_Fire_II_%28USA%29049.png)
 
-*Tapeta joins the party again in front of the king.*
+*Tapeta joins Ryu and Katt again in front of the king.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2034/).
 <!-- /illustration:bof2-memory-tapeta-joins-english -->
@@ -149,17 +149,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 The party defeats the leader of the 見世物小屋 (a freak show) and frees アスパー (Spar), one of the 草の人, from the cage. [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof2-memory-spar -->
-![アスパー (Spar) joins the party beside the cage in the 見世物小屋.](https://dengekionline.com/elem/000/001/141/1141722/bof_006_cs1w1_700x543.jpg)
+![アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋.](https://dengekionline.com/elem/000/001/141/1141722/bof_006_cs1w1_700x543.jpg)
 
-*アスパー (Spar) joins the party beside the cage in the 見世物小屋.*
+*アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋.*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof2-memory-spar -->
 
 <!-- illustration:bof2-memory-spar-english -->
-![アスパー (Spar), called Aspara in this translation, joins the party beside the cage.](https://lparchive.org/Breath-of-Fire-II/Update%2047/65-Breath_of_Fire_II_%28USA%29055.png)
+![アスパー (Spar), called Aspara in this translation, joins リュウ (Ryu) and ランド (Rand) beside the cage.](https://lparchive.org/Breath-of-Fire-II/Update%2047/65-Breath_of_Fire_II_%28USA%29055.png)
 
-*アスパー (Spar), called Aspara in this translation, joins the party beside the cage.*
+*アスパー (Spar), called Aspara in this translation, joins リュウ (Ryu) and ランド (Rand) beside the cage.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2047/).
 <!-- /illustration:bof2-memory-spar-english -->

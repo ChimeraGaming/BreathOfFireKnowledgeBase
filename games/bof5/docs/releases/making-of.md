@@ -65,17 +65,17 @@ The early sketches are on [Official artwork](../graphics/artwork.md#51065).
 The battles were more ordinary at first. Ikehara asked the planner and the programmer of the battles to find something new, and they came up with free movement.
 
 <!-- illustration:bof5-making-counter-japanese -->
-![The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.](https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-05.jpg)
+![ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.](https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-05.jpg)
 
-*The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.*
+*ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.*
 
 Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
 <!-- /illustration:bof5-making-counter-japanese -->
 
 <!-- illustration:bof5-making-counter-english -->
-![Nina casts Jolt below the HP and AP displays of the party.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/8-008.png)
+![Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/8-008.png)
 
-*Nina casts Jolt below the HP and AP displays of the party.*
+*Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/).
 <!-- /illustration:bof5-making-counter-english -->

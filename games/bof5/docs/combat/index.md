@@ -63,17 +63,17 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 Lucasifium's raw save table labels the stored counter in hundredths of one percent. The Bozos' runtime notes use the same units and describe a clamp ending at `10000`. Thus raw value `1` represents `0.01%`, and `10000` represents `100%`. The editor's permitted range stops at `9999`; that editing limit is not a different game-over threshold. [Save table][table]; [runtime field notes][cheats].
 
 <!-- illustration:bof5-battle-hud -->
-![Nina casts lightning while the party HP/AP bars and the D-Counter remain at the top of the screen.](https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-05.jpg)
+![ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.](https://blog.ja.playstation.com/tachyon/sites/7/2016/02/20160217-bof-05.jpg)
 
-*The D-Counter readout stays beside the party HP/AP displays during Nina's magic action. The 999 statistics belong to this publication image, not a verified ordinary save.*
+*ニーナ (Nina) casts バルハラー. The D-Counter stands beside the HP and AP of リュウ (Ryu), ニーナ and リン (Lin). The numbers of 999 belong to this picture from PlayStation.Blog and are not normal values.*
 
 Japanese promotional image published February 17, 2016; capture build unidentified. Capcom (game image); PS Blog staff (article); PlayStation.Blog (publication). Capturer not named. [Source](https://blog.ja.playstation.com/2016/02/17/20160217-bof/).
 <!-- /illustration:bof5-battle-hud -->
 
 <!-- illustration:bof5-lp-jolt -->
-![Nina casts Jolt below the HP and AP displays of the party.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/8-008.png)
+![Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/8-008.png)
 
-*Nina casts Jolt below the HP and AP displays of the party.*
+*Nina casts Jolt. Above are the HP and AP of Ryu, Nina and Lin.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2006/).
 <!-- /illustration:bof5-lp-jolt -->
@@ -149,9 +149,9 @@ Dragon Quarter gallery image; region and revision not labeled. Capcom (game imag
 <!-- /illustration:bof5-rpgfan-lin-shooting -->
 
 <!-- illustration:bof5-lp-fresh-meat -->
-![Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/39-039.png)
+![Ryu throws Fresh Meat in front of a Duke. The genic forgets Ryu and goes for the meat.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/39-039.png)
 
-*Ryu throws Fresh Meat in front of a Duke. The genic forgets the party and goes for the meat.*
+*Ryu throws Fresh Meat in front of a Duke. The genic forgets Ryu and goes for the meat.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
 <!-- /illustration:bof5-lp-fresh-meat -->
@@ -329,9 +329,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-gif-ogre-slice -->
 
 <!-- illustration:bof5-gif-death-cow-push -->
-![A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/114-114.gif)
+![A Death Cow pushes Bosch and Ryu back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/114-114.gif)
 
-*A Death Cow pushes the party back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.*
+*A Death Cow pushes Bosch and Ryu back on the freight line to BioCorp. Steal takes Fresh Meat from it. The picture moves.*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
 <!-- /illustration:bof5-gif-death-cow-push -->

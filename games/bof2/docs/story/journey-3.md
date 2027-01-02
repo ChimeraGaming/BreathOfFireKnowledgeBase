@@ -381,9 +381,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); ã
 <!-- /illustration:bof2-journey-control-japanese -->
 
 <!-- illustration:bof2-journey-control -->
-![Torubo welcomes the party to the control room.](https://lparchive.org/Breath-of-Fire-II/Update%2054/34-Breath_of_Fire_II_%28USA%29027.png)
+![Torubo welcomes Sten, Jean and Nina to the control room.](https://lparchive.org/Breath-of-Fire-II/Update%2054/34-Breath_of_Fire_II_%28USA%29027.png)
 
-*Torubo welcomes the party to the control room.*
+*Torubo welcomes Sten, Jean and Nina to the control room.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2054/).
 <!-- /illustration:bof2-journey-control -->

@@ -3,17 +3,17 @@
 Fairy merchants reveal a prefix of a fixed catalogue. Their saved room level controls how many entries are available; it does not generate a new random inventory. These notes follow Raúl Correia and contributors' USA PlayStation `SLUS-00422` source at `b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b`. No original game or save was run. [Source project][project].
 
 <!-- illustration:bof3-gameplay-01086 -->
-![A merchant greets the party inside one of the village rooms.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghZu8TwBHYQFkuzhpRbEbACu4lQAOOnHDvjp1LCrRqK4rBdUMXj2VmKy_ulHBZAuaYIULfiVuVODA5uPMlHM6eplX5E3X5rWRR6CZ3w-gGWLd2DdOXMpd_6QKCXEMLkq--XRoCEuSsVNBUHsRHE8ZmK5WYJ8J-dvRdxRab9W0cNoltNKMWPtoH4iE6/s1440/ULES00193_01086.jpg)
+![A faerie who runs a shop greets Momo and Ryu in one of the village rooms and says that she has nothing but the best.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghZu8TwBHYQFkuzhpRbEbACu4lQAOOnHDvjp1LCrRqK4rBdUMXj2VmKy_ulHBZAuaYIULfiVuVODA5uPMlHM6eplX5E3X5rWRR6CZ3w-gGWLd2DdOXMpd_6QKCXEMLkq--XRoCEuSsVNBUHsRHE8ZmK5WYJ8J-dvRdxRab9W0cNoltNKMWPtoH4iE6/s1440/ULES00193_01086.jpg)
 
-*A merchant greets the party inside one of the village rooms.*
+*A faerie who runs a shop greets Momo and Ryu in one of the village rooms and says that she has nothing but the best.*
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
 <!-- /illustration:bof3-gameplay-01086 -->
 
 <!-- illustration:bof3-pu2014-village-room -->
-![A faerie in the village room tells the party to sort its belongings and come back, because it is carrying too much.](https://stat.ameba.jp/user_images/20141116/07/pu2014/dd/02/j/o0480027213130498204.jpg)
+![A faerie in the village room tells Momo, Ryu and Garr to sort their belongings and come back, because they are carrying too much.](https://stat.ameba.jp/user_images/20141116/07/pu2014/dd/02/j/o0480027213130498204.jpg)
 
-*A faerie in the village room tells the party to sort its belongings and come back, because it is carrying too much.*
+*A faerie in the village room tells Momo, Ryu and Garr to sort their belongings and come back, because they are carrying too much.*
 
 Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記18\_レベル上げとレアアイテム). [Source](https://ameblo.jp/pu2014/entry-11952839257.html).
 <!-- /illustration:bof3-pu2014-village-room -->

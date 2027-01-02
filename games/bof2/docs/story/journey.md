@@ -428,9 +428,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-carpenter-japanese -->
 
 <!-- illustration:bof2-journey-carpenter -->
-![The party visits the house of a carpenter in Capitan.](https://lparchive.org/Breath-of-Fire-II/Update%2021/10-Breath_of_Fire_II_%28USA%29009.png)
+![Nina, Sten, Rand and Ryu visit the house of a carpenter in Capitan.](https://lparchive.org/Breath-of-Fire-II/Update%2021/10-Breath_of_Fire_II_%28USA%29009.png)
 
-*The party visits the house of a carpenter in Capitan.*
+*Nina, Sten, Rand and Ryu visit the house of a carpenter in Capitan.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2021/).
 <!-- /illustration:bof2-journey-carpenter -->
@@ -570,9 +570,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-frogpond -->
 
 <!-- illustration:bof2-erio-09-07-japanese -->
-![The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure197.jpg)
+![The giant frog in シャロンの森 asks リンプー (Katt), ステン (Sten) and リュウ (Ryu) to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure197.jpg)
 
-*The giant frog in シャロンの森 asks the party to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.*
+*The giant frog in シャロンの森 asks リンプー (Katt), ステン (Sten) and リュウ (Ryu) to go to the 魔女の塔 (Witch's Tower) in the west and break the curse.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話). [Source](https://eriomura.com/blog/5426).
 <!-- /illustration:bof2-erio-09-07-japanese -->
@@ -586,9 +586,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-statue-japanese -->
 
 <!-- illustration:bof2-journey-statue -->
-![The party finds the only statue of a woman in the Witch's Tower.](https://lparchive.org/Breath-of-Fire-II/Update%2022/41-Breath_of_Fire_II_%28USA%29035.png)
+![Nina, Sten, Rand and Ryu find the only statue of a woman in the Witch's Tower.](https://lparchive.org/Breath-of-Fire-II/Update%2022/41-Breath_of_Fire_II_%28USA%29035.png)
 
-*The party finds the only statue of a woman in the Witch's Tower.*
+*Nina, Sten, Rand and Ryu find the only statue of a woman in the Witch's Tower.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2022/).
 <!-- /illustration:bof2-journey-statue -->
@@ -672,9 +672,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-catdoor-japanese -->
 
 <!-- illustration:bof2-journey-catdoor -->
-![The party stands at the door of the restaurant. This translation calls it the Wildcat Café.](https://lparchive.org/Breath-of-Fire-II/Update%2025/19-Breath_of_Fire_II_%28USA%29018.png)
+![Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.](https://lparchive.org/Breath-of-Fire-II/Update%2025/19-Breath_of_Fire_II_%28USA%29018.png)
 
-*The party stands at the door of the restaurant. This translation calls it the Wildcat Café.*
+*Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
 <!-- /illustration:bof2-journey-catdoor -->

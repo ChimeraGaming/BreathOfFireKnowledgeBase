@@ -250,9 +250,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-oh-no -->
 
 <!-- illustration:bof3-journey-badge-japanese -->
-![The party gets the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359287226)
+![モモ (Momo) and リュウ (Ryu) get the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1359287226)
 
-*The party gets the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.*
+*モモ (Momo) and リュウ (Ryu) get the ギルドバッジ (Guild Badge), which opens 灯台 (Lighthouse), because ベイト (Beyd) is hurt.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 8日目 「人とねこと鳥とふなむし」). [Source](https://labyrinthwalk.no-mania.com/Entry/763/).
 <!-- /illustration:bof3-journey-badge-japanese -->

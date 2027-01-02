@@ -26,9 +26,9 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 <!-- /illustration:bof3-journey-wonder-japanese -->
 
 <!-- illustration:bof3-journey-wonder -->
-![The party finds the Miracle Gene in Mt. Zublo.](https://lparchive.org/Breath-of-Fire-III/Update%2013/45-SLUS_004.22_21012013_183705_0280.png)
+![Momo, Ryu and Peco find the Miracle Gene in Mt. Zublo.](https://lparchive.org/Breath-of-Fire-III/Update%2013/45-SLUS_004.22_21012013_183705_0280.png)
 
-*The party finds the Miracle Gene in Mt. Zublo.*
+*Momo, Ryu and Peco find the Miracle Gene in Mt. Zublo.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-journey-wonder -->

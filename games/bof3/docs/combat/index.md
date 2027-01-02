@@ -59,9 +59,9 @@ EX actions belong to the same full round for ongoing effects. The separate round
 The table follows the inspected US routines. Percentage descriptions below summarize integer shifts: adding half uses `floor(value/2)`, and subtracting a quarter uses `floor(value/4)`.
 
 <!-- illustration:bof3-gameplay-00050 -->
-![The Form menu lists Normal, Attack and Defense layouts beside the party portraits.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3smustCuBRTupi3QNzjgwCQ9WukuChbb0UdZQEcqqRLWEjQJRj5UjYqtsjG-xoQ8Xq8RCeumDlOL2VTGHQIGcrCsha0Wf9fpx2s5luvFJk_3JLicenGGK9mbcNyuxe6SYtxbCNEQizS2K-pIkf6j8LBTwNBgR5Mfl_ZTnamsgU70RXEKIVzjZXiFs/s1440/ULES00193_00050.jpg)
+![The Form menu lists Normal, Attack and Defense layouts beside the portraits of Rei, Teepo and Ryu.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3smustCuBRTupi3QNzjgwCQ9WukuChbb0UdZQEcqqRLWEjQJRj5UjYqtsjG-xoQ8Xq8RCeumDlOL2VTGHQIGcrCsha0Wf9fpx2s5luvFJk_3JLicenGGK9mbcNyuxe6SYtxbCNEQizS2K-pIkf6j8LBTwNBgR5Mfl_ZTnamsgU70RXEKIVzjZXiFs/s1440/ULES00193_00050.jpg)
 
-*The Form menu lists Normal, Attack and Defense layouts beside the party portraits.*
+*The Form menu lists Normal, Attack and Defense layouts beside the portraits of Rei, Teepo and Ryu.*
 
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-2.html).
 <!-- /illustration:bof3-gameplay-00050 -->

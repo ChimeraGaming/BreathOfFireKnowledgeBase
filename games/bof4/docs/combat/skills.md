@@ -158,9 +158,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-magic-faerie-attack -->
 
 <!-- illustration:bof4-magic-faerie-breath -->
-![Faeries heal the party with みんなげんき (FaerieBreath).](https://lparchive.org/Breath-of-Fire-IV/Update%2048/37-Breath_of_Fire_IV_02571.jpg)
+![Faeries heal サイアス (Scias), ニーナ (Nina), クレイ (Cray), リュウ (Ryu), アースラ (Ursula) and マスター (Ershin) with みんなげんき (FaerieBreath).](https://lparchive.org/Breath-of-Fire-IV/Update%2048/37-Breath_of_Fire_IV_02571.jpg)
 
-*Faeries heal the party with みんなげんき (FaerieBreath).*
+*Faeries heal サイアス (Scias), ニーナ (Nina), クレイ (Cray), リュウ (Ryu), アースラ (Ursula) and マスター (Ershin) with みんなげんき (FaerieBreath).*
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 <!-- /illustration:bof4-magic-faerie-breath -->

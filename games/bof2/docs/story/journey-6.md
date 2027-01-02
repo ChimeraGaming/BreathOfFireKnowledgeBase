@@ -31,9 +31,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); ã
 <!-- /illustration:bof2-journey-gateprice-japanese -->
 
 <!-- illustration:bof2-journey-gateprice -->
-![The party remembers that one of the dragon people has to die to open the gate.](https://lparchive.org/Breath-of-Fire-II/Update%2088/21-Breath_of_Fire_II_%28USA%29015.png)
+![Bow, Katt, Ryu and Nina remember that one of the dragon people has to die to open the gate.](https://lparchive.org/Breath-of-Fire-II/Update%2088/21-Breath_of_Fire_II_%28USA%29015.png)
 
-*The party remembers that one of the dragon people has to die to open the gate.*
+*Bow, Katt, Ryu and Nina remember that one of the dragon people has to die to open the gate.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2088/).
 <!-- /illustration:bof2-journey-gateprice -->

@@ -41,9 +41,9 @@ English Super NES version. Capcom (game imagery); Hardcore Gaming 101 (Breath of
 <!-- /illustration:bof2-hg101-shaman-select -->
 
 <!-- illustration:bof2-pu2014-49200-00-japanese -->
-![The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).](https://stat.ameba.jp/user_images/20141011/14/pu2014/9e/17/p/o0360024013094407700.png)
+![The 魔のシャーマン shyly thanks リュウ (Ryu) and ランド (Rand), who found her in the hill behind ゲイト村 (Gate).](https://stat.ameba.jp/user_images/20141011/14/pu2014/9e/17/p/o0360024013094407700.png)
 
-*The 魔のシャーマン shyly thanks リュウ (Ryu) and the party, who found her in the hill behind ゲイト村 (Gate).*
+*The 魔のシャーマン shyly thanks リュウ (Ryu) and ランド (Rand), who found her in the hill behind ゲイト村 (Gate).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
 <!-- /illustration:bof2-pu2014-49200-00-japanese -->
