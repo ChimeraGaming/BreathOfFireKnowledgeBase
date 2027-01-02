@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.243 - 2027-01-02
+
+- Breath of Fire IV: added a page with the treasure of each place in Japanese and English, and the Japanese names and places of the weapons of Ershin.
+
 ## 0.3.242 - 2027-01-02
 
 - Breath of Fire IV: added the points and prizes of every minigame, how to corner an animal in a hunt, the longest combos and highest damage of Japanese players, and a table of enemies that change or need a trick.

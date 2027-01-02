@@ -5108,5 +5108,98 @@
     "evidence": [
       "https://bof4.kouryaku.red/entry37.html"
     ]
+  },
+  {
+    "id": "bof4-daihouko-treasure",
+    "name": "入手アイテムリスト (list of items found)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.nyusyuaitemu.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.nyusyuaitemu.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese list of what lies in chests, bags, dressers and shelves, place by place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.nyusyuaitemu.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.nyusyuaitemu.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-ershin-weapons",
+    "name": "ロケットリスト (rocket list)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.buki.roketto.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.buki.roketto.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese table of the fifteen weapons of マスター with attack, weight, element, effect and place.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.buki.roketto.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.buki.roketto.htm"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-dungeons",
+    "name": "ダンジョンデータ (dungeon data)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.danjon.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.danjon.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Japanese list of each dungeon with its region, its monsters and its treasure.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.danjon.htm",
+    "limitations": [
+      "In Japanese.",
+      "The writer warns that there may be mistakes."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.danjon.htm"
+    ]
   }
 ]

@@ -88,7 +88,7 @@ The [armor-consumer reference](armor-consumers.md) adds the original dispatch ra
 
 The smith note labels part of its junk-source list as wiki information not checked in code. Exact junk drops, input validation, complete armor-trigger ordering and non-USA equivalents remain open. The port's optional restored-shop stock and prices are separate changes, not original smith behavior.
 
-[Research](../research/index.md) | [Source credits](../credits/index.md) | [Master index](../master-index.md)
+[Treasure, place by place](treasure.md) | [Research](../research/index.md) | [Source credits](../credits/index.md) | [Master index](../master-index.md)
 
 [smith]: https://github.com/plaught-armor/bof4-recomp/blob/8906ac0181269f2f9845b8f4d2cd9e44de643fc4/docs/battle.md#the-junk-smith
 [armor]: https://github.com/glitch-in-the-herring/bof4-notes/blob/f66873128e54f778d429f16bf950e93d4c0e6964/Equipment/Armor/Ershin%27s%20Special%20Armor.md

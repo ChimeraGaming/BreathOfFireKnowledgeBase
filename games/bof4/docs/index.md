@@ -80,6 +80,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | All 30 fish and the fishing places | [Fish](fishing/fish.md) |
 | Fishing rods, lures, the four Tecs and the ranks | [Rods, lures and ranks](fishing/rods-and-lures.md) |
 | All weapons with attack, weight, effect and place | [Weapons](items/weapons.md) |
+| 192 finds in 50 places, in Japanese and English | [Treasure, place by place](items/treasure.md) |
 | The best equipment for each character, and how to get it | [Best equipment](items/best-equipment.md) |
 | All body armor with defense, weight and effect | [Body armor](items/armor.md) |
 | Helmets, shields, boots and accessories | [Accessories](items/accessories.md) |

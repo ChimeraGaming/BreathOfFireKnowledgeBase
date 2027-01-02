@@ -189,7 +189,7 @@ Pictures from playthrough part [32](https://lparchive.org/Breath-of-Fire-IV/Upda
 
 ## [41435] Fists and others
 
-The Japanese guide has no table for マスター (Ershin), who fights with fists, claws and launchers. An empty Japanese name means that no source with it was found.
+マスター (Ershin) fights with fists, claws and launchers. GAME大宝庫 keeps them on a page of its own, the [rocket list](https://game.daihouko.com/bof/4/bof4.buki.roketto.htm). The attack and the effect of each weapon are the same in the English list, which is how the names were matched.
 
 <!-- illustration:bof4-rpgfan-battle-equip-in-41435-japanese -->
 ![Ershin's equipment is changed during battle. The text for ラプタークロー gives attack 24, weight 1 and a wind-type shot.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0228.gif)
@@ -212,23 +212,23 @@ Pictures from playthrough part [46](https://lparchive.org/Breath-of-Fire-IV/Upda
 | Japanese | English | Attack | Effect | Where to get it |
 | --- | --- | --- | --- | --- |
 | リベットナックル | Red Knuckles | 12 |  | マスター (Ershin) starts with it |
-|  | Flame Punch | 20 | Fire |  |
-|  | Ice Punch | 20 | Water |  |
-| ラプタークロー | Raptor Claws | 24 | Wind |  |
+| フレイムグローブ | Flame Punch | 20 | Fire | Left by ママン (Maman) |
+| ノーザングローブ | Ice Punch | 20 | Water | Left by イメカフ (Ymechaf) |
+| ラプタークロー | Raptor Claws | 24 | Wind | Below セネスタ (Synesta) |
 | ガイアクロー | Earth Claws | 26 | Earth | Fish trade in シェド (Shyde) |
-|  | Drill Punch | 32 |  |  |
-|  | Homing Bomb | 40 | Almost always hits |  |
-|  | Rocket Punch | 51 |  |  |
-|  | Toxic Claws | 62 | Can poison |  |
-|  | Stunner | 70 | Can confuse | Faerie village, arms shop |
-|  | Ghostbuster | 85 | More damage to demons |  |
-|  | Atomic Punch | 93 |  |  |
+| ドリルパンチ | Drill Punch | 32 |  | Chest in グーの火山 (Mt. Glom) |
+| ホーミングボム | Homing Bomb | 40 | Almost always hits | Chest in 風の塔 (the Tower of Wind) |
+| ロケットパンチ | Rocket Punch | 51 |  | Chest on ラフト山 |
+| トキシックブロー | Toxic Claws | 62 | Can poison | Chest in パブパブの森 (the forest of Pabpab) |
+| ブレインスタン | Stunner | 70 | Can confuse | Faerie village, arms shop with a normal faerie |
+| ゴーストバスター | Ghostbuster | 85 | More damage to demons | Chest in the base in アスタナ (Astana) |
+| アトミックパンチ | Atomic Punch | 93 |  | Chest in 運河 (the canal) |
 | ファイナルブロー | Power Glove | 95 | More critical hits when the enemy has a quarter of its HP or less | Fish trade in チクア村 (Chiqua) |
 | マスドライバー | Mass Driver | 104 |  | Stolen from チョパムプレート (Chopam) in the emperor's tomb |
-| フォーク | Fork | 14 | Can blind |  |
+| フォーク | Fork | 14 | Can blind | Left by スイミングラブ (Krabby) |
 |  | Pole | 66 | +1 hit |  |
 
-The lists do not say who can use Fork and Pole. リベットナックル and Red Knuckles were matched because both are the first and weakest of these weapons.
+The Pole is only in the English list, which calls it a joined staff and does not say who uses it. Its Japanese name is still missing here.
 
 ## [41475] にゃんにゃんぼう (Linked Pole) put to the test
 
