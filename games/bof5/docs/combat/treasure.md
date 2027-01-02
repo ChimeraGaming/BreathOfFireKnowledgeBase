@@ -50,8 +50,8 @@ In 中央省庁区 (Centre) the last three boxes depend on which of the メン�
 | --- | --- |
 | クピト (Cupid), then ジェズイット (Jezuit) | プリンセスガード+4, グレイゴル (Blizzard), ぶんどり (Snatch) |
 | クピト (Cupid), then ヴェクサシオン (Vexacion) | プリンセスガード+4, グレイゴル (Blizzard), ラグバルハラー (Lag Valhalla) |
-| オルテンシア (Hortensia), then ジェズイット (Jezuit) | エンジェルコート+4 (Angel Coat+4), パドラーム (Inferno), とどめだ！！ (Drop dead!) |
-| オルテンシア (Hortensia), then ヴェクサシオン (Vexacion) | エンジェルコート+4 (Angel Coat+4), パドラーム (Inferno), ハイパーキック (Hyper Kick) |
+| オルテンシア (Hortensia), then ジェズイット (Jezuit) | エンジェルコート+4 (Angel Coat+4), パドラーム (Inferno), ハイパーキック (Hyper Kick) |
+| オルテンシア (Hortensia), then ヴェクサシオン (Vexacion) | エンジェルコート+4 (Angel Coat+4), パドラーム (Inferno), とどめだ！！ (Drop dead!) |
 
 ## [51272] Doors that need a D-Ratio
 
@@ -72,24 +72,49 @@ The list names what the guide found behind each of them. [廃物遺棄坑](https
 
 Some bosses carry a skill that is easily missed. It can be taken with かすめどり (Steal) or ぶんどり (Snatch) on a shield, or with a [combination of リン (Lin)](skills.md#51254).
 
-デントウェポン (Dent Weapon) comes from the Rangers in the same row of fights as ゼノ (Zeno). The guide names the 1stガンナー and the playthrough names the Battler Captain. [氷結廃道](https://www.silver-intention.com/Game/BOF5/Story2-3.php), [第二工業区](https://www.silver-intention.com/Game/BOF5/Story3-2.php), [中央省庁区](https://www.silver-intention.com/Game/BOF5/Story5-1.php), [playthrough part 15](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2015/), [playthrough part 16](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/), [playthrough part 21](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/), [playthrough part 25](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2025/), [playthrough part 49](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/).
+デントウェポン (Dent Weapon) comes from the Rangers in the same row of fights as ゼノ (Zeno). Two guides name the 1stガンナー, and the playthrough names the Battler Captain. [氷結廃道](https://www.silver-intention.com/Game/BOF5/Story2-3.php), [第二工業区](https://www.silver-intention.com/Game/BOF5/Story3-2.php), [中央省庁区](https://www.silver-intention.com/Game/BOF5/Story5-1.php), [playthrough part 15](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2015/), [playthrough part 16](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2016/), [playthrough part 21](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2021/), [playthrough part 25](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2025/), [playthrough part 49](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2049/).
 
-| Boss | Item |
-| --- | --- |
-| ボッシュ (Bosch) at the lift station | 穿 (Fang) |
-| リードガンナー (Lead Gunner), before 工業区 (the Industrial Sector) | 心眼 (Third Eye) |
-| アシモフ (Asimov) | くらえ！ (Take this!), or its ジェネレータ (Generator), after which it acts less often |
-| ゼノ (Zeno) | ガッツ！ (Valor) |
-| タントラ (Tantra), first fight | こっちに来な！ (C'mere!) |
-| タントラ (Tantra) with the power of ディゴン (Deegon) | シェイクブレン (Brainquake) |
-| タントラ (Tantra) with the power of ギーガギス (Geegagis) | ストール (Blunt) |
-| タントラ (Tantra) with the power of both | クリムソンレイド (Crimson Raid) |
-| ボッシュ (Bosch) at the top of ライフライン (Lifeline) | 突き (Thrust) |
-| デモネド (Deamoned) | 怒り (Anger) |
-| ヴェクサシオン (Vexacion) | テラ＝ブレイク (Terabreak) and マンダウパサー+9 (Mandau Blade), in a [second run](http://paralyze.cocolog-nifty.com/library/2008/02/21-e817.html) |
-| ナラカ (Nalaka), beside Vexacion | 剛剣+5 (Strong Sword) and ソリッドリング+8 (Solid Ring), in the same run |
-| リケド (Ryked), beside Vexacion | 剛剣+9 (Strong Sword) and ソリッドシェル+7 (Solid Shell), in the same run |
-| ドヴァー (Dover) | Dragon Tear, only with the combination of リン (Lin) that steals |
+The chances are from the charts of 真攻略園 華板口, which count them in 256 parts. We turned them into percent. ボッシュ (Bosch) has nothing to take in the last two fights, and neither do the copies of エリュオン (Elyon). ([chart 1](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...1.htm), [2](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...2.htm), [3](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...3.htm), [4](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...4.htm), [5](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...5.htm))
+
+| Boss | Item | Second item |
+| --- | --- | --- |
+| サイクロプス (Cyclops) | オーガー斬り (Ogre Slice), always |  |
+| ボッシュ (Bosch) at the lift station | 穿 (Fang), always | 6,000 zenny, 50% |
+| 3rdバトラー with ボッシュ (Bosch) | 300 zenny, always | レンジャーシェル (Ranger Shell), 50% |
+| 3rdガンナー with ボッシュ (Bosch) | 300 zenny, always | ルゥジョー (Pistol), 50% |
+| 2ndガンナー in 下層区街 (LowSector) | 800 zenny, always | ピスタリエート+1 (Handgun), 50% |
+| 2ndバトラー in 下層区街 (LowSector) | 500 zenny, always | レンジャーエッジ+2 (Ranger Edge), 50% |
+| 2ndメイジ in 下層区街 (LowSector) | 500 zenny, always | レンジャーシェル+3 (Ranger Shell), 50% |
+| リードバトラー (Lead Battler) in 集積庫 (Storage) | 反撃 (Counter), always | 800 zenny, always |
+| 1stバトラー in 集積庫 (Storage) | 500 zenny, always | レンジャーシェル (Ranger Shell), 12.5% |
+| 1stガンナー in 集積庫 (Storage) | デントウェポン (Dent Weapon), always | 550 zenny, 50% |
+| リードガンナー (Lead Gunner) in 集積庫 (Storage) | 心眼 (Third Eye), always | 800 zenny, always |
+| アシモフ (Asimov) | くらえ！ (Take this!), always | ジェネレータ (Generator), 25%. Without it アシモフ acts less often |
+| ゼノ (Zeno) | Ⅴ (V), which sells for 1,300, always | ガッツ！ (Valor), 50% |
+| 1stメイジ with ゼノ (Zeno) | 450 zenny, always | マジカルワンド+2 (Magic Wand), 25% |
+| タントラ (Tantra), first fight | こっちに来な！ (C'mere!), 50% | 300 zenny, 50% |
+| ディゴン (Deegon) | アフロ (Afro), 25% |  |
+| ギーガギス (Geegagis) | ブーストパワー (Power Boost), 50% | ブーストアーマー (Armour Boost), 50% |
+| タントラ (Tantra) with the power of ディゴン (Deegon) | シェイクブレン (Brainquake), 50% | セブンスセンス (7th Sense), 25% |
+| タントラ (Tantra) with the power of ギーガギス (Geegagis) | ストール (Blunt), 50% | セブンスセンス (7th Sense), 25% |
+| タントラ (Tantra) with the power of both | シェイクブレン (Brainquake), 50% | クリムソンレイド (Crimson Raid), 25% |
+| トリニティ！？ in トリニティピット (Trinity Pit) | ヘビィスーツ+3 (Heavy Suit), 12.5% | 600 zenny, 12.5% |
+| トリニティ？？, same fight | マジカルワンド+4 (Magic Wand), 6% | 650 zenny, 12.5% |
+| トリニティ！！, same fight | レッグウォーマー, always | ルビーメーザー+3 (Ruby Maser), 12.5% |
+| ゼブル, same fight | スレイブクロス+6 (SlaveClothes), 12.5% | 1,000 zenny, 12.5% |
+| ブーストボッシュ (rebuilt Bosch) at the top of ライフライン (Lifeline) | 突き (Thrust), always | 大全能薬, 50% |
+| デモネド (Deamoned) | 怒り (Anger), always | ブラザーマッスル, always |
+| クピト (Cupid) | シルバーアーク+4 (Silver Arc), 25% | ディバインコート+4 (Divine Coat), 25% |
+| オンコット (Oncotte) | セルティス, 1.6% | スーパーヘビィ+3, 3% |
+| オルテンシア (Hortensia) | ブラスリエート+4 (Bangle), 25% | セーブクイーン+4 (SaveQueen), 25% |
+| ジェズイット (Jezuit) | ソリッドリボン+8 (Solid Ribbon), 50% | エクセルスーツ+9, 3% |
+| ヴェクサシオン (Vexacion) | テラ＝ブレイク (Terabreak), 50% | マンダウパサー+9 (Mandau Blade), 3% |
+| リケド (Ryked) | ソリッドシェル+7 (Solid Shell), 25% | 剛剣+9 (Strong Sword), 3% |
+| ナラカ (Nalaka) | ソリッドリング+8 (Solid Ring), 12.5% | 剛剣+5 (Strong Sword), 12.5% |
+| エリュオン (Elyon) | きつけ薬 (Tonic), always | セブンスセンス (7th Sense), 50% |
+| ドヴァー (Dover) | Dragon Tear, only with the combination of リン (Lin) that steals | |
+
+A player who wanted everything from ヴェクサシオン (Vexacion), リケド (Ryked) and ナラカ (Nalaka) got it with [ぶんどり (Snatch) on all three shields](http://paralyze.cocolog-nifty.com/library/2008/02/21-e817.html), but only after a long fight.
 
 ## [51274] Enemies that look like boxes
 
@@ -122,5 +147,28 @@ A Japanese guide has every step for two of them. ([ワンダーBOX](http://infin
 | 2 | ゴールドEXP (Gold XP) |
 | 3 | セーブトークン (Save Token) |
 | 4 | ミラージュ大爆弾 (Mirage Blast) |
+## [51275] Skills that ordinary enemies carry
 
+These skills can be stolen from enemies on the way. Put かすめどり (Steal) on a shield and let the enemy hit. All of them were taken in the [diary of あやかし屋備忘録](http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html) or in the playthrough.
+
+| Enemy | Where | Skill | Source |
+| --- | --- | --- | --- |
+| 邪公 (Duke) | バイオ公社行きリフト (the lift to BioCorp) | オーガー斬り (Ogre Slice) | [diary 1](http://paralyze.cocolog-nifty.com/library/2007/04/post-96b6.html), [part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/) |
+| カローヴァ (Death Cow) | バイオ公社行きリフト (the lift to BioCorp) | ワイルドスイング (Wild Swing) | [part 2](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/) |
+| Duke Mage, the Duke that casts | 下層区行きリフト (the lift to LowSector) | パダム (Flare) | [diary 3](http://paralyze.cocolog-nifty.com/library/2007/05/post-8088.html), [part 9](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2009/) |
+| Duke in armor | 下層区行きリフト (the lift to LowSector) | 反撃 (Counter) | [diary 3](http://paralyze.cocolog-nifty.com/library/2007/05/post-8088.html), [part 9](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2009/) |
+| ガー・パイク (GarPike) | 氷結廃道 (Frozen Road) | 突き (Thrust) | [diary 6](http://paralyze.cocolog-nifty.com/library/2007/06/post-78a5.html), [part 13](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2013/) |
+| アブラクイ (Petrophage) | 工業区 (Industrial Sector) and 水没商業区 | エクスプロジョン (Explosion) | [diary 9](http://paralyze.cocolog-nifty.com/library/2007/06/post-38d2.html), [part 15](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2015/) |
+| クロマク (Shadowplayer) | ライフライン (Lifeline) | かすみ斬り (Hazecut) | [diary 11](http://paralyze.cocolog-nifty.com/library/2007/06/11-9474.html), [part 19](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2019/) |
+| レスキューマシン (RescueMech) | 電力供給ビル (PowerOne) | タクレマ (Transfer) | [diary 12](http://paralyze.cocolog-nifty.com/library/2007/07/12-0b87.html), [part 20](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2020/) |
+| クリープストーカ (Creepstalker) | 中央省庁区 (Centre) | 見逃してやるよ！ (Go on!) | [diary 13](http://paralyze.cocolog-nifty.com/library/2007/07/13-18aa.html), [part 22](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2022/) |
+| 邪公ザ・ナイト (Duke Knight) | 中央省庁区 (Centre), after オルテンシア (Hortensia) | リフレクション (Reflect) | [part 25](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2025/) |
+
+Three more skills are left behind by beaten enemies:
+
+- **ババル (Lightning):** バウンサー (Bouncer) in 公社ラボ (BioCorp Labs).
+- **マレクタ (Leech Power):** the big アナセミ (Bug Leader) on 3F of 氷結廃道 (Frozen Road).
+- **シェザーフ (Shazam):** パンタグリエル (Pantagruel) in 中央省庁区 (Centre), on the way to オルテンシア (Hortensia).
+
+Take care with the グミオウ (Goo King) in 中央省庁区. It gets much stronger when its sponge is stolen, so take かすめどり off first.
 [Skills](skills.md) | [Equipment and items](equipment.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

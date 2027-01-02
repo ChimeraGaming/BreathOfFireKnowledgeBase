@@ -65,7 +65,7 @@ Hold out for four turns against a パンドラBOX (Pandora Box) on the second fl
 6. ボッシュ (Bosch) fights twice on the last floor, the second time in dragon form. This is what the rest of the D-Counter is for.
 7. In the last fight with チェトレ (Chetyre) hold D-Breath and do not let go. The D-Counter may pass 100% here without ending the game.
 
-The guide and our list of [treasure boxes](../combat/treasure.md) disagree on one point. This guide finds ハイパーキック (Hyper Kick) on the way from オルテンシア (Hortensia) to ジェズイット (Jezuit) and とどめだ！！ (Drop dead!) on the way to ヴェクサシオン (Vexacion). Our list has them the other way round. It was not checked in the game.
+The box on the way depends on both choices. From オルテンシア (Hortensia) to ジェズイット (Jezuit) it holds ハイパーキック (Hyper Kick), and from her to ヴェクサシオン (Vexacion) it holds とどめだ！！ (Drop dead!). This guide, the [playthrough](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2025/) and the diary of あやかし屋備忘録 ([14](http://paralyze.cocolog-nifty.com/library/2007/07/14-f0c4.html), [21](http://paralyze.cocolog-nifty.com/library/2008/02/21-e817.html)) agree. All four boxes are in the list of [treasure boxes](../combat/treasure.md).
 
 ([真攻略園 華板口, chart 5](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...5.htm))
 

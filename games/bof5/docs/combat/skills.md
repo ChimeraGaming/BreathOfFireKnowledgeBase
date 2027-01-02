@@ -295,7 +295,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | 反撃 | Counter | 10 | Answers a physical attack or a shot with the level 1 skill on the circle button. Nina cannot use it |
 | ガッツ！ | Valor | 10 | Once per battle, revives the fallen member with 1 HP |
 | フェイント | Feint | 10 | Once per battle, cancels a physical attack or a shot |
-| マレクタ |  | 0 | Restores 5 AP for each time damage is taken |
+| マレクタ | Leech Power | 0 | Restores 5 AP for each time damage is taken |
 | リフレクション | Reflect | 10 | Answers magic with the level 1 skill on the circle button. Nina cannot use it |
 | かすめどり | Steal | 5 | Steals an item from an attacking enemy |
 | ぶんどり | Snatch | 15 | Steals an item and cuts the damage by 25% |

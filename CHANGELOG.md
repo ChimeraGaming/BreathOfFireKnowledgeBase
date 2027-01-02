@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.212 - 2027-01-02
+
+- Breath of Fire V: corrected two treasure boxes in Centre that were swapped, added everything that can be stolen from each boss with its chance, and added which ordinary enemies carry skills.
+
 ## 0.3.211 - 2027-01-02
 
 - Breath of Fire V: corrected the test コンボマスター, which asks for one combo of 9 hits, and added good places for six tests and what Vexacion, Nalaka and Ryked carry.
