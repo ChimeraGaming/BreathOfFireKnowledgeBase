@@ -87,9 +87,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-fortknight -->
 
 <!-- illustration:bof1-journey-friends-japanese -->
-![The captured men of ガンツ (Gant) are glad that ビルダー (Ox) is alive.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f8c61a10eaba8b8b39ae7ab208831e85.png)
+![The captured men of ガンツ (Gant) are glad that ビルダー (Ox) is alive. The text: "Oh, Ox! You are alive, I am so glad!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f8c61a10eaba8b8b39ae7ab208831e85.png)
 
-*The captured men of ガンツ (Gant) are glad that ビルダー (Ox) is alive.*
+*The captured men of ガンツ (Gant) are glad that ビルダー (Ox) is alive. The text: "Oh, Ox! You are alive, I am so glad!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-friends-japanese -->
@@ -103,9 +103,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-friends -->
 
 <!-- illustration:bof1-journey-toolate-japanese -->
-![The secret weapon has already been taken to ナバルのしろ (Nabal Castle) in the north.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/8aa0de2bd6f51c44fe9f1652fc765f61.png)
+![The secret weapon has already been taken to ナバルのしろ (Nabal Castle) in the north. The text: "But... you seem to be one step too late... The secret weapon was taken to Nabal Castle in the north."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/8aa0de2bd6f51c44fe9f1652fc765f61.png)
 
-*The secret weapon has already been taken to ナバルのしろ (Nabal Castle) in the north.*
+*The secret weapon has already been taken to ナバルのしろ (Nabal Castle) in the north. The text: "But... you seem to be one step too late... The secret weapon was taken to Nabal Castle in the north."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-toolate-japanese -->
@@ -157,9 +157,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-northroad -->
 
 <!-- illustration:bof1-journey-fowls-japanese -->
-![コカトリス (GrimFowl) live in the forest. They screech but do not attack.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f8af4bf2a7973c737068029ce0abf2bb.png)
+![コカトリス (GrimFowl) live in the forest. They screech but do not attack. The bird only screeches グワーーー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f8af4bf2a7973c737068029ce0abf2bb.png)
 
-*コカトリス (GrimFowl) live in the forest. They screech but do not attack.*
+*コカトリス (GrimFowl) live in the forest. They screech but do not attack. The bird only screeches グワーーー.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-fowls-japanese -->
@@ -189,9 +189,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-stranger -->
 
 <!-- illustration:bof1-journey-nabalgate-japanese -->
-![A row of soldiers guards ナバルの城 (Nabal Castle) and turns Ryu away.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/87d12bc0ce24c7f8d4eafd21728f63dd.png)
+![A row of soldiers guards ナバルの城 (Nabal Castle) and turns Ryu away. The text: "This is a castle of the empire. It is no place for the likes of you."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/87d12bc0ce24c7f8d4eafd21728f63dd.png)
 
-*A row of soldiers guards ナバルの城 (Nabal Castle) and turns Ryu away.*
+*A row of soldiers guards ナバルの城 (Nabal Castle) and turns Ryu away. The text: "This is a castle of the empire. It is no place for the likes of you."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-nabalgate-japanese -->
@@ -205,9 +205,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nabalgate -->
 
 <!-- illustration:bof1-journey-gantback-japanese -->
-![The people are back in ガンツ (Gant), and they have put up guards.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/822cc4b111b928a83d33daa70eb121fd.png)
+![The people are back in ガンツ (Gant), and they have put up guards. The text: "We have put guards around the town. Even if the Dark Dragons attack, we will be all right this time."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/822cc4b111b928a83d33daa70eb121fd.png)
 
-*The people are back in ガンツ (Gant), and they have put up guards.*
+*The people are back in ガンツ (Gant), and they have put up guards. The text: "We have put guards around the town. Even if the Dark Dragons attack, we will be all right this time."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-gantback-japanese -->
@@ -237,9 +237,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-eastcoast -->
 
 <!-- illustration:bof1-journey-brangfan-japanese -->
-![The old man near ガンツ (Gant) sees the ブーメラン (B.Rang) that Ryu carries.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f3a26c8e38c4938517ed718b7a30a035.png)
+![The old man near ガンツ (Gant) sees the ブーメラン (B.Rang) that Ryu carries. The text: "Oh, is that not a boomerang!?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f3a26c8e38c4938517ed718b7a30a035.png)
 
-*The old man near ガンツ (Gant) sees the ブーメラン (B.Rang) that Ryu carries.*
+*The old man near ガンツ (Gant) sees the ブーメラン (B.Rang) that Ryu carries. The text: "Oh, is that not a boomerang!?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-brangfan-japanese -->
@@ -275,9 +275,9 @@ West of the road stands a dragon shrine that stays closed for now. In ガンツ 
 Now an egg lies in the forest. Whoever touches it has to fight a コカトリス (GrimFowl), see [Bosses](../combat/bosses.md).
 
 <!-- illustration:bof1-journey-nest-japanese -->
-![An egg lies among the コカトリス (GrimFowl) in the forest.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/b1c28c4569fd5c9fb3d9269cf345cc7c.png)
+![An egg lies among the コカトリス (GrimFowl) in the forest. The bird only screeches グワーーー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/b1c28c4569fd5c9fb3d9269cf345cc7c.png)
 
-*An egg lies among the コカトリス (GrimFowl) in the forest.*
+*An egg lies among the コカトリス (GrimFowl) in the forest. The bird only screeches グワーーー.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-nest-japanese -->
@@ -751,9 +751,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-oldegg -->
 
 <!-- illustration:bof1-journey-backsoon-japanese -->
-![ディース (Bleu) is surprised that the party is back so soon.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/47d1d2aede41842e16171bd3630839e9.png)
+![ディース (Bleu) is surprised that the party is back so soon. The text: "Oh my, you have been there already? You are busy people."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/47d1d2aede41842e16171bd3630839e9.png)
 
-*ディース (Bleu) is surprised that the party is back so soon.*
+*ディース (Bleu) is surprised that the party is back so soon. The text: "Oh my, you have been there already? You are busy people."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-backsoon-japanese -->
@@ -783,9 +783,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-onmove -->
 
 <!-- illustration:bof1-journey-bigfish-japanese -->
-![A man of マッカ (Prima) turns into a big fish and lets ディース (Bleu), リュウ (Ryu), マニーロ (Gobi) and ビルダー (Ox) ride on his back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/26b1b032413a846a859966a187833702.png)
+![A man of マッカ (Prima) turns into a big fish and lets ディース (Bleu), リュウ (Ryu), マニーロ (Gobi) and ビルダー (Ox) ride on his back. The text: "Now I will change my shape, so please get on my back."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/26b1b032413a846a859966a187833702.png)
 
-*A man of マッカ (Prima) turns into a big fish and lets ディース (Bleu), リュウ (Ryu), マニーロ (Gobi) and ビルダー (Ox) ride on his back.*
+*A man of マッカ (Prima) turns into a big fish and lets ディース (Bleu), リュウ (Ryu), マニーロ (Gobi) and ビルダー (Ox) ride on his back. The text: "Now I will change my shape, so please get on my back."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-bigfish-japanese -->
@@ -831,9 +831,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-sinking -->
 
 <!-- illustration:bof1-journey-seabattle-japanese -->
-![The しょうぐん (General) is furious that リュウ (Ryu), ディース (Bleu) and マニーロ (Gobi) have wrecked his fleet.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/eff7f36e5ef6f91239b3995cb013e3a8.png)
+![The しょうぐん (General) is furious that リュウ (Ryu), ディース (Bleu) and マニーロ (Gobi) have wrecked his fleet. The text: "How dare you smash up my fleet!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/eff7f36e5ef6f91239b3995cb013e3a8.png)
 
-*The しょうぐん (General) is furious that リュウ (Ryu), ディース (Bleu) and マニーロ (Gobi) have wrecked his fleet.*
+*The しょうぐん (General) is furious that リュウ (Ryu), ディース (Bleu) and マニーロ (Gobi) have wrecked his fleet. The text: "How dare you smash up my fleet!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-seabattle-japanese -->
@@ -917,9 +917,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-farewell -->
 
 <!-- illustration:bof1-journey-forgot-japanese -->
-![マニーロ (Gobi) feels that he has forgotten something outside マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/4ef241dcd6c57b33e529b44a85752bb2.png)
+![マニーロ (Gobi) feels that he has forgotten something outside マッカ (Prima). The text: "Huh!? I feel as if I had forgotten something..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/4ef241dcd6c57b33e529b44a85752bb2.png)
 
-*マニーロ (Gobi) feels that he has forgotten something outside マッカ (Prima).*
+*マニーロ (Gobi) feels that he has forgotten something outside マッカ (Prima). The text: "Huh!? I feel as if I had forgotten something..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-forgot-japanese -->
@@ -933,9 +933,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-forgot -->
 
 <!-- illustration:bof1-journey-license-japanese -->
-![The head of the merchants gives the しょうにんだま (Sphere) back, for マニーロ (Gobi) is forgiven.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/ae2aedff909b4556a25842ef7bd8a7c2.png)
+![The head of the merchants gives the しょうにんだま (Sphere) back, for マニーロ (Gobi) is forgiven. The text: "Ah! Sorry, I forgot! You are no longer expelled, so I have to give you back your merchant ball."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/ae2aedff909b4556a25842ef7bd8a7c2.png)
 
-*The head of the merchants gives the しょうにんだま (Sphere) back, for マニーロ (Gobi) is forgiven.*
+*The head of the merchants gives the しょうにんだま (Sphere) back, for マニーロ (Gobi) is forgiven. The text: "Ah! Sorry, I forgot! You are no longer expelled, so I have to give you back your merchant ball."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-license-japanese -->

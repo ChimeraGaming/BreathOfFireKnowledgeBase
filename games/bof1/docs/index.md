@@ -35,9 +35,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-english-earth-key -->
 
 <!-- illustration:bof1-capcom-scene-nina-rescue -->
-![Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.](https://www.4gamer.net/games/227/G022777/20150831057/SS/010.jpg)
+![Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor. The text: "I only had to throw this girl in, and the medicine for eternal life would have been finished..."](https://www.4gamer.net/games/227/G022777/20150831057/SS/010.jpg)
 
-*Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor.*
+*Capcom titles this scene ニーナのピンチを救うリュウ. Ryu stands below Nina and her captor. The text: "I only had to throw this girl in, and the medicine for eternal life would have been finished..."*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof1-capcom-scene-nina-rescue -->

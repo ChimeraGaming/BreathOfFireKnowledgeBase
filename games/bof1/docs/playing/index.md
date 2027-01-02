@@ -84,9 +84,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレ�
 <!-- /illustration:bof1-chihaya-a-33-japanese -->
 
 <!-- illustration:bof1-chihaya-c-76-japanese -->
-![リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor.](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/80/04/j/o1080072515708979134.jpg)
+![リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor. The menu offers たたかう (fight), いれかえ (change places), とくのう (special skills), アイテム (items), とつげき (charge) and てったい (retreat).](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/80/04/j/o1080072515708979134.jpg)
 
-*リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor.*
+*リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor. The menu offers たたかう (fight), いれかえ (change places), とくのう (special skills), アイテム (items), とつげき (charge) and てったい (retreat).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
 <!-- /illustration:bof1-chihaya-c-76-japanese -->

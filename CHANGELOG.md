@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.197 - 2027-01-02
+
+- Translate the Japanese text in 132 game pictures of Breath of Fire I, and say what the text means in 14 pictures of 6 and the phone games.
+
 ## 0.3.196 - 2027-01-02
 
 - Translate the Japanese text in 145 game pictures of Breath of Fire III, IV and Dragon Quarter.

@@ -31,9 +31,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wake -->
 
 <!-- illustration:bof1-journey-fire-japanese -->
-![おばば puts out the fire in the way of Ryu with magic.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a61879c723f4e7308706e90d3e8142ca.png)
+![おばば puts out the fire in the way of Ryu with magic. The text: "Oh no! Ryu! I will put it out at once!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a61879c723f4e7308706e90d3e8142ca.png)
 
-*おばば puts out the fire in the way of Ryu with magic.*
+*おばば puts out the fire in the way of Ryu with magic. The text: "Oh no! Ryu! I will put it out at once!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-journey-fire-japanese -->
@@ -55,9 +55,9 @@ Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレ
 <!-- /illustration:bof1-diary-m21777396-n19-japanese -->
 
 <!-- illustration:bof1-journey-stone-japanese -->
-![セイラ (Sara) turns the villagers to stone to protect them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c71122e6f04bcf2ea4a0e8fe0599570e.png)
+![セイラ (Sara) turns the villagers to stone to protect them. The text: "I will have you be stone for a little while..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c71122e6f04bcf2ea4a0e8fe0599570e.png)
 
-*セイラ (Sara) turns the villagers to stone to protect them.*
+*セイラ (Sara) turns the villagers to stone to protect them. The text: "I will have you be stone for a little while..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-journey-stone-japanese -->
@@ -87,17 +87,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-captured -->
 
 <!-- illustration:bof1-diary-m21803473-n3-japanese -->
-![ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her.](https://livedoor.blogimg.jp/muuniel/imgs/3/7/3779d1f6.jpg)
+![ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her. The text: "Oh... Such a pretty face, and so much spirit..."](https://livedoor.blogimg.jp/muuniel/imgs/3/7/3779d1f6.jpg)
 
-*ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her.*
+*ジュダス (Jade) stands before セイラ (Sara) at the burning village. Four soldiers of the 黒竜族 (Dark Dragons) hold her. The text: "Oh... Such a pretty face, and so much spirit..."*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #2 〜炎に包囲された村). [Source](https://muuniel.livedoor.blog/archives/21803473.html).
 <!-- /illustration:bof1-diary-m21803473-n3-japanese -->
 
 <!-- illustration:bof1-journey-jade-japanese -->
-![The fire of セイラ (Sara) does nothing to ジュダス (Jade).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/19c6c946177b3897afeada19e35e4012.png)
+![The fire of セイラ (Sara) does nothing to ジュダス (Jade). The text: "What is it... Is that all?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/19c6c946177b3897afeada19e35e4012.png)
 
-*The fire of セイラ (Sara) does nothing to ジュダス (Jade).*
+*The fire of セイラ (Sara) does nothing to ジュダス (Jade). The text: "What is it... Is that all?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-journey-jade-japanese -->
@@ -119,9 +119,9 @@ Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレ
 <!-- /illustration:bof1-diary-m21803473-n5-japanese -->
 
 <!-- illustration:bof1-journey-legend-japanese -->
-![The legend of the goddess ミリア (Tyr) appears over the burning village.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/d9e9c1f6703551f63de58505a93e45cc.png)
+![The legend of the goddess ミリア (Tyr) appears over the burning village. It tells that long ago, when the dragon clan ruled the world, a goddess appeared who answers every desire. People lost their hearts to her, and a fierce fight over her spread across the world.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/d9e9c1f6703551f63de58505a93e45cc.png)
 
-*The legend of the goddess ミリア (Tyr) appears over the burning village.*
+*The legend of the goddess ミリア (Tyr) appears over the burning village. It tells that long ago, when the dragon clan ruled the world, a goddess appeared who answers every desire. People lost their hearts to her, and a fierce fight over her spread across the world.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
 <!-- /illustration:bof1-journey-legend-japanese -->
@@ -219,9 +219,9 @@ Two sellers still have a few goods in the ruined village, called Drogen in Engli
 People who fled from ナナイ王国 (Nanai) live in this ruined town. Their king wants to repair the old castle, but monsters have moved in.
 
 <!-- illustration:bof1-journey-refugees-japanese -->
-![People who fled from ナナイ王国 (Nanai) stand at the entrance of カンタベル (Camlon).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/bb33815319424ddaf2f0b07db4309832.png)
+![People who fled from ナナイ王国 (Nanai) stand at the entrance of カンタベル (Camlon). The text: "We have fled to Camlon from the kingdom of Nanai that you can see over there."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/bb33815319424ddaf2f0b07db4309832.png)
 
-*People who fled from ナナイ王国 (Nanai) stand at the entrance of カンタベル (Camlon).*
+*People who fled from ナナイ王国 (Nanai) stand at the entrance of カンタベル (Camlon). The text: "We have fled to Camlon from the kingdom of Nanai that you can see over there."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
 <!-- /illustration:bof1-journey-refugees-japanese -->
@@ -267,9 +267,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-spring -->
 
 <!-- illustration:bof1-journey-frog-japanese -->
-![The frog ブリープ will not leave the castle of カンタベル (Camlon).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/682d2eb4a8f613df98c738390e08ba40.png)
+![The frog ブリープ will not leave the castle of カンタベル (Camlon). The text: "Hmph! You smelly little humans! You mean to drive me out and settle here."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/682d2eb4a8f613df98c738390e08ba40.png)
 
-*The frog ブリープ will not leave the castle of カンタベル (Camlon).*
+*The frog ブリープ will not leave the castle of カンタベル (Camlon). The text: "Hmph! You smelly little humans! You mean to drive me out and settle here."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
 <!-- /illustration:bof1-journey-frog-japanese -->
@@ -283,9 +283,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-frog -->
 
 <!-- illustration:bof1-journey-thanks-japanese -->
-![The king is amazed that Ryu beat the monster alone.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c695b32194f21615717f461ae92f06c0.png)
+![The king is amazed that Ryu beat the monster alone. The text: "Oh! You beat that monster all alone!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c695b32194f21615717f461ae92f06c0.png)
 
-*The king is amazed that Ryu beat the monster alone.*
+*The king is amazed that Ryu beat the monster alone. The text: "Oh! You beat that monster all alone!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
 <!-- /illustration:bof1-journey-thanks-japanese -->
@@ -461,9 +461,9 @@ The king is ill. He fell ill after he opened a letter from ゾーゴン. While R
 ニーナ comes to a village where the dead walk at night. The wizard has spread a potion there, and the girls of the village have disappeared.
 
 <!-- illustration:bof1-journey-romero-japanese -->
-![ニーナ walks past the graves of ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png)
+![ニーナ walks past the graves of ロメロ村 (Romero). The text: "This is Romero."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png)
 
-*ニーナ walks past the graves of ロメロ村 (Romero).*
+*ニーナ walks past the graves of ロメロ村 (Romero). The text: "This is Romero."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
 <!-- /illustration:bof1-journey-romero-japanese -->
@@ -509,9 +509,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-karma -->
 
 <!-- illustration:bof1-journey-girls-japanese -->
-![The girls in カーマの塔 (Karma) were to be used for a potion. ニーナ frees them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/5b7997e8c0133f5810373852e92b4ba7.png)
+![The girls in カーマの塔 (Karma) were to be used for a potion. ニーナ frees them. The text: "Help! We are to be made into medicine!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/5b7997e8c0133f5810373852e92b4ba7.png)
 
-*The girls in カーマの塔 (Karma) were to be used for a potion. ニーナ frees them.*
+*The girls in カーマの塔 (Karma) were to be used for a potion. ニーナ frees them. The text: "Help! We are to be made into medicine!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
 <!-- /illustration:bof1-journey-girls-japanese -->
@@ -525,9 +525,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-girls -->
 
 <!-- illustration:bof1-journey-wizard-japanese -->
-![まほうつかい (Wizard) finds ニーナ in his room in カーマの塔 (Karma).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bcce0ec34d204477aaff3b0b58120ae0.png)
+![まほうつかい (Wizard) finds ニーナ in his room in カーマの塔 (Karma). The text: "Well, soldiers of Winlan... And you there, might you be Princess Nina?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bcce0ec34d204477aaff3b0b58120ae0.png)
 
-*まほうつかい (Wizard) finds ニーナ in his room in カーマの塔 (Karma).*
+*まほうつかい (Wizard) finds ニーナ in his room in カーマの塔 (Karma). The text: "Well, soldiers of Winlan... And you there, might you be Princess Nina?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
 <!-- /illustration:bof1-journey-wizard-japanese -->
@@ -565,9 +565,9 @@ Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺�
 <!-- /illustration:bof1-planet0-z7-15-japanese -->
 
 <!-- illustration:bof1-planet0-z7-16-japanese -->
-![The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same.](https://planet0.website/wp-content/uploads/2026/03/bof1-07-battle-lose.webp)
+![The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same. The text: "The party was wiped out."](https://planet0.website/wp-content/uploads/2026/03/bof1-07-battle-lose.webp)
 
-*The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same.*
+*The party of ニーナ (Nina) is beaten by the まほうつかい (Wizard) in カーマの塔 (Karma). The story goes on all the same. The text: "The party was wiped out."*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【綺麗なフラグ回収】ブレスオブファイア【画像多めのプレイ日記⑦】). [Source](https://planet0.website/game-diary/breath-of-fire-play7/).
 <!-- /illustration:bof1-planet0-z7-16-japanese -->
@@ -667,9 +667,9 @@ Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【鍵�
 <!-- /illustration:bof1-planet0-z8-21-japanese -->
 
 <!-- illustration:bof1-journey-gas-japanese -->
-![まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cedd36c2f1430b9f67fc238872c0daa0.png)
+![まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく. The text: "You may be of the dragon clan, which gas cannot harm, but that they send such a youngster to help..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cedd36c2f1430b9f67fc238872c0daa0.png)
 
-*まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく.*
+*まほうつかい (Wizard) sees that the gas does not work on Ryu of the 竜のいちぞく. The text: "You may be of the dragon clan, which gas cannot harm, but that they send such a youngster to help..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
 <!-- /illustration:bof1-journey-gas-japanese -->
@@ -747,9 +747,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-join -->
 
 <!-- illustration:bof1-journey-tunnel-japanese -->
-![The guards under the castle of ウインディア (Winlan) let Ryu and ニーナ pass.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/12e0a8a3e2170ad40cca33a0ae5b5999.png)
+![The guards under the castle of ウインディア (Winlan) let Ryu and ニーナ pass. The text: "We have orders from the king. Please pass."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/12e0a8a3e2170ad40cca33a0ae5b5999.png)
 
-*The guards under the castle of ウインディア (Winlan) let Ryu and ニーナ pass.*
+*The guards under the castle of ウインディア (Winlan) let Ryu and ニーナ pass. The text: "We have orders from the king. Please pass."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃5). [Source](https://studiopoppo.jp/poppoblog/game-play/53375/).
 <!-- /illustration:bof1-journey-tunnel-japanese -->

@@ -30,17 +30,17 @@ The targeting advice is the writer's strategy, not an extracted enemy priority t
 滑川けいと's March 2016 guide was written just after the PC and Android launch. It explains these signs on the battle screen:
 
 <!-- illustration:bof6-dengeki-attack-area -->
-![A red fan on the ground marks where an enemy attack will land.](https://dengekionline.com/elem/000/001/228/1228371/bof6_04_cs1w1_298x.jpg)
+![A red fan on the ground marks where an enemy attack will land. The mission is to defeat all monsters, and the target is a level 19 帝国兵士 (imperial soldier).](https://dengekionline.com/elem/000/001/228/1228371/bof6_04_cs1w1_298x.jpg)
 
-*A red fan on the ground marks where an enemy attack will land.*
+*A red fan on the ground marks where an enemy attack will land. The mission is to defeat all monsters, and the target is a level 19 帝国兵士 (imperial soldier).*
 
 Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
 <!-- /illustration:bof6-dengeki-attack-area -->
 
 <!-- illustration:bof6-dengeki-healing-area -->
-![A wide green area marks an enemy healing skill.](https://dengekionline.com/elem/000/001/228/1228373/bof6_06_cs1w1_298x.jpg)
+![A wide green area marks an enemy healing skill. The mission at the top left is to defeat all monsters.](https://dengekionline.com/elem/000/001/228/1228373/bof6_06_cs1w1_298x.jpg)
 
-*A wide green area marks an enemy healing skill.*
+*A wide green area marks an enemy healing skill. The mission at the top left is to defeat all monsters.*
 
 Japanese service image published March 3, 2016; capture platform not stated. Capcom (game imagery); 滑川けいと (guide writer); Dengeki Online / KADOKAWA Game Linkage (publication and host). Capturer not separately named. [Source](https://dengekionline.com/elem/000/001/228/1228366/).
 <!-- /illustration:bof6-dengeki-healing-area -->

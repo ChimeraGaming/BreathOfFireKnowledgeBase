@@ -7,9 +7,9 @@ These are dated Japanese test and interview observations, without recovered item
 箭本進一's February 2016 test report describes eight costume positions and parameter changes from equipment. 清川一郎's July interview discusses a newer costume summon; 笹本勇人's accompanying explanation identifies friend-point pulls and randomized costume parameters. Neither provides slot IDs or a roll table. [February report][play], [July interview][july].
 
 <!-- illustration:bof6-test-costume-equipment -->
-![The costume tab pairs appearance slots with the player avatar and parameter panel.](https://www.4gamer.net/games/227/G022777/20160224048/SS/029.jpg)
+![The costume tab pairs appearance slots with the player avatar and parameter panel. The tabs are 武器/アクセ (weapons and accessories) and コスチューム (costume). The panel lists 体力 (vitality), 攻撃力 (attack), 防御力 (defense), 会心効果 (critical effect) and 会心率 (critical rate).](https://www.4gamer.net/games/227/G022777/20160224048/SS/029.jpg)
 
-*The costume tab pairs appearance slots with the player avatar and parameter panel.*
+*The costume tab pairs appearance slots with the player avatar and parameter panel. The tabs are 武器/アクセ (weapons and accessories) and コスチューム (costume). The panel lists 体力 (vitality), 攻撃力 (attack), 防御力 (defense), 会心効果 (critical effect) and 会心率 (critical rate).*
 
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-costume-equipment -->
@@ -71,9 +71,9 @@ The February report describes automatic party formation from the town mission bo
 The same report distinguishes additional reward slots 1/2, exchanged for 竜結晶 after viewing their contents, from ordinary rewards. That does not establish price, drop odds or a guarantee that either slot can be purchased independently. [Reward caption][play].
 
 <!-- illustration:bof6-test-reward-panels -->
-![The result screen separates basic rewards from two additional-reward panels.](https://www.4gamer.net/games/227/G022777/20160224048/SS/034.jpg)
+![The result screen separates basic rewards from two additional-reward panels. 基本報酬 is the basic reward, クリアタイム the clear time, and 追加報酬 1 and 2 are the additional rewards, which cost 竜結晶 (dragon crystals). The button 獲得 takes them.](https://www.4gamer.net/games/227/G022777/20160224048/SS/034.jpg)
 
-*The result screen separates basic rewards from two additional-reward panels.*
+*The result screen separates basic rewards from two additional-reward panels. 基本報酬 is the basic reward, クリアタイム the clear time, and 追加報酬 1 and 2 are the additional rewards, which cost 竜結晶 (dragon crystals). The button 獲得 takes them.*
 
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-reward-panels -->

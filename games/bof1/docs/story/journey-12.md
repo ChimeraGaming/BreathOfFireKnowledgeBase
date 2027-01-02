@@ -7,9 +7,9 @@
 When Ryu wakes up, his sister stands in front of him.
 
 <!-- illustration:bof1-journey-saraalive-japanese -->
-![セイラ (Sara) is glad that her brother Ryu is awake.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/598feb6b3c708f2f0c71076b148027c0.png)
+![セイラ (Sara) is glad that her brother Ryu is awake. The text: "I am glad, Ryu..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/598feb6b3c708f2f0c71076b148027c0.png)
 
-*セイラ (Sara) is glad that her brother Ryu is awake.*
+*セイラ (Sara) is glad that her brother Ryu is awake. The text: "I am glad, Ryu..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-saraalive-japanese -->
@@ -55,9 +55,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-lastkey -->
 
 <!-- illustration:bof1-journey-herejade-japanese -->
-![セイラ (Sara) hands the keys of the goddess to ジュダス (Jade).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/341a0122a74cad9cca8b8cae3e7c4bda.png)
+![セイラ (Sara) hands the keys of the goddess to ジュダス (Jade). The text: "Lord Jade, I have got the keys of the goddess."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/341a0122a74cad9cca8b8cae3e7c4bda.png)
 
-*セイラ (Sara) hands the keys of the goddess to ジュダス (Jade).*
+*セイラ (Sara) hands the keys of the goddess to ジュダス (Jade). The text: "Lord Jade, I have got the keys of the goddess."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-herejade-japanese -->
@@ -71,9 +71,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-herejade -->
 
 <!-- illustration:bof1-journey-molehelp-japanese -->
-![One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind ダンク (Karn), ニーナ (Nina) and リュウ (Ryu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/1f140cbb1e4eb651348916863ac901df.png)
+![One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind ダンク (Karn), ニーナ (Nina) and リュウ (Ryu). The text: "...No good, I have gone wrong again! This is not the surface... Hm?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/1f140cbb1e4eb651348916863ac901df.png)
 
-*One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind ダンク (Karn), ニーナ (Nina) and リュウ (Ryu).*
+*One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind ダンク (Karn), ニーナ (Nina) and リュウ (Ryu). The text: "...No good, I have gone wrong again! This is not the surface... Hm?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-molehelp-japanese -->
@@ -125,9 +125,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-stophim -->
 
 <!-- illustration:bof1-journey-wontlet-japanese -->
-![The spell of ジュダス (Jade) has セイラ (Sara) in its grip again.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/c7d29eaf8ff868b91097f40a25879262.png)
+![The spell of ジュダス (Jade) has セイラ (Sara) in its grip again. The text: "...I will not let you stop it! Heh heh heh. Poor Ryu, to go against Lord Jade..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/c7d29eaf8ff868b91097f40a25879262.png)
 
-*The spell of ジュダス (Jade) has セイラ (Sara) in its grip again.*
+*The spell of ジュダス (Jade) has セイラ (Sara) in its grip again. The text: "...I will not let you stop it! Heh heh heh. Poor Ryu, to go against Lord Jade..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-wontlet-japanese -->
@@ -141,9 +141,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wontlet -->
 
 <!-- illustration:bof1-journey-toolatejade-japanese -->
-![ジュダス (Jade) meets ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) again at the top of パスラの浮島 (Agua).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/a4f0f0f4aec709ffb2df20659a748ed5.png)
+![ジュダス (Jade) meets ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) again at the top of パスラの浮島 (Agua). The text: "That we should meet again... There must be a strong bond between us..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/a4f0f0f4aec709ffb2df20659a748ed5.png)
 
-*ジュダス (Jade) meets ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) again at the top of パスラの浮島 (Agua).*
+*ジュダス (Jade) meets ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) again at the top of パスラの浮島 (Agua). The text: "That we should meet again... There must be a strong bond between us..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-toolatejade-japanese -->
@@ -173,9 +173,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-pagoda -->
 
 <!-- illustration:bof1-journey-meettyr-japanese -->
-![ジュダス (Jade) goes to look at the face of the goddess.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/3f1e9371d419555174cc235778ef3ef1.png)
+![ジュダス (Jade) goes to look at the face of the goddess. The text: "Well then, let us go and bow before the face of the goddess..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/3f1e9371d419555174cc235778ef3ef1.png)
 
-*ジュダス (Jade) goes to look at the face of the goddess.*
+*ジュダス (Jade) goes to look at the face of the goddess. The text: "Well then, let us go and bow before the face of the goddess..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-meettyr-japanese -->
@@ -361,9 +361,9 @@ The barrier brings everybody down to 1 HP. The spell takes hold of セイラ aga
 The soul of セイラ (Sara) has carried everyone back to ドラグニール (Drogen).
 
 <!-- illustration:bof1-journey-alive-japanese -->
-![The old woman of ドラグニール (Drogen) is glad that Ryu has woken up.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/1d2a55b3418a7626ff91e35f83ed0ff1.png)
+![The old woman of ドラグニール (Drogen) is glad that Ryu has woken up. The text: "You have come to! I am so glad!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/1d2a55b3418a7626ff91e35f83ed0ff1.png)
 
-*The old woman of ドラグニール (Drogen) is glad that Ryu has woken up.*
+*The old woman of ドラグニール (Drogen) is glad that Ryu has woken up. The text: "You have come to! I am so glad!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-alive-japanese -->
@@ -393,9 +393,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-threedays -->
 
 <!-- illustration:bof1-journey-obelisk-japanese -->
-![ダンク (Karn) brings the news that ジュダス (Jade) has revived the ふゆうようさい (Obelisk).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/94d0d5552c702aadf138dd0fc57d2e3f.png)
+![ダンク (Karn) brings the news that ジュダス (Jade) has revived the ふゆうようさい (Obelisk). The text: "That Jade has brought the Obelisk back to life!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/94d0d5552c702aadf138dd0fc57d2e3f.png)
 
-*ダンク (Karn) brings the news that ジュダス (Jade) has revived the ふゆうようさい (Obelisk).*
+*ダンク (Karn) brings the news that ジュダス (Jade) has revived the ふゆうようさい (Obelisk). The text: "That Jade has brought the Obelisk back to life!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-obelisk-japanese -->
@@ -425,9 +425,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-powerfulfoe -->
 
 <!-- illustration:bof1-journey-everyready-japanese -->
-![ニーナ (Nina) waits outside ドラグニール (Drogen) to carry everyone.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/fe0c4a9e7d24a1c75da97852e3cda5cc.png)
+![ニーナ (Nina) waits outside ドラグニール (Drogen) to carry everyone. The text: "Come, let us go, everyone!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/fe0c4a9e7d24a1c75da97852e3cda5cc.png)
 
-*ニーナ (Nina) waits outside ドラグニール (Drogen) to carry everyone.*
+*ニーナ (Nina) waits outside ドラグニール (Drogen) to carry everyone. The text: "Come, let us go, everyone!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-everyready-japanese -->
@@ -473,9 +473,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-landing -->
 
 <!-- illustration:bof1-journey-hardfloor-japanese -->
-![モグ (Mogu) cannot dig into the ふゆうようさい (Obelisk) with his own claws.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/dce131ba28f8eef5baa129942ffdde93.png)
+![モグ (Mogu) cannot dig into the ふゆうようさい (Obelisk) with his own claws. The text: "It is no use. My claws cannot bite into it."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/dce131ba28f8eef5baa129942ffdde93.png)
 
-*モグ (Mogu) cannot dig into the ふゆうようさい (Obelisk) with his own claws.*
+*モグ (Mogu) cannot dig into the ふゆうようさい (Obelisk) with his own claws. The text: "It is no use. My claws cannot bite into it."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-hardfloor-japanese -->
@@ -577,9 +577,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-55627-16-japanese -->
 
 <!-- illustration:bof1-journey-iclaw-japanese -->
-![The master digger is glad to see the はがんのつめ (I.Claw).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4607d7375650f43da7357d7dabf50c57.png)
+![The master digger is glad to see the はがんのつめ (I.Claw). The text: "Ooh, that is the I.Claw! Well found..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4607d7375650f43da7357d7dabf50c57.png)
 
-*The master digger is glad to see the はがんのつめ (I.Claw).*
+*The master digger is glad to see the はがんのつめ (I.Claw). The text: "Ooh, that is the I.Claw! Well found..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
 <!-- /illustration:bof1-journey-iclaw-japanese -->
@@ -618,9 +618,9 @@ The steps of the errand, as the diary tells them in part 34:
 モグ (Mogu) opens the way in.
 
 <!-- illustration:bof1-journey-digobelisk-japanese -->
-![モグ (Mogu) breaks the floor of the ふゆうようさい (Obelisk) with the はがんのつめ (I.Claw).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/b078215414de18254c6b773a1bfb62c9.png)
+![モグ (Mogu) breaks the floor of the ふゆうようさい (Obelisk) with the はがんのつめ (I.Claw). He shouts きえーっ！](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/b078215414de18254c6b773a1bfb62c9.png)
 
-*モグ (Mogu) breaks the floor of the ふゆうようさい (Obelisk) with the はがんのつめ (I.Claw).*
+*モグ (Mogu) breaks the floor of the ふゆうようさい (Obelisk) with the はがんのつめ (I.Claw). He shouts きえーっ！*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-digobelisk-japanese -->
@@ -762,9 +762,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-jadehall -->
 
 <!-- illustration:bof1-journey-welldone-japanese -->
-![ジュダス (Jade) sits on his throne and is amused that ダンク (Karn), ビルダー (Ox), ギリアム (Bo) and リュウ (Ryu) have come this far.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/68b14366df839709f00baf612e04d9d9.png)
+![ジュダス (Jade) sits on his throne and is amused that ダンク (Karn), ビルダー (Ox), ギリアム (Bo) and リュウ (Ryu) have come this far. The text: "Oh, so you have come this far... How sweet of you!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/68b14366df839709f00baf612e04d9d9.png)
 
-*ジュダス (Jade) sits on his throne and is amused that ダンク (Karn), ビルダー (Ox), ギリアム (Bo) and リュウ (Ryu) have come this far.*
+*ジュダス (Jade) sits on his throne and is amused that ダンク (Karn), ビルダー (Ox), ギリアム (Bo) and リュウ (Ryu) have come this far. The text: "Oh, so you have come this far... How sweet of you!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-welldone-japanese -->
@@ -880,9 +880,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-whatwish -->
 
 <!-- illustration:bof1-journey-nowish-japanese -->
-![ミリア (Tyr) cannot understand why Ryu came if he has no wish.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/1d64c4719cb3c52ea0cecac7025f9939.png)
+![ミリア (Tyr) cannot understand why Ryu came if he has no wish. The text: "What, that is not it? Then what did you come for?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/1d64c4719cb3c52ea0cecac7025f9939.png)
 
-*ミリア (Tyr) cannot understand why Ryu came if he has no wish.*
+*ミリア (Tyr) cannot understand why Ryu came if he has no wish. The text: "What, that is not it? Then what did you come for?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-nowish-japanese -->
@@ -912,9 +912,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-55658-14-japanese -->
 
 <!-- illustration:bof1-journey-tyrrage-japanese -->
-![The さいごのちから (Agni) has hit ミリア (Tyr), and she shows her rage.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/28b82e905cf11f1a35dab2e6ffe4841a.png)
+![The さいごのちから (Agni) has hit ミリア (Tyr), and she shows her rage. The text: "Graaah! You cheeky lot!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/28b82e905cf11f1a35dab2e6ffe4841a.png)
 
-*The さいごのちから (Agni) has hit ミリア (Tyr), and she shows her rage.*
+*The さいごのちから (Agni) has hit ミリア (Tyr), and she shows her rage. The text: "Graaah! You cheeky lot!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-tyrrage-japanese -->
@@ -928,9 +928,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-tyrrage -->
 
 <!-- illustration:bof1-journey-temporary-japanese -->
-![The beaten ミリア (Tyr) is full of bitterness.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/286939d3afd5839f565833408aa9777d.png)
+![The beaten ミリア (Tyr) is full of bitterness. The text: "H-how bitter!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/286939d3afd5839f565833408aa9777d.png)
 
-*The beaten ミリア (Tyr) is full of bitterness.*
+*The beaten ミリア (Tyr) is full of bitterness. The text: "H-how bitter!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-temporary-japanese -->

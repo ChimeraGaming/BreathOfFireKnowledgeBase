@@ -28,9 +28,9 @@ Japanese promotional image published February 4, 2016, before the service opened
 <!-- /illustration:bof6-promo-skill-connect -->
 
 <!-- illustration:bof6-promo-buddy-before -->
-![Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left.](https://www.4gamer.net/games/227/G022777/20160204056/SS/011.jpg)
+![Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left. The mission is to defeat the chief of the ちびゴブリン, and the target is a level 10 ちびゴブリン.](https://www.4gamer.net/games/227/G022777/20160204056/SS/011.jpg)
 
-*Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left.*
+*Capcom uses this picture and the next one to show Buddy Change. The swap button is near the lower left. The mission is to defeat the chief of the ちびゴブリン, and the target is a level 10 ちびゴブリン.*
 
 Japanese promotional image published February 4, 2016, before the service opened. Capcom (game imagery and announcement); Gueed (editor); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20160204056/).
 <!-- /illustration:bof6-promo-buddy-before -->
@@ -48,9 +48,9 @@ Japanese promotional image published February 4, 2016, before the service opened
 The publisher summary describes transformation lasting **up to 20 seconds**. 箭本進一's February event report separately records the presentation's **300%アップ** parameter claim. That wording is retained without choosing a threefold or fourfold implementation formula. Neither source supplies parameter rounding, DP tick rates or every later balance change. [Capcom summary][test], [presentation report][event].
 
 <!-- illustration:bof6-test-dragon-status -->
-![The dragon status page puts a form model beside its parameters and skill/status tabs.](https://www.4gamer.net/games/227/G022777/20160224048/SS/016.jpg)
+![The dragon status page puts a form model beside its parameters and skill/status tabs. The tabs are 育成 (training), ステータス (status) and スキル (skills). The note says that the element of the weapon decides the dragon, and that without a weapon the form has no element.](https://www.4gamer.net/games/227/G022777/20160224048/SS/016.jpg)
 
-*The dragon status page puts a form model beside its parameters and skill/status tabs.*
+*The dragon status page puts a form model beside its parameters and skill/status tabs. The tabs are 育成 (training), ステータス (status) and スキル (skills). The note says that the element of the weapon decides the dragon, and that without a weapon the form has no element.*
 
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-dragon-status -->
@@ -58,9 +58,9 @@ Japanese February 2016 prelaunch test; exact client and capture platform unident
 ## [61214] Class and weapon examples
 
 <!-- illustration:bof6-test-class-branches -->
-![The class-change help panel shows two branches from the starting class.](https://www.4gamer.net/games/227/G022777/20160224048/SS/022.jpg)
+![The class-change help panel shows two branches from the starting class. ノービス leads to スレイヤー or ハイガード. The text: "The other power that slept in you... Class change is unlocked! The class you choose greatly changes the way you fight."](https://www.4gamer.net/games/227/G022777/20160224048/SS/022.jpg)
 
-*The class-change help panel shows two branches from the starting class.*
+*The class-change help panel shows two branches from the starting class. ノービス leads to スレイヤー or ハイガード. The text: "The other power that slept in you... Class change is unlocked! The class you choose greatly changes the way you fight."*
 
 Japanese February 2016 prelaunch test; exact client and capture platform unidentified. Capcom (game imagery); 箭本進一 (play-report writer); 4Gamer / Aetas (publication and host). Individual capturer not separately named. [Source](https://www.4gamer.net/games/227/G022777/20160224048/).
 <!-- /illustration:bof6-test-class-branches -->

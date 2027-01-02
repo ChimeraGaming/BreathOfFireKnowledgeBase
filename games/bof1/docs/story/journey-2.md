@@ -39,9 +39,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-ransom -->
 
 <!-- illustration:bof1-journey-saw-japanese -->
-![The smith of タタール村 (Tantar) makes a のこぎり (Saw) from iron ore.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/cec6c79d3e0f7bf56baca7c45f9d5079.png)
+![The smith of タタール村 (Tantar) makes a のこぎり (Saw) from iron ore. The text: "If you bring me iron ore, I will make you a saw. Yes or no?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/cec6c79d3e0f7bf56baca7c45f9d5079.png)
 
-*The smith of タタール村 (Tantar) makes a のこぎり (Saw) from iron ore.*
+*The smith of タタール村 (Tantar) makes a のこぎり (Saw) from iron ore. The text: "If you bring me iron ore, I will make you a saw. Yes or no?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃6). [Source](https://studiopoppo.jp/poppoblog/game-play/53415/).
 <!-- /illustration:bof1-journey-saw-japanese -->
@@ -77,9 +77,9 @@ The smith of タタール村 makes a のこぎり (Saw) if you bring him てっ�
 Use the のこぎり on the trees to get in. A fort with pitfalls stands deep in the forest. The English playthrough calls the forest Lament Woods.
 
 <!-- illustration:bof1-journey-cut-japanese -->
-![Ryu cuts the way into 嘆きの森 (Forest of Despair) with the のこぎり (Saw).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/f05d527c36e9d717027f72a78e1a64ac.png)
+![Ryu cuts the way into 嘆きの森 (Forest of Despair) with the のこぎり (Saw). The text: "Ryu set the saw to the big tree that blocks the way..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/f05d527c36e9d717027f72a78e1a64ac.png)
 
-*Ryu cuts the way into 嘆きの森 (Forest of Despair) with the のこぎり (Saw).*
+*Ryu cuts the way into 嘆きの森 (Forest of Despair) with the のこぎり (Saw). The text: "Ryu set the saw to the big tree that blocks the way..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃6). [Source](https://studiopoppo.jp/poppoblog/game-play/53415/).
 <!-- /illustration:bof1-journey-cut-japanese -->
@@ -109,9 +109,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-woods -->
 
 <!-- illustration:bof1-journey-guards-japanese -->
-![Two guards stop Ryu in the fort in 嘆きの森 (Forest of Despair).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/261b9628b3554381105f93087b647e82.png)
+![Two guards stop Ryu in the fort in 嘆きの森 (Forest of Despair). The text: "No intruder gets back alive."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/261b9628b3554381105f93087b647e82.png)
 
-*Two guards stop Ryu in the fort in 嘆きの森 (Forest of Despair).*
+*Two guards stop Ryu in the fort in 嘆きの森 (Forest of Despair). The text: "No intruder gets back alive."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃6). [Source](https://studiopoppo.jp/poppoblog/game-play/53415/).
 <!-- /illustration:bof1-journey-guards-japanese -->
@@ -195,9 +195,9 @@ The guards hold a man who looks like the chief of トトール村. He asks Ryu t
 The secret of the 巨人 is said to lie in パスラの浮島 (Agua), an island that floats high over a lake. To find the way up, the party goes back to ロメロ村.
 
 <!-- illustration:bof1-journey-zombies-japanese -->
-![In ロメロ村 (Romero) the people whom the wizard brought back have become zombies.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/82abf47e0b620e1f8d8cca41ec4cf8f4.png)
+![In ロメロ村 (Romero) the people whom the wizard brought back have become zombies. The text: "All who were brought back by the medicine of the wizard have become zombies."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/82abf47e0b620e1f8d8cca41ec4cf8f4.png)
 
-*In ロメロ村 (Romero) the people whom the wizard brought back have become zombies.*
+*In ロメロ村 (Romero) the people whom the wizard brought back have become zombies. The text: "All who were brought back by the medicine of the wizard have become zombies."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-journey-zombies-japanese -->
@@ -275,9 +275,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-fill -->
 
 <!-- illustration:bof1-journey-pour-japanese -->
-![ギリアム (Bo) pours the water over the ground of ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/15903530d3df672d03a1e9ca34607f4a.png)
+![ギリアム (Bo) pours the water over the ground of ロメロ村 (Romero). The text: "Bo spread the water everywhere."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/15903530d3df672d03a1e9ca34607f4a.png)
 
-*ギリアム (Bo) pours the water over the ground of ロメロ村 (Romero).*
+*ギリアム (Bo) pours the water over the ground of ロメロ村 (Romero). The text: "Bo spread the water everywhere."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-journey-pour-japanese -->
@@ -291,9 +291,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-pour -->
 
 <!-- illustration:bof1-journey-tablet-japanese -->
-![The chief of ロメロ村 (Romero) gives Ryu what is in his chests. One holds the stone tablet.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/c002214abd08205a685cb86529da1171.png)
+![The chief of ロメロ村 (Romero) gives Ryu what is in his chests. One holds the stone tablet. The text: "Thank you. The village is as it was before."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/c002214abd08205a685cb86529da1171.png)
 
-*The chief of ロメロ村 (Romero) gives Ryu what is in his chests. One holds the stone tablet.*
+*The chief of ロメロ村 (Romero) gives Ryu what is in his chests. One holds the stone tablet. The text: "Thank you. The village is as it was before."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-journey-tablet-japanese -->
@@ -345,9 +345,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-down -->
 
 <!-- illustration:bof1-journey-wall-japanese -->
-![Ryu cannot break the cracked wall in パスラの浮島 (Agua) yet.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c394684403fc6db901e170a042bdcca8.png)
+![Ryu cannot break the cracked wall in パスラの浮島 (Agua) yet. The text: "It does not look as if the strength of Ryu could break it..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c394684403fc6db901e170a042bdcca8.png)
 
-*Ryu cannot break the cracked wall in パスラの浮島 (Agua) yet.*
+*Ryu cannot break the cracked wall in パスラの浮島 (Agua) yet. The text: "It does not look as if the strength of Ryu could break it..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-journey-wall-japanese -->
@@ -377,9 +377,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-guardian -->
 
 <!-- illustration:bof1-journey-kingkey-japanese -->
-![The ガーディアン (Wisp) trusts Ryu with the key after the fight.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/55c9258327b3e271c43178f11c3a0838.png)
+![The ガーディアン (Wisp) trusts Ryu with the key after the fight. The text: "Well done, Ryu. I entrust the key to you."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/55c9258327b3e271c43178f11c3a0838.png)
 
-*The ガーディアン (Wisp) trusts Ryu with the key after the fight.*
+*The ガーディアン (Wisp) trusts Ryu with the key after the fight. The text: "Well done, Ryu. I entrust the key to you."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-journey-kingkey-japanese -->
@@ -415,9 +415,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-robot -->
 
 <!-- illustration:bof1-journey-heart-japanese -->
-![しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/6480f39f7ea42b112f7b8ae5c717eda9.png)
+![しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards. The text: "The truth is that I too have had my eye on this giant."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/6480f39f7ea42b112f7b8ae5c717eda9.png)
 
-*しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.*
+*しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards. The text: "The truth is that I too have had my eye on this giant."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-journey-heart-japanese -->
@@ -525,9 +525,9 @@ Now the teleporters inside work. A wrong one leads back to the heart. In the hea
 The chief of タタール村 lets Ryu have the ゆうしゃのゆびわ (Ring). The key is under the chief's house, and the way goes through a cave by the lake.
 
 <!-- illustration:bof1-journey-below-japanese -->
-![The chief of タタール村 (Tantar) opens the way to the key under his house.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/14b00039f70f164303fbc1c37474f667.png)
+![The chief of タタール村 (Tantar) opens the way to the key under his house. The text: "The key to the shrine is down here."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/14b00039f70f164303fbc1c37474f667.png)
 
-*The chief of タタール村 (Tantar) opens the way to the key under his house.*
+*The chief of タタール村 (Tantar) opens the way to the key under his house. The text: "The key to the shrine is down here."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-journey-below-japanese -->
@@ -605,9 +605,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wedding -->
 
 <!-- illustration:bof1-journey-stolen-japanese -->
-![しょうぐん (General) has taken the 巨人 (Stone Robot) during the wedding.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/1459e4bd18cd56e7275f8f258ad5773f.png)
+![しょうぐん (General) has taken the 巨人 (Stone Robot) during the wedding. The text: "While you were making merry, I took the giant!!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/1459e4bd18cd56e7275f8f258ad5773f.png)
 
-*しょうぐん (General) has taken the 巨人 (Stone Robot) during the wedding.*
+*しょうぐん (General) has taken the 巨人 (Stone Robot) during the wedding. The text: "While you were making merry, I took the giant!!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
 <!-- /illustration:bof1-journey-stolen-japanese -->
@@ -669,9 +669,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-volcano -->
 
 <!-- illustration:bof1-journey-south-japanese -->
-![The lava has filled the river, and the way south is open.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/dcff7eed8a5bd63ac7bd0f71c889491a.png)
+![The lava has filled the river, and the way south is open. The text: "Across the river that the giant filled for us... and to the south!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/dcff7eed8a5bd63ac7bd0f71c889491a.png)
 
-*The lava has filled the river, and the way south is open.*
+*The lava has filled the river, and the way south is open. The text: "Across the river that the giant filled for us... and to the south!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
 <!-- /illustration:bof1-journey-south-japanese -->
@@ -793,9 +793,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-jail -->
 
 <!-- illustration:bof1-journey-ross-japanese -->
-![ロズオータ (Ross) will lend his ship to Ryu if he does him a favor.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/a434bdab8748a6bb3963a44ab3996f96.png)
+![ロズオータ (Ross) will lend his ship to Ryu if he does him a favor. The text: "If you do me a favor, I will lend you a ship. What do you say?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/a434bdab8748a6bb3963a44ab3996f96.png)
 
-*ロズオータ (Ross) will lend his ship to Ryu if he does him a favor.*
+*ロズオータ (Ross) will lend his ship to Ryu if he does him a favor. The text: "If you do me a favor, I will lend you a ship. What do you say?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-journey-ross-japanese -->

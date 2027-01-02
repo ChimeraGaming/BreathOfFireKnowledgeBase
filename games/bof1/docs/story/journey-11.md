@@ -307,9 +307,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-showpass -->
 
 <!-- illustration:bof1-journey-goahead-japanese -->
-![The guard finds Mogu, Ryu, Puka and Nina suspicious but lets them pass.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/52c2db986e0182b31b8e73ef7a1b60a4.png)
+![The guard finds Mogu, Ryu, Puka and Nina suspicious but lets them pass. The text: "Hmph, what a suspicious lot... Well, all right. Pass!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/52c2db986e0182b31b8e73ef7a1b60a4.png)
 
-*The guard finds Mogu, Ryu, Puka and Nina suspicious but lets them pass.*
+*The guard finds Mogu, Ryu, Puka and Nina suspicious but lets them pass. The text: "Hmph, what a suspicious lot... Well, all right. Pass!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-goahead-japanese -->
@@ -323,9 +323,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-goahead -->
 
 <!-- illustration:bof1-journey-brokenlift-japanese -->
-![A part is missing from the lift of 帝都 (Scande).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/0da1e298287db46b8013a14a5cfd1777.png)
+![A part is missing from the lift of 帝都 (Scande). The text: "This is a device built with the craft of long ago. Some part seems to have come off."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/0da1e298287db46b8013a14a5cfd1777.png)
 
-*A part is missing from the lift of 帝都 (Scande).*
+*A part is missing from the lift of 帝都 (Scande). The text: "This is a device built with the craft of long ago. Some part seems to have come off."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-brokenlift-japanese -->
@@ -393,9 +393,9 @@ The man in 春の村 (Spring) who once climbed the tower has taken a part of the
 A man in a hood has helped the party more than once. Now he sends them to fetch a weapon against dragons.
 
 <!-- illustration:bof1-journey-hoodedman-japanese -->
-![The man in the hood stands in the way in the castle of ゾーゴン (Zog).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/26e7c404f2324c8b9d26ea4972efd3fe.png)
+![The man in the hood stands in the way in the castle of ゾーゴン (Zog). The text: "What is it? Do you wonder why I am here?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/26e7c404f2324c8b9d26ea4972efd3fe.png)
 
-*The man in the hood stands in the way in the castle of ゾーゴン (Zog).*
+*The man in the hood stands in the way in the castle of ゾーゴン (Zog). The text: "What is it? Do you wonder why I am here?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-hoodedman-japanese -->
@@ -441,9 +441,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wayclear -->
 
 <!-- illustration:bof1-journey-zogthrone-japanese -->
-![ゾーゴン (Zog) did not expect ぷかぎゅる (Puka), ニーナ (Nina) and リュウ (Ryu) to come this far.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/479b0d2c817e613f86b669d40d3142a1.png)
+![ゾーゴン (Zog) did not expect ぷかぎゅる (Puka), ニーナ (Nina) and リュウ (Ryu) to come this far. The text: "So you have come this far..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/479b0d2c817e613f86b669d40d3142a1.png)
 
-*ゾーゴン (Zog) did not expect ぷかぎゅる (Puka), ニーナ (Nina) and リュウ (Ryu) to come this far.*
+*ゾーゴン (Zog) did not expect ぷかぎゅる (Puka), ニーナ (Nina) and リュウ (Ryu) to come this far. The text: "So you have come this far..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-zogthrone-japanese -->

@@ -215,9 +215,9 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-place-graves -->
 
 <!-- illustration:bof1-place-game-romero-japanese -->
-![ニーナ walks past the graves of ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png)
+![ニーナ walks past the graves of ロメロ村 (Romero). The text: "This is Romero."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png)
 
-*ニーナ walks past the graves of ロメロ村 (Romero).*
+*ニーナ walks past the graves of ロメロ村 (Romero). The text: "This is Romero."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
 <!-- /illustration:bof1-place-game-romero-japanese -->
@@ -239,9 +239,9 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-place-green-hall -->
 
 <!-- illustration:bof1-place-game-heart-japanese -->
-![しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/6480f39f7ea42b112f7b8ae5c717eda9.png)
+![しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards. The text: "The truth is that I too have had my eye on this giant."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/6480f39f7ea42b112f7b8ae5c717eda9.png)
 
-*しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.*
+*しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards. The text: "The truth is that I too have had my eye on this giant."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-place-game-heart-japanese -->

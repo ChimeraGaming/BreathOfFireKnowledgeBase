@@ -221,9 +221,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-gustmap -->
 
 <!-- illustration:bof1-journey-gust-japanese -->
-![A villager welcomes ニーナ (Nina), シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) to 風の村 (Gust), a village with windmills.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/746e74f14104bdd67c74dcda7aaad178.png)
+![A villager welcomes ニーナ (Nina), シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) to 風の村 (Gust), a village with windmills. The text: "This is the Village of Wind."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/746e74f14104bdd67c74dcda7aaad178.png)
 
-*A villager welcomes ニーナ (Nina), シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) to 風の村 (Gust), a village with windmills.*
+*A villager welcomes ニーナ (Nina), シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) to 風の村 (Gust), a village with windmills. The text: "This is the Village of Wind."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-gust-japanese -->
@@ -301,9 +301,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-hiddenbox -->
 
 <!-- illustration:bof1-journey-debo-japanese -->
-![A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/07ef373c94b154871ef1478ca8a17588.png)
+![A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo). The text: "Karn, please say nothing and accept this art!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/07ef373c94b154871ef1478ca8a17588.png)
 
-*A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).*
+*A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo). The text: "Karn, please say nothing and accept this art!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-debo-japanese -->
@@ -403,9 +403,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-lab -->
 
 <!-- illustration:bof1-journey-rogue-japanese -->
-![A ホムンクルス (Rogue) appears before a chest in the laboratory of キュラ (Cort).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/457c0562ec7e126362e0455d92dc9c0b.png)
+![A ホムンクルス (Rogue) appears before a chest in the laboratory of キュラ (Cort). It only growls ンガー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/457c0562ec7e126362e0455d92dc9c0b.png)
 
-*A ホムンクルス (Rogue) appears before a chest in the laboratory of キュラ (Cort).*
+*A ホムンクルス (Rogue) appears before a chest in the laboratory of キュラ (Cort). It only growls ンガー.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-rogue-japanese -->
@@ -451,9 +451,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-cort -->
 
 <!-- illustration:bof1-journey-cortface-japanese -->
-![キュラ (Cort), one of the 四天王, is glad that new test subjects have come.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/13e2638f06686a96c84c59dc8a2ab14b.png)
+![キュラ (Cort), one of the 四天王, is glad that new test subjects have come. The text: "Nuhohoho, more material for my experiments has come."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/13e2638f06686a96c84c59dc8a2ab14b.png)
 
-*キュラ (Cort), one of the 四天王, is glad that new test subjects have come.*
+*キュラ (Cort), one of the 四天王, is glad that new test subjects have come. The text: "Nuhohoho, more material for my experiments has come."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-cortface-japanese -->
@@ -563,9 +563,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-cheese -->
 
 <!-- illustration:bof1-journey-roachend-japanese -->
-![The ゴキブリ (K.Roach) are angry that humans have beaten them once more.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/cb110f43c6b63c4204f3590ed8166283.png)
+![The ゴキブリ (K.Roach) are angry that humans have beaten them once more. The text: "Grr... By humans once more..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/cb110f43c6b63c4204f3590ed8166283.png)
 
-*The ゴキブリ (K.Roach) are angry that humans have beaten them once more.*
+*The ゴキブリ (K.Roach) are angry that humans have beaten them once more. The text: "Grr... By humans once more..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-roachend-japanese -->
@@ -665,9 +665,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-failure -->
 
 <!-- illustration:bof1-journey-nicholie-japanese -->
-![The monster was ニコル (Nicholie), the man of 風の村 (Gust) who can mend the bridge.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/03ae44d403f18ef47fbc77e12d7cc0e5.png)
+![The monster was ニコル (Nicholie), the man of 風の村 (Gust) who can mend the bridge. He can only groan ン…ガ.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/03ae44d403f18ef47fbc77e12d7cc0e5.png)
 
-*The monster was ニコル (Nicholie), the man of 風の村 (Gust) who can mend the bridge.*
+*The monster was ニコル (Nicholie), the man of 風の村 (Gust) who can mend the bridge. He can only groan ン…ガ.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-nicholie-japanese -->
@@ -681,9 +681,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nicholie -->
 
 <!-- illustration:bof1-journey-cura-japanese -->
-![ニーナ (Nina) tries to heal ニコル (Nicholie).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/719ec23cf1c53be296a51f74763fd8a0.png)
+![ニーナ (Nina) tries to heal ニコル (Nicholie). The text: "How terrible! I will heal you at once!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/719ec23cf1c53be296a51f74763fd8a0.png)
 
-*ニーナ (Nina) tries to heal ニコル (Nicholie).*
+*ニーナ (Nina) tries to heal ニコル (Nicholie). The text: "How terrible! I will heal you at once!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-cura-japanese -->
@@ -713,9 +713,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-weakspell -->
 
 <!-- illustration:bof1-journey-sulk-japanese -->
-![ニーナ (Nina) is left alone and sulks.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9ad5417b88b7494c4ac96973a4a2ebbd.png)
+![ニーナ (Nina) is left alone and sulks. The text: "Grumble, grumble... I am only a weakling after all..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9ad5417b88b7494c4ac96973a4a2ebbd.png)
 
-*ニーナ (Nina) is left alone and sulks.*
+*ニーナ (Nina) is left alone and sulks. The text: "Grumble, grumble... I am only a weakling after all..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-sulk-japanese -->
@@ -761,9 +761,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-healwound -->
 
 <!-- illustration:bof1-journey-oilplan-japanese -->
-![ディース (Bleu) needs かえるのしる (Oil) to heal ニコル (Nicholie).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/d837a018099cd75fdbf67f702242bd1b.png)
+![ディース (Bleu) needs かえるのしる (Oil) to heal ニコル (Nicholie). The text: "If we had the oil of the frogs, we could manage somehow..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/d837a018099cd75fdbf67f702242bd1b.png)
 
-*ディース (Bleu) needs かえるのしる (Oil) to heal ニコル (Nicholie).*
+*ディース (Bleu) needs かえるのしる (Oil) to heal ニコル (Nicholie). The text: "If we had the oil of the frogs, we could manage somehow..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-oilplan-japanese -->
@@ -831,9 +831,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-flycave -->
 
 <!-- illustration:bof1-journey-cheesefly-japanese -->
-![The きんばえ (G.Fly) is hungry but does not like cheese.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/33e2e13dea9b3aa6e3b7376089de62f2.png)
+![The きんばえ (G.Fly) is hungry but does not like cheese. The text: "I am hungry, but I hate cheese. Buzz."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/33e2e13dea9b3aa6e3b7376089de62f2.png)
 
-*The きんばえ (G.Fly) is hungry but does not like cheese.*
+*The きんばえ (G.Fly) is hungry but does not like cheese. The text: "I am hungry, but I hate cheese. Buzz."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-cheesefly-japanese -->
@@ -863,9 +863,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-oil -->
 
 <!-- illustration:bof1-journey-oilback-japanese -->
-![ディース (Bleu) has the かえるのしる (Oil) for ニコル (Nicholie) in 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/77029fc419845b97a83bbfd7987639cf.png)
+![ディース (Bleu) has the かえるのしる (Oil) for ニコル (Nicholie) in 風の村 (Gust). The text: "So you got the oil of the frogs. Now we can be at ease for the moment."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/77029fc419845b97a83bbfd7987639cf.png)
 
-*ディース (Bleu) has the かえるのしる (Oil) for ニコル (Nicholie) in 風の村 (Gust).*
+*ディース (Bleu) has the かえるのしる (Oil) for ニコル (Nicholie) in 風の村 (Gust). The text: "So you got the oil of the frogs. Now we can be at ease for the moment."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-oilback-japanese -->
@@ -933,9 +933,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-flowerbed -->
 
 <!-- illustration:bof1-journey-flowergone-japanese -->
-![キュラ (Cort) is furious about the loss of his flower.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9a60041c23e38955c0c67b5e35917a80.png)
+![キュラ (Cort) is furious about the loss of his flower. The text: "How d-dare you! I will n-never forgive you! My lovely child!!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9a60041c23e38955c0c67b5e35917a80.png)
 
-*キュラ (Cort) is furious about the loss of his flower.*
+*キュラ (Cort) is furious about the loss of his flower. The text: "How d-dare you! I will n-never forgive you! My lovely child!!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-flowergone-japanese -->
@@ -949,9 +949,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-flowergone -->
 
 <!-- illustration:bof1-journey-nexttime-japanese -->
-![キュラ (Cort) lets Ryu go for today.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/feecfae45b4f8ae3a17f385bf6eef1f2.png)
+![キュラ (Cort) lets Ryu go for today. The text: "All right, I will let you go for today. But when we meet next..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/feecfae45b4f8ae3a17f385bf6eef1f2.png)
 
-*キュラ (Cort) lets Ryu go for today.*
+*キュラ (Cort) lets Ryu go for today. The text: "All right, I will let you go for today. But when we meet next..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-nexttime-japanese -->
@@ -965,9 +965,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nexttime -->
 
 <!-- illustration:bof1-journey-sane-japanese -->
-![ニーナ (Nina) is sure that the people of 風の村 (Gust) are back to normal.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/6ae8f77f3c4199ce0a15b865e232433c.png)
+![ニーナ (Nina) is sure that the people of 風の村 (Gust) are back to normal. The text: "There, now everyone should be back to their senses!!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/6ae8f77f3c4199ce0a15b865e232433c.png)
 
-*ニーナ (Nina) is sure that the people of 風の村 (Gust) are back to normal.*
+*ニーナ (Nina) is sure that the people of 風の村 (Gust) are back to normal. The text: "There, now everyone should be back to their senses!!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-sane-japanese -->
@@ -1013,9 +1013,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-sorry -->
 
 <!-- illustration:bof1-journey-relapse-japanese -->
-![ニコル (Nicholie) has turned into a monster again.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/033b17d443d213a2fe4786bf0f7964fb.png)
+![ニコル (Nicholie) has turned into a monster again. It only growls ンガー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/033b17d443d213a2fe4786bf0f7964fb.png)
 
-*ニコル (Nicholie) has turned into a monster again.*
+*ニコル (Nicholie) has turned into a monster again. It only growls ンガー.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-relapse-japanese -->
@@ -1085,9 +1085,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-failed -->
 
 <!-- illustration:bof1-journey-healed-japanese -->
-![ニコル (Nicholie) has his own body back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/96469579101862d09f955434c898c76e.png)
+![ニコル (Nicholie) has his own body back. The text: "Oh, my body is back!!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/96469579101862d09f955434c898c76e.png)
 
-*ニコル (Nicholie) has his own body back.*
+*ニコル (Nicholie) has his own body back. The text: "Oh, my body is back!!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-healed-japanese -->

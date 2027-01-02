@@ -7,9 +7,9 @@ Ryu has a ship, and the party sails from 光の町 (Auria). The Japanese picture
 ダンク (Karn) stays with the party, and マニーロ (Gobi) wants to be taken to the merchant city マッカ (Prima).
 
 <!-- illustration:bof1-journey-crew-japanese -->
-![The captain counts four hands for the ship: Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/de5be2f6bc5bc1ed7fb80d0158cc2634.png)
+![The captain counts four hands for the ship: Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn). The text: "Now we set out. We have just the four hands we need."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/de5be2f6bc5bc1ed7fb80d0158cc2634.png)
 
-*The captain counts four hands for the ship: Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn).*
+*The captain counts four hands for the ship: Ryu, ニーナ, ギリアム (Bo) and ダンク (Karn). The text: "Now we set out. We have just the four hands we need."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14). [Source](https://studiopoppo.jp/poppoblog/game-play/53776/).
 <!-- /illustration:bof1-journey-crew-japanese -->
@@ -71,9 +71,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-shells -->
 
 <!-- illustration:bof1-journey-revenge-japanese -->
-![The しょうぐん (Knight) who comes aboard is the brother of the one Ryu beat.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/00ae26c2f4e6df8be3c807844c7ace1a.png)
+![The しょうぐん (Knight) who comes aboard is the brother of the one Ryu beat. The text: "So it was you who beat my brother."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/00ae26c2f4e6df8be3c807844c7ace1a.png)
 
-*The しょうぐん (Knight) who comes aboard is the brother of the one Ryu beat.*
+*The しょうぐん (Knight) who comes aboard is the brother of the one Ryu beat. The text: "So it was you who beat my brother."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14). [Source](https://studiopoppo.jp/poppoblog/game-play/53776/).
 <!-- /illustration:bof1-journey-revenge-japanese -->
@@ -307,9 +307,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-prima -->
 
 <!-- illustration:bof1-journey-market-japanese -->
-![マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png)
+![マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes. The text: "Welcome! What can I do for you today?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png)
 
-*マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.*
+*マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes. The text: "Welcome! What can I do for you today?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-market-japanese -->
@@ -323,9 +323,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-market -->
 
 <!-- illustration:bof1-journey-nogills-japanese -->
-![The head of the merchants in マッカ (Prima) has no つけえら (Gills) left.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/225c7db377bf0430fff731631a15c660.png)
+![The head of the merchants in マッカ (Prima) has no つけえら (Gills) left. The text: "Ah, the gills! Those are... out of stock."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/225c7db377bf0430fff731631a15c660.png)
 
-*The head of the merchants in マッカ (Prima) has no つけえら (Gills) left.*
+*The head of the merchants in マッカ (Prima) has no つけえら (Gills) left. The text: "Ah, the gills! Those are... out of stock."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-nogills-japanese -->
@@ -415,9 +415,9 @@ The 黒竜族 have taken the young people of the town. マニーロ (Gobi) agree
 The つけえら (Gills) are among the goods, and マニーロ (Gobi) gets them for nothing.
 
 <!-- illustration:bof1-journey-goods-japanese -->
-![The head of the merchants in マッカ (Prima) is glad about the goods from ガンツ (Gant).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/a3e7e129e49cee16fe87cfdf19b39e97.png)
+![The head of the merchants in マッカ (Prima) is glad about the goods from ガンツ (Gant). The text: "Oh, are these not goods from the craft town! Well done, Gobi!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/a3e7e129e49cee16fe87cfdf19b39e97.png)
 
-*The head of the merchants in マッカ (Prima) is glad about the goods from ガンツ (Gant).*
+*The head of the merchants in マッカ (Prima) is glad about the goods from ガンツ (Gant). The text: "Oh, are these not goods from the craft town! Well done, Gobi!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-goods-japanese -->
@@ -463,9 +463,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-boat -->
 
 <!-- illustration:bof1-journey-reaper-japanese -->
-![マニーロ (Gobi) finds a しにがみ (Morteo) at the bed of the survivor in マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d1d81fd946df9373cc8d471267cefaaf.png)
+![マニーロ (Gobi) finds a しにがみ (Morteo) at the bed of the survivor in マッカ (Prima). The text: "Whoa, what is this!? The god of death stands at his pillow! This one is done for."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d1d81fd946df9373cc8d471267cefaaf.png)
 
-*マニーロ (Gobi) finds a しにがみ (Morteo) at the bed of the survivor in マッカ (Prima).*
+*マニーロ (Gobi) finds a しにがみ (Morteo) at the bed of the survivor in マッカ (Prima). The text: "Whoa, what is this!? The god of death stands at his pillow! This one is done for."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-reaper-japanese -->
@@ -613,9 +613,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-hidden -->
 
 <!-- illustration:bof1-journey-rocks-japanese -->
-![マニーロ (Gobi) is not strong enough to break the rocks in front of the old man in ガンツ (Gant).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/c96e59710edc45175291c908c9e9e39a.png)
+![マニーロ (Gobi) is not strong enough to break the rocks in front of the old man in ガンツ (Gant). The text: "It does not look as if the strength of Gobi could break it..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/c96e59710edc45175291c908c9e9e39a.png)
 
-*マニーロ (Gobi) is not strong enough to break the rocks in front of the old man in ガンツ (Gant).*
+*マニーロ (Gobi) is not strong enough to break the rocks in front of the old man in ガンツ (Gant). The text: "It does not look as if the strength of Gobi could break it..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-rocks-japanese -->
@@ -629,9 +629,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-rocks -->
 
 <!-- illustration:bof1-journey-oldart-japanese -->
-![The old man in ガンツ (Gant) fears that his art will die with him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9957a94dbbe06d6a7e412341fafc623b.png)
+![The old man in ガンツ (Gant) fears that his art will die with him. The text: "Will I too rot away without passing on to anyone the art that I was given at the end of my training?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9957a94dbbe06d6a7e412341fafc623b.png)
 
-*The old man in ガンツ (Gant) fears that his art will die with him.*
+*The old man in ガンツ (Gant) fears that his art will die with him. The text: "Will I too rot away without passing on to anyone the art that I was given at the end of my training?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-oldart-japanese -->

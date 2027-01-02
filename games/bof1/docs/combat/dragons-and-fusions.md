@@ -75,9 +75,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-form-53725-16 -->
 
 <!-- illustration:bof1-form-53776-12 -->
-![Ryu as サンダーパピー (ThrDr) hits テンタクルス (Octo) for 390 on the same ship.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/df9cb14629550a26865ae293415cb77e.png)
+![Ryu as サンダーパピー (ThrDr) hits テンタクルス (Octo) for 390 on the same ship. ひっさつ marks a critical hit.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/df9cb14629550a26865ae293415cb77e.png)
 
-*Ryu as サンダーパピー (ThrDr) hits テンタクルス (Octo) for 390 on the same ship.*
+*Ryu as サンダーパピー (ThrDr) hits テンタクルス (Octo) for 390 on the same ship. ひっさつ marks a critical hit.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14). [Source](https://studiopoppo.jp/poppoblog/game-play/53776/).
 <!-- /illustration:bof1-form-53776-12 -->
@@ -244,9 +244,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-form-55546-16 -->
 
 <!-- illustration:bof1-form-55590-06 -->
-![シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4852fc937b2ff199a43a52738724b0af.png)
+![シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55. The box names the attack いかずち, which means thunder.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4852fc937b2ff199a43a52738724b0af.png)
 
-*シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55.*
+*シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55. The box names the attack いかずち, which means thunder.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-form-55590-06 -->
@@ -351,9 +351,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-form-54349-07 -->
 
 <!-- illustration:bof1-form-27-043-japanese -->
-![A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/07ef373c94b154871ef1478ca8a17588.png)
+![A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo). The text: "Karn, please say nothing and accept this art!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/07ef373c94b154871ef1478ca8a17588.png)
 
-*A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo).*
+*A man below 風の村 (Gust) teaches ダンク (Karn) the fusion デボ (Debo). The text: "Karn, please say nothing and accept this art!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-form-27-043-japanese -->

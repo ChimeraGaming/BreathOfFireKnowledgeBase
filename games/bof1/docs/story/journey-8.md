@@ -125,9 +125,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-underspyre -->
 
 <!-- illustration:bof1-journey-golem-japanese -->
-![A ゼリーゴーレム (Golem) fights the fused ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and Ryu.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/50624aafdc2a070a1fa420d8330a063f.png)
+![A ゼリーゴーレム (Golem) fights the fused ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and Ryu. The box shows that it takes 301 damage.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/50624aafdc2a070a1fa420d8330a063f.png)
 
-*A ゼリーゴーレム (Golem) fights the fused ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and Ryu.*
+*A ゼリーゴーレム (Golem) fights the fused ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and Ryu. The box shows that it takes 301 damage.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-golem-japanese -->
@@ -253,9 +253,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-starfloor -->
 
 <!-- illustration:bof1-journey-mote-japanese -->
-![ジグムト (Mote), one of the 四天王, has been waiting for リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c36d70fd259f77e8d8b02dc96c30ea77.png)
+![ジグムト (Mote), one of the 四天王, has been waiting for リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) in 天の塔 (Spyre). The text: "Heh heh heh, I have been waiting for you..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c36d70fd259f77e8d8b02dc96c30ea77.png)
 
-*ジグムト (Mote), one of the 四天王, has been waiting for リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) in 天の塔 (Spyre).*
+*ジグムト (Mote), one of the 四天王, has been waiting for リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) in 天の塔 (Spyre). The text: "Heh heh heh, I have been waiting for you..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-mote-japanese -->
@@ -307,9 +307,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nightmare -->
 
 <!-- illustration:bof1-journey-skyspirit-japanese -->
-![The spirit who guards the てんのかぎ (SkyKey) has been locked in the nightmare too.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9112b1e6c9cc49a31b2299fb00fd1305.png)
+![The spirit who guards the てんのかぎ (SkyKey) has been locked in the nightmare too. The text: "I am the spirit who guards the SkyKey. I should lose to nobody but those with the blood of the heroes, and yet..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/9112b1e6c9cc49a31b2299fb00fd1305.png)
 
-*The spirit who guards the てんのかぎ (SkyKey) has been locked in the nightmare too.*
+*The spirit who guards the てんのかぎ (SkyKey) has been locked in the nightmare too. The text: "I am the spirit who guards the SkyKey. I should lose to nobody but those with the blood of the heroes, and yet..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-skyspirit-japanese -->
@@ -403,9 +403,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-conscience -->
 
 <!-- illustration:bof1-journey-healroom-japanese -->
-![The cave has water that heals and a place to save.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/8c6d98b5080df624ecf7e0cdd6293b22.png)
+![The cave has water that heals and a place to save. The text: "Well now, will you not tell me about your journey? Yes / No"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/8c6d98b5080df624ecf7e0cdd6293b22.png)
 
-*The cave has water that heals and a place to save.*
+*The cave has water that heals and a place to save. The text: "Well now, will you not tell me about your journey? Yes / No"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-healroom-japanese -->
@@ -569,9 +569,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-unhurt -->
 
 <!-- illustration:bof1-journey-blockpower-japanese -->
-![The conscience of ジグムト (Mote) seals his power.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/8bda669d61ce93e0b739f16da6820372.png)
+![The conscience of ジグムト (Mote) seals his power. The text: "I will seal his power. Even a small bit of conscience can do that much..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/8bda669d61ce93e0b739f16da6820372.png)
 
-*The conscience of ジグムト (Mote) seals his power.*
+*The conscience of ジグムト (Mote) seals his power. The text: "I will seal his power. Even a small bit of conscience can do that much..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-blockpower-japanese -->
@@ -585,9 +585,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-blockpower -->
 
 <!-- illustration:bof1-journey-motefalls-japanese -->
-![The beaten ジグムト (Mote) is surprised that he still had a conscience.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/7b5560a2c2fd104ad757ea4bcbee09bb.png)
+![The beaten ジグムト (Mote) is surprised that he still had a conscience. The text: "That such a thing was still there..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/7b5560a2c2fd104ad757ea4bcbee09bb.png)
 
-*The beaten ジグムト (Mote) is surprised that he still had a conscience.*
+*The beaten ジグムト (Mote) is surprised that he still had a conscience. The text: "That such a thing was still there..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-motefalls-japanese -->
@@ -607,9 +607,9 @@ In the room with many stairs only the one at the bottom right leads on. The othe
 After the fight the party is back in 天の塔 (Spyre).
 
 <!-- illustration:bof1-journey-spiritback-japanese -->
-![The spirit of 天の塔 (Spyre) is glad to be back to normal.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/dc31f5aab8c48c98a670d4e55e963fd1.png)
+![The spirit of 天の塔 (Spyre) is glad to be back to normal. The text: "Ooh, I am back to my old self!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/dc31f5aab8c48c98a670d4e55e963fd1.png)
 
-*The spirit of 天の塔 (Spyre) is glad to be back to normal.*
+*The spirit of 天の塔 (Spyre) is glad to be back to normal. The text: "Ooh, I am back to my old self!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-spiritback-japanese -->

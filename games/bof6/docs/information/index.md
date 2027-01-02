@@ -381,17 +381,17 @@ Japanese promotional image published March 29, 2016. Capcom (game imagery and an
 <!-- /illustration:bof6-zero-louise-talk -->
 
 <!-- illustration:bof6-zero-louise -->
-![ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス.](https://www.4gamer.net/games/227/G022777/20160329037/SS/010.jpg)
+![ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス. The text gives her voice actor, 釘宮理恵 (Rie Kugimiya).](https://www.4gamer.net/games/227/G022777/20160329037/SS/010.jpg)
 
-*ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス.*
+*ルイズ, a ★5 フェロー from the event, fights a level 18 ミノタウロス. The text gives her voice actor, 釘宮理恵 (Rie Kugimiya).*
 
 Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
 <!-- /illustration:bof6-zero-louise -->
 
 <!-- illustration:bof6-zero-tabasa -->
-![タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ.](https://www.4gamer.net/games/227/G022777/20160329037/SS/011.jpg)
+![タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ. The text gives her voice actor, いのくちゆか (Yuka Inokuchi).](https://www.4gamer.net/games/227/G022777/20160329037/SS/011.jpg)
 
-*タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ.*
+*タバサ, a ★5 フェロー from the event, fights a level 20 ボスオオカミ. The text gives her voice actor, いのくちゆか (Yuka Inokuchi).*
 
 Japanese promotional image published March 29, 2016. Capcom (game imagery and announcement); HEXAGON (ゼロの使い魔 rights notice); 兎塚エイジ (illustration credit in the announcement); とんみ (editor); 4Gamer / Aetas (publication and host). [Source](https://www.4gamer.net/games/227/G022777/20160329037/).
 <!-- /illustration:bof6-zero-tabasa -->

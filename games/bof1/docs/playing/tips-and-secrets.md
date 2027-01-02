@@ -11,9 +11,9 @@ Contents: [Values](#12321), [Battle](#12322), [Ailments](#12323), [Useful tricks
 The highest level is 99. HP and AP stop at 999, every other value at 255.
 
 <!-- illustration:bof1-diary-m22151754-n0-japanese -->
-![The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23.](https://livedoor.blogimg.jp/muuniel/imgs/9/f/9f4566c3.jpg)
+![The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23. In the same order these are attack, defense, action, special defense, wisdom and luck.](https://livedoor.blogimg.jp/muuniel/imgs/9/f/9f4566c3.jpg)
 
-*The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23.*
+*The status of リュウ (Ryu), called ムニエル here, at level 5: 攻撃力 24, 防御力 31, 行動力 14, 特防力 13, 知力 15 and 運勢 23. In the same order these are attack, defense, action, special defense, wisdom and luck.*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
 <!-- /illustration:bof1-diary-m22151754-n0-japanese -->
@@ -106,9 +106,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-secret-19-057 -->
 
 <!-- illustration:bof1-secret-53460-16 -->
-![The people of ロメロ村 (Romero) let リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) keep the クラインのつぼ (WtrJr).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/96742c3f375a4cfc34e4a4b2b8908248.png)
+![The people of ロメロ村 (Romero) let リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) keep the クラインのつぼ (WtrJr). The text: "We give you the WtrJr. It may be of use for something."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/96742c3f375a4cfc34e4a4b2b8908248.png)
 
-*The people of ロメロ村 (Romero) let リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) keep the クラインのつぼ (WtrJr).*
+*The people of ロメロ村 (Romero) let リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) keep the クラインのつぼ (WtrJr). The text: "We give you the WtrJr. It may be of use for something."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-secret-53460-16 -->
@@ -177,9 +177,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-secret-53618-23 -->
 
 <!-- illustration:bof1-secret-53618-22 -->
-![Too many dressers searched in 光の町 (Auria): a guard comes to arrest ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/6a617fbc46435afa009edbc4d53fd821.png)
+![Too many dressers searched in 光の町 (Auria): a guard comes to arrest ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu). The text: "Keep still! You are under arrest!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/6a617fbc46435afa009edbc4d53fd821.png)
 
-*Too many dressers searched in 光の町 (Auria): a guard comes to arrest ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu).*
+*Too many dressers searched in 光の町 (Auria): a guard comes to arrest ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu). The text: "Keep still! You are under arrest!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-secret-53618-22 -->

@@ -489,9 +489,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-walkback -->
 
 <!-- illustration:bof1-journey-ninasafe-japanese -->
-![ニーナ (Nina) is glad that Ryu is safe. Everyone has come back to チャム村 (Carmen).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a33133c003da50232907170e69db2555.png)
+![ニーナ (Nina) is glad that Ryu is safe. Everyone has come back to チャム村 (Carmen). The text: "Ryu! You are safe! Everyone has come back!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a33133c003da50232907170e69db2555.png)
 
-*ニーナ (Nina) is glad that Ryu is safe. Everyone has come back to チャム村 (Carmen).*
+*ニーナ (Nina) is glad that Ryu is safe. Everyone has come back to チャム村 (Carmen). The text: "Ryu! You are safe! Everyone has come back!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-ninasafe-japanese -->
@@ -559,9 +559,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-itsyou -->
 
 <!-- illustration:bof1-journey-cerlbeaten-japanese -->
-![カーラ (Cerl) admits after the fight that the party is better than she thought.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/7efb8f3fbee8f8709eda5c15b20e135d.png)
+![カーラ (Cerl) admits after the fight that the party is better than she thought. The text: "Kh... You are better than I thought..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/7efb8f3fbee8f8709eda5c15b20e135d.png)
 
-*カーラ (Cerl) admits after the fight that the party is better than she thought.*
+*カーラ (Cerl) admits after the fight that the party is better than she thought. The text: "Kh... You are better than I thought..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-cerlbeaten-japanese -->
@@ -575,9 +575,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-cerlbeaten -->
 
 <!-- illustration:bof1-journey-hostages-japanese -->
-![カーラ (Cerl) threatens to move time on until the people of チャム村 (Carmen) die.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b8b990f390043b63348616b59c18fdb4.png)
+![カーラ (Cerl) threatens to move time on until the people of チャム村 (Carmen) die. The text: "I could even let time go on like this until they die."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/b8b990f390043b63348616b59c18fdb4.png)
 
-*カーラ (Cerl) threatens to move time on until the people of チャム村 (Carmen) die.*
+*カーラ (Cerl) threatens to move time on until the people of チャム村 (Carmen) die. The text: "I could even let time go on like this until they die."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-hostages-japanese -->
@@ -623,9 +623,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-castagain -->
 
 <!-- illustration:bof1-journey-cerlcastle-japanese -->
-![カーラ (Cerl) has brought Ryu along to her own castle by mistake.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/384cc38f18d8d99fd74f666162815e77.png)
+![カーラ (Cerl) has brought Ryu along to her own castle by mistake. The text: "Kh, I have failed! That I should bring you along as well!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/384cc38f18d8d99fd74f666162815e77.png)
 
-*カーラ (Cerl) has brought Ryu along to her own castle by mistake.*
+*カーラ (Cerl) has brought Ryu along to her own castle by mistake. The text: "Kh, I have failed! That I should bring you along as well!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-cerlcastle-japanese -->

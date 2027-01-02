@@ -125,9 +125,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-magician -->
 
 <!-- illustration:bof1-journey-string-japanese -->
-![The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9a89777d0f29d17fed2835fe132a3b05.png)
+![The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night. The text: "Ah, this purse has a string... You got me there, ha ha ha."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/9a89777d0f29d17fed2835fe132a3b05.png)
 
-*The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night.*
+*The string on the purse stops the innkeeper of 闇の町 (Bleak) from stealing it at night. The text: "Ah, this purse has a string... You got me there, ha ha ha."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
 <!-- /illustration:bof1-journey-string-japanese -->
@@ -425,9 +425,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-casket -->
 
 <!-- illustration:bof1-journey-greatest-japanese -->
-![ダンク (Karn) is glad. Now he is the best thief in the world.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/43dcf0f888ffa3c833dd589915513142.png)
+![ダンク (Karn) is glad. Now he is the best thief in the world. The text: "I did it! Now I am the best thief in the world!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/43dcf0f888ffa3c833dd589915513142.png)
 
-*ダンク (Karn) is glad. Now he is the best thief in the world.*
+*ダンク (Karn) is glad. Now he is the best thief in the world. The text: "I did it! Now I am the best thief in the world!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃12). [Source](https://studiopoppo.jp/poppoblog/game-play/53690/).
 <!-- /illustration:bof1-journey-greatest-japanese -->
@@ -495,9 +495,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-ldinside -->
 
 <!-- illustration:bof1-journey-hermit-japanese -->
-![The old man in 光と闇の塔 will take Ryu for a hero if he passes the trial of the spirit.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4ff0de0a848f1b83352796bf414e2678.png)
+![The old man in 光と闇の塔 will take Ryu for a hero if he passes the trial of the spirit. The text: "Climb the tower and pass the trial of the spirit. Then I will accept you as a hero."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4ff0de0a848f1b83352796bf414e2678.png)
 
-*The old man in 光と闇の塔 will take Ryu for a hero if he passes the trial of the spirit.*
+*The old man in 光と闇の塔 will take Ryu for a hero if he passes the trial of the spirit. The text: "Climb the tower and pass the trial of the spirit. Then I will accept you as a hero."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-hermit-japanese -->
@@ -511,9 +511,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-hermit -->
 
 <!-- illustration:bof1-journey-stolenkey-japanese -->
-![The ガーディアン (Cloud) of 光と闇の塔 admits that the ひかりのかぎ (LtKey) was stolen.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5a6038928dff474ff53243b57e39353d.png)
+![The ガーディアン (Cloud) of 光と闇の塔 admits that the ひかりのかぎ (LtKey) was stolen. The text: "...That is what I would like to say, but the truth is that the Light Key was stolen long ago. I am ashamed."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5a6038928dff474ff53243b57e39353d.png)
 
-*The ガーディアン (Cloud) of 光と闇の塔 admits that the ひかりのかぎ (LtKey) was stolen.*
+*The ガーディアン (Cloud) of 光と闇の塔 admits that the ひかりのかぎ (LtKey) was stolen. The text: "...That is what I would like to say, but the truth is that the Light Key was stolen long ago. I am ashamed."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-stolenkey-japanese -->
@@ -527,9 +527,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-stolenkey -->
 
 <!-- illustration:bof1-journey-darkkey-japanese -->
-![The ガーディアン (Cloud) trusts Ryu with the key after the fight.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/b2e71bd7f29e36f37b1628427e1fd0be.png)
+![The ガーディアン (Cloud) trusts Ryu with the key after the fight. The text: "Well done, Ryu! I entrust the key to you... And..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/b2e71bd7f29e36f37b1628427e1fd0be.png)
 
-*The ガーディアン (Cloud) trusts Ryu with the key after the fight.*
+*The ガーディアン (Cloud) trusts Ryu with the key after the fight. The text: "Well done, Ryu! I entrust the key to you... And..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-darkkey-japanese -->
@@ -613,9 +613,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-plea -->
 
 <!-- illustration:bof1-journey-captain-japanese -->
-![The captain at the harbor of 光の町 (Auria) cannot sail while the 黒竜族 are there.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/62fa5024bb64356d57778040d1ba93a1.png)
+![The captain at the harbor of 光の町 (Auria) cannot sail while the 黒竜族 are there. The text: "You see the Dark Dragons over there. It would be bad to sail now."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/62fa5024bb64356d57778040d1ba93a1.png)
 
-*The captain at the harbor of 光の町 (Auria) cannot sail while the 黒竜族 are there.*
+*The captain at the harbor of 光の町 (Auria) cannot sail while the 黒竜族 are there. The text: "You see the Dark Dragons over there. It would be bad to sail now."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-captain-japanese -->
@@ -629,9 +629,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-captain -->
 
 <!-- illustration:bof1-journey-harbor-japanese -->
-![The しょうぐん (Knight) at the harbor of 光の町 (Auria) sees that Ryu has the ひかりのかぎ (LtKey).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/3eb04dd1a66ca723bc76a77daa5a5144.png)
+![The しょうぐん (Knight) at the harbor of 光の町 (Auria) sees that Ryu has the ひかりのかぎ (LtKey). The text: "Is that not the Light Key!! Why do you have such a thing?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/3eb04dd1a66ca723bc76a77daa5a5144.png)
 
-*The しょうぐん (Knight) at the harbor of 光の町 (Auria) sees that Ryu has the ひかりのかぎ (LtKey).*
+*The しょうぐん (Knight) at the harbor of 光の町 (Auria) sees that Ryu has the ひかりのかぎ (LtKey). The text: "Is that not the Light Key!! Why do you have such a thing?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-harbor-japanese -->
@@ -661,9 +661,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-hired -->
 
 <!-- illustration:bof1-journey-sunk-japanese -->
-![Only the masts of the ship of ロズオータ (Ross) are left when the しょうぐん (Knight) leaves.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/c87eacdb63a42f399b56e24672c78166.png)
+![Only the masts of the ship of ロズオータ (Ross) are left when the しょうぐん (Knight) leaves. The text: "I will withdraw for today. Think it over well before I come again!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/c87eacdb63a42f399b56e24672c78166.png)
 
-*Only the masts of the ship of ロズオータ (Ross) are left when the しょうぐん (Knight) leaves.*
+*Only the masts of the ship of ロズオータ (Ross) are left when the しょうぐん (Knight) leaves. The text: "I will withdraw for today. Think it over well before I come again!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-sunk-japanese -->

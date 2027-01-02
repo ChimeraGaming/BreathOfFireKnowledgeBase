@@ -51,9 +51,9 @@ Japanese EZweb Java phase3 image, published October 13, 2004; client revision un
 A standalone fishing game. Capcom's preserved product page describes 34 fish species, Manillo trading and collection records, and lists a DoCoMo version. The March 25, 2010 archive capture and the page's copyright year do not establish its original launch date. [Capcom catalogue, preserved by Internet Archive](https://web.archive.org/web/20100325172524id_/http://www.capcom.co.jp/keitai/sport/sport08.html).
 
 <!-- illustration:mobile-fishing-systems -->
-![Three screens show fishing, a caught fish and a Manillo shop menu.](https://image.itmedia.co.jp/mobile/articles/0510/14/ms_emic1.jpg)
+![The original strip puts fishing, a catch result and Manillo trading side by side. It belongs to the later BREW release covered by ITmedia. The catch is a ヤマメ of 36 cm for 180 points. The shop sells 竿 (rods) and ルアー (lures). Manillo says: "This is the shop of Manillo. Have a look around."](https://image.itmedia.co.jp/mobile/articles/0510/14/ms_emic1.jpg)
 
-*The original strip puts fishing, a catch result and Manillo trading side by side. It belongs to the later BREW release covered by ITmedia.*
+*The original strip puts fishing, a catch result and Manillo trading side by side. It belongs to the later BREW release covered by ITmedia. The catch is a ヤマメ of 36 cm for 180 points. The shop sells 竿 (rods) and ルアー (lures). Manillo says: "This is the shop of Manillo. Have a look around."*
 
 Japanese au EZweb / BREW image published October 14, 2005. Capcom (game images); ITmedia Mobile (report and publication). Capturer not named. [Source](https://www.itmedia.co.jp/mobile/spv/0510/14/news103.html).
 <!-- /illustration:mobile-fishing-systems -->
@@ -77,9 +77,9 @@ An unsigned February 6, 2006 review identifies the handset as **A5503SA** and re
 A new action RPG episode in which Ryu and Nina explore five dungeons. The November 1, 2007 GAME Watch digest records its i-mode release; Inside's same-day coverage describes the new story and switching between the two characters. [2007 daily digest, GAME Watch](https://game.watch.impress.co.jp/docs/digest/200711.htm), [contemporary release coverage, Inside](https://www.inside-games.jp/article/2007/11/01/24711.html).
 
 <!-- illustration:mobile-hono-combat -->
-![Ryu fights on a stone floor with character portraits, HP and AP beneath the action.](https://www.inside-games.jp/imgs/zoom/18673.jpg)
+![Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article. The box at the bottom right shows マスター (Ershin) with an SP bar.](https://www.inside-games.jp/imgs/zoom/18673.jpg)
 
-*Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article.*
+*Field combat keeps the character HP/AP displays below the action. This is the Honō gallery image, separate from neighboring games in the article. The box at the bottom right shows マスター (Ershin) with an SP bar.*
 
 Japanese DoCoMo i-mode image published November 1, 2007. Capcom (game image); 階堂 綾野 (report); Inside / IID (publication). Capturer not named. [Source](https://www.inside-games.jp/article/img/2007/11/01/24711/18673.html).
 <!-- /illustration:mobile-hono-combat -->

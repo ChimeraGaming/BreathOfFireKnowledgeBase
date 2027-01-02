@@ -103,9 +103,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-backtocastle -->
 
 <!-- illustration:bof1-journey-sweetscent-japanese -->
-![カーラ (Cerl) notices the sweet scent of the ホリディの実 (Fruit) behind her door.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/a5c859783dd2331c36e98af93736fd5f.png)
+![カーラ (Cerl) notices the sweet scent of the ホリディの実 (Fruit) behind her door. The text: "Could this be a Fruit? The sweet scent... It brings back memories."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/a5c859783dd2331c36e98af93736fd5f.png)
 
-*カーラ (Cerl) notices the sweet scent of the ホリディの実 (Fruit) behind her door.*
+*カーラ (Cerl) notices the sweet scent of the ホリディの実 (Fruit) behind her door. The text: "Could this be a Fruit? The sweet scent... It brings back memories."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃29). [Source](https://studiopoppo.jp/poppoblog/game-play/55416/).
 <!-- /illustration:bof1-journey-sweetscent-japanese -->
@@ -119,9 +119,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-sweetscent -->
 
 <!-- illustration:bof1-journey-gavein-japanese -->
-![カーラ (Cerl) meets Ryu, ニーナ (Nina), ギリアム (Bo) and ディース (Bleu) in her castle.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/bceab03bc6c8c85cb1cb0e49c33731c9.png)
+![カーラ (Cerl) meets Ryu, ニーナ (Nina), ギリアム (Bo) and ディース (Bleu) in her castle. The text: "So it is... you."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/bceab03bc6c8c85cb1cb0e49c33731c9.png)
 
-*カーラ (Cerl) meets Ryu, ニーナ (Nina), ギリアム (Bo) and ディース (Bleu) in her castle.*
+*カーラ (Cerl) meets Ryu, ニーナ (Nina), ギリアム (Bo) and ディース (Bleu) in her castle. The text: "So it is... you."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃29). [Source](https://studiopoppo.jp/poppoblog/game-play/55416/).
 <!-- /illustration:bof1-journey-gavein-japanese -->
@@ -151,9 +151,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wontforgive -->
 
 <!-- illustration:bof1-journey-godabreaks-japanese -->
-![ゴダ (Goda), one of the 四天王, is furious with カーラ (Cerl).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/335695542598be272454fb48777a106a.png)
+![ゴダ (Goda), one of the 四天王, is furious with カーラ (Cerl). The text: "Do not play games with me, Cerl! We serve the empire!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/335695542598be272454fb48777a106a.png)
 
-*ゴダ (Goda), one of the 四天王, is furious with カーラ (Cerl).*
+*ゴダ (Goda), one of the 四天王, is furious with カーラ (Cerl). The text: "Do not play games with me, Cerl! We serve the empire!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃29). [Source](https://studiopoppo.jp/poppoblog/game-play/55416/).
 <!-- /illustration:bof1-journey-godabreaks-japanese -->
@@ -301,9 +301,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-timeback -->
 
 <!-- illustration:bof1-journey-itsdone-japanese -->
-![ニーナ (Nina) cheers that it has worked.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/92a9ac6564187f06d522531cac7b8dd0.png)
+![ニーナ (Nina) cheers that it has worked. The text: "I did it!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/92a9ac6564187f06d522531cac7b8dd0.png)
 
-*ニーナ (Nina) cheers that it has worked.*
+*ニーナ (Nina) cheers that it has worked. The text: "I did it!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃29). [Source](https://studiopoppo.jp/poppoblog/game-play/55416/).
 <!-- /illustration:bof1-journey-itsdone-japanese -->
@@ -371,9 +371,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 ニーナ was thrown years into the past. In 音楽の国 (Tunlan) she fell from the sky and has lived there ever since, without her memory.
 
 <!-- illustration:bof1-journey-foundnina-japanese -->
-![The winged woman in a house in 音楽の国 (Tunlan) turns out to be ニーナ (Nina).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bee1c6055f2208e7c2a05905636e79c0.png)
+![The winged woman in a house in 音楽の国 (Tunlan) turns out to be ニーナ (Nina). The text: "So she was a friend of yours?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bee1c6055f2208e7c2a05905636e79c0.png)
 
-*The winged woman in a house in 音楽の国 (Tunlan) turns out to be ニーナ (Nina).*
+*The winged woman in a house in 音楽の国 (Tunlan) turns out to be ニーナ (Nina). The text: "So she was a friend of yours?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-foundnina-japanese -->
@@ -387,9 +387,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-foundnina -->
 
 <!-- illustration:bof1-journey-amnesia-japanese -->
-![Only a very good doctor could bring back the memory of ニーナ (Nina).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/5b5d2533b48c1160b79acf90de53d85d.png)
+![Only a very good doctor could bring back the memory of ニーナ (Nina). The text: "But what will you do about the memory of this girl? Only a really good doctor could heal it."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/5b5d2533b48c1160b79acf90de53d85d.png)
 
-*Only a very good doctor could bring back the memory of ニーナ (Nina).*
+*Only a very good doctor could bring back the memory of ニーナ (Nina). The text: "But what will you do about the memory of this girl? Only a really good doctor could heal it."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-amnesia-japanese -->
@@ -706,9 +706,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-staring -->
 
 <!-- illustration:bof1-journey-shesback-japanese -->
-![ニーナ (Nina) feels so well that she could fly through the sky.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/0f6f4459e64161c2689b1604bf6011d5.png)
+![ニーナ (Nina) feels so well that she could fly through the sky. The text: "Well, never mind, let us go! Somehow I feel so good that I could fly through the sky!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/0f6f4459e64161c2689b1604bf6011d5.png)
 
-*ニーナ (Nina) feels so well that she could fly through the sky.*
+*ニーナ (Nina) feels so well that she could fly through the sky. The text: "Well, never mind, let us go! Somehow I feel so good that I could fly through the sky!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-shesback-japanese -->

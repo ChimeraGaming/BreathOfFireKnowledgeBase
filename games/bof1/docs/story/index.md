@@ -67,9 +67,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 ビルダー (Ox) joins the party. In the scene he tells how his people were forced to make a weapon. [Report](https://dengekionline.com/elem/000/001/130/1130105/).
 
 <!-- illustration:bof1-memory-ox -->
-![ビルダー (Ox) recalls how soldiers tried to make his people build a terrible weapon.](https://dengekionline.com/elem/000/001/130/1130115/bof_009_cs1w1_700x525.jpg)
+![ビルダー (Ox) recalls how soldiers tried to make his people build a terrible weapon. The text: "They set their eyes on this and tried to make us build a terrible weapon..."](https://dengekionline.com/elem/000/001/130/1130115/bof_009_cs1w1_700x525.jpg)
 
-*ビルダー (Ox) recalls how soldiers tried to make his people build a terrible weapon.*
+*ビルダー (Ox) recalls how soldiers tried to make his people build a terrible weapon. The text: "They set their eyes on this and tried to make us build a terrible weapon..."*
 
 Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/130/1130105/).
 <!-- /illustration:bof1-memory-ox -->
@@ -147,9 +147,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Ryu enters the dream of モグ (Mogu) and meets his different feelings. [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof1-memory-mogu -->
-![モグ (Mogu) joins ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) inside his dream.](https://dengekionline.com/elem/000/001/141/1141719/bof_003_cs1w1_700x544.jpg)
+![モグ (Mogu) joins ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) inside his dream. The text: "Mogu has joined you."](https://dengekionline.com/elem/000/001/141/1141719/bof_003_cs1w1_700x544.jpg)
 
-*モグ (Mogu) joins ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) inside his dream.*
+*モグ (Mogu) joins ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) inside his dream. The text: "Mogu has joined you."*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof1-memory-mogu -->

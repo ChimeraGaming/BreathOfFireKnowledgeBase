@@ -147,9 +147,9 @@ The 黒竜族 (Dark Dragons) have taken most of the mole people away to dig for 
 The princess wants to give the ときのかぎ (TmKey) to ゾーゴン (Zog), because she hopes to stay young forever.
 
 <!-- illustration:bof1-journey-governess-japanese -->
-![The old teacher of the princess in 音楽の国 (Tunlan) is worried about her foolish plans.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/abddf57a795d0ac597f35a06dc761342.png)
+![The old teacher of the princess in 音楽の国 (Tunlan) is worried about her foolish plans. The text: "What should I do... Ah, princess... What a foolish thing..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/abddf57a795d0ac597f35a06dc761342.png)
 
-*The old teacher of the princess in 音楽の国 (Tunlan) is worried about her foolish plans.*
+*The old teacher of the princess in 音楽の国 (Tunlan) is worried about her foolish plans. The text: "What should I do... Ah, princess... What a foolish thing..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃23). [Source](https://studiopoppo.jp/poppoblog/game-play/54905/).
 <!-- /illustration:bof1-journey-governess-japanese -->
@@ -227,9 +227,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-threestars -->
 
 <!-- illustration:bof1-journey-mirrored-japanese -->
-![The old woman finds that the marks were seen the wrong way round, as in a mirror.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/36d215119f5e48ae3d6937c6e1652b4c.png)
+![The old woman finds that the marks were seen the wrong way round, as in a mirror. The text: "Oh no! The marks were the wrong way round, left and right, as if seen in a mirror!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/36d215119f5e48ae3d6937c6e1652b4c.png)
 
-*The old woman finds that the marks were seen the wrong way round, as in a mirror.*
+*The old woman finds that the marks were seen the wrong way round, as in a mirror. The text: "Oh no! The marks were the wrong way round, left and right, as if seen in a mirror!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-mirrored-japanese -->
@@ -323,9 +323,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-sickroom -->
 
 <!-- illustration:bof1-journey-bolster-japanese -->
-![The party may take the セラピのまくら (Bolster) from the vault.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/60647f51a37ddf0f68d470cff5fe1b42.png)
+![The party may take the セラピのまくら (Bolster) from the vault. The text: "The Bolster is in the treasury. You may take it..."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/60647f51a37ddf0f68d470cff5fe1b42.png)
 
-*The party may take the セラピのまくら (Bolster) from the vault.*
+*The party may take the セラピのまくら (Bolster) from the vault. The text: "The Bolster is in the treasury. You may take it..."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-bolster-japanese -->
@@ -345,9 +345,9 @@ Three stars on her back show how to open the vault: blue, red and white. The par
 The heart of モグ has come apart. Fear, humor, anger, sorrow and reason walk around the town, and only courage is missing.
 
 <!-- illustration:bof1-journey-backgramor-japanese -->
-![The old mole in グラモール (Gramor) is glad to see the セラピのまくら (Bolster).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/796e036a161ebcbe729eaa4984f816cf.png)
+![The old mole in グラモール (Gramor) is glad to see the セラピのまくら (Bolster). The text: "Oh, have you brought the Bolster?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/796e036a161ebcbe729eaa4984f816cf.png)
 
-*The old mole in グラモール (Gramor) is glad to see the セラピのまくら (Bolster).*
+*The old mole in グラモール (Gramor) is glad to see the セラピのまくら (Bolster). The text: "Oh, have you brought the Bolster?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-backgramor-japanese -->
@@ -361,9 +361,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-backgramor -->
 
 <!-- illustration:bof1-journey-intodream-japanese -->
-![With the セラピのまくら (Bolster) シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) can enter the dream of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c9174b0c19275241c287ec6c7110e705.png)
+![With the セラピのまくら (Bolster) シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) can enter the dream of モグ (Mogu). The text: "With this you can enter the dream of Mogu. Are you ready?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c9174b0c19275241c287ec6c7110e705.png)
 
-*With the セラピのまくら (Bolster) シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) can enter the dream of モグ (Mogu).*
+*With the セラピのまくら (Bolster) シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) can enter the dream of モグ (Mogu). The text: "With this you can enter the dream of Mogu. Are you ready?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-intodream-japanese -->
@@ -495,9 +495,9 @@ The inn of the dream costs 10 zenny, which comes out of the real purse. Red swit
 The wise man of the town has mended a bridge to the south.
 
 <!-- illustration:bof1-journey-anne-japanese -->
-![アニマ (Anne) has found out where the courage of モグ (Mogu) is.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/99b22f40bd0c2efda8efea938eb837aa.png)
+![アニマ (Anne) has found out where the courage of モグ (Mogu) is. The text: "I have found out where the courage is."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/99b22f40bd0c2efda8efea938eb837aa.png)
 
-*アニマ (Anne) has found out where the courage of モグ (Mogu) is.*
+*アニマ (Anne) has found out where the courage of モグ (Mogu) is. The text: "I have found out where the courage is."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-anne-japanese -->
@@ -591,9 +591,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-depressed -->
 
 <!-- illustration:bof1-journey-whole-japanese -->
-![モグ (Mogu) is whole again but not sure that he can win.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/8f17de09b739b345bf0d68a969825087.png)
+![モグ (Mogu) is whole again but not sure that he can win. The text: "Everyone... The truth is that I am not yet sure I can beat him."](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/8f17de09b739b345bf0d68a969825087.png)
 
-*モグ (Mogu) is whole again but not sure that he can win.*
+*モグ (Mogu) is whole again but not sure that he can win. The text: "Everyone... The truth is that I am not yet sure I can beat him."*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-whole-japanese -->
@@ -645,9 +645,9 @@ Bones and steam block most of the ways through the トラウマの荒野 (Wilder
 With モグ (Mogu) in the party the monster flees to the top of the tower. The walls vanish there too.
 
 <!-- illustration:bof1-journey-foundcourage-japanese -->
-![The monster curses, for シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) have found the courage of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/2da564caacbb75d1d9769ec16e027163.png)
+![The monster curses, for シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) have found the courage of モグ (Mogu). The text: "So you have found the courage! Damn it!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/2da564caacbb75d1d9769ec16e027163.png)
 
-*The monster curses, for シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) have found the courage of モグ (Mogu).*
+*The monster curses, for シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) have found the courage of モグ (Mogu). The text: "So you have found the courage! Damn it!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-foundcourage-japanese -->
@@ -709,9 +709,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-trapped -->
 
 <!-- illustration:bof1-journey-mogurises-japanese -->
-![モグ (Mogu) wakes up in グラモール (Gramor), and the old mole by his bed cries out.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/70e125272fe6744a32aadd79b753e72d.png)
+![モグ (Mogu) wakes up in グラモール (Gramor), and the old mole by his bed cries out. The text: "Ooh! Mogo! Something big has happened!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/70e125272fe6744a32aadd79b753e72d.png)
 
-*モグ (Mogu) wakes up in グラモール (Gramor), and the old mole by his bed cries out.*
+*モグ (Mogu) wakes up in グラモール (Gramor), and the old mole by his bed cries out. The text: "Ooh! Mogo! Something big has happened!"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-mogurises-japanese -->

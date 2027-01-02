@@ -13,9 +13,9 @@ Contents: [Flea Market](#11369), [Drogen to Tuntar](#11370), [Auria to Gant](#11
 マニーロ (Gobi) can trade in the フリーマーケット (Flea Market) in マッカ (Prima) and in おんがくのくに (Tunlan).
 
 <!-- illustration:bof1-journey-market-in-11369-japanese -->
-![マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png)
+![マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes. The text: "Welcome! What can I do for you today?"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/d871b4fbf0e8e600e42223b3a4dac0e1.png)
 
-*マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes.*
+*マニーロ (Gobi) stands behind his own counter at the フリーマーケット in マッカ (Prima), and a customer comes. The text: "Welcome! What can I do for you today?"*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-market-in-11369-japanese -->
