@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.203 - 2027-01-02
+
+- Add a walkthrough of Breath of Fire III from Dauna Mine to Myria.
+
 ## 0.3.202 - 2027-01-02
 
 - Add a walkthrough of Breath of Fire II from Gate to the last fight.
