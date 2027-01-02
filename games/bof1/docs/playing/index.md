@@ -91,6 +91,14 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/9…プレ�
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
 <!-- /illustration:bof1-chihaya-c-76-japanese -->
 
+<!-- illustration:bof1-gif-battle-warlock -->
+![Ryu, Nina, Bo and Karn fight a Warlock and two Zombies. Each hit shows its damage, and the bar of the Warlock gets shorter. The picture moves.](https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Battle-Cycle-4X-DAR-BIL.gif)
+
+*Ryu, Nina, Bo and Karn fight a Warlock and two Zombies. Each hit shows its damage, and the bar of the Warlock gets shorter. The picture moves.*
+
+SNES version, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/).
+<!-- /illustration:bof1-gif-battle-warlock -->
+
 | Command | What it does |
 | --- | --- |
 | 戦 | 攻 attacks, 防 defends, 能 uses a special ability and 道 uses an item. |

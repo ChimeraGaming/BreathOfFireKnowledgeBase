@@ -10,13 +10,21 @@ Contents: [forms](#41511), [moves of each form](#41512), [dragon magic](#41513),
 
 Five forms turn into a stronger one. The Japanese guides call it 真, the true form.
 
-<!-- illustration:bof4-journey-aura-change-in-41511-japanese -->
-![リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg)
+<!-- illustration:bof4-gif-ryu-change -->
+![リュウ (Ryu) in the scene that plays when he changes form in battle. The picture moves and ends in bright white.](https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Ryu-Transforms-640x480-1.gif)
 
-*リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).*
+*リュウ (Ryu) in the scene that plays when he changes form in battle. The picture moves and ends in bright white.*
 
-Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
-<!-- /illustration:bof4-journey-aura-change-in-41511-japanese -->
+PC version from GOG, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/).
+<!-- /illustration:bof4-gif-ryu-change -->
+
+<!-- illustration:bof4-gif-foulu-change -->
+![フォウル (Fou-Lu) in the same scene, in front of purple light. The picture moves and ends in bright white.](https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Fou-Lu-Transforms-640x480-1.gif)
+
+*フォウル (Fou-Lu) in the same scene, in front of purple light. The picture moves and ends in bright white.*
+
+PC version from GOG, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/).
+<!-- /illustration:bof4-gif-foulu-change -->
 
 <!-- illustration:bof4-dragon-wyvern-gem -->
 ![リュウ (Ryu) gains the power of ワイバーン (Wyvern) on ギガ山 (Mt. Giga).](https://lparchive.org/Breath-of-Fire-IV/Update%2034/48-Breath_of_Fire_IV_01798.jpg)
@@ -138,6 +146,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2045/).
 <!-- /illustration:bof4-dragon-mutant-moves -->
+
+<!-- illustration:bof4-gif-astral -->
+![A pale dragon gathers light in its mouth and fires a wide blue beam. The gallery calls it Astral Dragon. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Astral-Dragon-Short-640x480-1.gif)
+
+*A pale dragon gathers light in its mouth and fires a wide blue beam. The gallery calls it Astral Dragon. The picture moves.*
+
+PC version from GOG, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/).
+<!-- /illustration:bof4-gif-astral -->
 
 Pictures from playthrough parts [31](https://lparchive.org/Breath-of-Fire-IV/Update%2031/), [34](https://lparchive.org/Breath-of-Fire-IV/Update%2034/) and [45](https://lparchive.org/Breath-of-Fire-IV/Update%2045/).
 

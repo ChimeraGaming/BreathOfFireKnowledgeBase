@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.179 - 2027-01-01
+
+- Nine more moving pictures: title screens of Breath of Fire I and V, a battle and fishing in I, and the duel on the ship, Fantam, the Astral dragon and the changes of Ryu and Fou-Lu in IV.
+- Breath of Fire IV: how to win the duel on the ship.
+
 ## 0.3.178 - 2027-01-01
 
 - Breath of Fire I: the people behind the nicknames in the staff roll, with pictures of it in Japanese and English.

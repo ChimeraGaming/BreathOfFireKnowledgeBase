@@ -25,11 +25,11 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 <!-- /illustration:bof5-journey-title-japanese -->
 
 <!-- illustration:bof5-journey-title -->
-![The title screen of the PAL version, without the number V.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/4-004.png)
+![The English title screen, without the number V. PRESS START BUTTON fades in and out. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Title-Screen.gif)
 
-*The title screen of the PAL version, without the number V.*
+*The English title screen, without the number V. PRESS START BUTTON fades in and out. The picture moves.*
 
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/).
+English version; the screen names Capcom U.S.A., Inc. 2002. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/).
 <!-- /illustration:bof5-journey-title -->
 
 <!-- illustration:bof5-gif-opening-line -->

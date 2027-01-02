@@ -301,7 +301,15 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (遂に�
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
 <!-- /illustration:bof4-journey-harbor -->
 
-アースラ (Ursula) ends that quickly. [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- illustration:bof4-gif-mast -->
+![ニーナ (Nina) flies over the sailor Iggy on the spar of the ship, comes from behind and pushes the sailor off. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/06/Breath-of-Fire-IV-PS1-Ship-Mast-Minigame-640x480-1.gif)
+
+*ニーナ (Nina) flies over the sailor Iggy on the spar of the ship, comes from behind and pushes the sailor off. The picture moves.*
+
+PlayStation version, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/).
+<!-- /illustration:bof4-gif-mast -->
+
+アースラ (Ursula) ends that quickly. Then ニーナ (Nina) has to duel with the sailor Iggy high on the ship. Nina wins, but the sailors still do not want to take them. ([そるらっぴー, part 19](https://sol-rappy.blogspot.com/2016/06/4-19.html)) [sfc-2020, part 3](https://ameblo.jp/sfc-2020/entry-12811582599.html), [playthrough part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
 
 ## [42446] The night in the hold
 

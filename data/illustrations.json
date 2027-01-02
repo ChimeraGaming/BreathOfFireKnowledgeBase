@@ -867,14 +867,14 @@
     "section": "10000",
     "title": "Japanese title screen",
     "kind": "screenshot",
-    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/08a0325bc3d8b8204ea8ea14a9c89474.png",
-    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/52832/",
-    "width": 256,
-    "height": 224,
-    "alt": "The Japanese title screen adds 竜の戦士 above the logo and shows PUSH START.",
-    "caption": "The Japanese title screen adds 竜の戦士 above the logo and shows PUSH START.",
-    "version": "Japanese Super Famicom version",
-    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1).",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/10/Breath-of-Fire-Ryuu-no-Senshi-SFC-Title-Screen-Intro-4X-PAR.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Flames burn 竜の戦士 into the logo on the Japanese title screen, and PUSH START appears. The picture moves.",
+    "caption": "Flames burn 竜の戦士 into the logo on the Japanese title screen, and PUSH START appears. The picture moves.",
+    "version": "Japanese Super Famicom version, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
@@ -133048,14 +133048,14 @@
     "section": "52411",
     "title": "The English title screen",
     "kind": "screenshot",
-    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/4-004.png",
-    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2001/",
-    "width": 696,
-    "height": 524,
-    "alt": "The title screen of the PAL version, without the number V.",
-    "caption": "The title screen of the PAL version, without the number V.",
-    "version": "English screenshot from a playthrough; region and revision not stated",
-    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-Dragon-Quarter-PS2-Title-Screen.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/",
+    "width": 512,
+    "height": 448,
+    "alt": "The English title screen, without the number V. PRESS START BUTTON fades in and out. The picture moves.",
+    "caption": "The English title screen, without the number V. PRESS START BUTTON fades in and out. The picture moves.",
+    "version": "English version; the screen names Capcom U.S.A., Inc. 2002",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
@@ -147407,31 +147407,60 @@
     "language": "japanese"
   },
   {
-    "id": "bof4-journey-aura-change-in-41511-japanese",
+    "id": "bof4-gif-ryu-change",
     "gameId": "bof4",
     "file": "games/bof4/docs/dragons/forms.md",
     "section": "41511",
-    "title": "リュウ changes into a dragon",
+    "title": "Ryu changes form",
     "kind": "screenshot",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg",
-    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-4.html",
-    "width": 800,
-    "height": 600,
-    "alt": "リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).",
-    "caption": "リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).",
-    "version": "Japanese version; release not stated",
-    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4).",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Ryu-Transforms-640x480-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) in the scene that plays when he changes form in battle. The picture moves and ends in bright white.",
+    "caption": "リュウ (Ryu) in the scene that plays when he changes form in battle. The picture moves and ends in bright white.",
+    "version": "PC version from GOG, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
     "topics": [
-      "transformations"
+      "transformations",
+      "characters"
     ],
     "subjects": [
       "リュウ",
-      "砂船の谷"
+      "Ryu"
     ],
-    "language": "japanese"
+    "language": "none"
+  },
+  {
+    "id": "bof4-gif-foulu-change",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41511",
+    "title": "Fou-Lu changes form",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Fou-Lu-Transforms-640x480-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "width": 640,
+    "height": 480,
+    "alt": "フォウル (Fou-Lu) in the same scene, in front of purple light. The picture moves and ends in bright white.",
+    "caption": "フォウル (Fou-Lu) in the same scene, in front of purple light. The picture moves and ends in bright white.",
+    "version": "PC version from GOG, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "フォウル",
+      "Fou-Lu"
+    ],
+    "language": "none"
   },
   {
     "id": "bof4-dragon-wyvern-gem",
@@ -161031,5 +161060,152 @@
     ],
     "language": "english",
     "scene": "bof1-staff-gba-end"
+  },
+  {
+    "id": "bof1-gif-battle-warlock",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/index.md",
+    "section": "12302",
+    "title": "A battle",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Battle-Cycle-4X-DAR-BIL.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "width": 1170,
+    "height": 896,
+    "alt": "Ryu, Nina, Bo and Karn fight a Warlock and two Zombies. Each hit shows its damage, and the bar of the Warlock gets shorter. The picture moves.",
+    "caption": "Ryu, Nina, Bo and Karn fight a Warlock and two Zombies. Each hit shows its damage, and the bar of the Warlock gets shorter. The picture moves.",
+    "version": "SNES version, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat",
+      "enemies"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Karn",
+      "Warlock",
+      "Zombie"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof1-gif-fishing",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/heroes.md",
+    "section": "12311",
+    "title": "Ryu catches a fish",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Ryu-Fishing-Success-4X-DAR-BIL.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/",
+    "width": 1168,
+    "height": 880,
+    "alt": "Ryu sits at the coast on the world map, pulls in a C.Fsh and holds up two fingers. The picture moves.",
+    "caption": "Ryu sits at the coast on the world map, pulls in a C.Fsh and holds up two fingers. The picture moves.",
+    "version": "SNES version, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "C.Fsh"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gif-mast",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-3.md",
+    "section": "42434",
+    "title": "The duel high on the ship",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/06/Breath-of-Fire-IV-PS1-Ship-Mast-Minigame-640x480-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "width": 640,
+    "height": 480,
+    "alt": "ニーナ (Nina) flies over the sailor Iggy on the spar of the ship, comes from behind and pushes the sailor off. The picture moves.",
+    "caption": "ニーナ (Nina) flies over the sailor Iggy on the spar of the ship, comes from behind and pushes the sailor off. The picture moves.",
+    "version": "PlayStation version, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames",
+      "story"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina",
+      "Iggy"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-gif-fantam",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Fantam spins",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Fantam-Spin-640x480-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fantam spins its ear and takes off before Ryu in a dragon form, Nina and Ershin. The picture moves.",
+    "caption": "Fantam spins its ear and takes off before Ryu in a dragon form, Nina and Ershin. The picture moves.",
+    "version": "PC version from GOG, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Fantam",
+      "Ryu",
+      "Nina",
+      "Ershin"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gif-astral",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41512",
+    "title": "The beam of the Astral dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Astral-Dragon-Short-640x480-1.gif",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/",
+    "width": 640,
+    "height": 480,
+    "alt": "A pale dragon gathers light in its mouth and fires a wide blue beam. The gallery calls it Astral Dragon. The picture moves.",
+    "caption": "A pale dragon gathers light in its mouth and fires a wide blue beam. The gallery calls it Astral Dragon. The picture moves.",
+    "version": "PC version from GOG, named by the gallery",
+    "credit": "Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "abilities"
+    ],
+    "subjects": [
+      "スピリチュアル",
+      "Astral"
+    ],
+    "language": "none"
   }
 ]

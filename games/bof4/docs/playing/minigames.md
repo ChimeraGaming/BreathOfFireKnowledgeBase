@@ -186,6 +186,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | Place | What to do |
 | --- | --- |
 | The raft after チェクの村 (Chek) | After six hits the ride starts again |
+| The duel on the ship in シューク (Shikk) | Run with □ and jump with ×. Jump on the head of Iggy, then run into the sailor from behind. ([part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/)) |
 | The haunted ship | The flame over the head turns yellow two steps before a weak board and red one step before it |
 | The islands on the way to パブパブ (Pabpab) | Give food to the round furry creature. Four times is best |
 | シヤン川 (Shan River) | Press a switch to call a gondola, and hold the button to move it. A drifting log knocks the party off. Jump on the logs to reach items |

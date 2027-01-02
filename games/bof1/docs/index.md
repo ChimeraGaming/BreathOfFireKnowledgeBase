@@ -67,11 +67,11 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof1-rpgfan-title-screen -->
 
 <!-- illustration:bof1-poppo-title-screen -->
-![The Japanese title screen adds 竜の戦士 above the logo and shows PUSH START.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/08a0325bc3d8b8204ea8ea14a9c89474.png)
+![Flames burn 竜の戦士 into the logo on the Japanese title screen, and PUSH START appears. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/10/Breath-of-Fire-Ryuu-no-Senshi-SFC-Title-Screen-Intro-4X-PAR.gif)
 
-*The Japanese title screen adds 竜の戦士 above the logo and shows PUSH START.*
+*Flames burn 竜の戦士 into the logo on the Japanese title screen, and PUSH START appears. The picture moves.*
 
-Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃1). [Source](https://studiopoppo.jp/poppoblog/game-play/52832/).
+Japanese Super Famicom version, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/).
 <!-- /illustration:bof1-poppo-title-screen -->
 
 [Scope](#10001) | [Contents](#10002)

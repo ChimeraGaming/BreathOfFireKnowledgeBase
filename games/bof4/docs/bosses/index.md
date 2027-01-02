@@ -174,6 +174,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2024/).
 <!-- /illustration:bof4-boss-grunts -->
 
+<!-- illustration:bof4-gif-fantam -->
+![Fantam spins its ear and takes off before Ryu in a dragon form, Nina and Ershin. The picture moves.](https://www.dragnier.net/wp-content/uploads/2025/05/Breath-of-Fire-IV-PC-GOG-Fantam-Spin-640x480-1.gif)
+
+*Fantam spins its ear and takes off before Ryu in a dragon form, Nina and Ershin. The picture moves.*
+
+PC version from GOG, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/).
+<!-- /illustration:bof4-gif-fantam -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | Sparrow (ちゅんサン) | パーウッズの森 | Nina has been made small by the faeries and fights alone. It can be beaten, but guarding until it flees gives a better item. | [part 17](https://lparchive.org/Breath-of-Fire-IV/Update%2017/), [bof4.kouryaku.red](https://bof4.kouryaku.red/entry3.html) |

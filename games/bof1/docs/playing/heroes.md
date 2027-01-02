@@ -50,6 +50,14 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2026/).
 <!-- /illustration:bof1-hero-26-032 -->
 
+<!-- illustration:bof1-gif-fishing -->
+![Ryu sits at the coast on the world map, pulls in a C.Fsh and holds up two fingers. The picture moves.](https://www.dragnier.net/wp-content/uploads/BreathofFire/GIFs/Breath-of-Fire-SNES-Ryu-Fishing-Success-4X-DAR-BIL.gif)
+
+*Ryu sits at the coast on the world map, pulls in a C.Fsh and holds up two fingers. The picture moves.*
+
+SNES version, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/).
+<!-- /illustration:bof1-gif-fishing -->
+
 - **On the map:** 釣り (fishing). With a rod and bait he fishes where fish show in the water. With the たくみのさお (Rod5) he can also fish in wells, and those hold some of the best equipment.
 - **In battle:** He turns into [dragons](../combat/dragons-and-fusions.md). Once he can, the back row suits him better in boss fights, because the damage of the breath does not depend on the row.
 - **Note:** The equipment of the dragon is his alone. His shield and helmet stand far above the others.
