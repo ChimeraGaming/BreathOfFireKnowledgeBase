@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.258 - 2027-01-02
+
+- Added where each skill of Breath of Fire V is found, for リュウ (Ryu), ニーナ (Nina), リン (Lin) and the shields, and the four skills of ボッシュ (Bosch).
+
 ## 0.3.257 - 2027-01-02
 
 - Added 20 more English names of suits, shields, items and a weapon to Breath of Fire V, most of them the suits of リュウ (Ryu) against elements and status problems.

@@ -305,4 +305,113 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | ウェポン強化 | Weapon Boost | 5 | Attack rises by 1% for each attack taken |
 | シールド強化 | Shield Boost | 5 | Defense rises by 1% for each attack taken |
 
+## [51257] Where each skill is found
+
+The [skill list of RPGClassics](https://tartarus.rpgclassics.com/bof5/skills.shtml) says for most skills where they come from. A box is one of the blue chests. "Held by" means that the skill is fixed to that weapon and cannot be moved to another one. "Stolen from" needs a stealing skill, and "left by" means that the beaten enemy drops it. Names without Japanese are written as the list gives them.
+
+**リュウ (Ryu)**
+
+| Skill | Where |
+| --- | --- |
+| カットスペース (Cutspace) | Skill shop of the 共同体 (Fairy Colony), floor 35 of ココン・ホレイ (Kokon Horay) |
+| デントウェポン (Dent Weapon) | Stolen from Gunner Captain in the 集積庫 (Storage) |
+| キック (Kick) | Box in the バイオ公社行きリフト (Lift to BioCorp), stolen from アームストロング (Armstrong) |
+| オーガー斬り (Ogre Slice) | Stolen from 邪公 (Duke) and ギガンテス (Gigantis) |
+| ラストアーマー (Rust Armor) | Box in the 下層区行きリフト3 (Lift to LowSector 3) |
+| 横一文字 (Side Slash) | Box in the バイオ公社行きリフト (Lift to BioCorp), stolen from HighwayStar and Trickster, held by 剛剣 (Strong Sword) |
+| 心眼 (Third Eye) | Stolen from Lead Gunner in the 集積庫 (Storage) |
+| 突き (Thrust) | Stolen from ガー・パイク (GarPike) and from Rebuilt Bosch |
+| みねうち (Bladesmack) | A task of the Review Board in the 共同体 (Fairy Colony) |
+| ディスチャージ (Discharge) | Box in the 放棄商業区 (Old TradeSector), part D |
+| 穿 (Fang) | Stolen from ボッシュ (Bosch) in the EndSector Liftport |
+| かすみ斬り (Hazecut) | Stolen from クロマク (Shadowplayer) |
+| まじない (Hex) | Skill shop of the 共同体 (Fairy Colony) |
+| カブト割り (Skullsplit) | Skill shop of the 共同体 (Fairy Colony) |
+| 気合タメ (Spiritcharge) | Box in the 第二工業区 (Second Industrial Sector), 2F south |
+| 縦一文字 (Vert Slash) | Held by レンジャーエッジ (Ranger Edge) |
+| ワイルドスイング (Wild Swing) | Stolen from ブィーク (Beak) and カローヴァ (Death Cow) |
+| 円舞陣 (Circle Stage) | Box in the 放棄商業区 (Old TradeSector), part B |
+| クロスバイパー (Crossviper) | Box in 電力供給ビル (PowerOne), 3F |
+| 絶命剣 (Deathbringer) | Held by レンジャーエッジ (Ranger Edge) |
+| ラウンドセイバー (Roundsaber) | Box in the 公社ラボ (BioCorp Labs), 2F |
+| 紫音絶命剣 (Violet Death) | Held by 紫音剣 (Violet Blade) |
+
+**ニーナ (Nina)**
+
+| Skill | Where |
+| --- | --- |
+| チョップ！ (Chop!) | Held by ハリセン (Slapper) |
+| ストール (Blunt) | Stolen from タントラ (Tantra) of level 60 |
+| バイン (Divine) | Box in 電力供給ビル (PowerOne), 2F, and skill shop of the 共同体 (Fairy Colony) |
+| プーカ (Enfeeble) | Box in the 放棄商業区 (Old TradeSector), part C |
+| パダム (Flare) | Stolen from 邪公ザ・マギ (Duke Magi), left by グミルビー (GooRuby), held by ブキ (Buki) |
+| レイガ (Frost) | Left by GooSapphire, held by グレイシャル (Glacier) |
+| グランパダム (G-Flare) | Held by パイロマニア (Pyromania) |
+| バル (Jolt) | Left by グミプラズマ (GooPlasma) and ハーミット (Hermit), held by アンテナ (Antenna), アンテナDX (DeluxAntenna) and マジカルワンド (Magic Wand) |
+| バルボール (Joltball) | Box in the 最下層区行きリフト (Lift to EndSector), held by トールハンマー (Thor Hammer) |
+| ダール (Slow) | Skill shop of the 共同体 (Fairy Colony) |
+| デイル (Weaken) | Floor 30 of Kokon Horay |
+| パムボール (Fireball) | Box in the 第一工業区 (First Industrial Sector), 3F |
+| パダーマ (Fireblast) | Left by バフォメット (Baphomet), stolen from トライリザード (Trilizard), skill shop of the 共同体 (Fairy Colony) |
+| レグボール (Fragball) | Box on the 氷結廃道 (Frozen Road), 4F |
+| グランレイギル (G-Iceblast) | Box behind a D-Ratio door in the 廃物遺棄坑 (Waste Shaft), 5F |
+| レイギル (Iceblast) | Skill shop of the 共同体 (Fairy Colony) |
+| ババル (Lightning) | Left by バウンサー (Bouncer), held by アンテナ (Antenna) and アンテナDX (DeluxAntenna), skill shop of the 共同体 (Fairy Colony) |
+| ミラージュ爆弾 (Mirage Bomb) | Held by ブキ (Buki), made in the laboratory of the 共同体 (Fairy Colony), floor 24 of Kokon Horay |
+| テレポテーション (Teleport) | Floor 10 of Kokon Horay |
+| タクレマ (Transfer) | Stolen from レスキューマシン (RescueMech) |
+| グランパドラーム (G-Inferno) | Box in the 公社ラボ (BioCorp Labs), B1 |
+| ミラージュ大爆弾 (Mirage Blast) | Held by ブキ (Buki), made in the laboratory of the 共同体 (Fairy Colony) |
+| メコム (Ragnarok) | Floor 50 of Kokon Horay |
+| バルハラー (Valhalla) | Floor 45 of Kokon Horay, held by アンテナDX (DeluxAntenna) |
+
+**リン (Lin)**
+
+| Skill | Where |
+| --- | --- |
+| こっちに来な！ (C'mere!) | Stolen from タントラ (Tantra) of level 49, held by プイリソース (Cleaner) |
+| あいさつがわりさ (Greetings) | Box on the 氷結廃道 (Frozen Road), 1F, held by アフターマート (AutoRifle) |
+| ほらほら (Hey, hey!) | Held by Flame Blaster, ピスタリエート (Handgun), リオートルーチ (IceCannon) and ルゥジョー (Pistol) |
+| これはどう？ (How's That?) | Box in the ライフライン (Lifeline), upper east side |
+| そこ！ (There!) | Box in the 廃物遺棄坑 (Waste Shaft), 6F, held by スナイーピル (SniperScope) |
+| 遅い！ (Too slow!!) | Box in the 第二工業区 (Second Industrial Sector), 2F north |
+| 見逃してやるよ！ (Go on!) | Stolen from クリープストーカ (Creepstalker) |
+| 貫け！ (Keep at it!) | Held by Flame Blaster, リオートルーチ (IceCannon) and グロームルーチ (ThunderRifle) |
+| 邪魔だよ！ (Outta My Way) | Held by ルゥジョー (Pistol) |
+| 逃がさないよ！ (Stay here!) | Held by ルゥジョー (Pistol) |
+| くらえ！ (Take this!) | Stolen from アシモフ (Asimov) in the 集積庫 (Storage) |
+| これで (That's It!) | Box in the ライフライン (Lifeline), held by スナイーピル (SniperScope) |
+| はぜろ！！ (Blow up!) | Box in the 下層区行きリフト2 (Lift to LowSector 2), stolen from ガー・スナイパー (GarSniper) |
+| 乱れ舞え！！ (Let's dance!) | Box in the 第一工業区 (First Industrial Sector), 2F east |
+| 砕け散るがいい！！ (Shatter!) | Box in 電力供給ビル (PowerOne), 4F |
+
+**Shields**
+
+| Skill | Where |
+| --- | --- |
+| 怒り (Anger) | Stolen from デモネド (Deamoned) |
+| 反撃 (Counter) | Stolen from 邪公ザ・バトラー (Duke Battler) and from Lead Battler in the 集積庫 (Storage) |
+| エクスプロジョン (Explosion) | Stolen from アブラクイ (Petrophage) |
+| フェイント (Feint) | Box on the 氷結廃道 (Frozen Road), 2F |
+| マレクタ (Leech Power) | Left by アナセミ (Bug Leader) |
+| かすめどり (Steal) | Box in the バイオ公社行きリフト (Lift to BioCorp), left by バンディット (Bandit) |
+| ガッツ！ (Valor) | Stolen from ゼノ (Zeno) in the 集積庫 (Storage) |
+| シールド強化 (Shield Boost) | Skill shop of the 共同体 (Fairy Colony) |
+| ウェポン強化 (Weapon Boost) | Skill shop of the 共同体 (Fairy Colony) |
+
+For グレイゴル (Blizzard), パドラーム (Inferno), キリエ (Kyrie), ラグバルハラー (Lag Valhalla), クリムソンレイド (Crimson Raid) and テラ＝ブレイク (Terabreak) the list only says Staff or Sword, and for リフレクション (Reflect) it has a question mark. Some of them are on our [treasure page](treasure.md), which also lists the boxes by place.
+
+## [51258] Skills of ボッシュ (Bosch)
+
+ボッシュ (Bosch) fights beside リュウ (Ryu) at the start and already has these four skills then.
+
+| English | Level | AP | Target | Effect |
+| --- | --- | --- | --- | --- |
+| Snakebite | 1 | 10 | One enemy | 80% power, poisons the enemy |
+| Thrust | 1 | 10 | One enemy | 25% power, ignores defense |
+| Fang | 2 | 20 | Line | 40% power, ignores defense |
+| Lion Smash | 2 | 20 | One enemy | 110% power, accuracy -20% |
+
+Snakebite followed by Lion Smash becomes the combination Twin Wake. The numbers are from [RPGClassics](https://tartarus.rpgclassics.com/bof5/skills.shtml), which writes Poisonbite and Lionsmash. The names here are the ones on the English screens in [AP and turns](ap-and-turns.md).
+
 [Equipment and items](equipment.md) | [Treasure](treasure.md) | [Kokon Horay](kokon-horay.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)
