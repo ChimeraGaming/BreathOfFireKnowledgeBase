@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.214 - 2027-01-02
+
+- Breath of Fire V: added a part on the lottery for a trip to Naples, with both sides of the flyer from the box.
+- Breath of Fire IV: added three Japanese pictures, of the fight with Marl Glebe, Nina before the last choice, and Mami in Sonne.
+- Added two Japanese articles to the resources.
+
 ## 0.3.213 - 2027-01-02
 
 - Breath of Fire IV: added sixteen Japanese pictures, a part on the opening film, and the Japanese name of the Deluxe Rod, さおDX.

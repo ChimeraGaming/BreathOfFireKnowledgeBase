@@ -266,6 +266,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
 <!-- /illustration:bof4-boss-won-qu-gate -->
 
+<!-- illustration:bof4-asamushi-marl-glebe-fight -->
+![The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.](https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190124/20190124195718.jpg)
+
+*The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.*
+
+Japanese version; release not stated. Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは). [Source](https://www.asa-mushi.net/entry/2019/01/25/170544).
+<!-- /illustration:bof4-asamushi-marl-glebe-fight -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | Angler (ヘテロアングラ) | North Chamba | This fight is optional. The place becomes a fishing spot after it. | [part 33](https://lparchive.org/Breath-of-Fire-IV/Update%2033/), [bof4.kouryaku.red](https://bof4.kouryaku.red/entry4.html) |

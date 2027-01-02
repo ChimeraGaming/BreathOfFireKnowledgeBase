@@ -116,7 +116,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | August 14, 2002 | The team starts a diary on the Japanese page of the game |
 | October 20, 2002 | Event in the Spiral Hall in Aoyama, Tokyo, with the game to try, drawings and guests from the team. The opening is shown for the first time |
 | November 1, 2002 | Sony starts a lottery for buyers. The prize is a trip to Naples, which has a Roman city under the ground |
-| November 14, 2002 | Release in Japan |
+| November 14, 2002 | Release in Japan. Entries for the [trip](#50336) are taken from this day to January 10, 2003 |
 | December 21 and 22, 2002 | At ジャンプフェスタ (Jump Festa) 2003, Capcom copies data of a rare weapon to the memory cards of visitors |
 | February 13, 2003 | The trip to Naples is called off because of the tension before the war in Iraq |
 | February 18, 2003 | Release in North America, without the V in the title. Capcom's own history says [February 16](history.md#50321) |
@@ -126,5 +126,40 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | February 17, 2016 | Download version for PlayStation 3 in Japan. It was taken out of the store in early 2019 |
 
 The European version has no temporary save. For that, the player starts with nine save tokens instead of one.
+
+
+## [50336] The trip to Naples
+
+A flyer in the box invited buyers to a lottery of Sony Computer Entertainment, RPGの世界を旅しよう！キャンペーン. 空目ハルヒコ shows both sides of it in an [article](https://note.com/harutsume/n/n95a21f2447c2).
+
+<!-- illustration:bof5-flyer-front -->
+![The front of the flyer, with the name of the campaign on a red airship: "Let's travel the world of RPGs!" It runs from November 14, 2002 to January 10, 2003. The more of the games someone buys, the better the chance to win.](https://assets.st-note.com/img/1725938813-w80ZTu5LAox3pFQr4ga7Vvfc.jpg?width=1200)
+
+*The front of the flyer, with the name of the campaign on a red airship: "Let's travel the world of RPGs!" It runs from November 14, 2002 to January 10, 2003. The more of the games someone buys, the better the chance to win.*
+
+Flyer from the box of the Japanese version, 2002. Sony Computer Entertainment (flyer); Capcom and the other makers (game imagery); 空目ハルヒコ (photo). [Source](https://note.com/harutsume/n/n95a21f2447c2).
+<!-- /illustration:bof5-flyer-front -->
+
+<!-- illustration:bof5-flyer-back -->
+![The back of the flyer. ブレス オブ ファイア V ドラゴンクォーター is the first of five games, for 6,800 yen without tax, and its trip goes to ナポリ (Naples). The ticket to cut out is at the lower right.](https://assets.st-note.com/img/1725938813-VwdNA2Bp3bUuOTa9CE1PSGni.jpg?width=1200)
+
+*The back of the flyer. ブレス オブ ファイア V ドラゴンクォーター is the first of five games, for 6,800 yen without tax, and its trip goes to ナポリ (Naples). The ticket to cut out is at the lower right.*
+
+Flyer from the box of the Japanese version, 2002. Sony Computer Entertainment (flyer); Capcom and the other makers (game imagery); 空目ハルヒコ (photo). [Source](https://note.com/harutsume/n/n95a21f2447c2).
+<!-- /illustration:bof5-flyer-back -->
+
+Each of five games stood for one city. The flyer says what each trip is about:
+
+| Game | Trip | Why there |
+| --- | --- | --- |
+| ブレス オブ ファイア V ドラゴンクォーター | Naples | In the underground city, to take to heart how リュウ (Ryu) longs for the sky |
+| ダーククロニクル | Manchester | The paved streets recall the home town of its hero |
+| テイルズ オブ デスティニー2 | Heidelberg | The game has a city and castle of that name |
+| .hack//侵食汚染 Vol.3 | San Diego | The home of CyberConnect in the story |
+| アンリミテッド:サガ | Rome | The ancient ruins |
+
+- Each box held one ticket. One ticket could win one of 10 places, two tickets from different games one of 100, and three one of 300. That makes 410 places.
+- The trips were to last three nights and five days, from Narita airport, between late February and early March 2003.
+- They were called off. The article says that travel vouchers and other prizes took their place.
 
 [Game versions](index.md) | [Release history](history.md) | [Official artwork](../graphics/artwork.md) | [Master index](../master-index.md)

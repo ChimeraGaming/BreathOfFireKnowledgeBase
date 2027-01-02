@@ -122312,6 +122312,41 @@
     "scene": "bof4-boss-won-qu-gate"
   },
   {
+    "id": "bof4-asamushi-marl-glebe-fight",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41303",
+    "title": "The fight with セント",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190124/20190124195718.jpg",
+    "sourcePage": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "width": 1023,
+    "height": 587,
+    "alt": "The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.",
+    "caption": "The fight with セント (Marl Glebe), the giant of rock in the cave on 火の山島 (Island of Fire). The small エルモ floats before it and restores its HP. The list names a third one only as ????, and a treasure chest stands at the side. リュウ (Ryu), クレイ (Cray) and マスター (Ershin) fight in front.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "セント",
+      "Marl Glebe",
+      "エルモ",
+      "リュウ",
+      "Ryu",
+      "クレイ",
+      "Cray",
+      "マスター",
+      "Ershin"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-solrappy-boss-foulu",
     "gameId": "bof4",
     "file": "games/bof4/docs/bosses/index.md",
@@ -127725,6 +127760,39 @@
     "scene": "bof4-journey-mami-caught"
   },
   {
+    "id": "bof4-asamushi-mami-sorry",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42428",
+    "title": "マミ is sorry",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190123/20190123201309.jpg",
+    "sourcePage": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "width": 999,
+    "height": 589,
+    "alt": "マミ (Mami) tells フォウル (Fou-Lu) in her house in ソン村 (Sonne) that she is sorry: it came to this only because she begged him to stay.",
+    "caption": "マミ (Mami) tells フォウル (Fou-Lu) in her house in ソン村 (Sonne) that she is sorry: it came to this only because she begged him to stay.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "マミ",
+      "Mami",
+      "フォウル",
+      "Fou-Lu",
+      "ソン村",
+      "Sonne"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-rasso-chek-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -129843,6 +129911,44 @@
     ],
     "language": "english",
     "scene": "bof4-journey-joined"
+  },
+  {
+    "id": "bof4-asamushi-nina-loves-world",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-4.md",
+    "section": "42485",
+    "title": "ニーナ speaks up for the world",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190123/20190123202157.jpg",
+    "sourcePage": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "width": 1003,
+    "height": 595,
+    "alt": "ニーナ (Nina) turns to リュウ (Ryu) before フォウル (Fou-Lu). The text: \"Ryu, I...\" She goes on to say that she loves this world. クレイ (Cray), マスター (Ershin) and アースラ (Ursula) stand behind her.",
+    "caption": "ニーナ (Nina) turns to リュウ (Ryu) before フォウル (Fou-Lu). The text: \"Ryu, I...\" She goes on to say that she loves this world. クレイ (Cray), マスター (Ershin) and アースラ (Ursula) stand behind her.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina",
+      "リュウ",
+      "Ryu",
+      "フォウル",
+      "Fou-Lu",
+      "クレイ",
+      "Cray",
+      "マスター",
+      "Ershin",
+      "アースラ",
+      "Ursula"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof4-journey-both-japanese",
@@ -166212,6 +166318,61 @@
     "subjects": [
       "World map",
       "Fishing"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-flyer-front",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50336",
+    "title": "RPGの世界を旅しよう！キャンペーン, front",
+    "kind": "photograph",
+    "imageUrl": "https://assets.st-note.com/img/1725938813-w80ZTu5LAox3pFQr4ga7Vvfc.jpg?width=1200",
+    "sourcePage": "https://note.com/harutsume/n/n95a21f2447c2",
+    "width": 1200,
+    "height": 901,
+    "alt": "The front of the flyer, with the name of the campaign on a red airship: \"Let's travel the world of RPGs!\" It runs from November 14, 2002 to January 10, 2003. The more of the games someone buys, the better the chance to win.",
+    "caption": "The front of the flyer, with the name of the campaign on a red airship: \"Let's travel the world of RPGs!\" It runs from November 14, 2002 to January 10, 2003. The more of the games someone buys, the better the chance to win.",
+    "version": "Flyer from the box of the Japanese version, 2002",
+    "credit": "Sony Computer Entertainment (flyer); Capcom and the other makers (game imagery); 空目ハルヒコ (photo).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "RPGの世界を旅しよう！キャンペーン",
+      "PlayStation 2"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-flyer-back",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50336",
+    "title": "RPGの世界を旅しよう！キャンペーン, back",
+    "kind": "photograph",
+    "imageUrl": "https://assets.st-note.com/img/1725938813-VwdNA2Bp3bUuOTa9CE1PSGni.jpg?width=1200",
+    "sourcePage": "https://note.com/harutsume/n/n95a21f2447c2",
+    "width": 1200,
+    "height": 901,
+    "alt": "The back of the flyer. ブレス オブ ファイア V ドラゴンクォーター is the first of five games, for 6,800 yen without tax, and its trip goes to ナポリ (Naples). The ticket to cut out is at the lower right.",
+    "caption": "The back of the flyer. ブレス オブ ファイア V ドラゴンクォーター is the first of five games, for 6,800 yen without tax, and its trip goes to ナポリ (Naples). The ticket to cut out is at the lower right.",
+    "version": "Flyer from the box of the Japanese version, 2002",
+    "credit": "Sony Computer Entertainment (flyer); Capcom and the other makers (game imagery); 空目ハルヒコ (photo).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "RPGの世界を旅しよう！キャンペーン",
+      "ナポリ",
+      "Naples"
     ],
     "language": "japanese"
   }

@@ -411,6 +411,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2052/).
 <!-- /illustration:bof4-journey-joined -->
 
+<!-- illustration:bof4-asamushi-nina-loves-world -->
+![ニーナ (Nina) turns to リュウ (Ryu) before フォウル (Fou-Lu). The text: "Ryu, I..." She goes on to say that she loves this world. クレイ (Cray), マスター (Ershin) and アースラ (Ursula) stand behind her.](https://cdn-ak.f.st-hatena.com/images/fotolife/a/asamushi/20190123/20190123202157.jpg)
+
+*ニーナ (Nina) turns to リュウ (Ryu) before フォウル (Fou-Lu). The text: "Ryu, I..." She goes on to say that she loves this world. クレイ (Cray), マスター (Ershin) and アースラ (Ursula) stand behind her.*
+
+Japanese version; release not stated. Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは). [Source](https://www.asa-mushi.net/entry/2019/01/25/170544).
+<!-- /illustration:bof4-asamushi-nina-loves-world -->
+
 フォウル (Fou-Lu) fights as タイラント (Tyrant) and then as スピリチュアル (Astral). When he is beaten, リュウ (Ryu) takes him in. [そるらっぴー, part 26](https://sol-rappy.blogspot.com/2016/06/4-26.html), [playthrough part 52](https://lparchive.org/Breath-of-Fire-IV/Update%2052/).
 
 ## [42486] A world without gods

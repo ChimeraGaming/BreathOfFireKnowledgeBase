@@ -4736,5 +4736,36 @@
     "evidence": [
       "https://rgp.yurecord.com/console-game/674/"
     ]
+  },
+  {
+    "id": "bof4-asamushi-memories",
+    "name": "【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは",
+    "author": "asamushi (ちょっとだけ冒険記)",
+    "originalUrl": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "canonicalUrl": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Article of January 2019 on the story of both heroes, the battles and the drawn figures, with screenshots of the main scenes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.asa-mushi.net/entry/2019/01/25/170544",
+    "limitations": [
+      "In Japanese.",
+      "It gives away the whole story and both endings."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.asa-mushi.net/entry/2019/01/25/170544"
+    ]
   }
 ]
