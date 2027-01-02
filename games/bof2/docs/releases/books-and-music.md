@@ -27,6 +27,14 @@ The books of 1995 are for the Super Famicom and those of 2001 for the Game Boy A
 
 ## [20342] Music
 
+<!-- illustration:bof2-side-sound-in-20342 -->
+![サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち. The question at the top means "which one do you want to hear?", and the title means "our departure".](https://stat.ameba.jp/user_images/20141008/21/pu2014/00/d0/p/o0360024013091783062.png)
+
+*サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち. The question at the top means "which one do you want to hear?", and the title means "our departure".*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
+<!-- /illustration:bof2-side-sound-in-20342 -->
+
 | Title | Released | Published by | What is on it |
 | --- | --- | --- | --- |
 | 終らない愛 | December 21, 1994 | アルファレコード, ALDA-2009 | The song of the television advertisement, sung by 渡辺未央. It is not in the game |

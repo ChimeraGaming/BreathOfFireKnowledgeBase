@@ -924,6 +924,14 @@ The arrows stop working after the boss of this place, so open the chests before.
 
 Before the party enters エバ大教会 (St. Eva Church) it hears the teaching of エバ, a prayer of twelve lines. RRPG noticed that the first letters of its lines, read from top to bottom, make a sentence: エバワヤミノシハイシヤカ. We read it as エバは闇の支配者か, which means "Is Eva the ruler of darkness?" This works only in the Japanese text. ([RRPG, 裏技・小ネタ](https://rrpg.jp/breath_of_fire_2/other.html))
 
+<!-- illustration:bof2-sakekan-20-1-in-22377 -->
+![The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: "What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス" A wrong answer leads to a fight with the そうへい.](https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9844db715bf0bf68543b51bae09a4071_e11328c4cdb38001dceb27d71984e7aa.png?width=1600)
+
+*The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: "What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス" A wrong answer leads to a fight with the そうへい.*
+
+Japanese Super Famicom version on Wii U. Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０). [Source](https://sakekan.themedia.jp/posts/4351204).
+<!-- /illustration:bof2-sakekan-20-1-in-22377 -->
+
 ## [22378] How to please 山猫 (Wildcat) and learn せんぎり (Chopchop)
 
 The reward in 山猫亭 is there only for a while: until タペタ (Jean) asks for the royal ring from the prison of スイマー城 (SimaFort). 山猫 (Wildcat) teaches せんぎり (Chopchop) to one hero if the [color of the dragon's tear](index.md#22308) reaches yellow, which stands for kindness, at the end. Otherwise everybody gets 16 more maximum HP and nothing else.

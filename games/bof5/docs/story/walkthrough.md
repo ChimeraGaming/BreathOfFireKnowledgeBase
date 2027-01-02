@@ -395,6 +395,22 @@ The names as our sources for the Japanese and the English game write them, rough
 
 ## [52457] People in both languages
 
+<!-- illustration:bof5-journey-bosch-zeno-deed-in-52457-japanese -->
+![ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he needs a showier success.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA6gk9cwEdhaqjrZ03oMzvj6fslkEwOgxJEUs_DIsevp67TbWxjE19eXJyUpSnLPhNPOsgaOVhhCV8gkkh4Nbxzr7RdWAzg4pxnMxNYJDs5Z7Gu8NsBBAg1vx0xb0nIwT796p-Mh8mklX9/s512/BoF5-11.jpg)
+
+*ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he needs a showier success.*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 4). [Source](https://sol-rappy.blogspot.com/2015/08/5-4.html).
+<!-- /illustration:bof5-journey-bosch-zeno-deed-in-52457-japanese -->
+
+<!-- illustration:bof5-journey-bosch-zeno-deed-in-52457-english -->
+![Bosch tells Zeno in her office that he needs something bigger.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/45-044.png)
+
+*Bosch tells Zeno in her office that he needs something bigger.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/).
+<!-- /illustration:bof5-journey-bosch-zeno-deed-in-52457-english -->
+
 | Japanese | English | Who it is |
 | --- | --- | --- |
 | リュウ | Ryu | The hero, a Ranger |

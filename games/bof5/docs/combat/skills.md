@@ -309,6 +309,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 The [skill list of RPGClassics](https://tartarus.rpgclassics.com/bof5/skills.shtml) says for most skills where they come from. A box is one of the blue chests. "Held by" means that the skill is fixed to that weapon and cannot be moved to another one. "Stolen from" needs a stealing skill, and "left by" means that the beaten enemy drops it. Names without Japanese are written as the list gives them.
 
+<!-- illustration:bof5-ryu-legend-blade-in-51257 -->
+![The Legend Blade+9 of Ryu holds the skill Great Smash. Below it are his shields Solid Shell+7, ChobhamPlate+2 and Riot Guard+7.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/81-081.png)
+
+*The Legend Blade+9 of Ryu holds the skill Great Smash. Below it are his shields Solid Shell+7, ChobhamPlate+2 and Riot Guard+7.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/).
+<!-- /illustration:bof5-ryu-legend-blade-in-51257 -->
+
 **リュウ (Ryu)**
 
 | Skill | Where |
@@ -404,6 +412,30 @@ For グレイゴル (Blizzard), パドラーム (Inferno), キリエ (Kyrie), �
 ## [51258] Skills of ボッシュ (Bosch)
 
 ボッシュ (Bosch) fights beside リュウ (Ryu) at the start and already has these four skills then.
+
+<!-- illustration:bof5-gif-snakebite-in-51258 -->
+![Bosch uses Snakebite on a Duke and poisons it. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/27-027.gif)
+
+*Bosch uses Snakebite on a Duke and poisons it. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-snakebite-in-51258 -->
+
+<!-- illustration:bof5-gif-thrust-in-51258 -->
+![Bosch uses Thrust on a Duke for 22 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/57-058.gif)
+
+*Bosch uses Thrust on a Duke for 22 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-thrust-in-51258 -->
+
+<!-- illustration:bof5-gif-fang-in-51258 -->
+![Bosch uses Fang on a Duke for 36 damage. The picture moves.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/58-059.gif)
+
+*Bosch uses Fang on a Duke for 36 damage. The picture moves.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-gif-fang-in-51258 -->
 
 | English | Level | AP | Target | Effect |
 | --- | --- | --- | --- | --- |

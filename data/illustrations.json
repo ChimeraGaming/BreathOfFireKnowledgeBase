@@ -196156,5 +196156,716 @@
       "Ryu"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-gear-warp-list-in-11272",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/warp.md",
+    "section": "11272",
+    "title": "ヒュール",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5b3f386e50aedc94367bd586cd048e3b.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54871/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).",
+    "caption": "ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "ヒュール",
+      "ニーナ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sakekan-20-1-in-22377",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22377",
+    "title": "大教会の門の問い",
+    "imageUrl": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/234875/9844db715bf0bf68543b51bae09a4071_e11328c4cdb38001dceb27d71984e7aa.png?width=1600",
+    "sourcePage": "https://sakekan.themedia.jp/posts/4351204",
+    "width": 1600,
+    "height": 900,
+    "alt": "The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: \"What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス\" A wrong answer leads to a fight with the そうへい.",
+    "caption": "The guard at the door of the 大教会 in エブライ (Evrai) tests リュウ (Ryu), ニーナ (Nina) and アスパー (Spar). The text: \"What is the real name of the god エバ? エバの神 / エバネア / エブライ / エバンス\" A wrong answer leads to a fight with the そうへい.",
+    "version": "Japanese Super Famicom version on Wii U",
+    "credit": "Capcom (game imagery); 酒缶 (やっとのことでワイルドにブレスオブをプレイするなど２０).",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "大教会",
+      "エバ教"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-side-sound-in-20342",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/books-and-music.md",
+    "section": "20342",
+    "title": "15 ぼくたちのたびだち",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141008/21/pu2014/00/d0/p/o0360024013091783062.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934392182.html",
+    "width": 360,
+    "height": 240,
+    "alt": "サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち. The question at the top means \"which one do you want to hear?\", and the title means \"our departure\".",
+    "caption": "サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち. The question at the top means \"which one do you want to hear?\", and the title means \"our departure\".",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記09_寄り道).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "サマナー",
+      "共同体",
+      "Music"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-boss-chiroru-in-21396-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/best-equipment.md",
+    "section": "21396",
+    "title": "チロル",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/28/174732",
+    "width": 1024,
+    "height": 768,
+    "alt": "A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.",
+    "caption": "A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "チロル",
+      "リュウ",
+      "リンプー",
+      "ステン",
+      "ニーナ",
+      "カペタン村",
+      "リュウ (Ryu)",
+      "リンプー (Katt)",
+      "ステン (Sten)",
+      "ニーナ (Nina)"
+    ],
+    "language": "japanese",
+    "scene": "bof2-boss-chiroru-in-21396-english"
+  },
+  {
+    "id": "bof2-boss-chiroru-in-21396-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/best-equipment.md",
+    "section": "21396",
+    "title": "A villager and Chiroru",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2017/39-Breath_of_Fire_II_(USA)032.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2017/",
+    "width": 512,
+    "height": 448,
+    "alt": "A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.",
+    "caption": "A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Chiroru",
+      "Ryu",
+      "Katt",
+      "Sten",
+      "Nina",
+      "Capitan"
+    ],
+    "language": "english",
+    "scene": "bof2-boss-chiroru-in-21396-english"
+  },
+  {
+    "id": "bof3-gameplay-01049-in-31502-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31502",
+    "title": "Gene screen with フレイム",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827552-MZrRAoCYXefP0bnTp8KsghN7.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "フレイム (Flame) is selected on the grid of genes. The text says that it adds the fire attribute.",
+    "caption": "フレイム (Flame) is selected on the grid of genes. The text says that it adds the fire attribute.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "フレイム",
+      "Genes",
+      "Accession"
+    ],
+    "language": "japanese",
+    "scene": "bof3-gameplay-01049-in-31502-english"
+  },
+  {
+    "id": "bof3-gameplay-01049-in-31502-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31502",
+    "title": "Accession and gene-selection example",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHqTx8wYXtIPViSfJDlIl5EpUK-TcVtp8uMicQIUoGAD8xOExZ39shlr1oOFCjanSI2csqlW35mE7xuRSl39eIDePJ16hmS88x0zUPFK5_hB1xH-_1prheglOEdi5E1S4oo7PqiQ0A1RYS9YNbLeF8bYJRDRKUTxnkuB8BHe-Xl8eiJWl3CSiijBVk/s1440/ULES00193_01049.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.",
+    "caption": "The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Accession",
+      "Dragon genes"
+    ],
+    "language": "english",
+    "scene": "bof3-gameplay-01049-in-31502-english"
+  },
+  {
+    "id": "bof3-form-warrior-in-31509-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31509",
+    "title": "ウォリアドラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590379",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/841/",
+    "width": 640,
+    "height": 480,
+    "alt": "ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).",
+    "caption": "ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "ウォリアドラゴン",
+      "モモ",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-form-warrior-in-31509-english"
+  },
+  {
+    "id": "bof3-form-warrior-in-31509-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31509",
+    "title": "Warrior Dragon Transformation",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Warrior%20Dragon%20Transformation.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/",
+    "width": 251,
+    "height": 261,
+    "alt": "Ryu as the Warrior, with red wings, a tail and clawed feet.",
+    "caption": "Ryu as the Warrior, with red wings, a tail and clawed feet.",
+    "version": "English version; region and revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire III guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "Ryu",
+      "Warrior"
+    ],
+    "language": "english",
+    "scene": "bof3-form-warrior-in-31509-english"
+  },
+  {
+    "id": "bof3-labyrinth-barramundi-in-31708-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31708",
+    "title": "バラムンディ catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992983",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 639,
+    "height": 404,
+    "alt": "Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.",
+    "caption": "Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "バラムンディ",
+      "Fishing",
+      "ダウナ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-labyrinth-barramundi-in-31708-english"
+  },
+  {
+    "id": "bof3-labyrinth-barramundi-in-31708-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31708",
+    "title": "Manillo catch record",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-023.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/",
+    "width": 320,
+    "height": 240,
+    "alt": "Catching a Manillo brings up its size, points and a New Record label. The total score is shown below.",
+    "caption": "Catching a Manillo brings up its size, points and a New Record label. The total score is shown below.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "Manillo"
+    ],
+    "language": "english",
+    "scene": "bof3-labyrinth-barramundi-in-31708-english"
+  },
+  {
+    "id": "bof3-find-19-157-in-32596",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/little-known-facts.md",
+    "section": "32596",
+    "title": "Spanner",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2019/124-SLUS_004.22_03022013_103234_0606.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2019/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.",
+    "caption": "Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Spanner"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-rwolf-in-41317-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41317",
+    "title": "Rwolf sets a combo goal",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-ss-0199.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-screenshots/",
+    "width": 145,
+    "height": 105,
+    "alt": "Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.",
+    "caption": "Rwolf, a master, tells Ryu and Nina to aim for a combo of five hits or more next.",
+    "version": "Japanese-language screenshot from an RPGFan gallery; version not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Identified by comparison with part 9 of the Breath of Fire IV playthrough at the Let's Play Archive.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Combo",
+      "Rwolf",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "japanese",
+    "scene": "bof4-play-rwolf-in-41317-english"
+  },
+  {
+    "id": "bof4-play-rwolf-in-41317-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41317",
+    "title": "Rwolf",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/46-Breath_of_Fire_IV_00477.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2009/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.",
+    "caption": "Rwolf, a master of magic, speaks to Ryu and Nina on the cliffs of Kurok.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "masters",
+      "characters"
+    ],
+    "subjects": [
+      "Rwolf",
+      "Kurok",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-play-rwolf-in-41317-english"
+  },
+  {
+    "id": "bof4-rods-47-48-in-41713",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/fish.md",
+    "section": "41713",
+    "title": "An Angler",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/42-Breath_of_Fire_IV_02521.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught an Angler of 84 cm at Ocean Spot 3, worth 270 points.",
+    "caption": "Ryu has caught an Angler of 84 cm at Ocean Spot 3, worth 270 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "An Angler"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-faerie-jobs-in-41850",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fairy-village/running.md",
+    "section": "41850",
+    "title": "Jobs in the faerie village",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/41-Breath_of_Fire_IV_02306.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2043/",
+    "width": 640,
+    "height": 480,
+    "alt": "The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.",
+    "caption": "The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "settlements",
+      "menus"
+    ],
+    "subjects": [
+      "Faerie village",
+      "Job list"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-smith-in-42318",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42318",
+    "title": "Choosing materials for armor",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/36-Breath_of_Fire_IV_01787.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2034/",
+    "width": 640,
+    "height": 480,
+    "alt": "The smith in Mt. Glom asks for three materials to make armor for Ershin.",
+    "caption": "The smith in Mt. Glom asks for three materials to make armor for Ershin.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "shops",
+      "menus"
+    ],
+    "subjects": [
+      "Smith",
+      "Mt. Glom",
+      "Materials"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-snakebite-in-51258",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51258",
+    "title": "Snakebite",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/27-027.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch uses Snakebite on a Duke and poisons it. The picture moves.",
+    "caption": "Bosch uses Snakebite on a Duke and poisons it. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Snakebite"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-thrust-in-51258",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51258",
+    "title": "Thrust",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/57-058.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch uses Thrust on a Duke for 22 damage. The picture moves.",
+    "caption": "Bosch uses Thrust on a Duke for 22 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Thrust"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-gif-fang-in-51258",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51258",
+    "title": "Fang",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/58-059.gif",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch uses Fang on a Duke for 36 damage. The picture moves.",
+    "caption": "Bosch uses Fang on a Duke for 36 damage. The picture moves.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat",
+      "abilities"
+    ],
+    "subjects": [
+      "Bosch",
+      "Duke",
+      "Fang"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-ryu-legend-blade-in-51257",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/skills.md",
+    "section": "51257",
+    "title": "The Legend Blade of Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/81-081.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2048/",
+    "width": 696,
+    "height": 524,
+    "alt": "The Legend Blade+9 of Ryu holds the skill Great Smash. Below it are his shields Solid Shell+7, ChobhamPlate+2 and Riot Guard+7.",
+    "caption": "The Legend Blade+9 of Ryu holds the skill Great Smash. Below it are his shields Solid Shell+7, ChobhamPlate+2 and Riot Guard+7.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "menus"
+    ],
+    "subjects": [
+      "Ryu",
+      "Legend Blade",
+      "Great Smash"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-play-02-104-in-52424",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/sol-scenes.md",
+    "section": "52424",
+    "title": "SOL Restart and SOL Restore",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/104-104.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/",
+    "width": 696,
+    "height": 524,
+    "alt": "The two choices after Give up: SOL: Restart and SOL: Restore.",
+    "caption": "The two choices after Give up: SOL: Restart and SOL: Restore.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "menus"
+    ],
+    "subjects": [
+      "SOL Restart",
+      "SOL Restore"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-journey-bosch-zeno-deed-in-52457-japanese",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/walkthrough.md",
+    "section": "52457",
+    "title": "ボッシュ asks for a bigger deed",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA6gk9cwEdhaqjrZ03oMzvj6fslkEwOgxJEUs_DIsevp67TbWxjE19eXJyUpSnLPhNPOsgaOVhhCV8gkkh4Nbxzr7RdWAzg4pxnMxNYJDs5Z7Gu8NsBBAg1vx0xb0nIwT796p-Mh8mklX9/s512/BoF5-11.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2015/08/5-4.html",
+    "width": 512,
+    "height": 448,
+    "alt": "ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he needs a showier success.",
+    "caption": "ボッシュ (Bosch) tells ゼノ (Zeno) in her office that he needs a showier success.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ボッシュ",
+      "ゼノ"
+    ],
+    "language": "japanese",
+    "scene": "bof5-journey-bosch-zeno-deed-in-52457-english"
+  },
+  {
+    "id": "bof5-journey-bosch-zeno-deed-in-52457-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/story/walkthrough.md",
+    "section": "52457",
+    "title": "Bosch wants something bigger",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/45-044.png",
+    "sourcePage": "https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/",
+    "width": 696,
+    "height": 524,
+    "alt": "Bosch tells Zeno in her office that he needs something bigger.",
+    "caption": "Bosch tells Zeno in her office that he needs something bigger.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Bosch",
+      "Zeno"
+    ],
+    "language": "english",
+    "scene": "bof5-journey-bosch-zeno-deed-in-52457-english"
   }
 ]

@@ -251,6 +251,22 @@ The player could not get ブレスⅠ　メイン and ブレスⅡ　メイン. 
 
 RRPG lists the places in the order in which the party can reach them. Where マニーロ (Manillo) is named, a coin on the hook brings up his shop.
 
+<!-- illustration:bof3-labyrinth-barramundi-in-31708-japanese -->
+![Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992983)
+
+*Catching a バラムンディ in the ダウナ area brings up its size, 100 cm, and its 450 points. The total score and fishing rank are shown below.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-labyrinth-barramundi-in-31708-japanese -->
+
+<!-- illustration:bof3-labyrinth-barramundi-in-31708-english -->
+![Catching a Manillo brings up its size, points and a New Record label. The total score is shown below.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-III-ss-023.jpg)
+
+*Catching a Manillo brings up its size, points and a New Record label. The total score is shown below.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iii-screenshots/).
+<!-- /illustration:bof3-labyrinth-barramundi-in-31708-english -->
+
 | No. | Place | What lives there |
 | --- | --- | --- |
 | 1 | Yraall: west of マクニール村 (McNeil) | グミフィッシュ (Jellyfish), ピラニー (Pirana), レインボー (RainbowTrout) |

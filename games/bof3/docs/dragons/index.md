@@ -60,6 +60,22 @@ For the inspected US source, the menu has three selection slots and adds the cho
 
 The names and ID order below follow the US source header. The AP values agree between its cost table and the Japanese player guide. This source comparison does not establish that every regional implementation is identical.
 
+<!-- illustration:bof3-gameplay-01049-in-31502-japanese -->
+![フレイム (Flame) is selected on the grid of genes. The text says that it adds the fire attribute.](https://assets.st-note.com/img/1771827552-MZrRAoCYXefP0bnTp8KsghN7.png?width=1200)
+
+*フレイム (Flame) is selected on the grid of genes. The text says that it adds the fire attribute.*
+
+Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
+<!-- /illustration:bof3-gameplay-01049-in-31502-japanese -->
+
+<!-- illustration:bof3-gameplay-01049-in-31502-english -->
+![The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHqTx8wYXtIPViSfJDlIl5EpUK-TcVtp8uMicQIUoGAD8xOExZ39shlr1oOFCjanSI2csqlW35mE7xuRSl39eIDePJ16hmS88x0zUPFK5_hB1xH-_1prheglOEdi5E1S4oo7PqiQ0A1RYS9YNbLeF8bYJRDRKUTxnkuB8BHe-Xl8eiJWl3CSiijBVk/s1440/ULES00193_01049.jpg)
+
+*The Accession screen puts acquired genes on a selectable grid, with a separate AP readout.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
+<!-- /illustration:bof3-gameplay-01049-in-31502-english -->
+
 | US ID | Gene | Listed AP |
 | --- | --- | ---: |
 | 00 | Flame | 5 |
@@ -432,6 +448,22 @@ The forms and the AP are in the pictures. We read the genes from their icons, an
 ## [31509] How strong each form makes リュウ (Ryu)
 
 The [chart of the speed runner や](https://note.com/yakkyun893/n/ncb28701f5928) gives four forms in percent of the normal values of リュウ (Ryu):
+
+<!-- illustration:bof3-form-warrior-in-31509-japanese -->
+![ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367590379)
+
+*ウォリアドラゴン (Warrior) stands on two legs beside モモ (Momo) and ガーランド (Garr).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 23日目 「我がリュウを見よ」). [Source](https://labyrinthwalk.no-mania.com/Entry/841/).
+<!-- /illustration:bof3-form-warrior-in-31509-japanese -->
+
+<!-- illustration:bof3-form-warrior-in-31509-english -->
+![Ryu as the Warrior, with red wings, a tail and clawed feet.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/PS1/BreathofFire3/DragonTransformations/Warrior%20Dragon%20Transformation.png)
+
+*Ryu as the Warrior, with red wings, a tail and clawed feet.*
+
+English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire III guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiii/dragontransformations/).
+<!-- /illustration:bof3-form-warrior-in-31509-english -->
 
 | Form | Genes | HP | Power | Defense | Agility |
 | --- | --- | ---: | ---: | ---: | ---: |

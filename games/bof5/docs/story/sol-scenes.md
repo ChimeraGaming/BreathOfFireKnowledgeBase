@@ -6,6 +6,14 @@ An SOL scene is an extra scene that shows what others do while リュウ (Ryu) i
 
 A Japanese guide lists the scenes with these titles. The English titles are only translations made for this page, not names from the game. "One retry" means that the player has used SOL at least once.
 
+<!-- illustration:bof5-play-02-104-in-52424 -->
+![The two choices after Give up: SOL: Restart and SOL: Restore.](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/104-104.png)
+
+*The two choices after Give up: SOL: Restart and SOL: Restore.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2002/).
+<!-- /illustration:bof5-play-02-104-in-52424 -->
+
 | Title | Meaning | When it comes | What it needs |
 | --- | --- | --- | --- |
 | ボッシュの野望 | Bosch's ambition | After the talk with ゼノ (Zeno) in the Ranger base | One retry |

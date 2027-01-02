@@ -101,6 +101,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 The player miyacom wrote down where the hard fish bite, for a score of 9,999 points. The advice is to move the lure with Tec.3 or better.
 
+<!-- illustration:bof4-rods-47-48-in-41713 -->
+![Ryu has caught an Angler of 84 cm at Ocean Spot 3, worth 270 points.](https://lparchive.org/Breath-of-Fire-IV/Update%2047/42-Breath_of_Fire_IV_02521.jpg)
+
+*Ryu has caught an Angler of 84 cm at Ocean Spot 3, worth 270 points.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
+<!-- /illustration:bof4-rods-47-48-in-41713 -->
+
 | Fish | Place | Lure | Depth | Where to aim |
 | --- | --- | --- | --- | --- |
 | ブルキャット (Bullcat) | North of チャンバ (Chamba) | Worm | Bottom | Between the houses on the right. Hard to hit |

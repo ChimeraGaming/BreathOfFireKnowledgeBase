@@ -942,6 +942,14 @@ The source also lists the other kinds one by one, with the place of each.
 
 These come from two collections of tips. We have not tried them in the game.
 
+<!-- illustration:bof4-play-smith-in-42318 -->
+![The smith in Mt. Glom asks for three materials to make armor for Ershin.](https://lparchive.org/Breath-of-Fire-IV/Update%2034/36-Breath_of_Fire_IV_01787.jpg)
+
+*The smith in Mt. Glom asks for three materials to make armor for Ershin.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
+<!-- /illustration:bof4-play-smith-in-42318 -->
+
 | Where | Secret |
 | --- | --- |
 | グーの火山 (Mt. Glom), the smith | A bug: let the smith make any armor, do not leave the dungeon, and start a battle. Change the weapon in battle and hold R1 until the cursor is at the bottom. There is a weapon called 保険 (insurance). It always misses. In a スーパーコンボ (Super Combo), miss the first hit and then press nothing, and it strikes until the enemy falls. It sells for 16,542 zenny. Armor without a name can be had in the same way. Some copies of the game may not have this bug ([list of tips](https://uw.netlify.app/details/ps/2646), [GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |

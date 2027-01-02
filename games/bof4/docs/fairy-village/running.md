@@ -199,6 +199,14 @@ The points, groups and steps of Desmond Xie agree with [the rules read from the 
 
 These are the names of the pieces in the English version, as [an English guide](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_2.txt) lists them. Not all are there from the start: a higher culture level and a faerie with more style bring more of them, writes [Dalez](https://alexandria.rpgclassics.com/PSX/breathoffire4/breathoffire4_19.txt).
 
+<!-- illustration:bof4-play-faerie-jobs-in-41850 -->
+![The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/41-Breath_of_Fire_IV_02306.jpg)
+
+*The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
+<!-- /illustration:bof4-play-faerie-jobs-in-41850 -->
+
 | Piece | Where it is heard |
 | --- | --- |
 | Walkabout | World map |

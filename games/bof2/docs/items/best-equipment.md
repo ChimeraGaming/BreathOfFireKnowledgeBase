@@ -68,6 +68,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 ## [21396] What can be missed
 
+<!-- illustration:bof2-boss-chiroru-in-21396-japanese -->
+![A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173519.jpg)
+
+*A villager of カペタン村 (Capitan) attacks リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) in the well, with チロル (Chiroru) on his head.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
+<!-- /illustration:bof2-boss-chiroru-in-21396-japanese -->
+
+<!-- illustration:bof2-boss-chiroru-in-21396-english -->
+![A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.](https://lparchive.org/Breath-of-Fire-II/Update%2017/39-Breath_of_Fire_II_%28USA%29032.png)
+
+*A villager of Capitan attacks Ryu, Katt, Sten and Nina in the well, with a parasite on his head.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2017/).
+<!-- /illustration:bof2-boss-chiroru-in-21396-english -->
+
 - **ログハウス (log houses):** everybody in the well of カペタン村 (Capitan) must be saved. レイ (Ray) then teaches リバル (Renew). Otherwise it is アプリフ (Cure 2).
 - **山猫亭:** go there before you get the royal ring, which means before スイマー城 (SimaFort). ヤマネコ (Wildcat) then gives せんぎり (Chopchop) to one member if forgiven, or 16 more maximum HP to all four if not. [ドット絵RPGプレイメモ](https://seesaawiki.jp/mobarpg/d/%be%ae%a5%cd%a5%bf%a1%a1%28%a5%d6%a5%ec%a5%b9%a5%aa%a5%d6%a5%d5%a5%a1%a5%a4%a5%a22%29) names what counts before the fight: follow four or more of the notes on the walls for せんぎり, or ignore two or more for the HP.
 - **The earth shaman:** put 2,000 zenny or more into the offering box of ナマンダ寺院 (Namanda) before going to エブライ (Evrai).

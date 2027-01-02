@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.280 - 2027-01-02
+
+- Gave 16 sections without a picture one that fits, in all five numbered games, among them the skills of Bosch, the list of fishing places of Breath of Fire III and the music of Breath of Fire II.
+
 ## 0.3.279 - 2027-01-02
 
 - Added to Breath of Fire III, IV and Dragon Quarter: who speaks each character in the Japanese version, with the ages and heights of Dragon Quarter.

@@ -14,6 +14,14 @@ The field-menu route reaches this entry by the spell's position in a character's
 
 The source identifies `$80:D450` as the visited-town update. It matches the current map against CPU `$81:90B9`; ordinary Warp destinations use event flags `$F0` through `$FE`. List entry 15 is map `$002E`, Romero House Basement, and sets flag `$FF`, which the original menu does not show. [Original list and flag explanation][overview].
 
+<!-- illustration:bof1-gear-warp-list-in-11272 -->
+![ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5b3f386e50aedc94367bd586cd048e3b.png)
+
+*ニーナ (Nina) chooses a town for ヒュール (Warp), which costs 2 AP. The list goes from ドラグニール (Drogen) to さまよえるまち (Wisdon).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
+<!-- /illustration:bof1-gear-warp-list-in-11272 -->
+
 The instruction guard at `$80:D474` corroborates a long load from WRAM `$7E:549E`; the separate guard at `$80:D484` is `SEP #$20; RTL`. These guards verify those boundaries, rather than the complete list-match or flag-store body. Under the [documented event-family convention](../scripting/index.md#12002), `$F0` through `$FF` occupy `$7E:549E-$7E:549F`. An event-flag number and a map ID must not be substituted for one another. [Guards][visit-guards], [hook contracts][visits].
 
 ## [11273] Destination names and destination maps have different tables

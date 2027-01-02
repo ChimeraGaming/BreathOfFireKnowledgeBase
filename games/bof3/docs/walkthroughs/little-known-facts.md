@@ -31,6 +31,14 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 ## [32596] On the way and while fishing
 
+<!-- illustration:bof3-find-19-157-in-32596 -->
+![Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.](https://lparchive.org/Breath-of-Fire-III/Update%2019/124-SLUS_004.22_03022013_103234_0606.png)
+
+*Momo opens the chest with the Spanner, a fishing rod, in a control room under Steel Grave. Rei and Ryu are with her.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2019/).
+<!-- /illustration:bof3-find-19-157-in-32596 -->
+
 - **The 死せる砂漠 (Desert of Death) without water.** Billy Lee crossed it that way once. About every 20 steps without a drink HP fall, and after four times the maximum falls too. マンモ (Manmo) then has to be beaten with very few HP, so it is no advice for a first time.
 - **Bushes with more money.** Cutting them mostly gives 2 to 5 zenny, and now and then 20 to 50.
 - **Cutting at a wall.** When something stops the sword, the face of リュウ (Ryu) turns red.
