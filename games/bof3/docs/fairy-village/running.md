@@ -223,6 +223,22 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 There are three trips. Farther trips find better things, but more faeries are lost. A long red bar helps them to come home.
 
+<!-- illustration:bof3-training-38222-0-in-31879 -->
+![A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr). The text: "This is the Ivory Charm we got on this expedition!"](https://stat.ameba.jp/user_images/20140907/21/pu2014/6c/8c/j/o0480027213059575225.jpg)
+
+*A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr). The text: "This is the Ivory Charm we got on this expedition!"*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記12\_青年期砂漠越え手前). [Source](https://ameblo.jp/pu2014/entry-11921538222.html).
+<!-- /illustration:bof3-training-38222-0-in-31879 -->
+
+<!-- illustration:bof3-gear-ghostbuster-in-31879 -->
+![A faerie of the Faerie Village brings Ryu, Peco and Rei a Ghostbuster from her expedition.](https://lparchive.org/Breath-of-Fire-III/Update%2018/1-SLUS_004.22_29012013_111621_0079.png)
+
+*A faerie of the Faerie Village brings Ryu, Peco and Rei a Ghostbuster from her expedition.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
+<!-- /illustration:bof3-gear-ghostbuster-in-31879 -->
+
 | Trip | Battles | Red 0: lost, nothing, item | Red 5: lost, nothing, item |
 | --- | --- | --- | --- |
 | 日帰り (Daytrip) | 6 | 15%, 61%, 24% | 7%, 67%, 26% |

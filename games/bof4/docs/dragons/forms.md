@@ -189,6 +189,14 @@ Rank 1 costs 1 AP, rank 2 costs 2 and rank 3 costs 3 in the English version. The
 
 Once Ryu has met them, they can be called in battle. Where each one waits is on [Finding the dragons](../playing/index.md#42305).
 
+<!-- illustration:bof4-play-su-ryong-in-41514 -->
+![Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.](https://lparchive.org/Breath-of-Fire-IV/Update%2035/5-Breath_of_Fire_IV_01823.jpg)
+
+*Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- /illustration:bof4-play-su-ryong-in-41514 -->
+
 | Dragon | Move | What it does |
 | --- | --- | --- |
 | 風竜ラーウィ (P'ung Ryong) | 大天聖 (Rainstorm) | Holy breath. The damage depends on the HP of the enemy |

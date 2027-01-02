@@ -129,6 +129,22 @@ The same header describes five elemental affinity columns, five stat columns and
 
 The [selection and Fusion notes](selection.md) follow recipe precedence, party eligibility, hybrid row IDs, affinity operations and integer stat scaling.
 
+<!-- illustration:bof3-play-frost-in-31505-japanese -->
+![リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992976)
+
+*リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」). [Source](https://labyrinthwalk.no-mania.com/Entry/815/).
+<!-- /illustration:bof3-play-frost-in-31505-japanese -->
+
+<!-- illustration:bof3-play-frost-in-31505-english -->
+![Ryu finds the Frost Gene behind a bush by the house under the bridge at Maekyss Gorge. Garr and Nina are with him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4vQ3dsFTbvP--8Vlmc8dFsvxTPvgXNRtRdMG6xixa-wnqx4gwByibwb7uxdptRYt7DxjKtNzQUDXoCFlOD7migiP0YzVa2Y8TxwA5H1WmYRFNyCUzoSj-SCmk1tjVg9zmxLvBUxv81hVRJzPLyJ2SfeK5ChRl6SuPYLVYiLm3eaoaN_R5YF0LrKgJ/s1440/ULES00193_00391.jpg)
+
+*Ryu finds the Frost Gene behind a bush by the house under the bridge at Maekyss Gorge. Garr and Nina are with him.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
+<!-- /illustration:bof3-play-frost-in-31505-english -->
+
 The [form restoration and action-state reference](restoration.md) traces saved human HP, AP/KO exits, party return, Kaiser control and Weretiger targeting.
 
 Use [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/dragon.html) or the [PAL gene guide](https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/) for localized acquisition directions. They place optional genes across locations such as the gorge, lighthouse, crash site, colony and container yard. A release-specific, internally identified treasure/map database has not yet been established here.

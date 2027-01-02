@@ -45,6 +45,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 ## [41488] Three enemies with rare equipment
 
+<!-- illustration:bof4-monster-gooking-in-41488 -->
+![グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).](https://stat.ameba.jp/user_images/20230711/08/sfc-2020/22/90/j/o1080081015310856462.jpg?caw=800)
+
+*グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉). [Source](https://ameblo.jp/sfc-2020/entry-12811490222.html).
+<!-- /illustration:bof4-monster-gooking-in-41488 -->
+
+<!-- illustration:bof4-steamuser-225-in-41488 -->
+![The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.](https://images.steamusercontent.com/ugc/16890983430960556568/50EC482A2B4AC9FC9E99FD3B37C142EDE4EA1E9A/)
+
+*The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3704869679).
+<!-- /illustration:bof4-steamuser-225-in-41488 -->
+
 | Enemy | How the guide beats it |
 | --- | --- |
 | グミオウ (Goo King) in 皇城 (Imperial Castle), 15,000 HP | Steal its リンゴ (Apple) first, which works half of the time. It no longer runs away, but gets angry and uses strong magic. Then 斬光剣 (ShiningBlade) with the 羅刹覇王剣 (Render). It leaves the グミオウの剣 once in 128 times |

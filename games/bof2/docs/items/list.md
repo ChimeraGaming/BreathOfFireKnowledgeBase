@@ -87,6 +87,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Each one raises a value of one member by 1 and is then gone.
 
+<!-- illustration:bof2-find-42-059-in-21333 -->
+![Ryu picks up a Power Food inside the whale. It is the パワーフード (PwrFood).](https://lparchive.org/Breath-of-Fire-II/Update%2042/44-Breath_of_Fire_II_%28USA%29038.png)
+
+*Ryu picks up a Power Food inside the whale. It is the パワーフード (PwrFood).*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
+<!-- /illustration:bof2-find-42-059-in-21333 -->
+
+<!-- illustration:bof2-find-33-005-in-21333 -->
+![This chest under SimaFort holds a Stamina Up, the スタミナのもと (Stamina).](https://lparchive.org/Breath-of-Fire-II/Update%2033/5-Breath_of_Fire_II_%28USA%29004.png)
+
+*This chest under SimaFort holds a Stamina Up, the スタミナのもと (Stamina).*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2033/).
+<!-- /illustration:bof2-find-33-005-in-21333 -->
+
 | Japanese | English | Buy | Sell | Effect | Where to get it |
 | --- | --- | --- | --- | --- | --- |
 | パワーフード | PwrFood |  | 50 | Strength +1 for good | Found in くじら体内 (inside the whale), and elsewhere |

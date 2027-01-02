@@ -313,6 +313,22 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 山猫 (Wildcat) wants the party to hold a fork instead of a weapon before he cooks them.
 
+<!-- illustration:bof2-journey-catdoor-in-21319-japanese -->
+![The man at the door of the やまねこレストラン tells of two hunters who were here the other day.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140057.jpg)
+
+*The man at the door of the やまねこレストラン tells of two hunters who were here the other day.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
+<!-- /illustration:bof2-journey-catdoor-in-21319-japanese -->
+
+<!-- illustration:bof2-journey-catdoor-in-21319-english -->
+![Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.](https://lparchive.org/Breath-of-Fire-II/Update%2025/19-Breath_of_Fire_II_%28USA%29018.png)
+
+*Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2025/).
+<!-- /illustration:bof2-journey-catdoor-in-21319-english -->
+
 | Japanese | English | Attack | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | フォーク | Fork | 1 |  |  |  | All | Only in 山猫亭 |

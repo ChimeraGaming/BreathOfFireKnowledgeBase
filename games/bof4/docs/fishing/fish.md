@@ -10,6 +10,22 @@ Contents: [the fish](#41711), [the fishing places](#41712), [where to cast for t
 
 The kinds of lures are スピナ (Spinner), スプン (Winder), トップ (Topper), ミノー (Minnow), カエル (Frog) and ワーム (Worm).
 
+<!-- illustration:bof4-rods-47-64-in-41711 -->
+![Ryu has caught a Barandy of 190 cm from the pier of Lake Spot 3, worth 630 points.](https://lparchive.org/Breath-of-Fire-IV/Update%2047/57-Breath_of_Fire_IV_02535.jpg)
+
+*Ryu has caught a Barandy of 190 cm from the pier of Lake Spot 3, worth 630 points.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
+<!-- /illustration:bof4-rods-47-64-in-41711 -->
+
+<!-- illustration:bof4-nk-titan-lures-in-41711 -->
+![The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.](https://assets.st-note.com/img/1744668002-J86bBheXWHmusw5FAU9qydZC.jpg?width=800)
+
+*The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.*
+
+Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
+<!-- /illustration:bof4-nk-titan-lures-in-41711 -->
+
 | Japanese | English | Average | King size | Most points | Lures | Places | Used as an item |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | グミフィッシュ | Jellyfish | 22 cm | 30 cm | 80 | All | river 1, river 2, lake 1, lake 3, チャンバ (Chamba) | 50 HP for one ally |
@@ -46,6 +62,22 @@ The kinds of lures are スピナ (Spinner), スプン (Winder), トップ (Toppe
 ## [41712] The fishing places
 
 Most places appear on the world map only after the right step.
+
+<!-- illustration:bof4-pu2014-88856-01-in-41712 -->
+![リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.](https://stat.ameba.jp/user_images/20161230/11/pu2014/5d/79/j/o0620041313833319160.jpg)
+
+*リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html).
+<!-- /illustration:bof4-pu2014-88856-01-in-41712 -->
+
+<!-- illustration:bof4-fishing-south-desert-map-in-41712 -->
+![Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.](https://lparchive.org/Breath-of-Fire-IV/Update%2005/7-Breath_of_Fire_IV_00236.jpg)
+
+*Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/).
+<!-- /illustration:bof4-fishing-south-desert-map-in-41712 -->
 
 | Place | How it appears |
 | --- | --- |

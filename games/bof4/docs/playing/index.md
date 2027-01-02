@@ -848,6 +848,14 @@ Sources: [たくよ, ブレス オブ ファイアIV うつろわざるものを
 
 ストル (Stoll) teaches ぬすむ (Steal) to those who carry 80 kinds of items. It can be done on the first visit to アジト (the hideout), but only just: [Dragnier](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-guides/stoll-80-item-checklist/) counts 81 kinds that can be had by then.
 
+<!-- illustration:bof4-steamuser-123-in-42317 -->
+![Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.](https://images.steamusercontent.com/ugc/14661553405441760314/433A77C9F8B4E7DA42DB5B640FA0719FE7AF34D5/)
+
+*Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.*
+
+English text, Steam version of 2026. Capcom (game imagery); Vanacutt (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3778392504).
+<!-- /illustration:bof4-steamuser-123-in-42317 -->
+
 - Keep one of everything from the start: items, equipment, lures and fish.
 - Equipment counts only when nobody wears it. Taking it off adds to the count.
 - Spend the zenny on herbs before you pay Stoll, because Stoll takes all of it. The herbs can be sold again.

@@ -47,6 +47,22 @@ Contents: [attack](#11288), [healing](#11289), [support](#11296), [other abiliti
 
 ニーナ (Nina) learns all the healing magic.
 
+<!-- illustration:bof1-journey-cura-in-11289-japanese -->
+![ニーナ (Nina) tries to heal ニコル (Nicholie). The text: "How terrible! I will heal you at once!"](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/719ec23cf1c53be296a51f74763fd8a0.png)
+
+*ニーナ (Nina) tries to heal ニコル (Nicholie). The text: "How terrible! I will heal you at once!"*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
+<!-- /illustration:bof1-journey-cura-in-11289-japanese -->
+
+<!-- illustration:bof1-journey-cura-in-11289-english -->
+![Nina tries to heal Nicholie.](https://lparchive.org/Breath-of-Fire/Update%2028/44-033.png)
+
+*Nina tries to heal Nicholie.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
+<!-- /illustration:bof1-journey-cura-in-11289-english -->
+
 | Japanese | English | AP | Use | Target | Effect | Who learns it, and at which level |
 | --- | --- | --- | --- | --- | --- | --- |
 | リリフ | Cura | 3 | Battle and map | One ally | Restores 50 HP | Nina (from the start), Bo (from the start) |

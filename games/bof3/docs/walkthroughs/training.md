@@ -463,6 +463,22 @@ The writer of GAME大宝庫 kept a [diary of testing](https://game.daihouko.com/
 
 みるきぃ finished the Japanese PlayStation version with the good ending in 7:06:54 on June 23 and 24, 2021, and wrote a [log](https://github.com/gagamilky-hub/BOF3/blob/main/rta-20210624-7h06m54s.md) and a [chart](https://github.com/gagamilky-hub/BOF3/blob/main/gagamilky-bof3-chart.txt). The times show how long each part takes for someone who knows the game by heart.
 
+<!-- illustration:bof3-journey-nue-in-32557-japanese -->
+![ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it. The text: "...You are here early."](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908668)
+
+*ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it. The text: "...You are here early."*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」). [Source](https://labyrinthwalk.no-mania.com/Entry/747/).
+<!-- /illustration:bof3-journey-nue-in-32557-japanese -->
+
+<!-- illustration:bof3-journey-nue-in-32557-english -->
+![The Nue sits in front of the cabin. The party comes out to face it.](https://lparchive.org/Breath-of-Fire-III/Update%2003/50-SLUS_004.22_20122012_141656_0013.jpg)
+
+*The Nue sits in front of the cabin. The party comes out to face it.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2003/).
+<!-- /illustration:bof3-journey-nue-in-32557-english -->
+
 | Point of the story | Time |
 | --- | --- |
 | ぬえ (Nue) beaten | 0:26:24 |

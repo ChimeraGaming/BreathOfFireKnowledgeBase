@@ -13,6 +13,22 @@ Which weapon and armor suits each character best at the end of the game. The cho
 
 ## [31357] Where the best equipment comes from
 
+<!-- illustration:bof3-gear-goo-king-sword-in-31357 -->
+![The party gets 3,000 zenny and グミオウの剣 (GooKingSword) after a battle with グミオウ (Goo King).](https://stat.ameba.jp/user_images/20141117/23/pu2014/1c/14/j/o0480027213132498246.jpg)
+
+*The party gets 3,000 zenny and グミオウの剣 (GooKingSword) after a battle with グミオウ (Goo King).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記19\_レアアイテム). [Source](https://ameblo.jp/pu2014/entry-11953705270.html).
+<!-- /illustration:bof3-gear-goo-king-sword-in-31357 -->
+
+<!-- illustration:bof3-gap-l21-13-in-31357 -->
+![リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504813)
+
+*リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-gap-l21-13-in-31357 -->
+
 | Item | Where |
 | --- | --- |
 | グミオウの剣 (GooKingSword) | Stolen from グミオウ (Goo King) |
@@ -32,6 +48,30 @@ Which weapon and armor suits each character best at the end of the game. The cho
 The guide places the ぎんのテイアラ (Silver Tiara) in O-BARD. Our [armor list](armor.md) and a playthrough have it in front of エデン (Eden).
 
 ## [31358] Accessories worth wearing
+
+<!-- illustration:bof3-gear-speed-boots-in-31358 -->
+![リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504809)
+
+*リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」). [Source](https://labyrinthwalk.no-mania.com/Entry/840/).
+<!-- /illustration:bof3-gear-speed-boots-in-31358 -->
+
+<!-- illustration:bof3-find-13-13-in-31358 -->
+![Momo, Ryu and Peco find the Hawk's Ring in a hole at the faerie spring, after kicking a stone away.](https://lparchive.org/Breath-of-Fire-III/Update%2013/13-SLUS_004.22_20012013_204808_0882.png)
+
+*Momo, Ryu and Peco find the Hawk's Ring in a hole at the faerie spring, after kicking a stone away.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
+<!-- /illustration:bof3-find-13-13-in-31358 -->
+
+<!-- illustration:bof3-find-13-40-in-31358 -->
+![Peco opens the chest with the Ring of Fire in Mt. Zublo. Ryu and Momo stand behind him.](https://lparchive.org/Breath-of-Fire-III/Update%2013/40-SLUS_004.22_21012013_183447_0919.png)
+
+*Peco opens the chest with the Ring of Fire in Mt. Zublo. Ryu and Momo stand behind him.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
+<!-- /illustration:bof3-find-13-40-in-31358 -->
 
 | Accessory | Why |
 | --- | --- |

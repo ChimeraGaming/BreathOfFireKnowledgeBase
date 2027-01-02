@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.259 - 2027-01-02
+
+- Added 45 pictures to 26 sections of Breath of Fire I, II, III and IV that had none: equipment, magic, tips, fishing, faeries and bosses.
+
 ## 0.3.258 - 2027-01-02
 
 - Added where each skill of Breath of Fire V is found, for リュウ (Ryu), ニーナ (Nina), リン (Lin) and the shields, and the four skills of ボッシュ (Bosch).

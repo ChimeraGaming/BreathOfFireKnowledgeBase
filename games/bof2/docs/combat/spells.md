@@ -239,6 +239,30 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 Every hero has one command in battle that nobody else has. It costs no AP. A hero who joins with a [shaman](shaman-union.md) and gets a new body often gets a new command too.
 
+<!-- illustration:bof2-secret-03-008-in-21239 -->
+![Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.](https://lparchive.org/Breath-of-Fire-II/Update%2003/8-Breath_of_Fire_II_%28USA%29007.png)
+
+*Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2003/).
+<!-- /illustration:bof2-secret-03-008-in-21239 -->
+
+<!-- illustration:bof2-gesato-sten-shinimane-in-21239-japanese -->
+![With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).](https://www.gesato.com/sfc/bof2/image/thurubo-1.PNG)
+
+*With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).*
+
+Japanese Super Famicom version. Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ). [Source](https://www.gesato.com/sfc/bof2/koneta.html).
+<!-- /illustration:bof2-gesato-sten-shinimane-in-21239-japanese -->
+
+<!-- illustration:bof2-gesato-sten-shinimane-in-21239-english -->
+![With Sten selected, the second battle command is Rip.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-05.gif)
+
+*With Sten selected, the second battle command is Rip.*
+
+English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/).
+<!-- /illustration:bof2-gesato-sten-shinimane-in-21239-english -->
+
 | Hero | Japanese | English game | Meaning | What it does |
 | --- | --- | --- | --- | --- |
 | リュウ (Ryu) | きあい | Guts | Fighting spirit | Heals リュウ (Ryu), more when badly hurt and with more flames for Guts. Fails once in eight times |

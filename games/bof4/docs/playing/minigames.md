@@ -290,6 +290,14 @@ Sources: [pu2014, how to play](https://ameblo.jp/pu2014/entry-12232690031.html),
 
 The game adds up the points of all minigames, and the dragons of リュウ (Ryu) [grow with them](../dragons/forms.md). GAME大宝庫 wrote down what each game pays. We have not tried the numbers ourselves.
 
+<!-- illustration:bof4-steam-raft-in-42328 -->
+![Ryu, Nina and Cray ride a raft down the river. The counter shows 40 points, and two money bags are shown in the corner.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/e005643916f1d9c54481950cd94d5fcccd838c8a/ss_e005643916f1d9c54481950cd94d5fcccd838c8a.1920x1080.jpg)
+
+*Ryu, Nina and Cray ride a raft down the river. The counter shows 40 points, and two money bags are shown in the corner.*
+
+Official Windows version on Steam. Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive. [Source](https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/).
+<!-- /illustration:bof4-steam-raft-in-42328 -->
+
 | Game | Once only | Points and prizes | Advice |
 | --- | --- | --- | --- |
 | サライの町 (Sarai), treating the eating man | Yes | 1,000 points and a ばんのう薬 (Panacea) | Order light food, light drink, rich food, strong drink, light food, light drink. Order the next dish as soon as he is done, or he becomes less content |

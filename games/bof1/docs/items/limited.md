@@ -53,6 +53,22 @@ A few かわのたて (SuedeSH) and スピードのかぶと (AgileHT) can also 
 
 ## [11312] Equipment
 
+<!-- illustration:bof1-journey-dragonsd-in-11312-japanese -->
+![Ryu fishes the ドラゴンブレード (DragonSD) out of the old well west of パスラの浮島 (Agua).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/c7a89612369ed51f41c11248971439c0.png)
+
+*Ryu fishes the ドラゴンブレード (DragonSD) out of the old well west of パスラの浮島 (Agua).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/).
+<!-- /illustration:bof1-journey-dragonsd-in-11312-japanese -->
+
+<!-- illustration:bof1-journey-dragonsd-in-11312-english -->
+![Ryu fishes the DragonSD out of the old well.](https://lparchive.org/Breath-of-Fire/Update%2026/20-012.png)
+
+*Ryu fishes the DragonSD out of the old well.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2026/).
+<!-- /illustration:bof1-journey-dragonsd-in-11312-english -->
+
 | Item | How many | Where |
 | --- | --- | --- |
 | セイバー (Rang) | 1 | カーマの塔 (Karma) |
@@ -149,6 +165,22 @@ A few かわのたて (SuedeSH) and スピードのかぶと (AgileHT) can also 
 ## [11313] Items to use
 
 These raise a value for good or do more than what the shops sell. The リフラルエキス (Cure2) is in the list of the guide, although its own table of the [Flea Market](shops.md#11369) has it for sale in the first two stages.
+
+<!-- illustration:bof1-gear-melon-in-11313-japanese -->
+![リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/3ab00509b565c94de8d9dde73167715d.png)
+
+*リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
+<!-- /illustration:bof1-gear-melon-in-11313-japanese -->
+
+<!-- illustration:bof1-gear-melon-in-11313-english -->
+![Ryu has opened the chest with the Melon in the first Dragon Shrine.](https://lparchive.org/Breath-of-Fire/Update%2012/15-010.png)
+
+*Ryu has opened the chest with the Melon in the first Dragon Shrine.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2012/).
+<!-- /illustration:bof1-gear-melon-in-11313-english -->
 
 | Item | How many | Where |
 | --- | --- | --- |

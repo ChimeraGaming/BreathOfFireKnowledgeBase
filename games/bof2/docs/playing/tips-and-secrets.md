@@ -1016,6 +1016,14 @@ RRPG goes through the whole game in seven charts. These are the points that our 
 
 薙, who writes [思想V](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99), played the game in 2008 and 2009, and again on Nintendo Switch in 2020. These are findings of that second time:
 
+<!-- illustration:bof2-monster-jp42-in-22387 -->
+![アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.](https://stat.ameba.jp/user_images/20140923/13/pu2014/ec/2d/p/o0360024013075612452.png)
+
+*アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
+<!-- /illustration:bof2-monster-jp42-in-22387 -->
+
 - **The fight with アーガス (Augus).** リンプー (Katt) falls from a single blow of his, and better equipment does not change that. She falls even so without harm to the story: the writer of a [diary from 2004](http://amatsu.sakura.ne.jp/note/notep4.htm) lost her there, won with ランド (Rand), and レイ (Ray) brought her back.
 - **Spells in good order.** The menu keeps the order in which リュウ (Ryu) learns things. Who wants アプリフ (Cure 2) to stand before the stronger dragons takes only the chests behind the waterfall at first, and comes back for the dragons when リュウ (Ryu) has the spell.
 - **Cooking.** こんじょうだま (GutsBL) also comes from four きす (Unagi). They cost more than two かきごおり (ShaveIce), but nine of them fit in one place of the bag, so fewer trips are needed.

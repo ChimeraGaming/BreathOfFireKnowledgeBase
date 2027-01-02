@@ -186,6 +186,14 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 In a 共同体 (TownShip) with log houses the party can play a board game with ビルメダル (Tolen) for eight prizes.
 
+<!-- illustration:bof2-find-53-010-in-21344 -->
+![Sten picks up a Token in Highfort. It is the ビルメダル (Tolen).](https://lparchive.org/Breath-of-Fire-II/Update%2053/10-Breath_of_Fire_II_%28USA%29008.png)
+
+*Sten picks up a Token in Highfort. It is the ビルメダル (Tolen).*
+
+English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2053/).
+<!-- /illustration:bof2-find-53-010-in-21344 -->
+
 | Prize | What it is |
 | --- | --- |
 | バイガーソード (TigerSD) | Sword for リュウ (Ryu) |

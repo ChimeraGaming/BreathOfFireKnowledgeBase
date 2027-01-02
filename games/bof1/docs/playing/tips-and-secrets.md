@@ -41,6 +41,14 @@ Source: [ステータスと戦闘について](https://way78.com/sfc/1993/bof1/b
 
 ## [12322] Battle
 
+<!-- illustration:bof1-diary-m24258131-n5-in-12322 -->
+![リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/6/9/69be1693.jpg)
+
+*リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ). [Source](https://muuniel.livedoor.blog/archives/24258131.html).
+<!-- /illustration:bof1-diary-m24258131-n5-in-12322 -->
+
 - **Speed pays.** A win in the first turn gives 50% more experience and money, a win by turn 4 gives 30% more, and a win by turn 6 gives 20% more.
 - **Experience is shared** equally among all who are not knocked out, also those who wait outside the battle. ダンク (Karn) and those fused with him each get their share.
 - **Order.** Healing always comes first in a turn, then support magic, then the change into a dragon. Everything else goes by 行動力, with some chance in it. Healing items have no such head start.
@@ -222,6 +230,22 @@ Sources: [裏ワザ・小ネタ情報](https://way78.com/sfc/1993/bof1/koneta.ht
 ## [12327] As early as possible
 
 What can be fetched as soon as the story allows it, in order. Nothing of this is needed to finish the game except the ふるいブーメラン.
+
+<!-- illustration:bof1-journey-oldbrang-in-12327-japanese -->
+![With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png)
+
+*With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
+<!-- /illustration:bof1-journey-oldbrang-in-12327-japanese -->
+
+<!-- illustration:bof1-journey-oldbrang-in-12327-english -->
+![With the rock gone Ryu takes the B.Rang in Krypt.](https://lparchive.org/Breath-of-Fire/Update%2020/44-036.png)
+
+*With the rock gone Ryu takes the B.Rang in Krypt.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
+<!-- /illustration:bof1-journey-oldbrang-in-12327-english -->
 
 | As soon as | What |
 | --- | --- |

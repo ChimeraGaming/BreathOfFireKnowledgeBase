@@ -190777,5 +190777,1295 @@
       "妖精"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-journey-dragonsd-in-11312-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/limited.md",
+    "section": "11312",
+    "title": "ドラゴンブレード",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/c7a89612369ed51f41c11248971439c0.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55038/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu fishes the ドラゴンブレード (DragonSD) out of the old well west of パスラの浮島 (Agua).",
+    "caption": "Ryu fishes the ドラゴンブレード (DragonSD) out of the old well west of パスラの浮島 (Agua).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ドラゴンブレード",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-dragonsd-in-11312-english"
+  },
+  {
+    "id": "bof1-journey-dragonsd-in-11312-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/limited.md",
+    "section": "11312",
+    "title": "DragonSD",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2026/20-012.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2026/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu fishes the DragonSD out of the old well.",
+    "caption": "Ryu fishes the DragonSD out of the old well.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "DragonSD",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-dragonsd-in-11312-english"
+  },
+  {
+    "id": "bof1-gear-melon-in-11313-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/limited.md",
+    "section": "11313",
+    "title": "マックスメロン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/3ab00509b565c94de8d9dde73167715d.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53582/",
+    "width": 256,
+    "height": 224,
+    "alt": "リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).",
+    "caption": "リュウ (Ryu) takes マックスメロン (Melon) out of the chest in りゅうのほこら1 (the first Dragon Shrine).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "マックスメロン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-gear-melon-in-11313-english"
+  },
+  {
+    "id": "bof1-gear-melon-in-11313-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/limited.md",
+    "section": "11313",
+    "title": "The chest in the Dragon Shrine",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2012/15-010.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2012/",
+    "width": 480,
+    "height": 320,
+    "alt": "Ryu has opened the chest with the Melon in the first Dragon Shrine.",
+    "caption": "Ryu has opened the chest with the Melon in the first Dragon Shrine.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Melon",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof1-gear-melon-in-11313-english"
+  },
+  {
+    "id": "bof1-journey-cura-in-11289-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/spells.md",
+    "section": "11289",
+    "title": "ニーナの手当て",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/719ec23cf1c53be296a51f74763fd8a0.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54451/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ (Nina) tries to heal ニコル (Nicholie). The text: \"How terrible! I will heal you at once!\"",
+    "caption": "ニーナ (Nina) tries to heal ニコル (Nicholie). The text: \"How terrible! I will heal you at once!\"",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ニコル"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-cura-in-11289-english"
+  },
+  {
+    "id": "bof1-journey-cura-in-11289-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/spells.md",
+    "section": "11289",
+    "title": "Nina helps",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2028/44-033.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2028/",
+    "width": 480,
+    "height": 320,
+    "alt": "Nina tries to heal Nicholie.",
+    "caption": "Nina tries to heal Nicholie.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Nicholie"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-cura-in-11289-english"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m24258131-n5-in-12322",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12322",
+    "title": "The reward for ブリーブ (Frog)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/6/9/69be1693.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/24258131.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).",
+    "caption": "リュウ (Ryu) gets 500 experience points and 350 ゼニー for ブリーブ (Frog) in the castle of カンタベル (Camlon).",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #6 〜V.S.ブリーブ).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "リュウ",
+      "ブリーブ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-journey-oldbrang-in-12327-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12327",
+    "title": "ふるいブーメラン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53816/",
+    "width": 256,
+    "height": 224,
+    "alt": "With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).",
+    "caption": "With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "ふるいブーメラン",
+      "ビルダー",
+      "盗人の墓",
+      "リュウ (Ryu)",
+      "ニーナ (Nina)"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-oldbrang-in-12327-english"
+  },
+  {
+    "id": "bof1-journey-oldbrang-in-12327-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/playing/tips-and-secrets.md",
+    "section": "12327",
+    "title": "B.Rang",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2020/44-036.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2020/",
+    "width": 480,
+    "height": 320,
+    "alt": "With the rock gone Ryu takes the B.Rang in Krypt.",
+    "caption": "With the rock gone Ryu takes the B.Rang in Krypt.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "B.Rang",
+      "Ryu",
+      "Krypt"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-oldbrang-in-12327-english"
+  },
+  {
+    "id": "bof1-journey-mogustats-in-11358-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11358",
+    "title": "モグの能力",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/81610f857927b4ac1cda21a86500c6b1.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/54922/",
+    "width": 256,
+    "height": 224,
+    "alt": "モグ (Mogu) joins at level 22 with 91 HP. His weapon is the あなほりのツメ (DigCW).",
+    "caption": "モグ (Mogu) joins at level 22 with 91 HP. His weapon is the あなほりのツメ (DigCW).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "モグ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-journey-mogustats-in-11358-english"
+  },
+  {
+    "id": "bof1-journey-mogustats-in-11358-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/items/weapons.md",
+    "section": "11358",
+    "title": "Mogu's status",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2033/21-013.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2033/",
+    "width": 480,
+    "height": 320,
+    "alt": "Mogu joins at level 22 with 91 HP.",
+    "caption": "Mogu joins at level 22 with 91 HP.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Mogu"
+    ],
+    "language": "english",
+    "scene": "bof1-journey-mogustats-in-11358-english"
+  },
+  {
+    "id": "bof2-secret-03-008-in-21239",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21239",
+    "title": "Guts",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2003/8-Breath_of_Fire_II_%28USA%29007.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2003/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.",
+    "caption": "Ryu uses Guts against a Gunhead and heals himself, with Bosch beside him.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "Guts"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-gesato-sten-shinimane-in-21239-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21239",
+    "title": "しにまね command of ステン",
+    "kind": "screenshot",
+    "imageUrl": "https://www.gesato.com/sfc/bof2/image/thurubo-1.PNG",
+    "sourcePage": "https://www.gesato.com/sfc/bof2/koneta.html",
+    "width": 256,
+    "height": 224,
+    "alt": "With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).",
+    "caption": "With ステン (Sten) selected, the second battle command is しにまね, called Rip in the English version. He faces トゥルボー on the bridge at ハイランド城 (Highfort).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ゲームの里 (ブレスオブファイア2 使命の子 裏技・小ネタ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "ステン",
+      "Sten",
+      "しにまね",
+      "Rip",
+      "トゥルボー"
+    ],
+    "language": "japanese",
+    "scene": "bof2-gesato-sten-shinimane-in-21239-english"
+  },
+  {
+    "id": "bof2-gesato-sten-shinimane-in-21239-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/combat/spells.md",
+    "section": "21239",
+    "title": "Sten's Rip command",
+    "kind": "screenshot",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-II-ss-05.gif",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/",
+    "width": 256,
+    "height": 223,
+    "alt": "With Sten selected, the second battle command is Rip.",
+    "caption": "With Sten selected, the second battle command is Rip.",
+    "version": "English screenshot from an RPGFan gallery; version and region not labeled",
+    "credit": "Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "abilities",
+      "combat",
+      "menus"
+    ],
+    "subjects": [
+      "Sten",
+      "Rip"
+    ],
+    "language": "english",
+    "scene": "bof2-gesato-sten-shinimane-in-21239-english"
+  },
+  {
+    "id": "bof2-find-42-059-in-21333",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21333",
+    "title": "Power Food",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2042/44-Breath_of_Fire_II_%28USA%29038.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2042/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu picks up a Power Food inside the whale. It is the パワーフード (PwrFood).",
+    "caption": "Ryu picks up a Power Food inside the whale. It is the パワーフード (PwrFood).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Power Food"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-33-005-in-21333",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/list.md",
+    "section": "21333",
+    "title": "Chest by the water",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2033/5-Breath_of_Fire_II_%28USA%29004.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2033/",
+    "width": 512,
+    "height": 448,
+    "alt": "This chest under SimaFort holds a Stamina Up, the スタミナのもと (Stamina).",
+    "caption": "This chest under SimaFort holds a Stamina Up, the スタミナのもと (Stamina).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Chest by the water"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-find-53-010-in-21344",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/shops.md",
+    "section": "21344",
+    "title": "Token",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2053/10-Breath_of_Fire_II_%28USA%29008.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2053/",
+    "width": 512,
+    "height": 448,
+    "alt": "Sten picks up a Token in Highfort. It is the ビルメダル (Tolen).",
+    "caption": "Sten picks up a Token in Highfort. It is the ビルメダル (Tolen).",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Token"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-journey-catdoor-in-21319-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21319",
+    "title": "やまねこレストランの入り口",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140057.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/08/12/141436",
+    "width": 1024,
+    "height": 768,
+    "alt": "The man at the door of the やまねこレストラン tells of two hunters who were here the other day.",
+    "caption": "The man at the door of the やまねこレストラン tells of two hunters who were here the other day.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "やまねこレストラン",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof2-journey-catdoor-in-21319-english"
+  },
+  {
+    "id": "bof2-journey-catdoor-in-21319-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/items/weapons.md",
+    "section": "21319",
+    "title": "The door of the restaurant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2025/19-Breath_of_Fire_II_%28USA%29018.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2025/",
+    "width": 512,
+    "height": 448,
+    "alt": "Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.",
+    "caption": "Ryu, Katt, Sten and Nina stand at the door of the restaurant. This translation calls it the Wildcat Café.",
+    "version": "English fan translation, shown in a playthrough; not the official English text",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Wildcat Café",
+      "Ryu",
+      "Katt",
+      "Sten",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof2-journey-catdoor-in-21319-english"
+  },
+  {
+    "id": "bof2-monster-jp42-in-22387",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/tips-and-secrets.md",
+    "section": "22387",
+    "title": "アーガス",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140923/13/pu2014/ec/2d/p/o0360024013075612452.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11927929324.html",
+    "width": 360,
+    "height": 240,
+    "alt": "アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.",
+    "caption": "アーガス (Augus) hits リンプー (Katt). ランド (Rand) stands behind her.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記02_コロシアムまで).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アーガス"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof2-pu2014-26924-06-in-22394",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22394",
+    "title": "ステン (Sten) after joining with two シャーマン",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141005/20/pu2014/f4/af/p/o0360024013088604219.png",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11934926924.html",
+    "width": 360,
+    "height": 240,
+    "alt": "ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.",
+    "caption": "ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); pu2014 (BOF2_プレイ日記11_ファマ村へ).",
+    "topics": [
+      "transformations",
+      "menus"
+    ],
+    "subjects": [
+      "ステン"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-play-frost-in-31505-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31505",
+    "title": "アイス",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1364992976",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/815/",
+    "width": 640,
+    "height": 441,
+    "alt": "リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.",
+    "caption": "リュウ (Ryu) finds the gene アイス (Frost) behind the bush by the house under the bridge at メーカース峡谷 (Maekyss Gorge). モモ (Momo) and ニーナ (Nina) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 18日目 「忘れ物の回収を」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "アイス",
+      "リュウ",
+      "モモ",
+      "ニーナ",
+      "メーカース峡谷"
+    ],
+    "language": "japanese",
+    "scene": "bof3-play-frost-in-31505-english"
+  },
+  {
+    "id": "bof3-play-frost-in-31505-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/dragons/index.md",
+    "section": "31505",
+    "title": "Frost",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4vQ3dsFTbvP--8Vlmc8dFsvxTPvgXNRtRdMG6xixa-wnqx4gwByibwb7uxdptRYt7DxjKtNzQUDXoCFlOD7migiP0YzVa2Y8TxwA5H1WmYRFNyCUzoSj-SCmk1tjVg9zmxLvBUxv81hVRJzPLyJ2SfeK5ChRl6SuPYLVYiLm3eaoaN_R5YF0LrKgJ/s1440/ULES00193_00391.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Ryu finds the Frost Gene behind a bush by the house under the bridge at Maekyss Gorge. Garr and Nina are with him.",
+    "caption": "Ryu finds the Frost Gene behind a bush by the house under the bridge at Maekyss Gorge. Garr and Nina are with him.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "transformations",
+      "locations"
+    ],
+    "subjects": [
+      "Frost",
+      "Ryu",
+      "Garr",
+      "Nina",
+      "Maekyss Gorge"
+    ],
+    "language": "english",
+    "scene": "bof3-play-frost-in-31505-english"
+  },
+  {
+    "id": "bof3-gear-goo-king-sword-in-31357",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/best-equipment.md",
+    "section": "31357",
+    "title": "グミオウの剣 (GooKingSword) after the battle",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141117/23/pu2014/1c/14/j/o0480027213132498246.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11953705270.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The party gets 3,000 zenny and グミオウの剣 (GooKingSword) after a battle with グミオウ (Goo King).",
+    "caption": "The party gets 3,000 zenny and グミオウの剣 (GooKingSword) after a battle with グミオウ (Goo King).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記19_レアアイテム).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "グミオウの剣 (GooKingSword) after the battle"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gap-l21-13-in-31357",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/best-equipment.md",
+    "section": "31357",
+    "title": "命のよろい (Life Armor) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504813",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).",
+    "caption": "リュウ (Ryu) finds 命のよろい (Life Armor) in the 死せる砂漠 (Desert of Death), about five nights from the ファクトリー (Factory).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "命のよろい"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-speed-boots-in-31358",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/best-equipment.md",
+    "section": "31358",
+    "title": "いだてんのたび (Speed Boots) in the desert",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367504809",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/840/",
+    "width": 640,
+    "height": 480,
+    "alt": "リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.",
+    "caption": "リュウ (Ryu) finds いだてんのたび (Speed Boots) on a skeleton in the 死せる砂漠 (Desert of Death), six nights east of the ファクトリー (Factory). ニーナ (Nina) and ガーランド (Garr) are with him.",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 22日目 「砂ぶたと一緒」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "いだてんのたび (Speed Boots) in the desert"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-find-13-13-in-31358",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/best-equipment.md",
+    "section": "31358",
+    "title": "Hawk's Ring",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/13-SLUS_004.22_20012013_204808_0882.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Momo, Ryu and Peco find the Hawk's Ring in a hole at the faerie spring, after kicking a stone away.",
+    "caption": "Momo, Ryu and Peco find the Hawk's Ring in a hole at the faerie spring, after kicking a stone away.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Hawk's Ring"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-find-13-40-in-31358",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/best-equipment.md",
+    "section": "31358",
+    "title": "Ring of Fire",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2013/40-SLUS_004.22_21012013_183447_0919.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2013/",
+    "width": 512,
+    "height": 384,
+    "alt": "Peco opens the chest with the Ring of Fire in Mt. Zublo. Ryu and Momo stand behind him.",
+    "caption": "Peco opens the chest with the Ring of Fire in Mt. Zublo. Ryu and Momo stand behind him.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "locations"
+    ],
+    "subjects": [
+      "Ring of Fire"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-journey-mackerel-in-31709-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31709",
+    "title": "シオタ",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422890",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/820/",
+    "width": 640,
+    "height": 395,
+    "alt": "A シオタ (Mackerel) of 37 cm, caught near メーカース峡谷 (Maekyss Gorge). It is the fish for シースー (Shisu).",
+    "caption": "A シオタ (Mackerel) of 37 cm, caught near メーカース峡谷 (Maekyss Gorge). It is the fish for シースー (Shisu).",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "シオタ",
+      "シースー",
+      "メーカース峡谷"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-mackerel-in-31709-english"
+  },
+  {
+    "id": "bof3-journey-mackerel-in-31709-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fishing/index.md",
+    "section": "31709",
+    "title": "Mackerel",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/91-SLUS_004.22_29012013_160719_0051.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.",
+    "caption": "A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "minigames"
+    ],
+    "subjects": [
+      "Mackerel",
+      "Shisu",
+      "Maekyss Gorge"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-mackerel-in-31709-english"
+  },
+  {
+    "id": "bof3-training-38222-0-in-31879",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31879",
+    "title": "The explorers return",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140907/21/pu2014/6c/8c/j/o0480027213059575225.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11921538222.html",
+    "width": 480,
+    "height": 272,
+    "alt": "A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr). The text: \"This is the Ivory Charm we got on this expedition!\"",
+    "caption": "A faerie explorer has brought a 命のうでわ (Ivory Charm) to リュウ (Ryu), モモ (Momo) and ガーランド (Garr). The text: \"This is the Ivory Charm we got on this expedition!\"",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記12_青年期砂漠越え手前).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "The explorers return"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-gear-ghostbuster-in-31879",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/fairy-village/running.md",
+    "section": "31879",
+    "title": "Ghostbuster from a faerie explorer",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2018/1-SLUS_004.22_29012013_111621_0079.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2018/",
+    "width": 512,
+    "height": 384,
+    "alt": "A faerie of the Faerie Village brings Ryu, Peco and Rei a Ghostbuster from her expedition.",
+    "caption": "A faerie of the Faerie Village brings Ryu, Peco and Rei a Ghostbuster from her expedition.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "equipment",
+      "items",
+      "settlements"
+    ],
+    "subjects": [
+      "Ghostbuster from a faerie explorer"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-journey-nue-in-32557-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32557",
+    "title": "ヌエ outside the cabin",
+    "kind": "screenshot",
+    "imageUrl": "https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357908668",
+    "sourcePage": "https://labyrinthwalk.no-mania.com/Entry/747/",
+    "width": 640,
+    "height": 400,
+    "alt": "ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it. The text: \"...You are here early.\"",
+    "caption": "ヌエ (Nue) sits in front of the cabin, and レイ (Rei), ティーポ (Teepo) and リュウ (Ryu) come out to face it. The text: \"...You are here early.\"",
+    "version": "Japanese PlayStation version; photo of the screen",
+    "credit": "Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 2日目 「グラウス山のヌエ退治」).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ヌエ",
+      "ティーポ",
+      "レイ",
+      "リュウ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-journey-nue-in-32557-english"
+  },
+  {
+    "id": "bof3-journey-nue-in-32557-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/training.md",
+    "section": "32557",
+    "title": "The Nue outside the cabin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2003/50-SLUS_004.22_20122012_141656_0013.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2003/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Nue sits in front of the cabin. The party comes out to face it.",
+    "caption": "The Nue sits in front of the cabin. The party comes out to face it.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Nue",
+      "Cabin",
+      "Mt. Glaus"
+    ],
+    "language": "english",
+    "scene": "bof3-journey-nue-in-32557-english"
+  },
+  {
+    "id": "bof4-monster-chopam-in-41308",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41308",
+    "title": "Chopam in battle",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/4-Breath_of_Fire_IV_02331.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2044/",
+    "width": 640,
+    "height": 480,
+    "alt": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "caption": "A チョパムプレート (Chopam) in the tomb, fought by アースラ (Ursula) and マスター (Ershin).",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "Chopam"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-monster-gooking-in-41488",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/best-equipment.md",
+    "section": "41488",
+    "title": "グミオウ and グミナース",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230711/08/sfc-2020/22/90/j/o1080081015310856462.jpg?caw=800",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12811490222.html",
+    "width": 800,
+    "height": 600,
+    "alt": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).",
+    "caption": "グミオウ (Goo King) and a グミナース (GooNurse) meet リュウ (Ryu), クレイ (Cray) and the others in 皇城 (the imperial castle).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (最終章‼ブレスオブファイアⅣの攻略が中途半端な結果になった⁉).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "グミオウ",
+      "グミナース",
+      "リュウ (Ryu)",
+      "クレイ (Cray)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-225-in-41488",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/best-equipment.md",
+    "section": "41488",
+    "title": "The GooKingSword",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/16890983430960556568/50EC482A2B4AC9FC9E99FD3B37C142EDE4EA1E9A/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3704869679",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.",
+    "caption": "The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "GooKingSword"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-play-su-ryong-in-41514",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41514",
+    "title": "Su Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/5-Breath_of_Fire_IV_01823.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.",
+    "caption": "Su Ryong, the Tree Dragon, speaks to Ryu, Nina and Cray in a hidden clearing in the Shikk region.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "abilities",
+      "locations"
+    ],
+    "subjects": [
+      "Su Ryong",
+      "Shikk region",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-rods-47-64-in-41711",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/fish.md",
+    "section": "41711",
+    "title": "A Barandy",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/57-Breath_of_Fire_IV_02535.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu has caught a Barandy of 190 cm from the pier of Lake Spot 3, worth 630 points.",
+    "caption": "Ryu has caught a Barandy of 190 cm from the pier of Lake Spot 3, worth 630 points.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "A Barandy"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-nk-titan-lures-in-41711",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/fish.md",
+    "section": "41711",
+    "title": "The lures that タイタン takes",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1744668002-J86bBheXWHmusw5FAU9qydZC.jpg?width=800",
+    "sourcePage": "https://note.com/joyous_camel929/n/ncfdcbe9040db",
+    "width": 800,
+    "height": 608,
+    "alt": "The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.",
+    "caption": "The data of タイタン (Sea Bream) show six lures that it takes, and サルディン (Saldine) as a place to find it. This player caught one of 71 cm for 300 points. As an item it restores the AP of one ally. The text says that it pleases the eye and the tongue, and was once nearly fished out.",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing",
+      "items"
+    ],
+    "subjects": [
+      "タイタン",
+      "Sea Bream",
+      "サルディン島",
+      "Saldine"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-88856-01-in-41712",
+    "file": "games/bof4/docs/fishing/fish.md",
+    "section": "41712",
+    "title": "Fishing at 川の釣り場2 (River Spot 2)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/11/pu2014/5d/79/j/o0620041313833319160.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233188856.html",
+    "width": 620,
+    "height": 413,
+    "alt": "リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.",
+    "caption": "リュウ (Ryu) has cast 4.6 m at 川の釣り場2 (River Spot 2), which a fish man in カスクの森 shows him.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_04_第二章).",
+    "topics": [
+      "fishing",
+      "locations"
+    ],
+    "subjects": [
+      "リュウ",
+      "川の釣り場2"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof4-fishing-south-desert-map-in-41712",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fishing/fish.md",
+    "section": "41712",
+    "title": "South Desert with a Fish Spot",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/7-Breath_of_Fire_IV_00236.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2005/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.",
+    "caption": "Ryu stands at a ? on the map of South Desert. The signs point to Sarai in the west, Cliff in the east and the first Fish Spot in the south.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "fishing",
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "South Desert",
+      "Fish Spot",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-gear-shamans-ring-in-41846",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/fairy-village/running.md",
+    "section": "41846",
+    "title": "Shaman's Ring in the faerie shop",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/26-Breath_of_Fire_IV_02506.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2047/",
+    "width": 640,
+    "height": 480,
+    "alt": "シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.",
+    "caption": "シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "Shaman's Ring",
+      "Faerie village"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-123-in-42317",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42317",
+    "title": "Steal from Stoll",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14661553405441760314/433A77C9F8B4E7DA42DB5B640FA0719FE7AF34D5/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778392504",
+    "width": 1280,
+    "height": 1024,
+    "alt": "Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.",
+    "caption": "Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Vanacutt (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "abilities",
+      "masters"
+    ],
+    "subjects": [
+      "Steal",
+      "Stoll"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steam-raft-in-42328",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/minigames.md",
+    "section": "42328",
+    "title": "Raft minigame",
+    "kind": "screenshot",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249150/e005643916f1d9c54481950cd94d5fcccd838c8a/ss_e005643916f1d9c54481950cd94d5fcccd838c8a.1920x1080.jpg",
+    "sourcePage": "https://store.steampowered.com/app/4249150/Breath_of_Fire_IV/",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Ryu, Nina and Cray ride a raft down the river. The counter shows 40 points, and two money bags are shown in the corner.",
+    "caption": "Ryu, Nina and Cray ride a raft down the river. The counter shows 40 points, and two money bags are shown in the corner.",
+    "version": "Official Windows version on Steam",
+    "credit": "Capcom (game imagery); Steam (store page and host). The scene was identified by comparison with the Breath of Fire IV playthrough at the Let's Play Archive.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "minigames"
+    ],
+    "subjects": [
+      "Raft",
+      "Ryu",
+      "Nina",
+      "Cray"
+    ],
+    "language": "none"
   }
 ]

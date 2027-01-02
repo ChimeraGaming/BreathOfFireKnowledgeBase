@@ -120,6 +120,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Each nature sells eight items or eight arms. Desmond Xie puts a diligent, a lazy and an odd faerie into one item shop and gets nearly every item that way. Arms need two shops, because each of the four natures has its own.
 
+<!-- illustration:bof4-gear-shamans-ring-in-41846 -->
+![シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.](https://lparchive.org/Breath-of-Fire-IV/Update%2047/26-Breath_of_Fire_IV_02506.jpg)
+
+*シャーマンリング (Shaman's Ring) costs 40,000 zenny at the arms shop of the faerie village.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2047/).
+<!-- /illustration:bof4-gear-shamans-ring-in-41846 -->
+
 | Nature | Item shop | Arms shop |
 | --- | --- | --- |
 | Ordinary | 薬草 (Healing Herb), 毒消し (Antidote), ばんのう薬 (Panacea), 気つけ薬 (Ammonia), 元気玉 (Vitamin), 知力の種 (Wisdom Seed), 純元気玉 (MultiVitamin), 連元気玉 (Vitamins) | おしおきバンブー (Bamboo Stick), ガラスのドミノ (Glass Domino), 太刀 (Taegum), ポイゾンガード (Poison Ward), 夢のクラウン (Dream Ring), ノクトゴーグル (UV Goggles), まどわずのかぶと (Balance Ring), ブレインスタン (Stunner) |

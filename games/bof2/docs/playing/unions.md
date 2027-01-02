@@ -145,6 +145,14 @@ RRPG lists wind twice for ボッシュ (Bow), the second time with 25% more defe
 
 リュウ (Ryu) cannot join with shamans, so the three friends beside him share the six. 薙, who writes [思想V](http://holicsisou.blog.shinobi.jp/%E6%9C%AA%E9%81%B8%E6%8A%9E/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E7%A9%B6%E6%A5%B5%E5%90%88%E4%BD%93%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%BE%E3%81%A8%E3%82%81), lists 15 teams in which all three get an ultimate union. We worked it out again from the table above and found the same 15 and one more: ランド (Rand), ステン (Sten) and アスパー (Spar). The last column says in how many ways the shamans can be shared.
 
+<!-- illustration:bof2-pu2014-26924-06-in-22394 -->
+![ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.](https://stat.ameba.jp/user_images/20141005/20/pu2014/f4/af/p/o0360024013088604219.png)
+
+*ステン (Sten) at level 25, joined with サナモ and スプーナ, the shamans of fire and wind.*
+
+Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記11\_ファマ村へ). [Source](https://ameblo.jp/pu2014/entry-11934926924.html).
+<!-- /illustration:bof2-pu2014-26924-06-in-22394 -->
+
 | Team | One way to do it | Ways |
 | --- | --- | --- |
 | ボッシュ (Bow), ランド (Rand), ステン (Sten) | Bow: holy + devil; Rand: earth + water; Sten: fire + wind | 1 |

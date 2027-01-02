@@ -211,6 +211,22 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 
 Claws are for モグ (Mogu).
 
+<!-- illustration:bof1-journey-mogustats-in-11358-japanese -->
+![モグ (Mogu) joins at level 22 with 91 HP. His weapon is the あなほりのツメ (DigCW).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/81610f857927b4ac1cda21a86500c6b1.png)
+
+*モグ (Mogu) joins at level 22 with 91 HP. His weapon is the あなほりのツメ (DigCW).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
+<!-- /illustration:bof1-journey-mogustats-in-11358-japanese -->
+
+<!-- illustration:bof1-journey-mogustats-in-11358-english -->
+![Mogu joins at level 22 with 91 HP.](https://lparchive.org/Breath-of-Fire/Update%2033/21-013.png)
+
+*Mogu joins at level 22 with 91 HP.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
+<!-- /illustration:bof1-journey-mogustats-in-11358-english -->
+
 | Japanese | English | Attack | Weight | Buy | Sell | Effect | Who can use it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | あなほりのツメ | DigCW | 42 | 2 |  | 2,500 | Two hands | Mogu | モグ (Mogu) starts with it |

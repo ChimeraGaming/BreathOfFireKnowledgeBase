@@ -277,6 +277,22 @@ RRPG lists the places in the order in which the party can reach them. Where マ�
 
 The sizes are the largest that RRPG has seen, and the points are the most a fish can give. The writer tested each group with its best lure, so weaker lures may not be enough. A fish does not bite a lure of another group, whatever you do. All of the points together make 9,999.
 
+<!-- illustration:bof3-journey-mackerel-in-31709-japanese -->
+![A シオタ (Mackerel) of 37 cm, caught near メーカース峡谷 (Maekyss Gorge). It is the fish for シースー (Shisu).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1365422890)
+
+*A シオタ (Mackerel) of 37 cm, caught near メーカース峡谷 (Maekyss Gorge). It is the fish for シースー (Shisu).*
+
+Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 19日目 「チョーソンとパーチでシースー」). [Source](https://labyrinthwalk.no-mania.com/Entry/820/).
+<!-- /illustration:bof3-journey-mackerel-in-31709-japanese -->
+
+<!-- illustration:bof3-journey-mackerel-in-31709-english -->
+![A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.](https://lparchive.org/Breath-of-Fire-III/Update%2018/91-SLUS_004.22_29012013_160719_0051.png)
+
+*A Mackerel of 64 cm, caught near Maekyss Gorge. It is the fish for Shisu.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2018/).
+<!-- /illustration:bof3-journey-mackerel-in-31709-english -->
+
 | Fish | Largest size | Most points | Lures |
 | --- | --- | --- | --- |
 | グミフィッシュ (Jellyfish) | 31 | 100 | All |
