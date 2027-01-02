@@ -125249,6 +125249,36 @@
     "language": "japanese"
   },
   {
+    "id": "bof4-journey-first-battle-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42421",
+    "title": "The first battle",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7uhbamdEqVNJ5eyAGaTI8zwT80Om_UYLr9uQ-9MLKBDXspkakBAdJzx7lpE-vWBm7ca3LGJA0TqXVlUBjQXbnDcE4auCM97JaIyEu1UZdQS6D6fOc26XcqhFaBbzQb5YiCNJ_5UVUB8fQ/w640-h480/BoF4-008.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-2.html",
+    "width": 640,
+    "height": 480,
+    "alt": "The first battle, at がけ (Cliff): ニーナ (Nina) chooses what to do against a めだまグミ (Eye Goo), with リュウ (Ryu) behind her. Her commands are 攻撃 (attack), 特能 (special), 道具 (items) and 防御 (defend).",
+    "caption": "The first battle, at がけ (Cliff): ニーナ (Nina) chooses what to do against a めだまグミ (Eye Goo), with リュウ (Ryu) behind her. Her commands are 攻撃 (attack), 特能 (special), 道具 (items) and 防御 (defend).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat",
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "めだまグミ",
+      "ニーナ",
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof4-journey-foulu-dragon-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey.md",
@@ -197458,5 +197488,214 @@
     ],
     "language": "english",
     "scene": "bof5-capcom-scene-tutorial-girl-in-51277-english"
+  },
+  {
+    "id": "bof4-solrappy-play-pung-ryong-in-41514-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41514",
+    "title": "ラーウィ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Jcnb1i0vRonpHNscnp3QiRPC52CnLfiKAO9-0Dwxysgf6ZIo9lb0UvZ5EQ4jhS7jQVOXMCcQmcCnI7ij4NO5ZZORvIlrZwsBRQAyoaSjNZ3rqkQPpDZAASgwMnmaApnyReh3ByDUGzVz/s800/BoF4-073.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-14.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).",
+    "caption": "ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "ラーウィ",
+      "リュウ",
+      "うつろわざるもの"
+    ],
+    "language": "japanese",
+    "scene": "bof4-solrappy-play-pung-ryong-in-41514-english"
+  },
+  {
+    "id": "bof4-solrappy-play-pung-ryong-in-41514-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41514",
+    "title": "P'ung Ryong",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/46-Breath_of_Fire_IV_01300.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2024/",
+    "width": 640,
+    "height": 480,
+    "alt": "P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.",
+    "caption": "P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "characters"
+    ],
+    "subjects": [
+      "P'ung Ryong",
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-solrappy-play-pung-ryong-in-41514-english"
+  },
+  {
+    "id": "bof4-journey-aura-change-in-41516-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41516",
+    "title": "リュウ changes into a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-4.html",
+    "width": 800,
+    "height": 600,
+    "alt": "リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).",
+    "caption": "リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "リュウ",
+      "砂船の谷"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-aura-change-in-41516-english"
+  },
+  {
+    "id": "bof4-journey-aura-change-in-41516-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41516",
+    "title": "Ryu changes into a dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/18-Breath_of_Fire_IV_00297.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2006/",
+    "width": 640,
+    "height": 480,
+    "alt": "Ryu in the scene that plays when he changes into his Aura form in battle.",
+    "caption": "Ryu in the scene that plays when he changes into his Aura form in battle.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "story"
+    ],
+    "subjects": [
+      "Ryu",
+      "Aura"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-aura-change-in-41516-english"
+  },
+  {
+    "id": "bof4-journey-hae-ryong-in-41517-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41517",
+    "title": "アビト in 水竜のほこら",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRG_Kccy6Ojqt-LyrybWa26wgWnTLAfZ6WkInin84DZ86VWRfXj6qDP7EHGDeCtTRH3WQU-Nf0OoFiTYW1FT3pOuRI18t_rHHIJfzeXopQA2Igb_TGQY09sK1_xRSuG-9cuNuFnF6Lg5s/s800/BoF4-101.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-18.html",
+    "width": 800,
+    "height": 600,
+    "alt": "アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).",
+    "caption": "アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "アビト",
+      "ニーナ",
+      "リュウ",
+      "クレイ",
+      "水竜のほこら"
+    ],
+    "language": "japanese",
+    "scene": "bof4-journey-hae-ryong-in-41517-english"
+  },
+  {
+    "id": "bof4-journey-hae-ryong-in-41517-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/dragons/forms.md",
+    "section": "41517",
+    "title": "Hae Ryong in the Fane of the Sea God",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/32-Breath_of_Fire_IV_01848.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2035/",
+    "width": 640,
+    "height": 480,
+    "alt": "Hae Ryong greets the young Yorae Dragon in the Fane of the Sea God, in front of Nina, Ryu and Cray. A drawing of Scias covers the right edge.",
+    "caption": "Hae Ryong greets the young Yorae Dragon in the Fane of the Sea God, in front of Nina, Ryu and Cray. A drawing of Scias covers the right edge.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Hae Ryong",
+      "Nina",
+      "Ryu",
+      "Cray",
+      "Fane of the Sea God"
+    ],
+    "language": "english",
+    "scene": "bof4-journey-hae-ryong-in-41517-english"
+  },
+  {
+    "gameId": "bof4",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof4-pu2014-94115-05-in-41485",
+    "file": "games/bof4/docs/items/key-items.md",
+    "section": "41485",
+    "title": "The bell among the key items of フォウル (Fou-Lu)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20161230/22/pu2014/f1/6f/j/o0620041313833755327.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-12233394115.html",
+    "width": 620,
+    "height": 413,
+    "alt": "The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.",
+    "caption": "The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); pu2014 (BOF4_05_第三章_1/3).",
+    "topics": [
+      "items",
+      "menus"
+    ],
+    "subjects": [
+      "すず"
+    ],
+    "language": "japanese"
   }
 ]

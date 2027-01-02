@@ -204,6 +204,14 @@ Each trade replaces the treasure with the next better one, whatever the order of
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2045/).
 <!-- /illustration:bof4-key-45-9 -->
 
+<!-- illustration:bof4-pu2014-94115-05-in-41485 -->
+![The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.](https://stat.ameba.jp/user_images/20161230/22/pu2014/f1/6f/j/o0620041313833755327.jpg)
+
+*The key items of フォウル (Fou-Lu): アクエリアス (Water Gem) and すず, the bell for a hair ornament.*
+
+Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html).
+<!-- /illustration:bof4-pu2014-94115-05-in-41485 -->
+
 | Rank | English | Japanese |
 | ---: | --- | --- |
 | 1 | Lead Ball | それなりのお宝 |

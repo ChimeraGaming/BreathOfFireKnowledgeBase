@@ -197,6 +197,22 @@ Once Ryu has met them, they can be called in battle. Where each one waits is on 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
 <!-- /illustration:bof4-play-su-ryong-in-41514 -->
 
+<!-- illustration:bof4-solrappy-play-pung-ryong-in-41514-japanese -->
+![ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Jcnb1i0vRonpHNscnp3QiRPC52CnLfiKAO9-0Dwxysgf6ZIo9lb0UvZ5EQ4jhS7jQVOXMCcQmcCnI7ij4NO5ZZORvIlrZwsBRQAyoaSjNZ3rqkQPpDZAASgwMnmaApnyReh3ByDUGzVz/s800/BoF4-073.jpg)
+
+*ラーウィ (P'ung Ryong), the wind dragon, tells the party on the flying boat that リュウ (Ryu) is the same kind of being as the dragons, うつろわざるもの (Endless).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14). [Source](https://sol-rappy.blogspot.com/2016/06/4-14.html).
+<!-- /illustration:bof4-solrappy-play-pung-ryong-in-41514-japanese -->
+
+<!-- illustration:bof4-solrappy-play-pung-ryong-in-41514-english -->
+![P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.](https://lparchive.org/Breath-of-Fire-IV/Update%2024/46-Breath_of_Fire_IV_01300.jpg)
+
+*P'ung Ryong, the Wind Dragon, flies beside Ryu and Nina in the flying boat.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2024/).
+<!-- /illustration:bof4-solrappy-play-pung-ryong-in-41514-english -->
+
 | Dragon | Move | What it does |
 | --- | --- | --- |
 | 風竜ラーウィ (P'ung Ryong) | 大天聖 (Rainstorm) | Holy breath. The damage depends on the HP of the enemy |
@@ -270,6 +286,22 @@ Tips from the same handbook.
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/).
 <!-- /illustration:bof4-dragon-punk-in-41516 -->
 
+<!-- illustration:bof4-journey-aura-change-in-41516-japanese -->
+![リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPj3wIbHsTAuOYGqcoQRAX-flMfyrIRaHVHJkh5nJ1OE_tLR2Tzm4vQ40tvjWxes7QQMOFulbDO7LQ9LJ75Iso9BlINs7D3vPgkSDa-DZiwi0pZwYUq6hj_7Dqp8zrzgR-epAbUBjl5fDQ/s800/BoF4-016-1.jpg)
+
+*リュウ (Ryu) in the scene that plays when he changes form in battle, in 砂船の谷 (Sandflier Valley).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html).
+<!-- /illustration:bof4-journey-aura-change-in-41516-japanese -->
+
+<!-- illustration:bof4-journey-aura-change-in-41516-english -->
+![Ryu in the scene that plays when he changes into his Aura form in battle.](https://lparchive.org/Breath-of-Fire-IV/Update%2006/18-Breath_of_Fire_IV_00297.jpg)
+
+*Ryu in the scene that plays when he changes into his Aura form in battle.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/).
+<!-- /illustration:bof4-journey-aura-change-in-41516-english -->
+
 - **HP of a dragon.** Spells and items that heal do not work on it. It gets 1 HP back with each step outside a battle. A dragon that has fallen can be used again only after a night at an inn or in the camp, or after アンブローシア (Ambrosia), which only リュウ (Ryu) can use and only in battle.
 - **シャーマンリング (Shaman's Ring)** lowers the cost of the change, of staying in the form and of the moves to three quarters.
 - **やすむ (Rest)** from the めだまグミ (Eye Goo) of the first area gives AP back for the next change. At level 46 it gave リュウ (Ryu) about 200 HP and 20 AP. It works better after おやすみなさい (Snooze) from another hero, and best with the wisdom of パンク.
@@ -298,6 +330,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2034/).
 <!-- /illustration:bof4-play-sa-ryong-in-41517 -->
+
+<!-- illustration:bof4-journey-hae-ryong-in-41517-japanese -->
+![アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRG_Kccy6Ojqt-LyrybWa26wgWnTLAfZ6WkInin84DZ86VWRfXj6qDP7EHGDeCtTRH3WQU-Nf0OoFiTYW1FT3pOuRI18t_rHHIJfzeXopQA2Igb_TGQY09sK1_xRSuG-9cuNuFnF6Lg5s/s800/BoF4-101.jpg)
+
+*アビト (Hae Ryong) says that it is one of the old dragons. ニーナ (Nina), リュウ (Ryu) and クレイ (Cray) stand before it in 水竜のほこら (the Fane of the Sea God).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html).
+<!-- /illustration:bof4-journey-hae-ryong-in-41517-japanese -->
+
+<!-- illustration:bof4-journey-hae-ryong-in-41517-english -->
+![Hae Ryong greets the young Yorae Dragon in the Fane of the Sea God, in front of Nina, Ryu and Cray. A drawing of Scias covers the right edge.](https://lparchive.org/Breath-of-Fire-IV/Update%2035/32-Breath_of_Fire_IV_01848.jpg)
+
+*Hae Ryong greets the young Yorae Dragon in the Fane of the Sea God, in front of Nina, Ryu and Cray. A drawing of Scias covers the right edge.*
+
+English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/).
+<!-- /illustration:bof4-journey-hae-ryong-in-41517-english -->
 
 | Dragon | What is seen | Hits |
 | --- | --- | --- |

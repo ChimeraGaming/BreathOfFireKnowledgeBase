@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.282 - 2027-01-02
+
+- Added the first battle of the Japanese version to the journey of Breath of Fire IV, and a Japanese picture to four sections on dragons and dragon crystals that only had English ones.
+
 ## 0.3.281 - 2027-01-02
 
 - Gave ten sections that only had English pictures a Japanese one: one in Breath of Fire II, four in III, four in IV and one in Dragon Quarter.

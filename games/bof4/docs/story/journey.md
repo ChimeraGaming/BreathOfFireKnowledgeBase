@@ -251,6 +251,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802080498).
 <!-- /illustration:bof4-steamuser-058-japanese -->
 
+<!-- illustration:bof4-journey-first-battle-japanese -->
+![The first battle, at がけ (Cliff): ニーナ (Nina) chooses what to do against a めだまグミ (Eye Goo), with リュウ (Ryu) behind her. Her commands are 攻撃 (attack), 特能 (special), 道具 (items) and 防御 (defend).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7uhbamdEqVNJ5eyAGaTI8zwT80Om_UYLr9uQ-9MLKBDXspkakBAdJzx7lpE-vWBm7ca3LGJA0TqXVlUBjQXbnDcE4auCM97JaIyEu1UZdQS6D6fOc26XcqhFaBbzQb5YiCNJ_5UVUB8fQ/w640-h480/BoF4-008.jpg)
+
+*The first battle, at がけ (Cliff): ニーナ (Nina) chooses what to do against a めだまグミ (Eye Goo), with リュウ (Ryu) behind her. Her commands are 攻撃 (attack), 特能 (special), 道具 (items) and 防御 (defend).*
+
+Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html).
+<!-- /illustration:bof4-journey-first-battle-japanese -->
+
 She was never in danger, because her wings let her fly a little. She still thanks him for it. [sfc-2020, part 1](https://ameblo.jp/sfc-2020/entry-12810017908.html), [playthrough part 03](https://lparchive.org/Breath-of-Fire-IV/Update%2003/).
 
 ## [42413] フォウル (Fou-Lu) wakes

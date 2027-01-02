@@ -4328,6 +4328,7 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: リュウ jumps after ニーナ | Japanese version; photo of the screen | Capcom (game imagery); sfc-2020 (BOFシリーズ4作目のソフトに初挑戦‼ブレスオブファイアⅣうつろわざるもの). [Source](https://ameblo.jp/sfc-2020/entry-12810017908.html) |
 | Breath of Fire IV: Ryu jumps after Nina | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/) |
 | Breath of Fire IV: 高い所 | Japanese text, Steam version of 2026 | Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802080498) |
+| Breath of Fire IV: The first battle | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 2). [Source](https://sol-rappy.blogspot.com/2016/06/4-2.html) |
 | Breath of Fire IV: The dragon of フォウル | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html) |
 | Breath of Fire IV: The dragon of Fou-Lu | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2004/) |
 | Breath of Fire IV: ヨム bows to フォウル | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 3). [Source](https://sol-rappy.blogspot.com/2016/06/4-3.html) |
@@ -6851,6 +6852,13 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: Eye Goo data | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2003/) |
 | Breath of Fire V: Dragon Quarter: 教えたガール登場！ | Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified | Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/) |
 | Breath of Fire V: Dragon Quarter: The tutorial girl | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2002/) |
+| Breath of Fire IV: ラーウィ | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14). [Source](https://sol-rappy.blogspot.com/2016/06/4-14.html) |
+| Breath of Fire IV: P'ung Ryong | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2024/) |
+| Breath of Fire IV: リュウ changes into a dragon | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 4). [Source](https://sol-rappy.blogspot.com/2016/06/4-4.html) |
+| Breath of Fire IV: Ryu changes into a dragon | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2006/) |
+| Breath of Fire IV: アビト in 水竜のほこら | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 18). [Source](https://sol-rappy.blogspot.com/2016/06/4-18.html) |
+| Breath of Fire IV: Hae Ryong in the Fane of the Sea God | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2035/) |
+| Breath of Fire IV: The bell among the key items of フォウル (Fou-Lu) | Japanese version; release not stated | Capcom (game imagery); pu2014 (BOF4\_05\_第三章\_1/3). [Source](https://ameblo.jp/pu2014/entry-12233394115.html) |
 <!-- illustrations:end -->
 
 ## Record details
