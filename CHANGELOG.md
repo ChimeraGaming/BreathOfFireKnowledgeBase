@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.236 - 2027-01-02
+
+- Breath of Fire IV: added 21 English screenshots from the Steam version, among them the opening film, all twelve masters, a combo of 107 hits and seven enemies.
+
 ## 0.3.235 - 2027-01-02
 
 - Breath of Fire IV: added 27 sharp screenshots that players shared from the Steam version, the word list of the パブパブ (Pabpab) language, talks at the camp, what the names うつろわざるもの and うつろうもの mean, and the fight on the ship at シューク (Shikk). Corrected the starting level of リュウ (Ryu) to 1.

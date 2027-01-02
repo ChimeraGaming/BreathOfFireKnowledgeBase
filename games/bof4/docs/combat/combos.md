@@ -226,6 +226,14 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 English version; region and revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire IV guide). [Source](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/highcombolocation/).
 <!-- /illustration:bof4-almar-combo-damage -->
 
+<!-- illustration:bof4-steamuser-254-english -->
+![A combo of 107 hits on a group of tree monsters does 357,869 damage. Ryu, Scias and Ursula stand in front.](https://images.steamusercontent.com/ugc/10599015527825054060/D9C9BD60082F2753DD951A1C7056949C6B48E7E3/)
+
+*A combo of 107 hits on a group of tree monsters does 357,869 damage. Ryu, Scias and Ursula stand in front.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698134382).
+<!-- /illustration:bof4-steamuser-254-english -->
+
 - Attack them only with magic. The guide says that they strike back at normal attacks, mostly with a knockout.
 - They heal almost all damage at the end of a turn, so the practice can go on.
 - With six enemies the guide gets at least 18 hits. It passed 30 hits only with the help of dragon spells.

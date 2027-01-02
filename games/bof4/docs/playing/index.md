@@ -120,6 +120,14 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作�
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
 <!-- /illustration:bof4-solrappy-play-stoll -->
 
+<!-- illustration:bof4-steamuser-258-english -->
+![The master screen with all twelve masters. Above: Rwolf, Stoll, Una, Njomo, Momo and the Abbess. Below: Marlok, Kryrik, Gyosil, Lyta, Kahn and Bunyan.](https://images.steamusercontent.com/ugc/12853698300573726345/B9C73913B2C1D4C79D8EEF2203CF795D4DCF06BE/)
+
+*The master screen with all twelve masters. Above: Rwolf, Stoll, Una, Njomo, Momo and the Abbess. Below: Marlok, Kryrik, Gyosil, Lyta, Kahn and Bunyan.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698133439).
+<!-- /illustration:bof4-steamuser-258-english -->
+
 | Master | Place | Accepts you when | At each level up | Will |
 | --- | --- | --- | --- | --- |
 | Rwolf (ラウルフ) | クロクの谷 (Kurok) | No condition | AP +1, attack -1, wisdom +1 | Haste (さきがけ): acts before the enemy |

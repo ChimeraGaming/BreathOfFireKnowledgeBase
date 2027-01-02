@@ -44,6 +44,14 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_12\_ã
 English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3704870134).
 <!-- /illustration:bof4-steamuser-224-english -->
 
+<!-- illustration:bof4-steamuser-225-english -->
+![The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.](https://images.steamusercontent.com/ugc/16890983430960556568/50EC482A2B4AC9FC9E99FD3B37C142EDE4EA1E9A/)
+
+*The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3704869679).
+<!-- /illustration:bof4-steamuser-225-english -->
+
 Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Update%2050/).
 
 | Japanese | English | Attack | Weight | Effect | Who can use it | Where to get it |

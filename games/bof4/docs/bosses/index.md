@@ -182,6 +182,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 PC version from GOG, named by the gallery. Capcom (game imagery); Odjn Ryu (moving picture); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-gifs/).
 <!-- /illustration:bof4-gif-fantam -->
 
+<!-- illustration:bof4-steamuser-125-english -->
+![Udy, one of the nightmares in the Land of Dreams, against Ryu in his changed form, Scias and Ershin.](https://images.steamusercontent.com/ugc/13316876739841687463/608999F144DA20519188170945523A3CDE6A3D7C/)
+
+*Udy, one of the nightmares in the Land of Dreams, against Ryu in his changed form, Scias and Ershin.*
+
+English text, Steam version of 2026. Capcom (game imagery); koion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3777886352).
+<!-- /illustration:bof4-steamuser-125-english -->
+
+<!-- illustration:bof4-steamuser-126-english -->
+![Ryu cuts at Nmago, one of the nightmares in the Land of Dreams. Scias and Ershin stand at the right.](https://images.steamusercontent.com/ugc/15032552481005248634/65EF46A9D35F1D9D3C602C1DC57D58D43F54E298/)
+
+*Ryu cuts at Nmago, one of the nightmares in the Land of Dreams. Scias and Ershin stand at the right.*
+
+English text, Steam version of 2026. Capcom (game imagery); koion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3777886269).
+<!-- /illustration:bof4-steamuser-126-english -->
+
 | Boss | Place | What happens | Source |
 | --- | --- | --- | --- |
 | Sparrow (ちゅんサン) | パーウッズの森 | Nina has been made small by the faeries and fights alone. It can be beaten, but guarding until it flees gives a better item. | [part 17](https://lparchive.org/Breath-of-Fire-IV/Update%2017/), [bof4.kouryaku.red](https://bof4.kouryaku.red/entry3.html) |

@@ -52,6 +52,14 @@ Japanese text, Steam version of 2026. Capcom (game imagery); WARGAZE (Steam comm
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_13\_クリア後\_羅刹覇王剣と散烈拳). [Source](https://ameblo.jp/pu2014/entry-12236340550.html).
 <!-- /illustration:bof4-pu2014-40550-00-japanese -->
 
+<!-- illustration:bof4-steamuser-257-english -->
+![The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.](https://images.steamusercontent.com/ugc/14961946163252704711/E7149A0392BCC1279A55F7533ABDA807E89542B3/)
+
+*The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.*
+
+English text, Steam version of 2026. Capcom (game imagery); Serges (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3698133638).
+<!-- /illustration:bof4-steamuser-257-english -->
+
 | Name | Level | HP | AP | CP | Attack | Defense | Speed | Wisdom |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | リュウ (Ryu) | 1 | 230 | 6 | 3 | 22 | 14 | 4 | 7 |

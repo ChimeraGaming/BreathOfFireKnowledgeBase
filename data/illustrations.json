@@ -123162,6 +123162,33 @@
     "scene": "bof4-play-stoll"
   },
   {
+    "id": "bof4-steamuser-258-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/playing/index.md",
+    "section": "42301",
+    "title": "All twelve masters",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/12853698300573726345/B9C73913B2C1D4C79D8EEF2203CF795D4DCF06BE/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698133439",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The master screen with all twelve masters. Above: Rwolf, Stoll, Una, Njomo, Momo and the Abbess. Below: Marlok, Kryrik, Gyosil, Lyta, Kahn and Bunyan.",
+    "caption": "The master screen with all twelve masters. Above: Rwolf, Stoll, Una, Njomo, Momo and the Abbess. Below: Marlok, Kryrik, Gyosil, Lyta, Kahn and Bunyan.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "masters",
+      "menus"
+    ],
+    "subjects": [
+      "masters"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-almar-mud-dragon-map-location",
     "gameId": "bof4",
     "file": "games/bof4/docs/playing/index.md",
@@ -124722,7 +124749,8 @@
     "subjects": [
       "フォウル"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-steamuser-222-english"
   },
   {
     "id": "bof4-journey-foulu-flies-japanese",
@@ -124778,6 +124806,34 @@
       "フォウル"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-222-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42491",
+    "title": "Fou-Lu changes form",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17517926841025283263/B5B1FC09CC7F6E079B3F456D3977D24E97715912/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3710440923",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Fou-Lu in the scene that plays when he changes form in battle.",
+    "caption": "Fou-Lu in the scene that plays when he changes form in battle.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); KsN (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "Fou-Lu"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-222-english"
   },
   {
     "id": "bof4-journey-desert-sandflier-japanese",
@@ -128197,6 +128253,34 @@
     "scene": "bof4-journey-nina-gone"
   },
   {
+    "id": "bof4-steamuser-180-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42464",
+    "title": "Nina in the nest",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/15651679832951593247/328AB1E7D850D79D1CC5379C786236EA6549E0D3/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3726734664",
+    "width": 3840,
+    "height": 2160,
+    "alt": "Nina, made small by the faeries, lies among the eggs in the nest of a bird high in a tree of Wychwood.",
+    "caption": "Nina, made small by the faeries, lies among the eggs in the nest of a bird high in a tree of Wychwood.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Zack Vermillion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Wychwood"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-journey-whelk-japanese",
     "gameId": "bof4",
     "file": "games/bof4/docs/story/journey-2.md",
@@ -129915,6 +129999,35 @@
     ],
     "language": "english",
     "scene": "bof4-journey-volcano-path"
+  },
+  {
+    "id": "bof4-steamuser-195-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey-2.md",
+    "section": "42468",
+    "title": "A god named Fou-Lu",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/10976035588720597308/0E1886BB55E74653ABC1251A8B35EED8A20811BB/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3716300969",
+    "width": 2560,
+    "height": 1440,
+    "alt": "Fou-Lu sits up in bed in the house of Mami in Sonne and tells her that a god named Fou-Lu once came to this earth.",
+    "caption": "Fou-Lu sits up in bed in the house of Mami in Sonne and tells her that a god named Fou-Lu once came to this earth.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Lycaon~ (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Fou-Lu",
+      "Mami",
+      "Sonne"
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-journey-mami-japanese",
@@ -150110,6 +150223,63 @@
     "language": "english"
   },
   {
+    "id": "bof4-steamuser-163-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "A Cap on the cliff",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14596040004099936473/F5E4A454B5375DE500DFE013B2AE3F878C6415F9/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3756764053",
+    "width": 1280,
+    "height": 800,
+    "alt": "Nina and Ryu fight a Cap on the cliff at the start. It is a small bird with a feathered hat.",
+    "caption": "Nina and Ryu fight a Cap on the cliff at the start. It is a small bird with a feathered hat.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); koion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Cap",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-147-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41271",
+    "title": "Ryu as a dragon warrior",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/12225354648113401450/C982176A8E8F23822BA9D01FDF182CFD4407036E/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3769110737",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Ryu in his changed form and Nina fight a Scorpion and a Mage Goo in the Sandflier Valley.",
+    "caption": "Ryu in his changed form and Nina fight a Scorpion and a Mage Goo in the Sandflier Valley.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Comunista (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Mage Goo",
+      "Scorpion"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-monster-bandit",
     "gameId": "bof4",
     "file": "games/bof4/docs/combat/monsters.md",
@@ -150291,6 +150461,33 @@
     ],
     "subjects": [
       "Drake"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-151-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41272",
+    "title": "Two Armor and a fallen Ryu",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14449492471543565331/A032D0319DD6F2DC6D14BDA70549881951472570/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3766097366",
+    "width": 1280,
+    "height": 720,
+    "alt": "A fight against two Armor in which Ryu has fallen. A spirit comes down over him in a beam of light, and Ershin, Cray and Nina are still up.",
+    "caption": "A fight against two Armor in which Ryu has fallen. A spirit comes down over him in a beam of light, and Ershin, Cray and Nina are still up.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); guslayer (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Armor"
     ],
     "language": "english"
   },
@@ -150666,6 +150863,33 @@
       "こしがいたい"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-101-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/monsters.md",
+    "section": "41274",
+    "title": "A Fiend",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17611034865481363989/B6B5F9EB7AEA7B7E985E45D1A2327168350F4520/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3784430989",
+    "width": 1280,
+    "height": 800,
+    "alt": "A Fiend, a pale body over the skull of a horned beast, fills the screen in front of Cray and Nina. Ryu and Scias are in the party too.",
+    "caption": "A Fiend, a pale body over the skull of a horned beast, fills the screen in front of Cray and Nina. Ryu and Scias are in the party too.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); koion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Fiend"
+    ],
+    "language": "english"
   },
   {
     "id": "bof4-monster-mask",
@@ -155328,6 +155552,33 @@
     "scene": "bof4-steamuser-224-english"
   },
   {
+    "id": "bof4-steamuser-225-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/items/weapons.md",
+    "section": "41431",
+    "title": "The GooKingSword",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/16890983430960556568/50EC482A2B4AC9FC9E99FD3B37C142EDE4EA1E9A/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3704869679",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.",
+    "caption": "The screen after a battle: 1,411 zenny and a GooKingSword, which the Goo King leaves behind.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment",
+      "items"
+    ],
+    "subjects": [
+      "GooKingSword"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof4",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -155662,6 +155913,34 @@
     "language": "japanese"
   },
   {
+    "id": "bof4-steamuser-257-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/characters.md",
+    "section": "41238",
+    "title": "Ryu at level 61",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14961946163252704711/E7149A0392BCC1279A55F7533ABDA807E89542B3/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698133638",
+    "width": 1920,
+    "height": 1080,
+    "alt": "The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.",
+    "caption": "The status screen of Ryu at level 61 with Stoll as his master. His Will is Filch. The HP of his six dragon forms stand at the right, from 1,986 for Mutant to 9,999 for Kaiser and Mammoth.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "menus",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Will"
+    ],
+    "language": "english"
+  },
+  {
     "gameId": "bof4",
     "kind": "screenshot",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -155942,6 +156221,32 @@
       "Scias",
       "Cray",
       "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-254-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/combos.md",
+    "section": "41288",
+    "title": "A combo of 107 hits",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/10599015527825054060/D9C9BD60082F2753DD951A1C7056949C6B48E7E3/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3698134382",
+    "width": 1280,
+    "height": 1024,
+    "alt": "A combo of 107 hits on a group of tree monsters does 357,869 damage. Ryu, Scias and Ursula stand in front.",
+    "caption": "A combo of 107 hits on a group of tree monsters does 357,869 damage. Ryu, Scias and Ursula stand in front.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Serges (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "combat"
+    ],
+    "subjects": [
+      "combo"
     ],
     "language": "english"
   },
@@ -167311,6 +167616,62 @@
     "language": "english"
   },
   {
+    "id": "bof4-steamuser-125-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Udy",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/13316876739841687463/608999F144DA20519188170945523A3CDE6A3D7C/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777886352",
+    "width": 1280,
+    "height": 800,
+    "alt": "Udy, one of the nightmares in the Land of Dreams, against Ryu in his changed form, Scias and Ershin.",
+    "caption": "Udy, one of the nightmares in the Land of Dreams, against Ryu in his changed form, Scias and Ershin.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); koion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Udy",
+      "Land of Dreams"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-126-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/index.md",
+    "section": "41302",
+    "title": "Nmago",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/15032552481005248634/65EF46A9D35F1D9D3C602C1DC57D58D43F54E298/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777886269",
+    "width": 1280,
+    "height": 800,
+    "alt": "Ryu cuts at Nmago, one of the nightmares in the Land of Dreams. Scias and Ershin stand at the right.",
+    "caption": "Ryu cuts at Nmago, one of the nightmares in the Land of Dreams. Scias and Ershin stand at the right.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); koion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "Nmago",
+      "Land of Dreams"
+    ],
+    "language": "english"
+  },
+  {
     "id": "bof4-gif-astral",
     "gameId": "bof4",
     "file": "games/bof4/docs/dragons/forms.md",
@@ -169355,7 +169716,8 @@
       "ニーナ",
       "Nina"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-steamuser-220-english"
   },
   {
     "id": "bof4-opening-dragon",
@@ -169414,7 +169776,8 @@
       "フォウル",
       "Fou-Lu"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-steamuser-235-english"
   },
   {
     "id": "bof4-opening-ryu-cray-scias",
@@ -169446,7 +169809,8 @@
       "サイアス",
       "Scias"
     ],
-    "language": "japanese"
+    "language": "japanese",
+    "scene": "bof4-steamuser-234-english"
   },
   {
     "id": "bof4-opening-nina",
@@ -169503,6 +169867,201 @@
       "Ursula"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-220-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "Ryu and Nina in the opening film",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/18085164936556030448/8B1ADC726ED38A68A7A3E778F8BE73B2B2B3D58B/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3711093762",
+    "width": 2560,
+    "height": 1440,
+    "alt": "The opening film on PC: Ryu shades his eyes and looks up, and Nina flies behind him with pink wings.",
+    "caption": "The opening film on PC: Ryu shades his eyes and looks up, and Nina flies behind him with pink wings.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Lycaon~ (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-220-english"
+  },
+  {
+    "id": "bof4-steamuser-235-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "Fou-Lu and the sword",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/10955265242825673969/ABA354F8381149D84A751FB3C93D87E4B4A5F1E6/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702750449",
+    "width": 3840,
+    "height": 2160,
+    "alt": "The opening film on PC, in red: Fou-Lu, with long white hair, stands beside a shining sword.",
+    "caption": "The opening film on PC, in red: Fou-Lu, with long white hair, stands beside a shining sword.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Zack Vermillion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Fou-Lu"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-235-english"
+  },
+  {
+    "id": "bof4-steamuser-234-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "Ryu, Cray and Scias",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/18411117469593249894/5F577EAF2C41B992CF0CA74F24C0C1BFB61CB698/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702750714",
+    "width": 3840,
+    "height": 2160,
+    "alt": "The opening film on PC, in red: Ryu holds his sword up. Cray stands at the right and Scias at the left.",
+    "caption": "The opening film on PC, in red: Ryu holds his sword up. Cray stands at the right and Scias at the left.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Zack Vermillion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Cray",
+      "Scias"
+    ],
+    "language": "english",
+    "scene": "bof4-steamuser-234-english"
+  },
+  {
+    "id": "bof4-steamuser-221-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "The eyes of Fou-Lu",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/10432640276615329052/4579C0EFDCEF15796792FAD62066F3DD160ABF1B/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3711093732",
+    "width": 2560,
+    "height": 1440,
+    "alt": "The opening film on PC: Fou-Lu smiles into the picture with yellow eyes.",
+    "caption": "The opening film on PC: Fou-Lu smiles into the picture with yellow eyes.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Lycaon~ (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Fou-Lu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-237-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "Ryu looks up",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/12318390154939293531/F43D9F4AF772D82CCB11DD7EE0B6144AE9E3531D/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702750074",
+    "width": 3840,
+    "height": 2160,
+    "alt": "The opening film on PC: the face of Ryu under a blue sky, looking up.",
+    "caption": "The opening film on PC: the face of Ryu under a blue sky, looking up.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Zack Vermillion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-233-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "The pale dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/17846497158019700004/3CFFC9F6C53104F0AAF152C36147BB40743BBCD1/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3702751110",
+    "width": 3840,
+    "height": 2160,
+    "alt": "The opening film on PC: a pale dragon with dark stripes on its limbs bends forward and spreads blue wings.",
+    "caption": "The opening film on PC: a pale dragon with dark stripes on its limbs bends forward and spreads blue wings.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Zack Vermillion (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "dragon"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-steamuser-263-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/story/journey.md",
+    "section": "42479",
+    "title": "The head of the dragon",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14214585081205211038/94331D6E2384F437ED2F79DA43FA3353D869593D/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3697516959",
+    "width": 1280,
+    "height": 800,
+    "alt": "The opening film on PC: the head of the pale dragon from the front, with its eyes in the shadow.",
+    "caption": "The opening film on PC: the head of the pale dragon from the front, with its eyes in the shadow.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); DankWestern (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "transformations"
+    ],
+    "subjects": [
+      "dragon"
+    ],
+    "language": "english"
   },
   {
     "id": "bof2-drink592-world-map",
@@ -177097,5 +177656,33 @@
       "キャンプ"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof4-steamuser-123-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/combat/skills.md",
+    "section": "41207",
+    "title": "Steal from Stoll",
+    "kind": "screenshot",
+    "imageUrl": "https://images.steamusercontent.com/ugc/14661553405441760314/433A77C9F8B4E7DA42DB5B640FA0719FE7AF34D5/",
+    "sourcePage": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778392504",
+    "width": 1280,
+    "height": 1024,
+    "alt": "Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.",
+    "caption": "Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.",
+    "version": "English text, Steam version of 2026",
+    "credit": "Capcom (game imagery); Vanacutt (Steam community screenshot).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "abilities",
+      "masters"
+    ],
+    "subjects": [
+      "Steal",
+      "Stoll"
+    ],
+    "language": "english"
   }
 ]

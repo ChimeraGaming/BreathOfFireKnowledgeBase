@@ -119,6 +119,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
 <!-- /illustration:bof4-journey-nina-gone -->
 
+<!-- illustration:bof4-steamuser-180-english -->
+![Nina, made small by the faeries, lies among the eggs in the nest of a bird high in a tree of Wychwood.](https://images.steamusercontent.com/ugc/15651679832951593247/328AB1E7D850D79D1CC5379C786236EA6549E0D3/)
+
+*Nina, made small by the faeries, lies among the eggs in the nest of a bird high in a tree of Wychwood.*
+
+English text, Steam version of 2026. Capcom (game imagery); Zack Vermillion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3726734664).
+<!-- /illustration:bof4-steamuser-180-english -->
+
 A bird carries her off to its nest. She gets away and is big again when she falls from the tree. For the bird see [Bosses](../bosses/index.md). [そるらっぴー, part 10](https://sol-rappy.blogspot.com/2016/06/4-10.html), [playthrough part 17](https://lparchive.org/Breath-of-Fire-IV/Update%2017/).
 
 ## [42465] オーム (the whelk)
@@ -400,6 +408,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2027/).
 <!-- /illustration:bof4-journey-volcano-path -->
+
+<!-- illustration:bof4-steamuser-195-english -->
+![Fou-Lu sits up in bed in the house of Mami in Sonne and tells her that a god named Fou-Lu once came to this earth.](https://images.steamusercontent.com/ugc/10976035588720597308/0E1886BB55E74653ABC1251A8B35EED8A20811BB/)
+
+*Fou-Lu sits up in bed in the house of Mami in Sonne and tells her that a god named Fou-Lu once came to this earth.*
+
+English text, Steam version of 2026. Capcom (game imagery); Lycaon~ (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3716300969).
+<!-- /illustration:bof4-steamuser-195-english -->
 
 She calls him ロン, which is Ryong in the English version. He goes to the volcano to see the god that the people fear, and after that they are afraid of him. [そるらっぴー, part 12](https://sol-rappy.blogspot.com/2016/06/4-12.html), [そるらっぴー, part 15](https://sol-rappy.blogspot.com/2016/06/4-15.html), [そるらっぴー, part 16](https://sol-rappy.blogspot.com/2016/06/4-16.html), [playthrough part 21](https://lparchive.org/Breath-of-Fire-IV/Update%2021/), [playthrough part 26](https://lparchive.org/Breath-of-Fire-IV/Update%2026/), [playthrough part 27](https://lparchive.org/Breath-of-Fire-IV/Update%2027/).
 

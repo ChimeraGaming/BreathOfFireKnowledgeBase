@@ -65,6 +65,62 @@ Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (BOFシ�
 Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (前作に活躍したかつての仲間達が再登場⁉ブレスオブファイアⅣうつろわざるもの攻略日記パート2). [Source](https://ameblo.jp/sfc-2020/entry-12810616342.html).
 <!-- /illustration:bof4-opening-ursula -->
 
+<!-- illustration:bof4-steamuser-220-english -->
+![The opening film on PC: Ryu shades his eyes and looks up, and Nina flies behind him with pink wings.](https://images.steamusercontent.com/ugc/18085164936556030448/8B1ADC726ED38A68A7A3E778F8BE73B2B2B3D58B/)
+
+*The opening film on PC: Ryu shades his eyes and looks up, and Nina flies behind him with pink wings.*
+
+English text, Steam version of 2026. Capcom (game imagery); Lycaon~ (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3711093762).
+<!-- /illustration:bof4-steamuser-220-english -->
+
+<!-- illustration:bof4-steamuser-235-english -->
+![The opening film on PC, in red: Fou-Lu, with long white hair, stands beside a shining sword.](https://images.steamusercontent.com/ugc/10955265242825673969/ABA354F8381149D84A751FB3C93D87E4B4A5F1E6/)
+
+*The opening film on PC, in red: Fou-Lu, with long white hair, stands beside a shining sword.*
+
+English text, Steam version of 2026. Capcom (game imagery); Zack Vermillion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3702750449).
+<!-- /illustration:bof4-steamuser-235-english -->
+
+<!-- illustration:bof4-steamuser-234-english -->
+![The opening film on PC, in red: Ryu holds his sword up. Cray stands at the right and Scias at the left.](https://images.steamusercontent.com/ugc/18411117469593249894/5F577EAF2C41B992CF0CA74F24C0C1BFB61CB698/)
+
+*The opening film on PC, in red: Ryu holds his sword up. Cray stands at the right and Scias at the left.*
+
+English text, Steam version of 2026. Capcom (game imagery); Zack Vermillion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3702750714).
+<!-- /illustration:bof4-steamuser-234-english -->
+
+<!-- illustration:bof4-steamuser-221-english -->
+![The opening film on PC: Fou-Lu smiles into the picture with yellow eyes.](https://images.steamusercontent.com/ugc/10432640276615329052/4579C0EFDCEF15796792FAD62066F3DD160ABF1B/)
+
+*The opening film on PC: Fou-Lu smiles into the picture with yellow eyes.*
+
+English text, Steam version of 2026. Capcom (game imagery); Lycaon~ (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3711093732).
+<!-- /illustration:bof4-steamuser-221-english -->
+
+<!-- illustration:bof4-steamuser-237-english -->
+![The opening film on PC: the face of Ryu under a blue sky, looking up.](https://images.steamusercontent.com/ugc/12318390154939293531/F43D9F4AF772D82CCB11DD7EE0B6144AE9E3531D/)
+
+*The opening film on PC: the face of Ryu under a blue sky, looking up.*
+
+English text, Steam version of 2026. Capcom (game imagery); Zack Vermillion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3702750074).
+<!-- /illustration:bof4-steamuser-237-english -->
+
+<!-- illustration:bof4-steamuser-233-english -->
+![The opening film on PC: a pale dragon with dark stripes on its limbs bends forward and spreads blue wings.](https://images.steamusercontent.com/ugc/17846497158019700004/3CFFC9F6C53104F0AAF152C36147BB40743BBCD1/)
+
+*The opening film on PC: a pale dragon with dark stripes on its limbs bends forward and spreads blue wings.*
+
+English text, Steam version of 2026. Capcom (game imagery); Zack Vermillion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3702751110).
+<!-- /illustration:bof4-steamuser-233-english -->
+
+<!-- illustration:bof4-steamuser-263-english -->
+![The opening film on PC: the head of the pale dragon from the front, with its eyes in the shadow.](https://images.steamusercontent.com/ugc/14214585081205211038/94331D6E2384F437ED2F79DA43FA3353D869593D/)
+
+*The opening film on PC: the head of the pale dragon from the front, with its eyes in the shadow.*
+
+English text, Steam version of 2026. Capcom (game imagery); DankWestern (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3697516959).
+<!-- /illustration:bof4-steamuser-263-english -->
+
 First a dragon crosses the blue sky, and リュウ and ニーナ (Nina) look up at it. Then everything turns red, and the party stands before フォウル (Fou-Lu).
 
 ## [42490] The sandflier
@@ -720,6 +776,14 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 8). [Source](https://sol-rappy.blogspot.com/2016/06/4-8.html).
 <!-- /illustration:bof4-journey-foulu-falls-japanese -->
+
+<!-- illustration:bof4-steamuser-222-english -->
+![Fou-Lu in the scene that plays when he changes form in battle.](https://images.steamusercontent.com/ugc/17517926841025283263/B5B1FC09CC7F6E079B3F456D3977D24E97715912/)
+
+*Fou-Lu in the scene that plays when he changes form in battle.*
+
+English text, Steam version of 2026. Capcom (game imagery); KsN (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3710440923).
+<!-- /illustration:bof4-steamuser-222-english -->
 
 After the fight ヨム (Yohm) threatens to go after リュウ (Ryu) instead. フォウル (Fou-Lu) changes into a dragon and flies off, and a second カフー (Khafu) brings him down in a forest. The English playthrough tells this in words, without pictures. [そるらっぴー, part 8](https://sol-rappy.blogspot.com/2016/06/4-8.html), [playthrough part 15](https://lparchive.org/Breath-of-Fire-IV/Update%2015/).
 

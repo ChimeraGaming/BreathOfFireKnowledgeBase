@@ -91,6 +91,14 @@ Most of these last only until the next action or for one turn.
 
 These give back HP and AP or bring more items.
 
+<!-- illustration:bof4-steamuser-123-english -->
+![Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.](https://images.steamusercontent.com/ugc/14661553405441760314/433A77C9F8B4E7DA42DB5B640FA0719FE7AF34D5/)
+
+*Stoll teaches Steal in his hideout. Cray, Ershin and Ryu stand before him.*
+
+English text, Steam version of 2026. Capcom (game imagery); Vanacutt (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3778392504).
+<!-- /illustration:bof4-steamuser-123-english -->
+
 | Japanese | English | AP | Element | Target | What it does | Learned from |
 | --- | --- | --- | --- | --- | --- | --- |
 | やすむ | Rest | 0 | holy | the user | Gives back a little HP and AP | めだまグミ (Eye Goo): cliff, Sandflier Valley, dam; ヤエン (Yaen): north of the forest of Chek, ラフト mountain |

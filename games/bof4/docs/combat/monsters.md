@@ -92,6 +92,22 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
 <!-- /illustration:bof4-monster-cadaver -->
 
+<!-- illustration:bof4-steamuser-163-english -->
+![Nina and Ryu fight a Cap on the cliff at the start. It is a small bird with a feathered hat.](https://images.steamusercontent.com/ugc/14596040004099936473/F5E4A454B5375DE500DFE013B2AE3F878C6415F9/)
+
+*Nina and Ryu fight a Cap on the cliff at the start. It is a small bird with a feathered hat.*
+
+English text, Steam version of 2026. Capcom (game imagery); koion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3756764053).
+<!-- /illustration:bof4-steamuser-163-english -->
+
+<!-- illustration:bof4-steamuser-147-english -->
+![Ryu in his changed form and Nina fight a Scorpion and a Mage Goo in the Sandflier Valley.](https://images.steamusercontent.com/ugc/12225354648113401450/C982176A8E8F23822BA9D01FDF182CFD4407036E/)
+
+*Ryu in his changed form and Nina fight a Scorpion and a Mage Goo in the Sandflier Valley.*
+
+English text, Steam version of 2026. Capcom (game imagery); Comunista (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3769110737).
+<!-- /illustration:bof4-steamuser-147-english -->
+
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [6](https://lparchive.org/Breath-of-Fire-IV/Update%2006/), [8](https://lparchive.org/Breath-of-Fire-IV/Update%2008/), [9](https://lparchive.org/Breath-of-Fire-IV/Update%2009/), [10](https://lparchive.org/Breath-of-Fire-IV/Update%2010/), [12](https://lparchive.org/Breath-of-Fire-IV/Update%2012/), [13](https://lparchive.org/Breath-of-Fire-IV/Update%2013/).
 
 | Japanese | English | Experience | Zenny | Weak to | Items | Skills and behavior | Place |
@@ -174,6 +190,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2019/).
 <!-- /illustration:bof4-monster-drake -->
+
+<!-- illustration:bof4-steamuser-151-english -->
+![A fight against two Armor in which Ryu has fallen. A spirit comes down over him in a beam of light, and Ershin, Cray and Nina are still up.](https://images.steamusercontent.com/ugc/14449492471543565331/A032D0319DD6F2DC6D14BDA70549881951472570/)
+
+*A fight against two Armor in which Ryu has fallen. A spirit comes down over him in a beam of light, and Ershin, Cray and Nina are still up.*
+
+English text, Steam version of 2026. Capcom (game imagery); guslayer (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3766097366).
+<!-- /illustration:bof4-steamuser-151-english -->
 
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [12](https://lparchive.org/Breath-of-Fire-IV/Update%2012/), [15](https://lparchive.org/Breath-of-Fire-IV/Update%2015/), [16](https://lparchive.org/Breath-of-Fire-IV/Update%2016/), [17](https://lparchive.org/Breath-of-Fire-IV/Update%2017/), [18](https://lparchive.org/Breath-of-Fire-IV/Update%2018/), [19](https://lparchive.org/Breath-of-Fire-IV/Update%2019/).
 
@@ -337,6 +361,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Japanese text, Steam version of 2026. Capcom (game imagery); houtarus (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3802081941).
 <!-- /illustration:bof4-steamuser-021-japanese -->
+
+<!-- illustration:bof4-steamuser-101-english -->
+![A Fiend, a pale body over the skull of a horned beast, fills the screen in front of Cray and Nina. Ryu and Scias are in the party too.](https://images.steamusercontent.com/ugc/17611034865481363989/B6B5F9EB7AEA7B7E985E45D1A2327168350F4520/)
+
+*A Fiend, a pale body over the skull of a horned beast, fills the screen in front of Cray and Nina. Ryu and Scias are in the party too.*
+
+English text, Steam version of 2026. Capcom (game imagery); koion (Steam community screenshot). [Source](https://steamcommunity.com/sharedfiles/filedetails/?id=3784430989).
+<!-- /illustration:bof4-steamuser-101-english -->
 
 Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Almar's Guides](https://almarsguides.com/retro/walkthroughs/ps1/games/breathoffireiv/misc/lists/enemies-1/), playthrough parts [35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [37](https://lparchive.org/Breath-of-Fire-IV/Update%2037/), [39](https://lparchive.org/Breath-of-Fire-IV/Update%2039/).
 
