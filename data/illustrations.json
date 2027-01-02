@@ -65484,29 +65484,108 @@
     "language": "none"
   },
   {
-    "id": "bof2-art-ifeleet",
+    "id": "bof2-art-sheet-ifeleet",
     "gameId": "bof2",
     "file": "games/bof2/docs/assets/artwork.md",
     "section": "21015",
-    "title": "イフリート (Ifeleet)",
+    "title": "Ifeleet and D.Crsdr",
     "kind": "official-artwork",
-    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/11-bof2-mob-ifreet.jpg",
-    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
-    "width": 520,
-    "height": 360,
-    "alt": "イフリート (Ifeleet), the rare enemy of the last tower, rises from the burning ground.",
-    "caption": "イフリート (Ifeleet), the rare enemy of the last tower, rises from the burning ground.",
-    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
-    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "imageUrl": "https://64.media.tumblr.com/7ff32cafa4432d27ae83bdaf0f565315/tumblr_py2krjPCKt1tu022ro1_r2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189217948984/enemies-from-breath-of-fire-ii-on-the-super",
+    "width": 1280,
+    "height": 1614,
+    "alt": "イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text calls Ifeleet a demon born from flames, and D.Crsdr a fanatic who gave body and soul to an evil god.",
+    "caption": "イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text calls Ifeleet a demon born from flames, and D.Crsdr a fanatic who gave body and soul to an evil god.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "topics": [
-      "enemies",
-      "bosses"
+      "enemies"
     ],
     "subjects": [
-      "Ifeleet"
+      "イフリート (Ifeleet)",
+      "ダーククルセイダ (D.Crsdr)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-art-sheet-golem",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "Bugbear and S.Golem",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/f0a9d60d635f17f995961c3494d8d1b7/tumblr_py2kr0HNMq1tu022ro1_r2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189215604341/enemies-from-breath-of-fire-ii-on-the-super",
+    "width": 1280,
+    "height": 1646,
+    "alt": "バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text calls Bugbear a bear that lives in the forest, and says an evil wizard made S.Golem but let it go because it was so stupid.",
+    "caption": "バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text calls Bugbear a bear that lives in the forest, and says an evil wizard made S.Golem but let it go because it was so stupid.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "バグベア (Bugbear)",
+      "ストンゴーレム (S.Golem)"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-art-sheet-slug",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "Three monsters",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/22b3b9b0af2f66fb14cae28b1509ba01/tumblr_py2kqld9Z31tu022ro1_r2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189213314622/enemies-from-breath-of-fire-ii-on-the-super",
+    "width": 1280,
+    "height": 1280,
+    "alt": "Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.",
+    "caption": "Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "monsters"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-sheet-onion",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21015",
+    "title": "Two monsters",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/cc8cbce9d9f7d410549bc8a5ed18c2d3/tumblr_py2kpytoUu1tu022ro1_r2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189211184426/enemies-from-breath-of-fire-ii-on-the-super",
+    "width": 1280,
+    "height": 830,
+    "alt": "Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.",
+    "caption": "Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies"
+    ],
+    "subjects": [
+      "monsters"
     ],
     "language": "none"
   },
@@ -65795,6 +65874,32 @@
       "Sten",
       "Jean",
       "Spar"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-logo-group",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21017",
+    "title": "The eight heroes under the logo",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/6d7268d1168804ff363d194b27079490/tumblr_py2kz9pL0g1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189294369590/additional-artwork-from-breath-of-fire-ii-on-the",
+    "width": 1280,
+    "height": 1403,
+    "alt": "Eight heroes under the Japanese logo. ステン (Sten) sits on ランド (Rand). In front stand タペタ (Jean), リンプー (Katt), リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).",
+    "caption": "Eight heroes under the Japanese logo. ステン (Sten) sits on ランド (Rand). In front stand タペタ (Jean), リンプー (Katt), リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "party"
     ],
     "language": "none"
   },
@@ -157111,6 +157216,32 @@
     "language": "english"
   },
   {
+    "id": "bof2-art-dragons-tear",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22308",
+    "title": "The page about the Dragon's Tear",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/e817fc683ceaf9aafb1b57bf842e74e0/tumblr_py2l08GZxr1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the",
+    "width": 1141,
+    "height": 1920,
+    "alt": "The ドラゴンズ・ティア (Dragon's Tear), a golden dragon around a green stone. The text calls it a keepsake of the mother of リュウ (Ryu) and a mirror of the heart. The table lists the nine colors.",
+    "caption": "The ドラゴンズ・ティア (Dragon's Tear), a golden dragon around a green stone. The text calls it a keepsake of the mother of リュウ (Ryu) and a mirror of the heart. The table lists the nine colors.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "ドラゴンズ・ティア (Dragon's Tear)"
+    ],
+    "language": "japanese"
+  },
+  {
     "id": "bof2-rpgfan-town-night-in-20985-english",
     "gameId": "bof2",
     "file": "games/bof2/docs/maps/index.md",
@@ -160698,17 +160829,17 @@
     "section": "21018",
     "title": "Katt breaks a rock",
     "kind": "official-artwork",
-    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Instruction-Manual-Illustration.png",
-    "sourcePage": "https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/",
-    "width": 198,
-    "height": 159,
+    "imageUrl": "https://64.media.tumblr.com/64af12f2c679e9674a835ad5d85c0095/tumblr_py2kxdxUh01tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189270470410/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 644,
+    "height": 547,
     "alt": "A small リンプー (Katt) breaks a rock with her staff, as she can on the map.",
     "caption": "A small リンプー (Katt) breaks a rock with her staff, as she can on the map.",
-    "version": "Drawing from the Japanese Super Famicom manual, named by Dragnier",
-    "credit": "Capcom (artwork); unknown artist; Dragnier (publication and host).",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
-    "verifiedOn": "2027-01-01",
+    "verifiedOn": "2027-01-02",
     "topics": [
       "characters"
     ],
@@ -160854,6 +160985,224 @@
       "Nina"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof2-art-small-statue",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "By a dragon statue",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/b4f29f7561ac63ebb9d2f4c28b76fccb/tumblr_py2kugLGOd1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189237772436/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 1280,
+    "height": 955,
+    "alt": "リュウ (Ryu) and ボッシュ (Bow) stand before the statue of a dragon in a village.",
+    "caption": "リュウ (Ryu) and ボッシュ (Bow) stand before the statue of a dragon in a village.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "settlements"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "ボッシュ (Bow)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-dragon",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Ryu and a dragon of fire",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/c83f2123909240177218dbaca52a8fcd/tumblr_py2ky1r7yC1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189275681158/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 769,
+    "height": 587,
+    "alt": "リュウ (Ryu) shouts, and a red dragon of fire rises around him.",
+    "caption": "リュウ (Ryu) shouts, and a red dragon of fire rises around him.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "transformations"
+    ],
+    "subjects": [
+      "リュウ (Ryu)",
+      "dragon"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-tree",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Spar and the tree",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/7954a77fa8c5f57834a38d12687356c4/tumblr_py2kybHSaN1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189278284051/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 796,
+    "height": 606,
+    "alt": "アスパー (Spar) swings a whip beside a glowing tree. Beaten monsters lie at its roots.",
+    "caption": "アスパー (Spar) swings a whip beside a glowing tree. Beaten monsters lie at its roots.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "アスパー (Spar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-hunt",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Bow hunts",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/54fc3c800fa68c05fab7c09f9d7295c3/tumblr_py2kx1KI041tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189257410248/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 788,
+    "height": 836,
+    "alt": "ボッシュ (Bow) hits a boar with his crossbow. A small picture of the game covers the corner.",
+    "caption": "ボッシュ (Bow) hits a boar with his crossbow. A small picture of the game covers the corner.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "abilities"
+    ],
+    "subjects": [
+      "ボッシュ (Bow)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-fish",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Ryu fishes",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/76c2bacc6688afd0a1f1f974eb0d7852/tumblr_py2kwoHmlp1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189254903404/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 717,
+    "height": 770,
+    "alt": "リュウ (Ryu) sits on a rock by the sea and pulls a fish out of the water.",
+    "caption": "リュウ (Ryu) sits on a rock by the sea and pulls a fish out of the water.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "fishing"
+    ],
+    "subjects": [
+      "リュウ (Ryu)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-shop",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "In the weapon shop",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/13d36279a06bd508d4b1b35ed45ff407/tumblr_py2kw4CvxX1tu022ro1_r2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189252570933/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 758,
+    "height": 948,
+    "alt": "タペタ (Jean) tries a sword in a shop for weapons and armor. リンプー (Katt) looks at the goods, and ボッシュ (Bow) turns to the wall.",
+    "caption": "タペタ (Jean) tries a sword in a shop for weapons and armor. リンプー (Katt) looks at the goods, and ボッシュ (Bow) turns to the wall.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "shops"
+    ],
+    "subjects": [
+      "タペタ (Jean)",
+      "リンプー (Katt)",
+      "ボッシュ (Bow)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-camp",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "The camp",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/e8ba393fdc66eae14fce819d5491106e/tumblr_py2kv5VzTu1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189250157491/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 896,
+    "height": 736,
+    "alt": "ステン (Sten), リュウ (Ryu) and ランド (Rand) sit around a campfire in the forest.",
+    "caption": "ステン (Sten), リュウ (Ryu) and ランド (Rand) sit around a campfire in the forest.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ステン (Sten)",
+      "リュウ (Ryu)",
+      "ランド (Rand)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-small-fight",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21018",
+    "title": "Sten in a fight",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/526289d766b9e0b80ff22435b5670198/tumblr_py2kv5VzTu1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189250157491/chibi-artwork-from-breath-of-fire-ii-on-the",
+    "width": 1280,
+    "height": 654,
+    "alt": "A zombie kicks ステン (Sten) while リンプー (Katt) and アスパー (Spar) watch. The text explains the settings for message speed, sound and music.",
+    "caption": "A zombie kicks ステン (Sten) while リンプー (Katt) and アスパー (Spar) watch. The text explains the settings for message speed, sound and music.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "menus"
+    ],
+    "subjects": [
+      "ステン (Sten)",
+      "リンプー (Katt)",
+      "アスパー (Spar)"
+    ],
+    "language": "japanese"
   },
   {
     "id": "bof1-diff-gba-portraits-english",
@@ -162938,6 +163287,89 @@
     ],
     "subjects": [
       "A leaf"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-drawn-map",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21019",
+    "title": "The drawn map of the world",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/101cb5eafc306f34b2602ea601493b95/tumblr_py2kteSbdP1tu022ro1_1280.jpg",
+    "sourcePage": "https://videogameartarchive.com/post/189232977526/the-map-from-breath-of-fire-ii-on-the-super",
+    "width": 1280,
+    "height": 1153,
+    "alt": "The drawn world map of the Japanese version. The text says that you travel this wide world with your companions, and that many people wait to meet you.",
+    "caption": "The drawn world map of the Japanese version. The text says that you travel this wide world with your companions, and that many people wait to meet you.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps"
+    ],
+    "subjects": [
+      "world map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-art-story-page",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21028",
+    "title": "The story page",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/13061c5e3717d32bf2356f67bf62ae9f/tumblr_py2l08GZxr1tu022ro2_1280.jpg",
+    "sourcePage": "https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the",
+    "width": 1280,
+    "height": 1080,
+    "alt": "Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).",
+    "caption": "Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story"
+    ],
+    "subjects": [
+      "dragon",
+      "children"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-art-items",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/assets/artwork.md",
+    "section": "21029",
+    "title": "Four items",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/391fcbc3c1e1e1ca06e5f493b52d87a9/tumblr_py2kseMhSf1tu022ro1_r2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/189230819915/items-from-breath-of-fire-ii-on-the-super",
+    "width": 1280,
+    "height": 1041,
+    "alt": "A gold ring with two dark stones, a blue pendant with a small whale, a red and silver sword with dragon heads, and a dark dagger with horns.",
+    "caption": "A gold ring with two dark stones, a blue pendant with a small whale, a red and silver sword with dragon heads, and a dark dagger with horns.",
+    "version": "Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items",
+      "equipment"
+    ],
+    "subjects": [
+      "ring",
+      "pendant",
+      "sword",
+      "dagger"
     ],
     "language": "none"
   }

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.184 - 2027-01-02
+
+- Breath of Fire II: 17 official Japanese pictures, among them the drawn world map, the page about the Dragon's Tear, named monsters, items and small drawings of the heroes.
+
 ## 0.3.183 - 2027-01-02
 
 - Breath of Fire I: three painted places, the drawn world map with its names, and 42 drawings of weapons, armor and items on a page of their own.

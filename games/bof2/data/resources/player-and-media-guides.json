@@ -3150,5 +3150,35 @@
     "evidence": [
       "https://asobigokoro.work/breath-of-fire-ii-1994/"
     ]
+  },
+  {
+    "id": "bof2-video-game-art-archive",
+    "name": "Video Game Art Archive: Breath of Fire II",
+    "author": "Video Game Art Archive",
+    "originalUrl": "https://videogameartarchive.com/tagged/breath+of+fire+ii",
+    "canonicalUrl": "https://videogameartarchive.com/tagged/breath+of+fire+ii",
+    "category": "Community reference",
+    "versions": [
+      "Japanese Super Famicom version"
+    ],
+    "platforms": [
+      "SNES"
+    ],
+    "description": "29 posts with official Japanese artwork: heroes, enemies, items, the drawn world map, pages about the story and the Dragon's Tear, small drawings and the covers.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The artwork belongs to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://videogameartarchive.com/tagged/breath+of+fire+ii",
+    "limitations": [
+      "All pictures of these posts were opened. Most posts do not say where the pictures were printed, and the items are not named."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://videogameartarchive.com/tagged/breath+of+fire+ii"
+    ]
   }
 ]

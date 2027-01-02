@@ -2,7 +2,7 @@
 
 Drawings of the heroes, villains, dragons, shamans and monsters of Breath of Fire II, and the new pictures of the Game Boy Advance version. They were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The last pictures are story spoilers.
 
-Contents: [heroes](#21011), [other characters](#21012), [dragons](#21013), [shamans and joined forms](#21014), [monsters and bosses](#21015), [Game Boy Advance version](#21016), [larger pictures](#21017), [a sketch and drawings from the manual](#21018).
+Contents: [heroes](#21011), [other characters](#21012), [dragons](#21013), [shamans and joined forms](#21014), [monsters and bosses](#21015), [Game Boy Advance version](#21016), [larger pictures](#21017), [a sketch and drawings from the manual](#21018), [the drawn world map](#21019), [the story page](#21028), [items](#21029).
 
 ## [21011] The heroes
 
@@ -260,7 +260,7 @@ The commands have the names of the fan translation. The form is lost when the he
 
 ## [21015] Monsters and bosses
 
-Five bosses, one rare enemy and a sheet of ordinary monsters were drawn in color.
+Bosses and ordinary monsters were drawn in color. Two of the sheets give names and a short text in Japanese.
 
 <!-- illustration:bof2-art-monsters -->
 ![Eight ordinary monsters. The source does not name them.](https://lparchive.org/Breath-of-Fire-II/Update%2049/6-bof2-monster1.jpg)
@@ -310,13 +310,37 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2080/).
 <!-- /illustration:bof2-art-uparupa -->
 
-<!-- illustration:bof2-art-ifeleet -->
-![イフリート (Ifeleet), the rare enemy of the last tower, rises from the burning ground.](https://lparchive.org/Breath-of-Fire-II/Update%2097/11-bof2-mob-ifreet.jpg)
+<!-- illustration:bof2-art-sheet-ifeleet -->
+![イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text calls Ifeleet a demon born from flames, and D.Crsdr a fanatic who gave body and soul to an evil god.](https://64.media.tumblr.com/7ff32cafa4432d27ae83bdaf0f565315/tumblr_py2krjPCKt1tu022ro1_r2_1280.png)
 
-*イフリート (Ifeleet), the rare enemy of the last tower, rises from the burning ground.*
+*イフリート (Ifeleet) above, ダーククルセイダ (D.Crsdr) below. The text calls Ifeleet a demon born from flames, and D.Crsdr a fanatic who gave body and soul to an evil god.*
 
-Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2097/).
-<!-- /illustration:bof2-art-ifeleet -->
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189217948984/enemies-from-breath-of-fire-ii-on-the-super).
+<!-- /illustration:bof2-art-sheet-ifeleet -->
+
+<!-- illustration:bof2-art-sheet-golem -->
+![バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text calls Bugbear a bear that lives in the forest, and says an evil wizard made S.Golem but let it go because it was so stupid.](https://64.media.tumblr.com/f0a9d60d635f17f995961c3494d8d1b7/tumblr_py2kr0HNMq1tu022ro1_r2_1280.png)
+
+*バグベア (Bugbear) above, ストンゴーレム (S.Golem) below. The text calls Bugbear a bear that lives in the forest, and says an evil wizard made S.Golem but let it go because it was so stupid.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189215604341/enemies-from-breath-of-fire-ii-on-the-super).
+<!-- /illustration:bof2-art-sheet-golem -->
+
+<!-- illustration:bof2-art-sheet-slug -->
+![Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.](https://64.media.tumblr.com/22b3b9b0af2f66fb14cae28b1509ba01/tumblr_py2kqld9Z31tu022ro1_r2_1280.png)
+
+*Three monsters: a slug with four eyes in a royal cloak, a small guard with a spear, and a wrapped spirit with a wizard hat. The source does not name them.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189213314622/enemies-from-breath-of-fire-ii-on-the-super).
+<!-- /illustration:bof2-art-sheet-slug -->
+
+<!-- illustration:bof2-art-sheet-onion -->
+![Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.](https://64.media.tumblr.com/cc8cbce9d9f7d410549bc8a5ed18c2d3/tumblr_py2kpytoUu1tu022ro1_r2_1280.png)
+
+*Two monsters: a green one with large ears, and a round plant with red shoes. The source does not name them.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189211184426/enemies-from-breath-of-fire-ii-on-the-super).
+<!-- /illustration:bof2-art-sheet-onion -->
 
 Screenshots of the fights are on [Bosses](../playing/bosses.md). [playthrough part 49](https://lparchive.org/Breath-of-Fire-II/Update%2049/), [playthrough part 80](https://lparchive.org/Breath-of-Fire-II/Update%2080/), [playthrough part 97](https://lparchive.org/Breath-of-Fire-II/Update%2097/).
 
@@ -400,7 +424,7 @@ The full pictures appear in the story, two of them at the end. Which one the pla
 
 ## [21017] Larger pictures
 
-Two pictures show the heroes together.
+Three pictures show the heroes together. The one with ニーナ (Nina), リンプー (Katt), リュウ (Ryu) and ランド (Rand) is also on the cover of the [Japanese manual](https://videogameartarchive.com/tagged/breath+of+fire+ii).
 
 <!-- illustration:bof2-art-four -->
 ![ニーナ (Nina), リンプー (Katt), リュウ (Ryu) and the large ランド (Rand) among beaten monsters.](https://lparchive.org/Breath-of-Fire-II/Update%2049/3-bof2-misc01.jpg)
@@ -418,12 +442,20 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2049/).
 <!-- /illustration:bof2-art-cover -->
 
+<!-- illustration:bof2-art-logo-group -->
+![Eight heroes under the Japanese logo. ステン (Sten) sits on ランド (Rand). In front stand タペタ (Jean), リンプー (Katt), リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).](https://64.media.tumblr.com/6d7268d1168804ff363d194b27079490/tumblr_py2kz9pL0g1tu022ro1_1280.png)
+
+*Eight heroes under the Japanese logo. ステン (Sten) sits on ランド (Rand). In front stand タペタ (Jean), リンプー (Katt), リュウ (Ryu), ニーナ (Nina), ボッシュ (Bow) and アスパー (Spar).*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189294369590/additional-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-logo-group -->
+
 Covers and release dates are on [Game versions](../releases/index.md). [playthrough part 49](https://lparchive.org/Breath-of-Fire-II/Update%2049/).
 
 
 ## [21018] A sketch and drawings from the manual
 
-Dragnier has an official sketch of [リンプー (Katt)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/) and drawings from the Japanese manual.
+Dragnier has an official sketch of [リンプー (Katt)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/) and drawings from the Japanese manual. More small drawings in the same style are on the [Video Game Art Archive](https://videogameartarchive.com/tagged/breath+of+fire+ii).
 
 <!-- illustration:bof2-art-katt-sketch -->
 ![A pencil sketch of リンプー (Katt) with her staff across her shoulders. It has the pose of the finished drawing.](https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Rinpoo-Character-Sketch.png)
@@ -434,11 +466,11 @@ Official sketch on Dragnier; the page does not say where it was first printed. C
 <!-- /illustration:bof2-art-katt-sketch -->
 
 <!-- illustration:bof2-art-katt-manual -->
-![A small リンプー (Katt) breaks a rock with her staff, as she can on the map.](https://www.dragnier.net/wp-content/uploads/2026/04/Breath-of-Fire-II-Shimei-no-Ko-SFC-Katt-Instruction-Manual-Illustration.png)
+![A small リンプー (Katt) breaks a rock with her staff, as she can on the map.](https://64.media.tumblr.com/64af12f2c679e9674a835ad5d85c0095/tumblr_py2kxdxUh01tu022ro1_1280.png)
 
 *A small リンプー (Katt) breaks a rock with her staff, as she can on the map.*
 
-Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwork); unknown artist; Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/katt/).
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189270470410/chibi-artwork-from-breath-of-fire-ii-on-the).
 <!-- /illustration:bof2-art-katt-manual -->
 
 <!-- illustration:bof2-art-nina-manual -->
@@ -457,10 +489,112 @@ Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwo
 Drawing from the Japanese Super Famicom manual, named by Dragnier. Capcom (artwork); unknown artist; Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/).
 <!-- /illustration:bof2-art-nina-small -->
 
+<!-- illustration:bof2-art-small-statue -->
+![リュウ (Ryu) and ボッシュ (Bow) stand before the statue of a dragon in a village.](https://64.media.tumblr.com/b4f29f7561ac63ebb9d2f4c28b76fccb/tumblr_py2kugLGOd1tu022ro1_1280.png)
+
+*リュウ (Ryu) and ボッシュ (Bow) stand before the statue of a dragon in a village.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189237772436/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-statue -->
+
+<!-- illustration:bof2-art-small-dragon -->
+![リュウ (Ryu) shouts, and a red dragon of fire rises around him.](https://64.media.tumblr.com/c83f2123909240177218dbaca52a8fcd/tumblr_py2ky1r7yC1tu022ro1_1280.png)
+
+*リュウ (Ryu) shouts, and a red dragon of fire rises around him.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189275681158/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-dragon -->
+
+<!-- illustration:bof2-art-small-tree -->
+![アスパー (Spar) swings a whip beside a glowing tree. Beaten monsters lie at its roots.](https://64.media.tumblr.com/7954a77fa8c5f57834a38d12687356c4/tumblr_py2kybHSaN1tu022ro1_1280.png)
+
+*アスパー (Spar) swings a whip beside a glowing tree. Beaten monsters lie at its roots.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189278284051/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-tree -->
+
+<!-- illustration:bof2-art-small-hunt -->
+![ボッシュ (Bow) hits a boar with his crossbow. A small picture of the game covers the corner.](https://64.media.tumblr.com/54fc3c800fa68c05fab7c09f9d7295c3/tumblr_py2kx1KI041tu022ro1_1280.png)
+
+*ボッシュ (Bow) hits a boar with his crossbow. A small picture of the game covers the corner.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189257410248/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-hunt -->
+
+<!-- illustration:bof2-art-small-fish -->
+![リュウ (Ryu) sits on a rock by the sea and pulls a fish out of the water.](https://64.media.tumblr.com/76c2bacc6688afd0a1f1f974eb0d7852/tumblr_py2kwoHmlp1tu022ro1_1280.png)
+
+*リュウ (Ryu) sits on a rock by the sea and pulls a fish out of the water.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189254903404/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-fish -->
+
+<!-- illustration:bof2-art-small-shop -->
+![タペタ (Jean) tries a sword in a shop for weapons and armor. リンプー (Katt) looks at the goods, and ボッシュ (Bow) turns to the wall.](https://64.media.tumblr.com/13d36279a06bd508d4b1b35ed45ff407/tumblr_py2kw4CvxX1tu022ro1_r2_1280.png)
+
+*タペタ (Jean) tries a sword in a shop for weapons and armor. リンプー (Katt) looks at the goods, and ボッシュ (Bow) turns to the wall.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189252570933/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-shop -->
+
+<!-- illustration:bof2-art-small-camp -->
+![ステン (Sten), リュウ (Ryu) and ランド (Rand) sit around a campfire in the forest.](https://64.media.tumblr.com/e8ba393fdc66eae14fce819d5491106e/tumblr_py2kv5VzTu1tu022ro2_1280.png)
+
+*ステン (Sten), リュウ (Ryu) and ランド (Rand) sit around a campfire in the forest.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189250157491/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-camp -->
+
+<!-- illustration:bof2-art-small-fight -->
+![A zombie kicks ステン (Sten) while リンプー (Katt) and アスパー (Spar) watch. The text explains the settings for message speed, sound and music.](https://64.media.tumblr.com/526289d766b9e0b80ff22435b5670198/tumblr_py2kv5VzTu1tu022ro1_1280.png)
+
+*A zombie kicks ステン (Sten) while リンプー (Katt) and アスパー (Spar) watch. The text explains the settings for message speed, sound and music.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189250157491/chibi-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-small-fight -->
+
 - リンプー (Katt) goes back in part to a girl in the manga ウルフガイ (WolfGuy) of 1970. The girl is called フースー and can turn into a tiger.
 - Katt learns three strong spells early but has too little AP for them. The writer Makoto Ikehara explained that Katt admires wisdom and wants to be like ニーナ (Nina).
 - The credits call her Rinpoo Chuan. The second word is a playful form of ちゃん.
 - This [ニーナ (Nina)](https://www.dragnier.net/breath-of-fire-ii/breath-of-fire-ii-characters/nina-breath-of-fire-ii/) is the first one that Tatsuya Yoshikawa designed from the start. Only the belt buckle, the boots and the sleeves changed much on the way.
 - Her wings are called black but are drawn purple.
+
+## [21019] The drawn world map
+
+This map was painted for the Japanese version. It has no place names. More about maps is on [Maps and World Data](../maps/index.md).
+
+<!-- illustration:bof2-art-drawn-map -->
+![The drawn world map of the Japanese version. The text says that you travel this wide world with your companions, and that many people wait to meet you.](https://64.media.tumblr.com/101cb5eafc306f34b2602ea601493b95/tumblr_py2kteSbdP1tu022ro1_1280.jpg)
+
+*The drawn world map of the Japanese version. The text says that you travel this wide world with your companions, and that many people wait to meet you.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189232977526/the-map-from-breath-of-fire-ii-on-the-super).
+<!-- /illustration:bof2-art-drawn-map -->
+
+## [21028] The story page
+
+The text is titled ストーリー. It says that 500 years have passed since the eight heroes, and that their story has become a legend. The boy リュウ (Ryu) lives with his father and his little sister in the remote village ゲイト.
+
+<!-- illustration:bof2-art-story-page -->
+![Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).](https://64.media.tumblr.com/13061c5e3717d32bf2356f67bf62ae9f/tumblr_py2l08GZxr1tu022ro2_1280.jpg)
+
+*Two small children stand before a huge dragon that lies at a gate in the rock. The text tells the story up to the boy リュウ (Ryu) in ゲイト村 (Gate).*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-story-page -->
+
+The page about the ドラゴンズ・ティア (Dragon's Tear) is shown with [its colors](../playing/index.md#22308).
+
+## [21029] Items
+
+The source does not name these four things.
+
+<!-- illustration:bof2-art-items -->
+![A gold ring with two dark stones, a blue pendant with a small whale, a red and silver sword with dragon heads, and a dark dagger with horns.](https://64.media.tumblr.com/391fcbc3c1e1e1ca06e5f493b52d87a9/tumblr_py2kseMhSf1tu022ro1_r2_1280.png)
+
+*A gold ring with two dark stones, a blue pendant with a small whale, a red and silver sword with dragon heads, and a dark dagger with horns.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189230819915/items-from-breath-of-fire-ii-on-the-super).
+<!-- /illustration:bof2-art-items -->
 
 [Graphics and assets](index.md) | [Bosses](../playing/bosses.md) | [Shaman Union Calculations](../combat/shaman-union.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

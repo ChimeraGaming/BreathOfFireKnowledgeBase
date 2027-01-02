@@ -280,6 +280,14 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2079/).
 <!-- /illustration:bof2-journey-stickwithtiga-in-22308-english -->
 
+<!-- illustration:bof2-art-dragons-tear -->
+![The ドラゴンズ・ティア (Dragon's Tear), a golden dragon around a green stone. The text calls it a keepsake of the mother of リュウ (Ryu) and a mirror of the heart. The table lists the nine colors.](https://64.media.tumblr.com/e817fc683ceaf9aafb1b57bf842e74e0/tumblr_py2l08GZxr1tu022ro1_1280.png)
+
+*The ドラゴンズ・ティア (Dragon's Tear), a golden dragon around a green stone. The text calls it a keepsake of the mother of リュウ (Ryu) and a mirror of the heart. The table lists the nine colors.*
+
+Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189296773515/additional-artwork-from-breath-of-fire-ii-on-the).
+<!-- /illustration:bof2-art-dragons-tear -->
+
 | Color | Feeling | What the guide says |
 | --- | --- | --- |
 | 黒 (black) | 殺意 (intent to kill) | Hates the hero deeply. |
