@@ -5292,5 +5292,37 @@
     "evidence": [
       "https://game.daihouko.com/bof/4/bof4.koroni-.htm"
     ]
+  },
+  {
+    "id": "bof4-aaaar-boss-only",
+    "name": "ブレスオブファイア４ 各ボス攻略",
+    "author": "aaaaR (ｆ (日々の事)＝雑記)",
+    "originalUrl": "https://aaaar.hatenadiary.org/entry/20080721/p1",
+    "canonicalUrl": "https://aaaar.hatenadiary.org/entry/20080721/p1",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Not stated"
+    ],
+    "description": "Advice from July 2008 for beating only the bosses without healing: the strong points of each hero, a plan for every boss, and what the last two bosses do in each turn. Neighboring entries cover masters, equipment and a game with ニーナ (Nina) alone.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://aaaar.hatenadiary.org/entry/20080721/p1",
+    "limitations": [
+      "In Japanese.",
+      "The entry with the exact rules is gone.",
+      "The console is not stated."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://aaaar.hatenadiary.org/entry/20080721/p1"
+    ]
   }
 ]

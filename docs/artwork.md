@@ -6710,6 +6710,15 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire II: ランド (Rand) is ready for anything | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248) |
 | Breath of Fire II: 巨大カエルが変身 | Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated | Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/120/1120904/) |
 | Breath of Fire II: Katt and the frog | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2023/) |
+| Breath of Fire IV: イメカフ | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9). [Source](https://sol-rappy.blogspot.com/2016/06/4-9.html) |
+| Breath of Fire IV: After the fight with Ymechaf | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2015/) |
+| Breath of Fire IV: ムンマ | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11). [Source](https://sol-rappy.blogspot.com/2016/06/4-11.html) |
+| Breath of Fire IV: Fantam | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2020/) |
+| Breath of Fire IV: アーター | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24). [Source](https://sol-rappy.blogspot.com/2016/06/4-24.html) |
+| Breath of Fire IV: A-Tur | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2048/) |
+| Breath of Fire IV: タイラント | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html) |
+| Breath of Fire IV: Tyrant | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2052/) |
+| Breath of Fire IV: スピリチュアル | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26). [Source](https://sol-rappy.blogspot.com/2016/06/4-26.html) |
 <!-- illustrations:end -->
 
 ## Record details

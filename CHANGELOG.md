@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.267 - 2027-01-02
+
+- Added a page with a plan for every boss at a low level to Breath of Fire IV, with what the last two bosses do in each turn.
+
 ## 0.3.266 - 2027-01-02
 
 - Added a page with what the heroes say in TownShip after each event to Breath of Fire II, and named リンプー (Katt) in a caption that did not say who speaks.

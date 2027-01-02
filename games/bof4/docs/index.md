@@ -90,6 +90,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | What every town sells and for how much | [Shops](items/shops.md) |
 | Ordinary monsters with experience, zenny, weak points, items and skills | [Monsters](combat/monsters.md) |
 | Bosses in story order, with places and pictures | [Bosses](bosses/index.md) |
+| A plan for every boss at a low level, with what the last bosses do in each turn | [Beating only the bosses](bosses/bosses-only.md) |
 | Story scenes chosen by Capcom | [Story scenes](story/index.md) |
 | The crater, Fou-Lu, Sarai, the dam, Synesta, Marlok and Astana | [The journey, part 1](story/journey.md) |
 | Scias, the faeries, Tarhn, Momo, Chek, Deis, Mami and the end of Rasso | [The journey, part 2](story/journey-2.md) |

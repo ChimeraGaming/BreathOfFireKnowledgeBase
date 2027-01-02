@@ -193241,5 +193241,287 @@
     ],
     "language": "english",
     "scene": "bof2-memory-frog-kiss-in-22357-english"
+  },
+  {
+    "id": "bof4-solrappy-boss-ymechaf-in-41313-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41313",
+    "title": "イメカフ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKEzN-KkxRrC4ZYa8M_ioCeBdQn-whJXnufbH2BVVVSCo00wjDYil1Q8jWaoW9WjFm5CKIjSP2DQ5GpuW6jvSYQEJNoBcBHt4BgaZmGsr3fSSDLOH_l9zZ7sNZ8WKuuangRo1982QRLFQg/s800/BoF4-046.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-9.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).",
+    "caption": "ラッソ (Rasso) calls イメカフ (Ymechaf) against リュウ (Ryu), ニーナ (Nina) and クレイ (Cray) at the top of 大帝橋 (the Causeway).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "イメカフ",
+      "ラッソ",
+      "リュウ",
+      "ニーナ",
+      "クレイ",
+      "大帝橋"
+    ],
+    "language": "japanese",
+    "scene": "bof4-solrappy-boss-ymechaf-in-41313-english"
+  },
+  {
+    "id": "bof4-solrappy-boss-ymechaf-in-41313-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41313",
+    "title": "After the fight with Ymechaf",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/72-Breath_of_Fire_IV_00830.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2015/",
+    "width": 640,
+    "height": 480,
+    "alt": "Rasso cannot believe that Ymechaf has lost to Ryu, Nina and Cray at the top of the Causeway.",
+    "caption": "Rasso cannot believe that Ymechaf has lost to Ryu, Nina and Cray at the top of the Causeway.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies"
+    ],
+    "subjects": [
+      "Ymechaf",
+      "Rasso",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Causeway"
+    ],
+    "language": "english",
+    "scene": "bof4-solrappy-boss-ymechaf-in-41313-english"
+  },
+  {
+    "id": "bof4-solrappy-boss-fantam-in-41313-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41313",
+    "title": "ムンマ",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG2eZoSPwgiN7MObMJK-GUEkB4la_5aK1NOWLEUCtK0wIRxoEBltWqCGX9Oa_3n4fvPUV2k18ZGpeXgad39r6WgipYN6LmJ9Joc4Ofd4YRKxJxrBGpEOBNShjZcD8K-gPUqstUAfo-MYUh/s800/BoF4-063.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-11.html",
+    "width": 800,
+    "height": 600,
+    "alt": "ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.",
+    "caption": "ムンマ (Fantam) politely offers マスター (Ershin), ニーナ (Nina) and リュウ (Ryu) a fight in the world of dreams.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 11).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "ムンマ",
+      "マスター",
+      "ニーナ",
+      "リュウ",
+      "夢の世界"
+    ],
+    "language": "japanese",
+    "scene": "bof4-solrappy-boss-fantam-in-41313-english"
+  },
+  {
+    "id": "bof4-solrappy-boss-fantam-in-41313-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41313",
+    "title": "Fantam",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/32-Breath_of_Fire_IV_01075.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2020/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fantam drops into the clearing in the Land of Dreams after its sons are beaten.",
+    "caption": "Fantam drops into the clearing in the Land of Dreams after its sons are beaten.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Fantam",
+      "Land of Dreams",
+      "ムンマ"
+    ],
+    "language": "english",
+    "scene": "bof4-solrappy-boss-fantam-in-41313-english"
+  },
+  {
+    "id": "bof4-solrappy-boss-a-tur-in-41314-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41314",
+    "title": "アーター",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOuqK0Ln3-jE-Id33LGvHRyCGrxFxJigYJOKUgEGejfzEOeETTnQ5slG2nuWgeNAGbSd38evPKTaXsQ6Ap9D6qrnINpqpLtPzEbTqOQKot2ak2LXHJMg9dHPhDjCRHx1YyYVa0QY0DpS1C/s800/BoF4-135.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-24.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of アーター (A-Tur) in 帝都 (Chedo). It calls it a divine beast that serves フォウル (Fou-Lu).",
+    "caption": "The data of アーター (A-Tur) in 帝都 (Chedo). It calls it a divine beast that serves フォウル (Fou-Lu).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 24).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "アーター",
+      "帝都",
+      "フォウル"
+    ],
+    "language": "japanese",
+    "scene": "bof4-solrappy-boss-a-tur-in-41314-english"
+  },
+  {
+    "id": "bof4-solrappy-boss-a-tur-in-41314-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41314",
+    "title": "A-Tur",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/45-Breath_of_Fire_IV_02579.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2048/",
+    "width": 640,
+    "height": 480,
+    "alt": "A-Tur stands on the stairs before Ryu, Ursula and Ershin in the ruins of Chedo.",
+    "caption": "A-Tur stands on the stairs before Ryu, Ursula and Ershin in the ruins of Chedo.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "A-Tur",
+      "Chedo",
+      "Ryu",
+      "Ursula",
+      "Ershin",
+      "アーター"
+    ],
+    "language": "english",
+    "scene": "bof4-solrappy-boss-a-tur-in-41314-english"
+  },
+  {
+    "id": "bof4-sfc-boss-tyrant-in-41315-japanese",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41315",
+    "title": "タイラント",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm3_8yJEm-8UJDk4Ahh9ujV8KkUBuWulydEjAAKafdjBFtXcxsPF2MFOTXUDy-rXMNEp293sgC99pSmymWeK8LCDVKxXj7cDGe_E2ly_zNF5OxE0dzZGTuE5cLZeJu3gVYz4-pDoghoOAj/s800/BoF4-149.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-26.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "caption": "The data of タイラント (Tyrant). It changes its element each turn, from 風 (wind) to 水 (water) to 土 (earth).",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "タイラント"
+    ],
+    "language": "japanese",
+    "scene": "bof4-sfc-boss-tyrant-in-41315-english"
+  },
+  {
+    "id": "bof4-sfc-boss-tyrant-in-41315-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41315",
+    "title": "Tyrant",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/28-Breath_of_Fire_IV_02789.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-IV/Update%2052/",
+    "width": 640,
+    "height": 480,
+    "alt": "Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.",
+    "caption": "Fou-Lu calls Tyrant behind the gate past the throne room of the castle, in front of Ryu and his party.",
+    "version": "English screenshot from a playthrough; region and revision not stated",
+    "credit": "Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "Tyrant",
+      "Fou-Lu",
+      "Ryu",
+      "Nina",
+      "Cray",
+      "Ershin",
+      "Ursula",
+      "Scias",
+      "タイラント"
+    ],
+    "language": "english",
+    "scene": "bof4-sfc-boss-tyrant-in-41315-english"
+  },
+  {
+    "id": "bof4-sfc-boss-astral-in-41316",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/bosses/bosses-only.md",
+    "section": "41316",
+    "title": "スピリチュアル",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5QimZ0aY0Ya0gWR2MOIi_zLY_lsbMSOdXxo8LoFzXZ1et6xLnjgSXbw1rdF_pRaScnVUDXDL-x-to1oF2-Q0XuBJI2IBepwCdTrS-PXvo_Dl7LnMQoLeleETPPcqRYE5oIq25gVAlzLiv/s800/BoF4-150.jpg",
+    "sourcePage": "https://sol-rappy.blogspot.com/2016/06/4-26.html",
+    "width": 800,
+    "height": 600,
+    "alt": "The data of スピリチュアル (Astral), the last boss. The game gives no hint about it.",
+    "caption": "The data of スピリチュアル (Astral), the last boss. The game gives no hint about it.",
+    "version": "Japanese version; release not stated",
+    "credit": "Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 26).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "story"
+    ],
+    "subjects": [
+      "スピリチュアル"
+    ],
+    "language": "japanese"
   }
 ]

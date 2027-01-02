@@ -571,6 +571,8 @@ If マスター falls in the first turn, bring マスター back and begin again
 
 Sources: [chapter 1](https://game.daihouko.com/bof/4/bof4.kouryaku1.htm), [chapter 2](https://game.daihouko.com/bof/4/bof4.kouryaku2.htm), [chapter 3](https://game.daihouko.com/bof/4/bof4.kouryaku3.htm) and [last chapter](https://game.daihouko.com/bof/4/bof4.kouryaku4.htm) at GAME大宝庫, and [chapter 1](https://bof4.kouryaku.red/entry1.html), [chapter 2](https://bof4.kouryaku.red/entry3.html), [chapter 3](https://bof4.kouryaku.red/entry4.html), [chapter 4](https://bof4.kouryaku.red/entry5.html), [castle enemies](https://bof4.kouryaku.red/entry8.html) and [last bosses](https://bof4.kouryaku.red/entry9.html) at bof4.kouryaku.red.
 
+More advice, and what the last two bosses do in each turn, is on [Beating only the bosses](bosses-only.md).
+
 The ending depends on the fourth answer given to フォウル. 「そんなことは、ない」 leads to タイラント. 「そうかもしれない」 or 「分からない」 leads to the other ending. Source: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry5.html).
 
 ## [41308] Strong enemies outside the story
