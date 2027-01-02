@@ -5201,5 +5201,96 @@
     "evidence": [
       "https://game.daihouko.com/bof/4/bof4.danjon.htm"
     ]
+  },
+  {
+    "id": "bof4-dlh-desmond-xie",
+    "name": "Breath of Fire IV walkthrough by Desmond Xie",
+    "author": "Desmond Xie",
+    "originalUrl": "https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html",
+    "canonicalUrl": "https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html",
+    "category": "Player guides",
+    "versions": [
+      "English version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A full English walkthrough with a long chapter on the faerie village: births, houses, hunting chances, manure points and fruits.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html",
+    "limitations": [
+      "The author asks for an e-mail before the guide is copied to another site. Only facts are used here, in our own words."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.dlh.net/de/cheats/17459/breath-of-fire-4.html"
+    ]
+  },
+  {
+    "id": "bof4-dlh-dyson-turner",
+    "name": "Breath of Fire IV guide by Dyson Turner",
+    "author": "Dyson Turner",
+    "originalUrl": "https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html",
+    "canonicalUrl": "https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html",
+    "category": "Player guides",
+    "versions": [
+      "English version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A full English walkthrough with chapters on the faerie village, the masters and fishing.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html",
+    "limitations": [
+      "The author does not allow copies without permission. Only facts are used here, in our own words."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.dlh.net/de/cheats/16455/breath-of-fire-4.html"
+    ]
+  },
+  {
+    "id": "bof4-daihouko-colony",
+    "name": "コロニーデータ (GAME大宝庫)",
+    "author": "GAME大宝庫",
+    "originalUrl": "https://game.daihouko.com/bof/4/bof4.koroni-.htm",
+    "canonicalUrl": "https://game.daihouko.com/bof/4/bof4.koroni-.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "The houses of the faerie village and what the two shops sell for each nature, with prices.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://game.daihouko.com/bof/4/bof4.koroni-.htm",
+    "limitations": [
+      "In Japanese.",
+      "One price differs from the English guides."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://game.daihouko.com/bof/4/bof4.koroni-.htm"
+    ]
   }
 ]

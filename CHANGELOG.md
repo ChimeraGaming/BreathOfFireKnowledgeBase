@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.246 - 2027-01-02
+
+- Added a page on building and running the faerie village of Breath of Fire IV: the natures and values of the faeries, births, jobs, shops by nature, hunting, and which fish makes which fruit.
+- Corrected the seller of the Hunting Cap in Breath of Fire IV: a lazy faerie, not a normal one.
+
 ## 0.3.245 - 2027-01-02
 
 - Series: added a page that shows which characters, places, magic, enemies and items return from game to game, with their Japanese and English names side by side.

@@ -67,6 +67,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | Dragon HP, selection and progression disagreements | [Dragon transformations](dragons/index.md) |
 | Junk smith, ingredient rules and armor consumers | [Items and crafting](items/index.md) |
 | Fish records, lure behavior and Manillo cards | [Fishing](fishing/index.md) |
+| Building and running the faerie village | [Running the Faerie Village](fairy-village/running.md) |
 | Crops, faerie profiles and source disagreements | [Fairy Village](fairy-village/index.md) |
 | Character records and save containers | [Save data](save-data/index.md) |
 | Existing extraction and editing tools | [Development tools](tools/index.md) |

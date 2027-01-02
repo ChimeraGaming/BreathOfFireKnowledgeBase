@@ -39,7 +39,7 @@ Pictures from playthrough part [50](https://lparchive.org/Breath-of-Fire-IV/Upda
 | Japanese | English | Defense | Weight | Effect | Who can wear it | Where to get it |
 | --- | --- | --- | --- | --- | --- | --- |
 | あかマント | Red Cape | 0 | 15 | Strikes back more often | Ershin | マスター (Ershin) starts with it |
-| スカウター | Hunting Cap | 1 | 1 | Learns enemy skills more often | Everybody | Faerie village, arms shop with a normal faerie |
+| スカウター | Hunting Cap | 1 | 1 | Learns enemy skills more often | Everybody | Faerie village, arms shop with a lazy faerie |
 | カチューシャ | Hairband | 1 | 0 |  | Nina, Ursula | ニーナ (Nina) starts with it |
 | バンダナ | Bandana | 2 | 1 |  | Everybody | Shop in サライの町 (Sarai) |
 | はちがね | Brass Helm | 3 | 2 |  | Ryu, Ershin, Cray, Scias | Shop in サライの町 (Sarai) |

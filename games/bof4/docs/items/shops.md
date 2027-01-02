@@ -353,7 +353,7 @@ What the shops in 帝都 (Chedo) sell.
 
 ## [41468] 妖精村 (Faerie Village)
 
-The faeries open an arms shop and an item shop. What they sell depends on the nature of the faeries who work there.
+The faeries open an arms shop and an item shop. What they sell depends on [the nature of the faeries](../fairy-village/running.md#41846) who work there.
 
 | Shop | Japanese | English | Zenny |
 | --- | --- | --- | --- |
@@ -378,7 +378,7 @@ The faeries open an arms shop and an item shop. What they sell depends on the na
 | Arms | 夢のクラウン | Dream Ring | 3,000 |
 | Arms | ノクトゴーグル | UV Goggles | 3,000 |
 | Arms | まどわずのかぶと | Balance Ring | 3,000 |
-| Arms |  | Stunner | 7,700 |
+| Arms | ブレインスタン | Stunner | 7,700 |
 | Arms | おとこのふく | ManlyClothes | 2,000 |
 | Arms | スカラベ | Talisman | 300 |
 | Arms | オーラリング | Aura Ring | 500 |

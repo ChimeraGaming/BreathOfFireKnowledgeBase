@@ -43,7 +43,7 @@ Alltra describes two crop workers, both with 255 stats, working Hard, with diffe
 
 The [second page][thread2] was only partially accessible; its later ratio/timing posts are not used here. Exact battle accumulation, job/stat scaling, the group-0/group-2 quirk and collection/reset order still need their original consumers.
 
-Alltra credits DXie's earlier FAQ as the starting point; that guide body was unavailable for this comparison. The two-page discussion and Red Herring's original notes retain separate author and version scopes. No recipe or birth behavior was independently reproduced.
+Alltra credits DXie's earlier FAQ as the starting point; its crop rules are now on [the page about running the village](running.md#41848). The two-page discussion and Red Herring's original notes retain separate author and version scopes. No recipe or birth behavior was independently reproduced.
 
 [Fairy Village](index.md) | [Items and crafting](../items/index.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 

@@ -1,5 +1,7 @@
 # [41800] Fairy Village
 
+**To play:** [Running the faerie village](running.md) covers the faeries, jobs, shops, hunting and crops.
+
 This chapter covers plaught-armor's USA PlayStation crop-state research at `8906ac0` and selected original player reports about the inn. It is a limited reference, not a complete account of village jobs, population, food or construction. No original village data or gameplay was processed. [Crop notes][crop], [Mario Petillo's guide][guide], [えくるあ's report][report].
 
 ## [41801] Crop state has named original consumers

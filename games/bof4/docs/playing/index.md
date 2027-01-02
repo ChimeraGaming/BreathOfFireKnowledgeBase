@@ -448,14 +448,6 @@ Sources: [bof4.kouryaku.red](https://bof4.kouryaku.red/entry36.html) and the pla
 
 Time and culture in the village move with the number of battles. Resting does not move them. With more food there are more new faeries, and with too little they starve. The last faerie never dies. The site suggests two hunters and one builder for the first three.
 
-<!-- illustration:bof4-play-faerie-jobs -->
-![The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.](https://lparchive.org/Breath-of-Fire-IV/Update%2043/41-Breath_of_Fire_IV_02306.jpg)
-
-*The job list of the faerie village shows Items, Arms, Inn, Search, Troops, Music, Art, Aurum and Games.*
-
-English screenshot from a playthrough; region and revision not stated. Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2043/).
-<!-- /illustration:bof4-play-faerie-jobs -->
-
 <!-- illustration:bof4-play-faerie-inn-japanese -->
 ![A faerie at the inn of the village tells リュウ (Ryu) and ニーナ (Nina) that they have earned 215,794 zenny so far.](https://assets.st-note.com/img/1728372178-HvAunoO278tcZ4yY5Jas3DhX.png?width=1200)
 
@@ -463,22 +455,6 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 
 Japanese version; release not stated. Capcom (game imagery); えくるあ (ブレスオブファイア４ 縛りプレイに役立ちそうな無駄知識). [Source](https://note.com/eklua/n/necc323bc235d).
 <!-- /illustration:bof4-play-faerie-inn-japanese -->
-
-<!-- illustration:bof4-nk-faerie-jobs-japanese -->
-![The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.](https://assets.st-note.com/img/1744694189-HPuNnMDcXCR7t39o0ieQZ5br.jpg?width=800)
-
-*The job screen of the faerie village, with 20 faeries. Seven gather food, four clear land and five grow crops. Below, four of the eight houses have a job with one faerie each: the arms shop, the item shop, the inn and a fourth one. The other four houses are empty.*
-
-Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
-<!-- /illustration:bof4-nk-faerie-jobs-japanese -->
-
-<!-- illustration:bof4-nk-faerie-help -->
-![A faerie asks what the party wants to know. The lessons are: the beginning, food and hunting, tactics, types and abilities, culture and jobs, placing faeries in jobs, clearing land, and building houses.](https://assets.st-note.com/img/1744694373-qDSU24b1cOQYLA6GxJrMiowg.jpg?width=800)
-
-*A faerie asks what the party wants to know. The lessons are: the beginning, food and hunting, tactics, types and abilities, culture and jobs, placing faeries in jobs, clearing land, and building houses.*
-
-Japanese version; photo of the screen. Capcom (game imagery); N.K. (カプコンはアクションだけじゃない！ 失われた竜の息吹は蘇るのか。ブレスオブファイアⅣの魅力を語る。). [Source](https://note.com/joyous_camel929/n/ncfdcbe9040db).
-<!-- /illustration:bof4-nk-faerie-help -->
 
 | Job | Culture needed | What it does |
 | --- | --- | --- |
@@ -514,6 +490,8 @@ An explorer returns after a set number of battles with one of these at random. H
 | 3 | 14 | 純元気玉, リッチマード, ストロー, フォーク, プラチナのスピナ, ダンサー, スウィッシャー, バリアリング |
 | 4 | 17 | 超元気玉, グラブ, ディープダイブ, かえるどの, 魔法のかけら, 命のかけら, プロテイン, ひかりのうでわ |
 | 5 | 20 | 特攻薬, 竜のウロコ, 知力の種, つきのしずく, パワーフード, つばめのす, サカナのお頭, スピリットリング |
+
+[Running the faerie village](../fairy-village/running.md) explains births, shops, hunting and crops.
 
 Sources: [village guide](https://bof4.kouryaku.red/entry23.html) and [explorer table](https://bof4.kouryaku.red/entry2.html) at bof4.kouryaku.red.
 
