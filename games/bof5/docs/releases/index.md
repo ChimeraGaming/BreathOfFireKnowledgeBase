@@ -1,6 +1,6 @@
 # [50300] Game Versions
 
-[Official release history](history.md) adds attributed publisher dates and the Japanese PS3 Game Archives release without changing executable identities.
+[Books and music](books-and-music.md) has a page of its own. [Official release history](history.md) adds attributed publisher dates and the Japanese PS3 Game Archives release without changing executable identities.
 
 A [prototype catalogue record](history.md#50325) keeps its reported build timestamp, disc label and later archive publication separate from retail releases.
 

@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.232 - 2027-01-02
+
+- New pages on the books and the music of Breath of Fire I to V: comics, novels, the drama CD, guide books and CDs.
+- Breath of Fire III: why it has no hunting, the Japanese names of the six formations and how hard the skills hit.
+- Four more articles in the resource lists of III and IV.
+
 ## 0.3.231 - 2027-01-02
 
 - Breath of Fire IV: Japanese pictures of the battle display, the front and back row, the start of a run with the sandflier and the roofs of Chamba.

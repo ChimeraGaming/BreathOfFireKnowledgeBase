@@ -4383,5 +4383,68 @@
     "evidence": [
       "https://note.com/yakkyun893/n/ncb28701f5928"
     ]
+  },
+  {
+    "id": "bof3-seca-bilibili",
+    "name": "Capcom《龙战士3龙的传奇》研究与心得",
+    "author": "风之谷的Seca",
+    "originalUrl": "https://www.bilibili.com/opus/232650385492113841",
+    "canonicalUrl": "https://www.bilibili.com/opus/232650385492113841",
+    "category": "Player guides",
+    "versions": [
+      "Chinese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Long Chinese article on the dragon genes and where they lie, all special forms, the formations, damage sums, all skills with their teachers, and tables with the values of the normal enemies and the bosses.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.bilibili.com/opus/232650385492113841",
+    "limitations": [
+      "In Chinese.",
+      "Numbers were collected from players, and the article does not always know who measured them.",
+      "Its pictures cannot be shown on other sites."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.bilibili.com/opus/232650385492113841"
+    ]
+  },
+  {
+    "id": "bof3-renote-commentary",
+    "name": "ブレス オブ ファイアIII（ゲーム）のネタバレ解説・考察まとめ",
+    "author": "RENOTE; writer not named",
+    "originalUrl": "https://renote.net/articles/322948",
+    "canonicalUrl": "https://renote.net/articles/322948",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Article in 20 parts on the story, the systems, the characters, the items and the terms of the game, with notes on the novel, the drama CD and the songs.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://renote.net/articles/322948",
+    "limitations": [
+      "In Japanese.",
+      "Gives the whole story away."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://renote.net/articles/322948"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # [10300] Game Versions
 
-[Official release history](history.md) separates commercial dates and later rereleases from the input identities below.
+[Books, comics and music](books-and-music.md) has a page of its own. [Official release history](history.md) separates commercial dates and later rereleases from the input identities below.
 
 These are targets identified by inspected community projects. They are not a complete retail release catalogue. Dates and serials without checked release evidence remain unknown in the structured records.
 

@@ -1,6 +1,6 @@
 # [30300] Game Versions
 
-[Official release history](history.md) collects Japanese original/PSP dates and the North American PSP digital release separately from technical target identities.
+[The novel, the drama CD, books and music](books-and-music.md) has a page of its own. [Official release history](history.md) collects Japanese original/PSP dates and the North American PSP digital release separately from technical target identities.
 
 Release identity is part of every technical claim. A platform name or regional label alone does not establish executable revision, offsets, file structure, or patch compatibility. This initial register preserves missing fields and date conflicts explicitly.
 

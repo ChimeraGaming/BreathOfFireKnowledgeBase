@@ -417,4 +417,31 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 | ドロンゾ | D'lonzo | 2: そうどり (Monopolize), 3: ガンとばし (Intimidate), 4: 盗む (Steal) |
 | 賢樹 | Yggdrasil | 2: けっかい (Sanctuary), 5: 思い出す (Recall), 8: ミカテクト (Shield) |
 
+## [31462] How hard the skills hit
+
+An [article by 风之谷的Seca](https://www.bilibili.com/opus/232650385492113841) has collected what Chinese players measured. The writer of the numbers is not known there. A normal attack counts as 1:
+
+| Skill | Strength |
+| --- | --- |
+| オーラスマッシュ (Aura) | 2 times the attack |
+| エアレイド (Air Raid) | 1.25 times the attack |
+| ジャンプ (Jump) | 0.5, 1, 1.5 or 2 times the attack, by chance |
+| ダブルヒット (Double Blow) | two hits, each with 0.8 times the attack |
+| ３連撃 (Triple Blow) | three hits, each with 0.8 times the attack |
+| みだれうち (Multistrike) | one to three hits, each with half the damage |
+| スーパーコンボ (Super Combo) | half the damage for each hit in the combo |
+| かみつき (Snap), のうけずり (Mind Flay), ねらい撃ち (Target), ボーンダート (Bone Dart) | half the damage |
+| くうきうち (Spirit Blast) | 0.25 times the attack, and the defense of the target does not count |
+| マインドソード (Mind Sword) | like a normal attack, but with the intelligence in place of the attack |
+
+Where the table says attack, the defense is taken off afterwards. Where it says damage, it is taken off before. So オーラスマッシュ (Aura) does more than twice the damage of a normal attack when the target has any defense.
+
+Spells that raise a value can be cast again, but never beyond 2 times the normal value:
+
+| Value | After each spell |
+| --- | --- |
+| Attack | 1.26, 1.52, 1.78, 2 |
+| Defense | 1.2, 1.4, 1.6, 1.8, 2 |
+| Agility | 1.5, 2 |
+
 [Enemies and bosses](index.md) | [Enemies of the childhood](monsters.md) | [Enemies of the adult years](monsters-adult.md) | [Bosses](bosses.md) | [Learning skills](../combat/learning.md) | [Magic](../combat/spells.md) | [Master index](../master-index.md)

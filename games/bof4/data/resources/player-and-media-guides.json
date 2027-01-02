@@ -4799,5 +4799,66 @@
     "evidence": [
       "https://note.com/tekko_majin/n/ndb7b31680345"
     ]
+  },
+  {
+    "id": "bof4-sumirodon-review",
+    "name": "ブレス オブ ファイアIV",
+    "author": "Sumirodon",
+    "originalUrl": "https://sumirodon4.ghost.io/bof4/",
+    "canonicalUrl": "https://sumirodon4.ghost.io/bof4/",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "description": "Thoughts on what the story of リュウ (Ryu) and フォウル (Fou-Lu) means, and on the slow pace of the journey, from April 2026.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://sumirodon4.ghost.io/bof4/",
+    "limitations": [
+      "In Japanese.",
+      "Gives the ending away."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://sumirodon4.ghost.io/bof4/"
+    ]
+  },
+  {
+    "id": "bof4-0gamer-review",
+    "name": "「ブレスオブファイアⅣ」クリア後感想・評価",
+    "author": "gonta18; ヌルゲーマーじゃダメですか？",
+    "originalUrl": "https://www.0gamer.net/entry/2019/07/30/130843",
+    "canonicalUrl": "https://www.0gamer.net/entry/2019/07/30/130843",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Review after finishing the game in 22 hours and 26 minutes, with points for story, combat, graphics, music, characters and comfort. It scores 53 points, grade S.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.0gamer.net/entry/2019/07/30/130843",
+    "limitations": [
+      "In Japanese."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.0gamer.net/entry/2019/07/30/130843"
+    ]
   }
 ]

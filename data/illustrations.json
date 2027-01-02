@@ -174944,5 +174944,32 @@
       "畜産屋"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-book-complete-works",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/books-and-music.md",
+    "section": "10354",
+    "title": "ブレス オブ ファイア オフィシャルコンプリートワークス",
+    "kind": "official-artwork",
+    "imageUrl": "https://cover.openbd.jp/9784862330017.jpg",
+    "sourcePage": "https://api.openbd.jp/v1/get?isbn=9784862330017",
+    "width": 200,
+    "height": 284,
+    "alt": "The cover of ブレス オブ ファイア オフィシャルコンプリートワークス (Breath of Fire Official Complete Works): the five heroes called リュウ (Ryu), one from each game from I to V, stand side by side.",
+    "caption": "The cover of ブレス オブ ファイア オフィシャルコンプリートワークス (Breath of Fire Official Complete Works): the five heroes called リュウ (Ryu), one from each game from I to V, stand side by side.",
+    "version": "Front cover of the Japanese art book, 2005",
+    "credit": "Capcom (book and cover); openBD (book data and cover image host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "オフィシャルコンプリートワークス",
+      "リュウ (Ryu)"
+    ],
+    "language": "japanese"
   }
 ]

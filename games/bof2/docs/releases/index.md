@@ -1,6 +1,6 @@
 # [20300] Game Versions
 
-[Official release history](history.md) adds publisher chronology and later rereleases while preserving the target-specific records below.
+[Books and music](books-and-music.md) has a page of its own. [Official release history](history.md) adds publisher chronology and later rereleases while preserving the target-specific records below.
 
 Contents: [release evidence](#20301), [USA SNES identity](#20302), [SNES/GBA differences](#20303), [compatibility](#20304).
 

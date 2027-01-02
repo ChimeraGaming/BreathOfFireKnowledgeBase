@@ -6085,6 +6085,7 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire II: The painting for the box of II, framed at the 大カプコン展 (Capcom Exhibition) | Photo from the 大カプコン展 (Capcom Exhibition), 2025 to 2026 | Capcom (artwork); きゆ (photo on note) [Source](https://note.com/kiyu_yuha/n/n276bfe118aac) |
 | Breath of Fire V: Dragon Quarter: The counter of the 検定屋 in 共同体 (Fairy Colony) | Japanese PlayStation 2 version | Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2) |
 | Breath of Fire V: Dragon Quarter: A huge ナゲット (Nugget) at the 畜産屋 | Japanese PlayStation 2 version | Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2) |
+| Breath of Fire I: ブレス オブ ファイア オフィシャルコンプリートワークス | Front cover of the Japanese art book, 2005 | Capcom (book and cover); openBD (book data and cover image host). [Source](https://api.openbd.jp/v1/get?isbn=9784862330017) |
 <!-- illustrations:end -->
 
 ## Record details

@@ -41,6 +41,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | All chapters | [Master index](master-index.md) |
 | Sources and authors | [Resource directory](resources/index.md) |
 | Editions and compatibility | [Game versions](releases/index.md) |
+| Guide books, the book of drawings and music | [Books and Music](releases/books-and-music.md) |
 | How the game was made, and all release dates | [How the Game Was Made](releases/making-of.md) |
 | Existing native port | [Recompilation research](native-ports/index.md) |
 | Code and rendering | [Technical reference](technical/index.md) |

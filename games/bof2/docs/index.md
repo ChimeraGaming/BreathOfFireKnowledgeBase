@@ -64,6 +64,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | --- | --- |
 | Sources and authors | [Resource directory](resources/index.md) and [credits](credits/index.md) |
 | Which version? | [Game versions](releases/index.md) |
+| Which books and CDs are there? | [Books and Music](releases/books-and-music.md) |
 | How was it made and translated? | [How the Game Was Made and Translated](releases/making-of.md) |
 | Addresses and data | [Technical specifications](technical/index.md), [file formats](file-formats/index.md) and [maps](maps/index.md) |
 | Existing source projects | [Disassembly](decompilation/index.md) and [native recompilation](native-ports/index.md) |

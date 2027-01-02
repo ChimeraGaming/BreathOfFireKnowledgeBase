@@ -68,14 +68,16 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 
 | Formation | Source-observed effect |
 | --- | --- |
-| Normal | No change in the checked formation-stat routine |
-| Attack | Leader's Power gains half; Defense loses a quarter; its existing base reprisal chance is added through `Char_AddPercent` |
-| Defense | Acting party members lose a quarter of base Agility; incoming damage is reduced by a quarter in the checked physical and ordinary ability-damage paths |
-| Chain | Party members copy the leader's base Agility and lose half their own base Defense |
-| Magic | Rear position gains half its base Intelligence; the two front positions each lose a quarter |
-| Refuge | One HP of round-end recovery for eligible party members |
+| ウォーカバウト (Normal) | No change in the checked formation-stat routine |
+| ワントップ (Attack) | Leader's Power gains half; Defense loses a quarter; its existing base reprisal chance is added through `Char_AddPercent` |
+| スクラム (Defense) | Acting party members lose a quarter of base Agility; incoming damage is reduced by a quarter in the checked physical and ordinary ability-damage paths |
+| チェーン (Chain) | Party members copy the leader's base Agility and lose half their own base Defense |
+| ワイズ (Magic) | Rear position gains half its base Intelligence; the two front positions each lose a quarter |
+| エンハンス (Refuge) | One HP of round-end recovery for eligible party members |
 
 The formation routine changes battle-copy base stats; it does not permanently rewrite a character's level growth. The stat helper bounds ordinary stat changes to `0..999`. Sources: [`Battle_ApplyFormationStats`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/15/battle_hit_results.c), [battle stat rebuilding](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_party.c), [`Char_AddStat`](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/engine/party/character/char_modifiers.c).
+
+The Japanese names come from the pictures of the formations in an [article by 风之谷的Seca](https://www.bilibili.com/opus/232650385492113841). It advises チェーン (Chain) behind レイ (Rei) late in the game: the slow members then act as early as he does, and the enemies can fall before they move. It counts the loss of defense there as a quarter, while the program takes half of the base value.
 
 Defense formation's benefit is a damage adjustment in these paths, rather than an added Defense stat in `Battle_ApplyFormationStats`. Refuge is handled by [round-end recovery](https://github.com/raulcorreia7/bof3-decomp/blob/b88c9bbf37e6a9b7b4f52f0306a350bf9a1af99b/src/overlays/battle/battle/03/battle_round_end.c). Special fixed-damage or HP-based actions require their own handlers to be checked.
 

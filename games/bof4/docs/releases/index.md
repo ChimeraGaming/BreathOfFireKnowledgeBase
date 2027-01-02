@@ -4,7 +4,7 @@
 
 [Differences between the versions](differences.md) compares Japan and the West, PlayStation and PC.
 
-[Official release history](history.md) distinguishes Japanese original dates from the GOG and Steam edition launches.
+[The novel, the comic, books and music](books-and-music.md) has a page of its own. [Official release history](history.md) distinguishes Japanese original dates from the GOG and Steam edition launches.
 
 PlayStation and Windows releases need separate records. A shared game title or save filename does not establish identical executables, assets or patch compatibility.
 
