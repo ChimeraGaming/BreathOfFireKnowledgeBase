@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.277 - 2027-01-02
+
+- Added to Breath of Fire III: height, weight and likes of the heroes, the price of each inn, where each piece of music plays, and more ways to beat Berserkr and ArchMage.
+- Added to Breath of Fire II: age, birthday, height and weight of the heroes.
+
 ## 0.3.276 - 2027-01-02
 
 - Added to Breath of Fire IV: weapons with a hidden strength, the music and the pictures of the faerie village, the extras of the insurance, more tips for the bosses, and the points of the sandflier and the raft.

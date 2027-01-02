@@ -266,5 +266,19 @@ Unseen64 finds the style closer to Breath of Fire II. It also writes that Tatsuy
 Creative Uncut has twelve ink sketches of monsters in its [gallery](https://www.creativeuncut.com/art_breath-of-fire-3_a.html). It names ten of them: Behemoth Dragon, Nue, Amalgam, Angler, Shroom, Manmo, Elder Dragon, Chimera, Dragon Zombie and Myria. It does not say when they were drawn.
 
 Neither site lets other websites show its pictures, so please open the links to see them.
+## [31109] Height, weight and likes
+
+| Character | Height | Weight | Hobby or special skill | Likes | Dislikes |
+| --- | --- | --- | --- | --- | --- |
+| リュウ (Ryu) | 133.5 cm as a child, 168 cm as an adult | 29.8 kg, 62.5 kg | Fishing | Apples | Stray dogs |
+| ニーナ (Nina) | 132 cm as a child, 158.1 cm as an adult | 27 kg, 39.8 kg | Meddling in the affairs of others | The onions in a stew | An overbearing way of speaking |
+| レイ (Rei) | 181.2 cm | 78.7 kg | Picking locks | Meat | Ships |
+| ティーポ (Teepo) | 134 cm | 31.8 kg | Not given | Bragging | Monsters |
+| モモ (Momo) | 174 cm | 59.2 kg | Tinkering with machines | Machines and odd things | Heat |
+| ペコロス (Peco) | 123.9 cm | 66.6 kg | Naps | The forest | Children, because they chase him |
+| ガーランド (Garr) | 225 cm | 197.6 kg | Meditation | Alcohol | Running away |
+
+Sources: a Japanese guide site has a page for each of them ([リュウ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...ryuu.htm), [ニーナ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...ni-na.htm), [レイ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...rei.htm), [モモ](http://infinifyashsoft.web.fc2.com/buresu3...nakama...momo.htm), [ペコロス](http://infinifyashsoft.web.fc2.com/buresu3...nakama...pekorosu.htm), [ガーランド](http://infinifyashsoft.web.fc2.com/buresu3...nakama...ga-ranndo.htm)). The line for ティーポ (Teepo) and the same heights and weights are in the [English guide of Fritz Fraundorf](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt). That guide names hard work as what リュウ (Ryu) dislikes, where the Japanese site has stray dogs.
+
 
 [Combat](../combat/index.md) | [Masters](../masters/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

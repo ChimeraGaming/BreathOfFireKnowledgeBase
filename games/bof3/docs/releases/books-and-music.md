@@ -70,5 +70,57 @@ The art book ブレス オブ ファイア オフィシャルコンプリート�
 | ブレス オブ ファイアI〜V オリジナル・サウンドトラック スペシャルボックス | March 31, 2006 | セルピュータ, Capcom's music label, CPCA-10146 to 10156 | 11 CDs with nearly all the music of I to V. Only 2,000 boxes were made |
 
 Source: [Japanese Wikipedia on the series](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2).
+## [30346] Where each piece plays
+
+These are the names in the English version, as the [guide of Fritz Fraundorf](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt) lists them. They can be heard in the music room of the [Faerie Village](../fairy-village/index.md).
+
+<!-- illustration:bof3-fv-music-in-30346 -->
+![The music room is about to play Country Living, いなかぐらし in Japanese.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSwsf3pviZ9rPWz2tfqWtqnmx2AF70KhNRJFu1Rc8_DKEG31-PIDoSL9zdP8896QINVa1LuKGuDLdAfXspzV0iTSCaJlP21eFlWsnw-X-tzJth4Wrmi8P4Svia0bNc8aaUiRSJmxuldzWuj0_mEa8ZqHX6ZEw7o55YzXLCKyRYTR6pjxQI7LYpljgh/s1440/ULES00193_01093.jpg)
+
+*The music room is about to play Country Living, いなかぐらし in Japanese.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-fv-music-in-30346 -->
+
+| Piece | Where it plays |
+| --- | --- |
+| For the Dragons | Main theme |
+| Healing | Dream of Ryu at the start |
+| These Little Things | Theme of Rei |
+| In the Morning | Theme of Nina |
+| Peach Engine | Theme of Momo |
+| Fried Onions | Theme of Peco |
+| Fighting Man | Theme of Garr |
+| Thief | Theme of Loki |
+| Plenty of Money | Theme of Mayor McNeil |
+| Country Living | McNeil Village and Urkan Tapa |
+| That Old House | McNeil Manor |
+| Take It and Run | Hedge maze of McNeil Manor |
+| Windy City | Wyndia |
+| Life's a Beach | Rhapala |
+| Island | Genmel and Syn City |
+| Guild | Junk Town, Cliff and Parch |
+| Of Gods and Dragons | Dragnier |
+| Eden | Eden |
+| My Favorite Trick | Tower where Momo lives |
+| The Champion | Contest of Champions |
+| The Poor Marcher | Training of Beyd |
+| Heavy Echo | Tomb in Wyndia |
+| Dead Dragon Stone | Dauna Mine |
+| Turning Point | Inside the Black Ship |
+| Steam Locomotion | Steering the ship |
+| Castle in the Sky | Last dungeon |
+| Walking Straight, Walking the Road | Mountains |
+| Dangerous Feeling | Caves |
+| Technology | Dungeons full of machines |
+| War Tiger | Battles of the Weretiger |
+| Crowing in the Night | The chicken attack |
+| Missing | The burned cabin |
+| Cadaver | A death in Eden |
+| Flight | Scenes of the story |
+| Even the Sun's Happy | Fishing |
+| 30, Neverending Game | Bonus games. The writer hears the same piece in both |
+| Ago, Don't Say It | The writer did not find out |
+
 
 [Game versions](index.md) | [Release history](history.md) | [How the game was made](making-of.md) | [Master index](../master-index.md)

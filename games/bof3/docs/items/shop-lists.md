@@ -14,7 +14,7 @@ The lists come from [RRPG](https://rrpg.jp/breath_of_fire_3/shop.html), and the 
 
 ドーピング屋 (the inoculation shops) in ウインディア (Wyndia), ラパラ (Rhapala), ウルカン・タパ (Urkan Tapa) and ジャンク村 (Junk Town) sell protection instead of goods: against fire, ice, lightning, earth, wind, mental attacks, status changes or death. In the [English version](https://lparchive.org/Breath-of-Fire-III/Update%2008/) they are called Flameblock, Frostblock, Thunderblock, Earthblock, Windblock, Mindblock, Changeblock and Deathblock. One costs the level of the member times 10 zenny and lasts until the next rest.
 
-Contents: [childhood](#31381), [second half of childhood and the same places later](#31382), [after the outer sea](#31383), [Faerie Village](#31384), [fish trades](#31385).
+Contents: [childhood](#31381), [second half of childhood and the same places later](#31382), [after the outer sea](#31383), [Faerie Village](#31384), [fish trades](#31385), [inns](#31378).
 
 ## [31381] McNeil to the Arena
 
@@ -338,5 +338,41 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 |  | シャーマンリング (Shaman'sRing) | 1 Whale |
 |  | リッチマード (Ivory Dice) | 1 Spearfish |
 |  | スキルインク (Skill Ink) | 1 Spearfish |
+## [31378] What a night at the inn costs
+
+<!-- illustration:bof3-fv-inn-count-in-31378-japanese -->
+![The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.](https://stat.ameba.jp/user_images/20140831/10/pu2014/a1/71/j/o0480027213051777253.jpg)
+
+*The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記08\_青年期共同体とLv上げ). [Source](https://ameblo.jp/pu2014/entry-11917554896.html).
+<!-- /illustration:bof3-fv-inn-count-in-31378-japanese -->
+
+<!-- illustration:bof3-fv-inn-count-in-31378-english -->
+![The second faerie of the inn tells モモ (Momo), ニーナ (Nina) and リュウ (Ryu) that they have run into monsters 2,222 times.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRCnFqmZfGCJjj64nfcVRY8Sg5M2zrnqJznOFRZrz1DQbPymvH8AbXz-EGL0sFs2XOUtyIYzF2Znc1n8JWf4_HzIzKhAoWu9dgX3l0ZBUcrFdGmc8eJdrilllOn2cDrnmXeaYqpfs4RwdW1boEoNTRkBi5jcLS1odgC13rsxdPMiXG51fFbcn8uo93/s1440/ULES00193_01090.jpg)
+
+*The second faerie of the inn tells モモ (Momo), ニーナ (Nina) and リュウ (Ryu) that they have run into monsters 2,222 times.*
+
+Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html).
+<!-- /illustration:bof3-fv-inn-count-in-31378-english -->
+
+| Place | One night |
+| --- | --- |
+| 共同体 (Faerie Village) | 10 zenny |
+| プラント (Plant) | 30 zenny |
+| ウインディア (Wyndia) | 50 zenny |
+| ラパラ (Rhapala) | 50 zenny |
+| 闘技場 (Arena) | 100 zenny |
+| 茶屋 (Coffee Shop) | 100 zenny. The プラント is cheaper |
+| 闘都 (Genmel) | 100 zenny |
+| ジャンク村 (Junk Town) | 100 zenny |
+| パーチ (Parch) | 100 zenny |
+| ウルカン・タパ (Urkan Tapa) | 100 zenny |
+| コンビナート (Kombinat) | 200 zenny |
+
+Only a night at an inn brings back maximum HP that was lost in battle. A camp does not.
+
+Sources: the prices are from the [English guide of Jeroen Broks](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_5.txt), and the note on maximum HP is from the [guide of Fritz Fraundorf](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt). We have not compared the prices with the Japanese version.
+
 
 [Equipment and items](index.md) | [Weapons](weapons.md) | [Armor](armor.md) | [Items](list.md) | [Shops](shop-lists.md) | [Magic](../combat/spells.md) | [Master index](../master-index.md)

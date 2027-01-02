@@ -6791,6 +6791,14 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire IV: セント | Japanese version; release not stated | Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 20). [Source](https://sol-rappy.blogspot.com/2016/06/4-20.html) |
 | Breath of Fire IV: Marl Glebe | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2037/) |
 | Breath of Fire IV: The fight with セント | Japanese version; release not stated | Capcom (game imagery); asamushi (【ゲーム】ブレスオブファイアⅣの思い出。シリアス・コミカルの絶妙なバランスはこの時代のゲームならでは). [Source](https://www.asa-mushi.net/entry/2019/01/25/170544) |
+| Breath of Fire II: The card of the hero | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557) |
+| Breath of Fire III: Country Living in the music room | Guide image labeled ULES00193; executable revision unverified | Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html) |
+| Breath of Fire III: 507 battles | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記08\_青年期共同体とLv上げ). [Source](https://ameblo.jp/pu2014/entry-11917554896.html) |
+| Breath of Fire III: The inn counts 2,222 monsters | Guide image labeled ULES00193; executable revision unverified | Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html) |
+| Breath of Fire III: バーサーカー | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: Berserkr | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/) |
+| Breath of Fire III: マジックマスター | Japanese PSP version | Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html) |
+| Breath of Fire III: ArchMage | North American PlayStation version, SLUS-00422, named in the picture file | Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/) |
 <!-- illustrations:end -->
 
 ## Record details

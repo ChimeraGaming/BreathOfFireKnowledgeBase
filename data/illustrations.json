@@ -195692,5 +195692,231 @@
       "Ershin"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof2-kiroe-240707-1-in-22312",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/index.md",
+    "section": "22312",
+    "title": "The card of the hero",
+    "kind": "screenshot",
+    "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205006.jpg",
+    "sourcePage": "https://kiroe.hatenablog.com/entry/2024/07/07/221557",
+    "width": 1024,
+    "height": 768,
+    "alt": "Whoever waits at the title screen of the Game Boy Advance version sees a card for every hero but ディース (Bleu). This one says that リュウ (Ryu) is 16, was born on May 1 and is 167 cm tall.",
+    "caption": "Whoever waits at the title screen of the Game Boy Advance version sees a card for every hero but ディース (Bleu). This one says that リュウ (Ryu) is 16, was born on May 1 and is 167 cm tall.",
+    "version": "Japanese Game Boy Advance version; photo of the screen",
+    "credit": "Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof3-fv-music-in-30346",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/books-and-music.md",
+    "section": "30346",
+    "title": "Country Living in the music room",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSwsf3pviZ9rPWz2tfqWtqnmx2AF70KhNRJFu1Rc8_DKEG31-PIDoSL9zdP8896QINVa1LuKGuDLdAfXspzV0iTSCaJlP21eFlWsnw-X-tzJth4Wrmi8P4Svia0bNc8aaUiRSJmxuldzWuj0_mEa8ZqHX6ZEw7o55YzXLCKyRYTR6pjxQI7LYpljgh/s1440/ULES00193_01093.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The music room is about to play Country Living, いなかぐらし in Japanese.",
+    "caption": "The music room is about to play Country Living, いなかぐらし in Japanese.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Music",
+      "Country Living"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-fv-inn-count-in-31378-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31378",
+    "title": "507 battles",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20140831/10/pu2014/a1/71/j/o0480027213051777253.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11917554896.html",
+    "width": 480,
+    "height": 272,
+    "alt": "The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.",
+    "caption": "The faerie counts 507 meetings with monsters. レイ (Rei), リュウ (Ryu) and ペコロス (Peco) listen.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記08_青年期共同体とLv上げ).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "story",
+      "combat"
+    ],
+    "subjects": [
+      "507 battles"
+    ],
+    "language": "japanese",
+    "scene": "bof3-fv-inn-count-in-31378-english"
+  },
+  {
+    "id": "bof3-fv-inn-count-in-31378-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/items/shop-lists.md",
+    "section": "31378",
+    "title": "The inn counts 2,222 monsters",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRCnFqmZfGCJjj64nfcVRY8Sg5M2zrnqJznOFRZrz1DQbPymvH8AbXz-EGL0sFs2XOUtyIYzF2Znc1n8JWf4_HzIzKhAoWu9dgX3l0ZBUcrFdGmc8eJdrilllOn2cDrnmXeaYqpfs4RwdW1boEoNTRkBi5jcLS1odgC13rsxdPMiXG51fFbcn8uo93/s1440/ULES00193_01090.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-faerie.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "The second faerie of the inn tells モモ (Momo), ニーナ (Nina) and リュウ (Ryu) that they have run into monsters 2,222 times.",
+    "caption": "The second faerie of the inn tells モモ (Momo), ニーナ (Nina) and リュウ (Ryu) that they have run into monsters 2,222 times.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "settlements",
+      "characters"
+    ],
+    "subjects": [
+      "Faerie Village",
+      "Inn",
+      "Momo",
+      "Nina",
+      "Ryu"
+    ],
+    "language": "english",
+    "scene": "bof3-fv-inn-count-in-31378-english"
+  },
+  {
+    "id": "bof3-monster-21-65-in-31463-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31463",
+    "title": "バーサーカー",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/5f/0f/j/o0480027213139483707.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.",
+    "caption": "バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "バーサーカー"
+    ],
+    "language": "japanese",
+    "scene": "bof3-monster-21-65-in-31463-english"
+  },
+  {
+    "id": "bof3-monster-21-65-in-31463-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31463",
+    "title": "Berserkr",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2021/53-SLUS_004.22_03022013_160825_0118.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2021/",
+    "width": 512,
+    "height": 384,
+    "alt": "The Berserkr faces Rei, Ryu and Momo in the Container Yard.",
+    "caption": "The Berserkr faces Rei, Ryu and Momo in the Container Yard.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Berserkr"
+    ],
+    "language": "english",
+    "scene": "bof3-monster-21-65-in-31463-english"
+  },
+  {
+    "id": "bof3-monster-21-67-in-31463-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31463",
+    "title": "マジックマスター",
+    "kind": "screenshot",
+    "imageUrl": "https://stat.ameba.jp/user_images/20141125/00/pu2014/1d/fb/j/o0480027213139484664.jpg",
+    "sourcePage": "https://ameblo.jp/pu2014/entry-11956558528.html",
+    "width": 480,
+    "height": 272,
+    "alt": "リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).",
+    "caption": "リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).",
+    "version": "Japanese PSP version",
+    "credit": "Capcom (game imagery); pu2014 (BOF3_プレイ日記20_一旦終了).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "マジックマスター"
+    ],
+    "language": "japanese",
+    "scene": "bof3-monster-21-67-in-31463-english"
+  },
+  {
+    "id": "bof3-monster-21-67-in-31463-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/enemies/bosses.md",
+    "section": "31463",
+    "title": "ArchMage",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-III/Update%2021/55-SLUS_004.22_03022013_161734_0910.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-III/Update%2021/",
+    "width": 512,
+    "height": 384,
+    "alt": "The ArchMage faces Rei, Momo and Ryu in the Container Yard.",
+    "caption": "The ArchMage faces Rei, Momo and Ryu in the Container Yard.",
+    "version": "North American PlayStation version, SLUS-00422, named in the picture file",
+    "credit": "Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "ArchMage"
+    ],
+    "language": "english",
+    "scene": "bof3-monster-21-67-in-31463-english"
   }
 ]

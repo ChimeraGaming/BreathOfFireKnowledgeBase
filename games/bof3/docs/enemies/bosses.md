@@ -823,6 +823,66 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 - ArchMage gets 1,500 HP back each turn, so it has to fall quickly. SLTE writes that it always drops the Holy Avenger.
 - **A party that beat ArchMage.** The same three won in the [same guide](https://www.game-bof3.com/hard-enemy/hard-magicmaster/). ArchMage uses バルハラー (Myollnir) and more often マインドソード (Mind Sword). Three 雷の指輪 (Thunder Ring) take in the first, and せいれい石 (Soul Gem) saves from the second. Ryu turns into カイザードラゴン (Kaiser), whose HP goes up more than that of ウォリアセカンド (Myrmidon). He uses 気合ため (Focus) twice, then テラブレイク (Bonebreak) for about 2,700 and シャドウウォーク (Shadowwalk) for about 1,800 in the next turn. The author thinks that Shadowwalk right after the two Focus could be enough.
 
+## [31463] More ways to beat the two rare enemies
+
+Fritz Fraundorf and Alex Pelton worked these out for an [English guide](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_16.txt). Both plans use チェーン (Chain) with レイ (Rei) in front, so the whole party is as fast as he is. ぐれんのゆびわ (Ring of Fire), 雷のゆびわ (Thunder Ring) and ぶしんの小手 (Aries Gloves) come from the copy shop of the Faerie Village.
+
+<!-- illustration:bof3-monster-21-65-in-31463-japanese -->
+![バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.](https://stat.ameba.jp/user_images/20141125/00/pu2014/5f/0f/j/o0480027213139483707.jpg)
+
+*バーサーカー in the コンテナヤード (Container Yard) against ガーランド (Garr), モモ (Momo) and リュウ (Ryu) in a dragon form.*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-monster-21-65-in-31463-japanese -->
+
+<!-- illustration:bof3-monster-21-65-in-31463-english -->
+![The Berserkr faces Rei, Ryu and Momo in the Container Yard.](https://lparchive.org/Breath-of-Fire-III/Update%2021/53-SLUS_004.22_03022013_160825_0118.png)
+
+*The Berserkr faces Rei, Ryu and Momo in the Container Yard.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/).
+<!-- /illustration:bof3-monster-21-65-in-31463-english -->
+
+<!-- illustration:bof3-monster-21-67-in-31463-japanese -->
+![リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).](https://stat.ameba.jp/user_images/20141125/00/pu2014/1d/fb/j/o0480027213139484664.jpg)
+
+*リュウ (Ryu), as a large dragon, hits マジックマスター for 3,731 in the コンテナヤード (Container Yard).*
+
+Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記20\_一旦終了). [Source](https://ameblo.jp/pu2014/entry-11956558528.html).
+<!-- /illustration:bof3-monster-21-67-in-31463-japanese -->
+
+<!-- illustration:bof3-monster-21-67-in-31463-english -->
+![The ArchMage faces Rei, Momo and Ryu in the Container Yard.](https://lparchive.org/Breath-of-Fire-III/Update%2021/55-SLUS_004.22_03022013_161734_0910.png)
+
+*The ArchMage faces Rei, Momo and Ryu in the Container Yard.*
+
+North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2021/).
+<!-- /illustration:bof3-monster-21-67-in-31463-english -->
+
+**バーサーカー (Berserkr), with everybody at level 40 or more**
+
+| Hero | Protection from fire | What to do |
+| --- | --- | --- |
+| レイ (Rei) | ぐれんのゆびわ | ハサート (Speed) first, which speeds up all three. Then ３連撃 (Triple Blow) |
+| リュウ (Ryu) | ドラゴンヘルム (Dragon Helm) | 気つけ薬 (Ammonia) whenever somebody is down, else attack |
+| モモ (Momo) | ぐれんのゆびわ | ギガート (Might) on リュウ (Ryu) first, then スーパーコンボ (Super Combo) |
+
+- Its laser kills whoever it hits, even in strong armor. Light clothes and speed are worth more. It seldom picks リュウ (Ryu).
+- The fire whip takes about 300 HP from everybody, unless they absorb fire.
+- Nobody should be with 賢樹 (Yggdrasil), whose students are weak against fire.
+- After the first round, magic that raises values is wasted, because it is lost with every fall.
+
+**マジックマスター (ArchMage), with an 時の砂 (Hourglass)**
+
+1. All three wear a 雷のゆびわ. リュウ (Ryu) and ガーランド (Garr) also wear a せいれい石 (Soul Gem). リュウ (Ryu) needs 150 AP.
+2. First round: レイ (Rei) uses はいすいのじん (Last Resort), リュウ (Ryu) the 時の砂, and ガーランド (Garr) スーパーコンボ.
+3. Now only リュウ (Ryu) can move. He takes トランス (Trance) and パワー (Force) to become ウォリアセカンド (Myrmidon), and uses オーラスマッシュ (Aura) in the next two rounds.
+4. If マジックマスター (ArchMage) still stands when the sand has run out, all three strike once more. After that リュウ (Ryu) runs short of AP, and it is better to run.
+
+**マジックマスター (ArchMage), without one.** リュウ (Ryu) turns into ウォリア (Warrior) with グロース (Gross), パワー and サンダー (Thunder), which absorbs lightning. He uses 気合ため (Focus) twice and then オーラスマッシュ, while the others defend. レイ (Rei) uses はいすいのじん in the third round, and everybody strikes in the fourth. Put on a new せいれい石 whenever one is used up.
+
+**Almost every other boss, with レイ (Rei) doing the work.** At level 40 he wears スライサー (Slicer), いだてんのたび (Speed Boots), 夢のイヤリング (Dream Ring) and no armor at all. Each round he uses 大防御 (Resist), and in his EX turn あばれる (Blitz). When AP runs low he uses ねる (Snooze) in an EX turn. It gives back about 5 AP, and the ring keeps him awake. This works as long as he acts before the enemy, but not against バーサーカー (Berserkr) and マジックマスター (ArchMage).
+
 ## [31428] Tactics from the Japanese walkthrough
 
 Names are kept as the site writes them. ジーン are the genes that Ryu combines to turn into a dragon.

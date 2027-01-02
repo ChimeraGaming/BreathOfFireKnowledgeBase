@@ -343,6 +343,32 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 
 Source: [character page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_10.html).
 
+## [22312] The heroes in numbers
+
+<!-- illustration:bof2-kiroe-240707-1-in-22312 -->
+![Whoever waits at the title screen of the Game Boy Advance version sees a card for every hero but ディース (Bleu). This one says that リュウ (Ryu) is 16, was born on May 1 and is 167 cm tall.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205006.jpg)
+
+*Whoever waits at the title screen of the Game Boy Advance version sees a card for every hero but ディース (Bleu). This one says that リュウ (Ryu) is 16, was born on May 1 and is 167 cm tall.*
+
+Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
+<!-- /illustration:bof2-kiroe-240707-1-in-22312 -->
+
+| Character | Age | Birthday | Height | Weight | Blood type |
+| --- | --- | --- | --- | --- | --- |
+| リュウ (Ryu) | 16 | May 1 | 167 cm | 57 kg | A |
+| ボッシュ (Bow) | 15 | December 16 | 156 cm | 60 kg | B |
+| ニーナ (Nina) | 17 | October 9 | 160 cm | 34 kg | AB |
+| ランド (Rand) | 31 | March 14 | 218 cm | 140 kg | A |
+| リンプー (Katt) | 15 | April 19 | 154 cm | 42 kg | O |
+| ステン (Sten) | 19 | July 15 | 169 cm | 60 kg | B |
+| タペタ (Jean) | 17 | March 3 | 160 cm | 88 kg | AB |
+| アスパー (Spar) | 111, about 16 in human years | February 2 | 181 cm | 58 kg | Unknown |
+| ディース (Bleu) | Unknown | Unknown | Unknown | Unknown | Unknown |
+
+The Game Boy Advance version shows such cards after the title screen, for everybody but ディース. On the card of リュウ we could check the age, the birthday and the height.
+
+Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2II_%E4%BD%BF%E5%91%BD%E3%81%AE%E5%AD%90), and the same numbers on a [Japanese guide site](http://infinifyashsoft.web.fc2.com/buresu2...nakamade-ta...ryuu.htm).
+
 ## [22310] The start of the story
 
 It is 500 years after リュウ, the warrior of the 白竜族, and his companions stopped the goddess ミリア (Myria). The dragon people have gone into hiding and the heroes are a legend. In the remote village of ゲイト (Gate) a boy named リュウ (Ryu) lives with his father and sister. Source: [story page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_02.html).
