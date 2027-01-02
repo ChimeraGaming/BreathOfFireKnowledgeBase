@@ -731,4 +731,4 @@ Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [
 | Fifth floor | **1** ほのおのとんかち (FlameHR) |
 | The room of ジュダス (Jade) at the upper left, and the place of ミリア (Tyr) below it | **1** こうていのつるぎ (EmporSD); **2** ほしくだきのつち (StarHR) |
 
-[Dungeon maps, part 1](dungeons.md) | [Part 2](dungeons-2.md) | [Maps](index.md) | [Ways through the mazes](mazes.md) | [Treasure](../items/treasure.md) | [Walkthrough](../playing/walkthrough.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)
+[Dungeon maps, part 1](dungeons.md) | [Part 2](dungeons-2.md) | [Town maps](towns.md) | [Maps](index.md) | [Ways through the mazes](mazes.md) | [Treasure](../items/treasure.md) | [Walkthrough](../playing/walkthrough.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

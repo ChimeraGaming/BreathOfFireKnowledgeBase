@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.226 - 2027-01-02
+
+- Breath of Fire I: added maps of every town and village, outside and inside the houses, with every treasure.
+
 ## 0.3.225 - 2027-01-02
 
 - Breath of Fire I: added a third page of dungeon maps with every chest: the shrines, the digging places, the dragon plates, the dreams and the last dungeons up to the Obelisk.

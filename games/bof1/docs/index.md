@@ -116,6 +116,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Dungeon maps with every chest](maps/dungeons.md) | 41 floor maps from カンタベル城 (Camlon Castle) to the 岩の巨人 (Stone Robot), with the treasure in both languages |
 | [Dungeon maps, part 2](maps/dungeons-2.md) | 58 floor maps from 湖畔の洞窟 (Lake Cave) to the laboratory near 風の村 (Gust) |
 | [Dungeon maps, part 3](maps/dungeons-3.md) | 75 floor maps of the shrines, the digging places, the dreams and the last dungeons up to 浮遊要塞 (Obelisk) |
+| [Town maps](maps/towns.md) | 59 maps of every town and village, outside and inside the houses, with every treasure |
 | [Ways through the mazes](maps/mazes.md) | Floor maps and routes of the towers in the two dreams and of 時空の塔 (Tock) |
 | [DrWarp and places you cannot reach](maps/warp-and-unused-places.md) | The item that jumps to any place by number, the unused places, a patch and a list of all numbers |
 | [Story scenes](story/index.md) | Scenes that Capcom chose, with its own titles |

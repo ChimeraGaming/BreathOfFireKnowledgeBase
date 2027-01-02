@@ -6002,6 +6002,65 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: 浮遊要塞 (Obelisk): second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
 | Breath of Fire I: 浮遊要塞 (Obelisk): first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
 | Breath of Fire I: 浮遊要塞 (Obelisk): the room of ジュダス (Jade) at the upper left, and the place of ミリア (Tyr) below it | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
+| Breath of Fire I: ドラグニール (Drogen): The burning house at the start of the game | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/01.html) |
+| Breath of Fire I: ドラグニール (Drogen): The village after the fire | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/01.html) |
+| Breath of Fire I: ドラグニール (Drogen): The house of the elder and the Dragon Shrine for saving | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/01.html) |
+| Breath of Fire I: カンタベル (Camlon), destroyed | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/02.html) |
+| Breath of Fire I: The Dragon Shrine for saving in カンタベル (Camlon) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/02.html) |
+| Breath of Fire I: カンタベル (Camlon), rebuilt | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/13.html) |
+| Breath of Fire I: Inside the houses of カンタベル (Camlon), rebuilt | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/13.html) |
+| Breath of Fire I: ナナイ (Nanai): Outside at night | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/04.html) |
+| Breath of Fire I: ナナイ (Nanai): Inside the houses | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/04.html) |
+| Breath of Fire I: ウインディア (Winlan): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/07.html) |
+| Breath of Fire I: ウインディア (Winlan): Inside the houses | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/07.html) |
+| Breath of Fire I: ロメロ村 (Romero) while the zombies walk at night | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/10.html) |
+| Breath of Fire I: Inside the houses of ロメロ村 (Romero), and the room under the graveyard | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/10.html) |
+| Breath of Fire I: ロメロ村 (Romero) after the zombies have found rest | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/19.html) |
+| Breath of Fire I: Inside the houses of ロメロ村 (Romero) after the zombies have found rest | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/19.html) |
+| Breath of Fire I: タタール村 (Tantar) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/15.html) |
+| Breath of Fire I: Inside the houses of タタール村 (Tantar) while the river is dry | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/15.html) |
+| Breath of Fire I: トトール村 (Tuntar) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/16.html) |
+| Breath of Fire I: Inside the houses of トトール村 (Tuntar) while the river is dry | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/16.html) |
+| Breath of Fire I: タタール村 (Tantar) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/22.html) |
+| Breath of Fire I: Inside the houses of タタール村 (Tantar) after the water is back | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/22.html) |
+| Breath of Fire I: トトール村 (Tuntar) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/23.html) |
+| Breath of Fire I: Inside the houses of トトール村 (Tuntar) after the water is back | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/23.html) |
+| Breath of Fire I: 光の町 (Auria): The town and the harbor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/30.html) |
+| Breath of Fire I: 光の町 (Auria): Inside the houses, the bar and the cell | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/30.html) |
+| Breath of Fire I: 光の町 (Auria): The mansion of ロズオータ (Ross) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/30.html) |
+| Breath of Fire I: 光の町 (Auria): The vault under the mansion | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/30.html) |
+| Breath of Fire I: 光の町 (Auria): The tower of light | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/30.html) |
+| Breath of Fire I: 闇の町 (Bleak): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/32.html) |
+| Breath of Fire I: 闇の町 (Bleak): Inside the houses | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/32.html) |
+| Breath of Fire I: ヂューン (Arad) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/34.html) |
+| Breath of Fire I: Inside the tents of ヂューン (Arad) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/34.html) |
+| Breath of Fire I: The small island east of マッカ (Prima) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/38.html) |
+| Breath of Fire I: マッカ (Prima): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/39.html) |
+| Breath of Fire I: マッカ (Prima): Inside the houses in the north | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/39.html) |
+| Breath of Fire I: マッカ (Prima): Inside the houses in the south | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/39.html) |
+| Breath of Fire I: ガンツ (Gant): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/40.html) |
+| Breath of Fire I: ガンツ (Gant): Inside the houses | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/40.html) |
+| Breath of Fire I: ガンツ (Gant): The house of the elder | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/40.html) |
+| Breath of Fire I: The tent of the old man who loves weapons | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/42.html) |
+| Breath of Fire I: The house of the old woman on the islet | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/79.html) |
+| Breath of Fire I: 音楽の国 (Tunlan): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/47.html) |
+| Breath of Fire I: 音楽の国 (Tunlan): Inside the houses | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/47.html) |
+| Breath of Fire I: 音楽の国 (Tunlan): Inside the castle | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/47.html) |
+| Breath of Fire I: 風の村 (Gust): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/49.html) |
+| Breath of Fire I: 風の村 (Gust): Inside the houses and the cave of the きんばえ (G.Fly) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/49.html) |
+| Breath of Fire I: グラモール (Gramor), the hole under the ground | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/52.html) |
+| Breath of Fire I: Inside the houses of グラモール (Gramor) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/52.html) |
+| Breath of Fire I: 夢の町 (Dream Town) from outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/53.html) |
+| Breath of Fire I: Inside the houses of 夢の町 (Dream Town) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/53.html) |
+| Breath of Fire I: 春の村 (Spring) under snow | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/62.html) |
+| Breath of Fire I: Inside the houses of 春の村 (Spring) in winter | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/62.html) |
+| Breath of Fire I: 春の村 (Spring) without snow | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/67.html) |
+| Breath of Fire I: Inside the houses of 春の村 (Spring) after the winter | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/67.html) |
+| Breath of Fire I: The cave behind the waterfall of 春の村 (Spring) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/67.html) |
+| Breath of Fire I: 悪夢の町 (Mare Town) from outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/64.html) |
+| Breath of Fire I: Inside the houses of 悪夢の町 (Mare Town) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/64.html) |
+| Breath of Fire I: チャム村 (Carmen) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/68.html) |
+| Breath of Fire I: Inside the houses of チャム村 (Carmen) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/68.html) |
 <!-- illustrations:end -->
 
 ## Record details

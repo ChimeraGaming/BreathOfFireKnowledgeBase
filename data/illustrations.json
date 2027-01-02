@@ -172674,5 +172674,1598 @@
       "浮遊要塞 (Obelisk)"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-town-01-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10930",
+    "title": "ドラグニール (Drogen): The burning house at the start of the game",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/01-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/01.html",
+    "width": 768,
+    "height": 592,
+    "alt": "ドラグニール (Drogen): the burning house at the start of the game.",
+    "caption": "ドラグニール (Drogen): the burning house at the start of the game.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ドラグニール (Drogen)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-01-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10930",
+    "title": "ドラグニール (Drogen): The village after the fire",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/01-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/01.html",
+    "width": 768,
+    "height": 528,
+    "alt": "ドラグニール (Drogen): the village after the fire.",
+    "caption": "ドラグニール (Drogen): the village after the fire.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ドラグニール (Drogen)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-01-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10930",
+    "title": "ドラグニール (Drogen): The house of the elder and the Dragon Shrine for saving",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/01-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/01.html",
+    "width": 768,
+    "height": 544,
+    "alt": "ドラグニール (Drogen): the house of the elder and the Dragon Shrine for saving.",
+    "caption": "ドラグニール (Drogen): the house of the elder and the Dragon Shrine for saving.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ドラグニール (Drogen)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-02-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10931",
+    "title": "カンタベル (Camlon), destroyed",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/02-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/02.html",
+    "width": 768,
+    "height": 640,
+    "alt": "カンタベル (Camlon), destroyed.",
+    "caption": "カンタベル (Camlon), destroyed.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "カンタベル (Camlon), before and after it is rebuilt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-02-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10931",
+    "title": "The Dragon Shrine for saving in カンタベル (Camlon)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/02-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/02.html",
+    "width": 768,
+    "height": 336,
+    "alt": "The Dragon Shrine for saving in カンタベル (Camlon).",
+    "caption": "The Dragon Shrine for saving in カンタベル (Camlon).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "カンタベル (Camlon), before and after it is rebuilt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-13-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10931",
+    "title": "カンタベル (Camlon), rebuilt",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/13-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/13.html",
+    "width": 768,
+    "height": 640,
+    "alt": "カンタベル (Camlon), rebuilt.",
+    "caption": "カンタベル (Camlon), rebuilt.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "カンタベル (Camlon), before and after it is rebuilt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-13-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10931",
+    "title": "Inside the houses of カンタベル (Camlon), rebuilt",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/13-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/13.html",
+    "width": 912,
+    "height": 1120,
+    "alt": "Inside the houses of カンタベル (Camlon), rebuilt.",
+    "caption": "Inside the houses of カンタベル (Camlon), rebuilt.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "カンタベル (Camlon), before and after it is rebuilt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-04-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10932",
+    "title": "ナナイ (Nanai): Outside at night",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/04-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/04.html",
+    "width": 832,
+    "height": 848,
+    "alt": "ナナイ (Nanai): outside at night.",
+    "caption": "ナナイ (Nanai): outside at night.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ナナイ (Nanai)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-04-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10932",
+    "title": "ナナイ (Nanai): Inside the houses",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/04-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/04.html",
+    "width": 768,
+    "height": 1328,
+    "alt": "ナナイ (Nanai): inside the houses.",
+    "caption": "ナナイ (Nanai): inside the houses.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ナナイ (Nanai)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-07-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10933",
+    "title": "ウインディア (Winlan): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/07-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/07.html",
+    "width": 1040,
+    "height": 848,
+    "alt": "ウインディア (Winlan): outside, with the castle at the top.",
+    "caption": "ウインディア (Winlan): outside, with the castle at the top.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ウインディア (Winlan)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-07-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10933",
+    "title": "ウインディア (Winlan): Inside the houses",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/07-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/07.html",
+    "width": 960,
+    "height": 1216,
+    "alt": "ウインディア (Winlan): inside the houses.",
+    "caption": "ウインディア (Winlan): inside the houses.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ウインディア (Winlan)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-10-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10934",
+    "title": "ロメロ村 (Romero) while the zombies walk at night",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/10-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/10.html",
+    "width": 768,
+    "height": 688,
+    "alt": "ロメロ村 (Romero) while the zombies walk at night.",
+    "caption": "ロメロ村 (Romero) while the zombies walk at night.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ロメロ村 (Romero), before and after the zombies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-10-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10934",
+    "title": "Inside the houses of ロメロ村 (Romero), and the room under the graveyard",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/10-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/10.html",
+    "width": 960,
+    "height": 1456,
+    "alt": "Inside the houses of ロメロ村 (Romero), and the room under the graveyard.",
+    "caption": "Inside the houses of ロメロ村 (Romero), and the room under the graveyard.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ロメロ村 (Romero), before and after the zombies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-19-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10934",
+    "title": "ロメロ村 (Romero) after the zombies have found rest",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/19-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/19.html",
+    "width": 768,
+    "height": 688,
+    "alt": "ロメロ村 (Romero) after the zombies have found rest.",
+    "caption": "ロメロ村 (Romero) after the zombies have found rest.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ロメロ村 (Romero), before and after the zombies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-19-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10934",
+    "title": "Inside the houses of ロメロ村 (Romero) after the zombies have found rest",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/19-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/19.html",
+    "width": 960,
+    "height": 1456,
+    "alt": "Inside the houses of ロメロ村 (Romero) after the zombies have found rest, with the chests of the village chief.",
+    "caption": "Inside the houses of ロメロ村 (Romero) after the zombies have found rest, with the chests of the village chief.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ロメロ村 (Romero), before and after the zombies"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-15-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "タタール村 (Tantar)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/15-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/15.html",
+    "width": 768,
+    "height": 608,
+    "alt": "タタール村 (Tantar) with the dry river.",
+    "caption": "タタール村 (Tantar) with the dry river.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-15-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "Inside the houses of タタール村 (Tantar) while the river is dry",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/15-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/15.html",
+    "width": 768,
+    "height": 1056,
+    "alt": "Inside the houses of タタール村 (Tantar) while the river is dry, with the smith.",
+    "caption": "Inside the houses of タタール村 (Tantar) while the river is dry, with the smith.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-16-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "トトール村 (Tuntar)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/16-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/16.html",
+    "width": 768,
+    "height": 608,
+    "alt": "トトール村 (Tuntar) with the dry river.",
+    "caption": "トトール村 (Tuntar) with the dry river.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-16-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "Inside the houses of トトール村 (Tuntar) while the river is dry",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/16-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/16.html",
+    "width": 768,
+    "height": 992,
+    "alt": "Inside the houses of トトール村 (Tuntar) while the river is dry.",
+    "caption": "Inside the houses of トトール村 (Tuntar) while the river is dry.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-22-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "タタール村 (Tantar)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/22-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/22.html",
+    "width": 768,
+    "height": 608,
+    "alt": "タタール村 (Tantar) with the water back.",
+    "caption": "タタール村 (Tantar) with the water back.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-22-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "Inside the houses of タタール村 (Tantar) after the water is back",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/22-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/22.html",
+    "width": 784,
+    "height": 1056,
+    "alt": "Inside the houses of タタール村 (Tantar) after the water is back, with the basement of the chief.",
+    "caption": "Inside the houses of タタール村 (Tantar) after the water is back, with the basement of the chief.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-23-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "トトール村 (Tuntar)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/23-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/23.html",
+    "width": 768,
+    "height": 608,
+    "alt": "トトール村 (Tuntar) with the water back.",
+    "caption": "トトール村 (Tuntar) with the water back.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-23-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10935",
+    "title": "Inside the houses of トトール村 (Tuntar) after the water is back",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/23-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/23.html",
+    "width": 768,
+    "height": 992,
+    "alt": "Inside the houses of トトール村 (Tuntar) after the water is back.",
+    "caption": "Inside the houses of トトール村 (Tuntar) after the water is back.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "タタール村 (Tantar) and トトール村 (Tuntar)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-30-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10936",
+    "title": "光の町 (Auria): The town and the harbor",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/30-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/30.html",
+    "width": 1088,
+    "height": 800,
+    "alt": "光の町 (Auria): the town and the harbor with the ship of ロズオータ (Ross).",
+    "caption": "光の町 (Auria): the town and the harbor with the ship of ロズオータ (Ross).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光の町 (Auria)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-30-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10936",
+    "title": "光の町 (Auria): Inside the houses, the bar and the cell",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/30-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/30.html",
+    "width": 848,
+    "height": 1792,
+    "alt": "光の町 (Auria): inside the houses, the bar and the cell.",
+    "caption": "光の町 (Auria): inside the houses, the bar and the cell.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光の町 (Auria)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-30-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10936",
+    "title": "光の町 (Auria): The mansion of ロズオータ (Ross)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/30-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/30.html",
+    "width": 768,
+    "height": 848,
+    "alt": "光の町 (Auria): the mansion of ロズオータ (Ross).",
+    "caption": "光の町 (Auria): the mansion of ロズオータ (Ross).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光の町 (Auria)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-30-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10936",
+    "title": "光の町 (Auria): The vault under the mansion",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/30-04.png",
+    "sourcePage": "https://bof1.pidlio.com/map/30.html",
+    "width": 768,
+    "height": 528,
+    "alt": "光の町 (Auria): the vault under the mansion.",
+    "caption": "光の町 (Auria): the vault under the mansion.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光の町 (Auria)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-30-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10936",
+    "title": "光の町 (Auria): The tower of light",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/30-05.png",
+    "sourcePage": "https://bof1.pidlio.com/map/30.html",
+    "width": 768,
+    "height": 768,
+    "alt": "光の町 (Auria): the tower of light with the pillar of the ひかりのかぎ (LtKey).",
+    "caption": "光の町 (Auria): the tower of light with the pillar of the ひかりのかぎ (LtKey).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "光の町 (Auria)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-32-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10937",
+    "title": "闇の町 (Bleak): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/32-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/32.html",
+    "width": 768,
+    "height": 688,
+    "alt": "闇の町 (Bleak): outside.",
+    "caption": "闇の町 (Bleak): outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "闇の町 (Bleak)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-32-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10937",
+    "title": "闇の町 (Bleak): Inside the houses",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/32-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/32.html",
+    "width": 816,
+    "height": 1232,
+    "alt": "闇の町 (Bleak): inside the houses.",
+    "caption": "闇の町 (Bleak): inside the houses.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "闇の町 (Bleak)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-34-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10938",
+    "title": "ヂューン (Arad)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/34-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/34.html",
+    "width": 768,
+    "height": 512,
+    "alt": "ヂューン (Arad) with the spring in the middle.",
+    "caption": "ヂューン (Arad) with the spring in the middle.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ヂューン (Arad) and the small island"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-34-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10938",
+    "title": "Inside the tents of ヂューン (Arad)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/34-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/34.html",
+    "width": 768,
+    "height": 752,
+    "alt": "Inside the tents of ヂューン (Arad).",
+    "caption": "Inside the tents of ヂューン (Arad).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ヂューン (Arad) and the small island"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-38-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10938",
+    "title": "The small island east of マッカ (Prima)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/38-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/38.html",
+    "width": 768,
+    "height": 336,
+    "alt": "The small island east of マッカ (Prima).",
+    "caption": "The small island east of マッカ (Prima).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ヂューン (Arad) and the small island"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-39-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10939",
+    "title": "マッカ (Prima): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/39-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/39.html",
+    "width": 768,
+    "height": 608,
+    "alt": "マッカ (Prima): outside.",
+    "caption": "マッカ (Prima): outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "マッカ (Prima)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-39-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10939",
+    "title": "マッカ (Prima): Inside the houses in the north",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/39-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/39.html",
+    "width": 768,
+    "height": 976,
+    "alt": "マッカ (Prima): inside the houses in the north.",
+    "caption": "マッカ (Prima): inside the houses in the north.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "マッカ (Prima)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-39-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10939",
+    "title": "マッカ (Prima): Inside the houses in the south",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/39-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/39.html",
+    "width": 768,
+    "height": 1232,
+    "alt": "マッカ (Prima): inside the houses in the south.",
+    "caption": "マッカ (Prima): inside the houses in the south.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "マッカ (Prima)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-40-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10947",
+    "title": "ガンツ (Gant): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/40-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/40.html",
+    "width": 768,
+    "height": 864,
+    "alt": "ガンツ (Gant): outside.",
+    "caption": "ガンツ (Gant): outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ガンツ (Gant)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-40-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10947",
+    "title": "ガンツ (Gant): Inside the houses",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/40-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/40.html",
+    "width": 768,
+    "height": 1312,
+    "alt": "ガンツ (Gant): inside the houses.",
+    "caption": "ガンツ (Gant): inside the houses.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ガンツ (Gant)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-40-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10947",
+    "title": "ガンツ (Gant): The house of the elder",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/40-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/40.html",
+    "width": 768,
+    "height": 576,
+    "alt": "ガンツ (Gant): the house of the elder.",
+    "caption": "ガンツ (Gant): the house of the elder.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "ガンツ (Gant)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-42-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10948",
+    "title": "The tent of the old man who loves weapons",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/42-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/42.html",
+    "width": 768,
+    "height": 368,
+    "alt": "The tent of the old man who loves weapons.",
+    "caption": "The tent of the old man who loves weapons.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The old man with the weapons and the old woman on the island"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-79-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10948",
+    "title": "The house of the old woman on the islet",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/79-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/79.html",
+    "width": 768,
+    "height": 336,
+    "alt": "The house of the old woman on the islet.",
+    "caption": "The house of the old woman on the islet.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "The old man with the weapons and the old woman on the island"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-47-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10949",
+    "title": "音楽の国 (Tunlan): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/47-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/47.html",
+    "width": 768,
+    "height": 848,
+    "alt": "音楽の国 (Tunlan): outside.",
+    "caption": "音楽の国 (Tunlan): outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "音楽の国 (Tunlan)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-47-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10949",
+    "title": "音楽の国 (Tunlan): Inside the houses",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/47-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/47.html",
+    "width": 768,
+    "height": 1360,
+    "alt": "音楽の国 (Tunlan): inside the houses.",
+    "caption": "音楽の国 (Tunlan): inside the houses.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "音楽の国 (Tunlan)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-47-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10949",
+    "title": "音楽の国 (Tunlan): Inside the castle",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/47-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/47.html",
+    "width": 784,
+    "height": 1200,
+    "alt": "音楽の国 (Tunlan): inside the castle.",
+    "caption": "音楽の国 (Tunlan): inside the castle.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "音楽の国 (Tunlan)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-49-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10996",
+    "title": "風の村 (Gust): Outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/49-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/49.html",
+    "width": 768,
+    "height": 864,
+    "alt": "風の村 (Gust): outside, with the valley to the north.",
+    "caption": "風の村 (Gust): outside, with the valley to the north.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "風の村 (Gust)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-49-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10996",
+    "title": "風の村 (Gust): Inside the houses and the cave of the きんばえ (G.Fly)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/49-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/49.html",
+    "width": 816,
+    "height": 1392,
+    "alt": "風の村 (Gust): inside the houses and the cave of the きんばえ (G.Fly).",
+    "caption": "風の村 (Gust): inside the houses and the cave of the きんばえ (G.Fly).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "風の村 (Gust)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-52-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10997",
+    "title": "グラモール (Gramor), the hole under the ground",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/52-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/52.html",
+    "width": 768,
+    "height": 448,
+    "alt": "グラモール (Gramor), the hole under the ground.",
+    "caption": "グラモール (Gramor), the hole under the ground.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "グラモール (Gramor) and 夢の町 (Dream Town)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-52-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10997",
+    "title": "Inside the houses of グラモール (Gramor)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/52-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/52.html",
+    "width": 768,
+    "height": 480,
+    "alt": "Inside the houses of グラモール (Gramor).",
+    "caption": "Inside the houses of グラモール (Gramor).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "グラモール (Gramor) and 夢の町 (Dream Town)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-53-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10997",
+    "title": "夢の町 (Dream Town) from outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/53-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/53.html",
+    "width": 768,
+    "height": 544,
+    "alt": "夢の町 (Dream Town) from outside.",
+    "caption": "夢の町 (Dream Town) from outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "グラモール (Gramor) and 夢の町 (Dream Town)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-53-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10997",
+    "title": "Inside the houses of 夢の町 (Dream Town)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/53-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/53.html",
+    "width": 768,
+    "height": 576,
+    "alt": "Inside the houses of 夢の町 (Dream Town).",
+    "caption": "Inside the houses of 夢の町 (Dream Town).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "グラモール (Gramor) and 夢の町 (Dream Town)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-62-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10998",
+    "title": "春の村 (Spring) under snow",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/62-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/62.html",
+    "width": 832,
+    "height": 992,
+    "alt": "春の村 (Spring) under snow.",
+    "caption": "春の村 (Spring) under snow.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "春の村 (Spring), in winter and in spring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-62-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10998",
+    "title": "Inside the houses of 春の村 (Spring) in winter",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/62-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/62.html",
+    "width": 768,
+    "height": 1568,
+    "alt": "Inside the houses of 春の村 (Spring) in winter.",
+    "caption": "Inside the houses of 春の村 (Spring) in winter.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "春の村 (Spring), in winter and in spring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-67-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10998",
+    "title": "春の村 (Spring) without snow",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/67-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/67.html",
+    "width": 832,
+    "height": 1008,
+    "alt": "春の村 (Spring) without snow, with the pier in the northwest.",
+    "caption": "春の村 (Spring) without snow, with the pier in the northwest.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "春の村 (Spring), in winter and in spring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-67-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10998",
+    "title": "Inside the houses of 春の村 (Spring) after the winter",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/67-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/67.html",
+    "width": 768,
+    "height": 1568,
+    "alt": "Inside the houses of 春の村 (Spring) after the winter.",
+    "caption": "Inside the houses of 春の村 (Spring) after the winter.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "春の村 (Spring), in winter and in spring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-67-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10998",
+    "title": "The cave behind the waterfall of 春の村 (Spring)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/67-03.png",
+    "sourcePage": "https://bof1.pidlio.com/map/67.html",
+    "width": 1056,
+    "height": 896,
+    "alt": "The cave behind the waterfall of 春の村 (Spring).",
+    "caption": "The cave behind the waterfall of 春の村 (Spring).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "春の村 (Spring), in winter and in spring"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-64-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10999",
+    "title": "悪夢の町 (Mare Town) from outside",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/64-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/64.html",
+    "width": 768,
+    "height": 544,
+    "alt": "悪夢の町 (Mare Town) from outside.",
+    "caption": "悪夢の町 (Mare Town) from outside.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "悪夢の町 (Mare Town) and チャム村 (Carmen)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-64-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10999",
+    "title": "Inside the houses of 悪夢の町 (Mare Town)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/64-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/64.html",
+    "width": 768,
+    "height": 560,
+    "alt": "Inside the houses of 悪夢の町 (Mare Town).",
+    "caption": "Inside the houses of 悪夢の町 (Mare Town).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "悪夢の町 (Mare Town) and チャム村 (Carmen)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-68-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10999",
+    "title": "チャム村 (Carmen)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/68-01.png",
+    "sourcePage": "https://bof1.pidlio.com/map/68.html",
+    "width": 768,
+    "height": 560,
+    "alt": "チャム村 (Carmen), with the place of the つうこうしょ (Pass) at the upper right.",
+    "caption": "チャム村 (Carmen), with the place of the つうこうしょ (Pass) at the upper right.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "悪夢の町 (Mare Town) and チャム村 (Carmen)"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-town-68-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/towns.md",
+    "section": "10999",
+    "title": "Inside the houses of チャム村 (Carmen)",
+    "kind": "guide-map",
+    "imageUrl": "https://bof1.pidlio.com/img/sfc/map/68-02.png",
+    "sourcePage": "https://bof1.pidlio.com/map/68.html",
+    "width": 768,
+    "height": 1296,
+    "alt": "Inside the houses of チャム村 (Carmen).",
+    "caption": "Inside the houses of チャム村 (Carmen).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ピドリオ.com (map).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "悪夢の町 (Mare Town) and チャム村 (Carmen)"
+    ],
+    "language": "none"
   }
 ]
