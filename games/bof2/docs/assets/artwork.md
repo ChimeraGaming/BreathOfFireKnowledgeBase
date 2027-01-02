@@ -603,12 +603,12 @@ The page about the ドラゴンズ・ティア (Dragon's Tear) is shown with [it
 
 ## [21029] Items
 
-The source does not name these four things.
+The source does not name these four things, so the names are our conclusion. The くじらベル (W.Bell) calls the whale, and the blue bell has a whale on it. The ドラゴンブレイド (DragonSD) has the power of fire, and this sword has dragon heads and red flames. The name デモニックナイフ (DemonDR) means demonic knife, and this grip is a demon's head with horns. We found no name that fits only the ring.
 
 <!-- illustration:bof2-art-items -->
-![A gold ring with two dark stones, a blue pendant with a small whale, a red and silver sword with dragon heads, and a dark dagger with horns.](https://64.media.tumblr.com/391fcbc3c1e1e1ca06e5f493b52d87a9/tumblr_py2kseMhSf1tu022ro1_r2_1280.png)
+![A gold ring with two dark stones, the くじらベル (W.Bell) with a small whale, and two weapons: a red and silver sword with dragon heads, probably the ドラゴンブレイド (DragonSD), and a dagger with horns, probably the デモニックナイフ (DemonDR).](https://64.media.tumblr.com/391fcbc3c1e1e1ca06e5f493b52d87a9/tumblr_py2kseMhSf1tu022ro1_r2_1280.png)
 
-*A gold ring with two dark stones, a blue pendant with a small whale, a red and silver sword with dragon heads, and a dark dagger with horns.*
+*A gold ring with two dark stones, the くじらベル (W.Bell) with a small whale, and two weapons: a red and silver sword with dragon heads, probably the ドラゴンブレイド (DragonSD), and a dagger with horns, probably the デモニックナイフ (DemonDR).*
 
 Japanese printed artwork of Breath of Fire II on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/189230819915/items-from-breath-of-fire-ii-on-the-super).
 <!-- /illustration:bof2-art-items -->

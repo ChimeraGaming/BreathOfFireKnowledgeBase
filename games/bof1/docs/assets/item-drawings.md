@@ -1,17 +1,17 @@
 # [11024] Drawings of Weapons, Armor and Items
 
-Capcom had the things of Breath of Fire I painted as well. The [Video Game Art Archive](https://videogameartarchive.com/tagged/breath+of+fire) shows 42 of these drawings. It does not say which item each one is, so the captions only tell what can be seen.
+Capcom had the things of Breath of Fire I painted as well. The [Video Game Art Archive](https://videogameartarchive.com/tagged/breath+of+fire) shows 42 of these drawings. It does not say which item each one is, so we compared the drawings with the names and uses of all items in the game. The names are our conclusion. Where no name fits only one drawing, the caption just tells what can be seen.
 
-Contents: [weapons](#11025), [armor](#11026), [items](#11027).
+Contents: [weapons](#11025), [armor](#11026), [items](#11027), [how the names were found](#11028).
 
 ## [11025] Weapons
 
 Swords, daggers, gloves with claws and other weapons. The names of all weapons in the game are on [Weapons](../items/weapons.md).
 
 <!-- illustration:bof1-item-art-01 -->
-![A thin sword with a blue and red guard like two wings.](https://64.media.tumblr.com/0bf2ebf2202d70e4b1e893130218f06c/tumblr_otn6zbPvuA1tu022ro1_1280.png)
+![ちょうのレイピア (PowerRP): a thin sword with a guard like the wings of a butterfly.](https://64.media.tumblr.com/0bf2ebf2202d70e4b1e893130218f06c/tumblr_otn6zbPvuA1tu022ro1_1280.png)
 
-*A thin sword with a blue and red guard like two wings.*
+*ちょうのレイピア (PowerRP): a thin sword with a guard like the wings of a butterfly.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-01 -->
@@ -81,17 +81,17 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-09 -->
 
 <!-- illustration:bof1-item-art-10 -->
-![A wooden staff that holds a clear ball.](https://64.media.tumblr.com/ebd1a1edcc2b1c07c6ee8bfc1f07769f/tumblr_otn6t2niaJ1tu022ro1_1280.png)
+![Probably スネークアイ (Stick): a wooden staff whose end is bent like a snake around a clear ball.](https://64.media.tumblr.com/ebd1a1edcc2b1c07c6ee8bfc1f07769f/tumblr_otn6t2niaJ1tu022ro1_1280.png)
 
-*A wooden staff that holds a clear ball.*
+*Probably スネークアイ (Stick): a wooden staff whose end is bent like a snake around a clear ball.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-10 -->
 
 <!-- illustration:bof1-item-art-11 -->
-![A wooden boomerang with letters cut into it.](https://64.media.tumblr.com/b847572ff544a602e1d015985ee6d218/tumblr_otn6t2niaJ1tu022ro2_1280.png)
+![A wooden boomerang with letters cut into it: ブーメラン (B.Rang), or the broken ふるいブーメラン from 盗人の墓 (Krypt).](https://64.media.tumblr.com/b847572ff544a602e1d015985ee6d218/tumblr_otn6t2niaJ1tu022ro2_1280.png)
 
-*A wooden boomerang with letters cut into it.*
+*A wooden boomerang with letters cut into it: ブーメラン (B.Rang), or the broken ふるいブーメラン from 盗人の墓 (Krypt).*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-11 -->
@@ -105,17 +105,17 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-12 -->
 
 <!-- illustration:bof1-item-art-13 -->
-![A weapon with several curved blades on a yellow and green grip.](https://64.media.tumblr.com/c0fdcfaea3fd38798d476da9a5684711/tumblr_otn6t2niaJ1tu022ro5_1280.png)
+![Probably トリプルダガー (Tri-DR): a knife with several curved blades on a yellow and green grip.](https://64.media.tumblr.com/c0fdcfaea3fd38798d476da9a5684711/tumblr_otn6t2niaJ1tu022ro5_1280.png)
 
-*A weapon with several curved blades on a yellow and green grip.*
+*Probably トリプルダガー (Tri-DR): a knife with several curved blades on a yellow and green grip.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-13 -->
 
 <!-- illustration:bof1-item-art-14 -->
-![A yellow hammer with two small horns, a smiling face and a red handle.](https://64.media.tumblr.com/7543429fb76eead07c853ed7ae688f29/tumblr_otn6t2niaJ1tu022ro6_1280.png)
+![ピコピコハンマー (Mallet): a yellow toy hammer with two small horns, a smiling face and a red handle.](https://64.media.tumblr.com/7543429fb76eead07c853ed7ae688f29/tumblr_otn6t2niaJ1tu022ro6_1280.png)
 
-*A yellow hammer with two small horns, a smiling face and a red handle.*
+*ピコピコハンマー (Mallet): a yellow toy hammer with two small horns, a smiling face and a red handle.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-14 -->
@@ -133,17 +133,17 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-15 -->
 
 <!-- illustration:bof1-item-art-16 -->
-![A pink and blue dress with a yellow sash.](https://64.media.tumblr.com/3d3dd2733d0f252723180742c4fa719f/tumblr_otn75rsXJa1tu022ro2_1280.png)
+![おうじょのふく (Dress): a pink and blue dress with a yellow sash.](https://64.media.tumblr.com/3d3dd2733d0f252723180742c4fa719f/tumblr_otn75rsXJa1tu022ro2_1280.png)
 
-*A pink and blue dress with a yellow sash.*
+*おうじょのふく (Dress): a pink and blue dress with a yellow sash.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-16 -->
 
 <!-- illustration:bof1-item-art-17 -->
-![A band for the head with white wings, a red gem and red cords.](https://64.media.tumblr.com/502fadc8b850f8286708b4dc80186818/tumblr_otn75rsXJa1tu022ro3_1280.png)
+![ガラスのドミノ (Domino): a mask for the eyes, with wings like glass, a red gem and red cords.](https://64.media.tumblr.com/502fadc8b850f8286708b4dc80186818/tumblr_otn75rsXJa1tu022ro3_1280.png)
 
-*A band for the head with white wings, a red gem and red cords.*
+*ガラスのドミノ (Domino): a mask for the eyes, with wings like glass, a red gem and red cords.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-17 -->
@@ -157,17 +157,17 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-18 -->
 
 <!-- illustration:bof1-item-art-19 -->
-![A glove made of iron plates.](https://64.media.tumblr.com/e12b2d259c1817d52f415f65cd70dc70/tumblr_otn75rsXJa1tu022ro5_1280.png)
+![Probably こて (Gauntlet): a glove made of iron plates.](https://64.media.tumblr.com/e12b2d259c1817d52f415f65cd70dc70/tumblr_otn75rsXJa1tu022ro5_1280.png)
 
-*A glove made of iron plates.*
+*Probably こて (Gauntlet): a glove made of iron plates.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-19 -->
 
 <!-- illustration:bof1-item-art-20 -->
-![A brown helmet in the shape of an animal head.](https://64.media.tumblr.com/0614496777e5f769cd5917c4d0f1b26d/tumblr_otn7225hdT1tu022ro1_1280.png)
+![Probably いぬがみのかぶと (WolfHT): a brown helmet in the shape of an animal head with long ears.](https://64.media.tumblr.com/0614496777e5f769cd5917c4d0f1b26d/tumblr_otn7225hdT1tu022ro1_1280.png)
 
-*A brown helmet in the shape of an animal head.*
+*Probably いぬがみのかぶと (WolfHT): a brown helmet in the shape of an animal head with long ears.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-20 -->
@@ -197,9 +197,9 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-23 -->
 
 <!-- illustration:bof1-item-art-24 -->
-![A pointed shield, painted green, yellow and red like a face.](https://64.media.tumblr.com/78a57037ef44b84af0a7e2a58991fc13/tumblr_otn7225hdT1tu022ro4_1280.png)
+![かめんのたて (MaskSH): a pointed shield, painted green, yellow and red like a face.](https://64.media.tumblr.com/78a57037ef44b84af0a7e2a58991fc13/tumblr_otn7225hdT1tu022ro4_1280.png)
 
-*A pointed shield, painted green, yellow and red like a face.*
+*かめんのたて (MaskSH): a pointed shield, painted green, yellow and red like a face.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-24 -->
@@ -229,9 +229,9 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-27 -->
 
 <!-- illustration:bof1-item-art-28 -->
-![An iron helmet with two white horns.](https://64.media.tumblr.com/7bb157a0fc11a241005f1394f563430e/tumblr_otn6zbPvuA1tu022ro4_1280.png)
+![つのかぶと (HornHT): an iron helmet with two white horns.](https://64.media.tumblr.com/7bb157a0fc11a241005f1394f563430e/tumblr_otn6zbPvuA1tu022ro4_1280.png)
 
-*An iron helmet with two white horns.*
+*つのかぶと (HornHT): an iron helmet with two white horns.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-28 -->
@@ -244,30 +244,30 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-29 -->
 
-<!-- illustration:bof1-item-art-30 -->
-![A yellow, padded hood with the ears of a cat.](https://64.media.tumblr.com/49c351658412a9322bdbeb1d232da462/tumblr_otn7alro981tu022ro1_1280.png)
-
-*A yellow, padded hood with the ears of a cat.*
-
-Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys).
-<!-- /illustration:bof1-item-art-30 -->
-
 ## [11027] Items
 
 Food, tools and things from the story. The names of all items in the game are on [Items](../items/list.md). Drawings of the six keys are on [Concept Art and Official Artwork](artwork.md#11016).
 
-<!-- illustration:bof1-item-art-31 -->
-![A round fish with a blue back, yellow rings and a white belly.](https://64.media.tumblr.com/dc0c08530186ac947856eae2773c48f0/tumblr_otn7alro981tu022ro5_1280.png)
+<!-- illustration:bof1-item-art-30 -->
+![ききみみずきん (Cowl): a yellow, padded hood with large ears.](https://64.media.tumblr.com/49c351658412a9322bdbeb1d232da462/tumblr_otn7alro981tu022ro1_1280.png)
 
-*A round fish with a blue back, yellow rings and a white belly.*
+*ききみみずきん (Cowl): a yellow, padded hood with large ears.*
+
+Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys).
+<!-- /illustration:bof1-item-art-30 -->
+
+<!-- illustration:bof1-item-art-31 -->
+![Probably どフグ (P.Fish): a round blowfish with a blue back, yellow rings and a white belly.](https://64.media.tumblr.com/dc0c08530186ac947856eae2773c48f0/tumblr_otn7alro981tu022ro5_1280.png)
+
+*Probably どフグ (P.Fish): a round blowfish with a blue back, yellow rings and a white belly.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-31 -->
 
 <!-- illustration:bof1-item-art-32 -->
-![A white egg with red and violet spots.](https://64.media.tumblr.com/8124ef0b3f931e44ec66e8d079921d2f/tumblr_otn7alro981tu022ro2_640.png)
+![A white egg with red and violet spots: おおきなタマゴ (Egg) or ふるいタマゴ (OldEgg).](https://64.media.tumblr.com/8124ef0b3f931e44ec66e8d079921d2f/tumblr_otn7alro981tu022ro2_640.png)
 
-*A white egg with red and violet spots.*
+*A white egg with red and violet spots: おおきなタマゴ (Egg) or ふるいタマゴ (OldEgg).*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-32 -->
@@ -281,41 +281,41 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-33 -->
 
 <!-- illustration:bof1-item-art-34 -->
-![A big piece of roast meat on the bone.](https://64.media.tumblr.com/ee89502ebc8615245f3c416aa354505f/tumblr_otn7alro981tu022ro4_1280.png)
+![げんしにく (Meat): a big piece of roast meat on the bone.](https://64.media.tumblr.com/ee89502ebc8615245f3c416aa354505f/tumblr_otn7alro981tu022ro4_1280.png)
 
-*A big piece of roast meat on the bone.*
+*げんしにく (Meat): a big piece of roast meat on the bone.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-34 -->
 
 <!-- illustration:bof1-item-art-35 -->
-![A stack of gold bars with letters on them.](https://64.media.tumblr.com/aad5d95bd600f52f1a86c36c12826020/tumblr_otn7alro981tu022ro6_1280.png)
+![きんののべぼう (G.Bar): gold bars with letters on them.](https://64.media.tumblr.com/aad5d95bd600f52f1a86c36c12826020/tumblr_otn7alro981tu022ro6_1280.png)
 
-*A stack of gold bars with letters on them.*
+*きんののべぼう (G.Bar): gold bars with letters on them.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-35 -->
 
 <!-- illustration:bof1-item-art-36 -->
-![A round, gray plate with letters and a picture.](https://64.media.tumblr.com/7de76e614b203f093d013bc24f726f56/tumblr_otn781uOFP1tu022ro6_1280.png)
+![なぞのせきばん (Tablet): a round plate of gray stone with letters and an eye.](https://64.media.tumblr.com/7de76e614b203f093d013bc24f726f56/tumblr_otn781uOFP1tu022ro6_1280.png)
 
-*A round, gray plate with letters and a picture.*
+*なぞのせきばん (Tablet): a round plate of gray stone with letters and an eye.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-36 -->
 
 <!-- illustration:bof1-item-art-37 -->
-![A colorful cushion with an eye in a ring and tassels at the corners.](https://64.media.tumblr.com/58f5d5ce1555f0be04244ca152ac4c7b/tumblr_otn781uOFP1tu022ro3_1280.png)
+![セラピのまくら (Bolster): a colorful pillow with an eye in a ring and tassels at the corners.](https://64.media.tumblr.com/58f5d5ce1555f0be04244ca152ac4c7b/tumblr_otn781uOFP1tu022ro3_1280.png)
 
-*A colorful cushion with an eye in a ring and tassels at the corners.*
+*セラピのまくら (Bolster): a colorful pillow with an eye in a ring and tassels at the corners.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-37 -->
 
 <!-- illustration:bof1-item-art-38 -->
-![A root with many thin hairs and two curled shoots.](https://64.media.tumblr.com/45c4d88fc84f5f74029f538eb96629a5/tumblr_otn781uOFP1tu022ro4_1280.png)
+![ホリのねっこ (Root): a root with many thin hairs and two curled shoots.](https://64.media.tumblr.com/45c4d88fc84f5f74029f538eb96629a5/tumblr_otn781uOFP1tu022ro4_1280.png)
 
-*A root with many thin hairs and two curled shoots.*
+*ホリのねっこ (Root): a root with many thin hairs and two curled shoots.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-38 -->
@@ -329,17 +329,17 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 <!-- /illustration:bof1-item-art-39 -->
 
 <!-- illustration:bof1-item-art-40 -->
-![A golden comb with a carved head on its handle.](https://64.media.tumblr.com/18f0e5a4356fe6bef889fe6b325dcd5e/tumblr_otn781uOFP1tu022ro5_1280.png)
+![Probably かみかざり (Tiara): a golden comb with a carved head, to wear in the hair.](https://64.media.tumblr.com/18f0e5a4356fe6bef889fe6b325dcd5e/tumblr_otn781uOFP1tu022ro5_1280.png)
 
-*A golden comb with a carved head on its handle.*
+*Probably かみかざり (Tiara): a golden comb with a carved head, to wear in the hair.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-40 -->
 
 <!-- illustration:bof1-item-art-41 -->
-![A white flute with a small winged figure and a green ribbon at its end.](https://64.media.tumblr.com/4513c46e0cd1f0eabb9dc1013fda862a/tumblr_otn781uOFP1tu022ro2_1280.png)
+![A white flute with a small winged figure and a green ribbon at its end: めいじんのふえ (Maestro) or とうぞくのふえ (Fife).](https://64.media.tumblr.com/4513c46e0cd1f0eabb9dc1013fda862a/tumblr_otn781uOFP1tu022ro2_1280.png)
 
-*A white flute with a small winged figure and a green ribbon at its end.*
+*A white flute with a small winged figure and a green ribbon at its end: めいじんのふえ (Maestro) or とうぞくのふえ (Fife).*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-41 -->
@@ -351,5 +351,28 @@ Printed artwork of Breath of Fire on the Video Game Art Archive; the post does n
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys).
 <!-- /illustration:bof1-item-art-42 -->
+
+## [11028] How the names were found
+
+| Drawing | Name | Why |
+| --- | --- | --- |
+| Sword with butterfly wings | ちょうのレイピア (PowerRP) | The Japanese name means butterfly rapier |
+| Yellow hammer | ピコピコハンマー (Mallet) | The name of a squeaking toy hammer |
+| Pink dress | おうじょのふく (Dress) | The Japanese name means clothes of a princess. It is the only dress |
+| Winged mask | ガラスのドミノ (Domino) | The name means a domino mask of glass |
+| Shield with a face | かめんのたて (MaskSH) | The name means shield of the mask |
+| Helmet with horns | つのかぶと (HornHT) | The name means horned helmet |
+| Hood with ears | ききみみずきん (Cowl) | A hood for listening. It lets the party hear the people of 音楽の国 (Tunlan) |
+| Meat on the bone | げんしにく (Meat) | The name means primitive meat |
+| Gold bars | きんののべぼう (G.Bar) | The name means gold bar |
+| Plate of stone | なぞのせきばん (Tablet) | The name means stone tablet of riddles. The only other one, こけむすせきばん (Slab), should have moss |
+| Pillow | セラピのまくら (Bolster) | The only pillow |
+| Root | ホリのねっこ (Root) | The only root |
+| Staff with a ball | スネークアイ (Stick) | Probable. The name means snake eye |
+| Knife with several blades | トリプルダガー (Tri-DR) | Probable. The name means triple dagger |
+| Iron glove | こて (Gauntlet) | Probable. The name means a glove of armor |
+| Helmet like an animal | いぬがみのかぶと (WolfHT) | Probable. The name means helmet of the dog god |
+| Round fish | どフグ (P.Fish) | Probable. The name has the word for blowfish. The other one, かっちゅうふぐ, should wear armor |
+| Comb | かみかざり (Tiara) | Probable. The name means hair ornament |
 
 [Concept art and official artwork](artwork.md) | [Graphics and assets](index.md) | [Items](../items/list.md) | [Master index](../master-index.md)

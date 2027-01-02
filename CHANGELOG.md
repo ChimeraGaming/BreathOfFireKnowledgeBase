@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.188 - 2027-01-02
+
+- Breath of Fire I and II: names for 18 drawings of items in I and for three in II, with the reason for each.
+
 ## 0.3.187 - 2027-01-02
 
 - Breath of Fire I: the three painted places are now named. They are Karma, Romero and the heart of the Stone Robot, each shown beside the same place in the game.
