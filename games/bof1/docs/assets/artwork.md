@@ -180,33 +180,89 @@ Pocket Games no. 9, summer 2002, page 29. Capcom (publisher); Tatsuya Yoshikawa 
 
 ## [11022] Painted places
 
-Capcom had places of the game painted too. The source does not name them. The town of [Winlan](#11017) is in the same post.
+Capcom had places of the game painted too. The source does not name them, so we compared them with the game. Each painting is followed by the same place in the game. The town of [Winlan](#11017) is in the same post.
 
 <!-- illustration:bof1-place-tower -->
-![A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.](https://64.media.tumblr.com/7c2ec7ce2dd0afdf443e3e13e6724966/tumblr_otn8eat5Ek1tu022ro1_1280.png)
+![カーマの塔 (Karma), the tower of the wizard: white stone, overgrown with moss, on a piece of land in the water. The door is at the foot, where the path ends.](https://64.media.tumblr.com/7c2ec7ce2dd0afdf443e3e13e6724966/tumblr_otn8eat5Ek1tu022ro1_1280.png)
 
-*A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.*
+*カーマの塔 (Karma), the tower of the wizard: white stone, overgrown with moss, on a piece of land in the water. The door is at the foot, where the path ends.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath).
 <!-- /illustration:bof1-place-tower -->
 
-<!-- illustration:bof1-place-graves -->
-![A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.](https://64.media.tumblr.com/1379e987927bcd15797dac8e3edcd900/tumblr_otn8eat5Ek1tu022ro3_1280.png)
+<!-- illustration:bof1-place-game-karma-japanese -->
+![カーマの塔 (Karma) stands in a lake in the forest.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cf9ebcf956c2bc985454a863c856eac7.png)
 
-*A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.*
+*カーマの塔 (Karma) stands in a lake in the forest.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-place-game-karma-japanese -->
+
+<!-- illustration:bof1-place-game-karma -->
+![Nina and her two guards at the mossy tower of Karma, in a lake in the woods.](https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/karma-tower-on-world-map.png)
+
+*Nina and her two guards at the mossy tower of Karma, in a lake in the woods.*
+
+English Game Boy Advance version, as the guide states; revision not stated. Capcom (game imagery); Almar's Guides (Breath of Fire guide). [Source](https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/).
+<!-- /illustration:bof1-place-game-karma -->
+
+<!-- illustration:bof1-place-graves -->
+![ロメロ村 (Romero), where the dead came back to life. The graves are broken, with deep holes beside them. Behind them stand houses with red and blue roofs, and the forest.](https://64.media.tumblr.com/1379e987927bcd15797dac8e3edcd900/tumblr_otn8eat5Ek1tu022ro3_1280.png)
+
+*ロメロ村 (Romero), where the dead came back to life. The graves are broken, with deep holes beside them. Behind them stand houses with red and blue roofs, and the forest.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath).
 <!-- /illustration:bof1-place-graves -->
 
-<!-- illustration:bof1-place-green-hall -->
-![A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.](https://64.media.tumblr.com/4dfa46f04bc4a4f0174bc50e3249e673/tumblr_otn8eat5Ek1tu022ro4_1280.png)
+<!-- illustration:bof1-place-game-romero-japanese -->
+![ニーナ walks past the graves of ロメロ村 (Romero).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png)
 
-*A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.*
+*ニーナ walks past the graves of ロメロ村 (Romero).*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4). [Source](https://studiopoppo.jp/poppoblog/game-play/53241/).
+<!-- /illustration:bof1-place-game-romero-japanese -->
+
+<!-- illustration:bof1-place-game-romero -->
+![A villager of Romero tells Nina that the Wizard turns the dead into zombies.](https://lparchive.org/Breath-of-Fire/Update%2005/3-001.png)
+
+*A villager of Romero tells Nina that the Wizard turns the dead into zombies.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2005/).
+<!-- /illustration:bof1-place-game-romero -->
+
+<!-- illustration:bof1-place-green-hall -->
+![The heart of the 巨人 (Stone Robot). It sits on a platform with steps in a hall of green stone, and its red veins run over the walls and the floor.](https://64.media.tumblr.com/4dfa46f04bc4a4f0174bc50e3249e673/tumblr_otn8eat5Ek1tu022ro4_1280.png)
+
+*The heart of the 巨人 (Stone Robot). It sits on a platform with steps in a hall of green stone, and its red veins run over the walls and the floor.*
 
 Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath).
 <!-- /illustration:bof1-place-green-hall -->
 
-The village may be ロメロ村 (Romero), where the dead leave their graves in the game. That is a guess from the story, not from the source.
+<!-- illustration:bof1-place-game-heart-japanese -->
+![しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/6480f39f7ea42b112f7b8ae5c717eda9.png)
+
+*しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.*
+
+Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
+<!-- /illustration:bof1-place-game-heart-japanese -->
+
+<!-- illustration:bof1-place-game-heart -->
+![The General wants the key in front of the heart of the Stone Robot.](https://lparchive.org/Breath-of-Fire/Update%2010/21-017.png)
+
+*The General wants the key in front of the heart of the Stone Robot.*
+
+English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2010/).
+<!-- /illustration:bof1-place-game-heart -->
+
+The names are our conclusion, for these reasons:
+
+| Painting | Place | Why it fits |
+| --- | --- | --- |
+| Tower | カーマの塔 (Karma) | In the game, Karma is a white tower with moss on a spit of land in a lake, with the forest around it. A video of a mod by Ben Doyle that puts official art into the game also shows ニーナ (Nina) at this tower. |
+| Graves | ロメロ村 (Romero) | The graveyard lies in front of the houses, some roofs are blue, and the forest stands around the village. In the story the dead of Romero rise as zombies. |
+| Green hall | The heart of the 巨人 (Stone Robot) | In the game, the heart has the same shape with bent legs. It stands on the same kind of platform with steps, on a floor of green stone. |
+
+The story of these places is told under [Romero and Karma](../story/journey.md#12416), [the dead of Romero](../story/journey-2.md#12423) and [the Stone Robot](../story/journey-2.md#12425).
 
 ## [11023] The drawn world map
 

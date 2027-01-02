@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.187 - 2027-01-02
+
+- Breath of Fire I: the three painted places are now named. They are Karma, Romero and the heart of the Stone Robot, each shown beside the same place in the game.
+
 ## 0.3.186 - 2027-01-02
 
 - Breath of Fire III, IV and V: what Tatsuya Yoshikawa said in 2026 about drawing the games. Breath of Fire V: two logos and Nina from the side.

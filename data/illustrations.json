@@ -162268,14 +162268,14 @@
     "gameId": "bof1",
     "file": "games/bof1/docs/assets/artwork.md",
     "section": "11022",
-    "title": "A tower by the water",
+    "title": "The tower of Karma",
     "kind": "official-artwork",
     "imageUrl": "https://64.media.tumblr.com/7c2ec7ce2dd0afdf443e3e13e6724966/tumblr_otn8eat5Ek1tu022ro1_1280.png",
     "sourcePage": "https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath",
     "width": 1280,
     "height": 1280,
-    "alt": "A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.",
-    "caption": "A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.",
+    "alt": "カーマの塔 (Karma), the tower of the wizard: white stone, overgrown with moss, on a piece of land in the water. The door is at the foot, where the path ends.",
+    "caption": "カーマの塔 (Karma), the tower of the wizard: white stone, overgrown with moss, on a piece of land in the water. The door is at the foot, where the path ends.",
     "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
     "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -162285,23 +162285,81 @@
       "locations"
     ],
     "subjects": [
-      "tower"
+      "カーマの塔 (Karma)"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-place-game-karma-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "カーマの塔",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/cf9ebcf956c2bc985454a863c856eac7.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53241/",
+    "width": 256,
+    "height": 224,
+    "alt": "カーマの塔 (Karma) stands in a lake in the forest.",
+    "caption": "カーマの塔 (Karma) stands in a lake in the forest.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "カーマの塔",
+      "ニーナ"
+    ],
+    "language": "japanese",
+    "scene": "bof1-place-game-karma"
+  },
+  {
+    "id": "bof1-place-game-karma",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "karma-tower-on-world-map",
+    "kind": "screenshot",
+    "imageUrl": "https://almarsguides.com/AlmarsImages/Retro/Walkthroughs/gba/breathoffire/fullplaythrough/karma-tower-on-world-map.png",
+    "sourcePage": "https://almarsguides.com/retro/walkthroughs/gba/games/breathoffire/fullplaythrough/chapter1/",
+    "width": 604,
+    "height": 401,
+    "alt": "Nina and her two guards at the mossy tower of Karma, in a lake in the woods.",
+    "caption": "Nina and her two guards at the mossy tower of Karma, in a lake in the woods.",
+    "version": "English Game Boy Advance version, as the guide states; revision not stated",
+    "credit": "Capcom (game imagery); Almar's Guides (Breath of Fire guide).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps",
+      "locations"
+    ],
+    "subjects": [
+      "Nina",
+      "Karma"
+    ],
+    "language": "english",
+    "scene": "bof1-place-game-karma"
   },
   {
     "id": "bof1-place-graves",
     "gameId": "bof1",
     "file": "games/bof1/docs/assets/artwork.md",
     "section": "11022",
-    "title": "A village with broken graves",
+    "title": "The graves of Romero",
     "kind": "official-artwork",
     "imageUrl": "https://64.media.tumblr.com/1379e987927bcd15797dac8e3edcd900/tumblr_otn8eat5Ek1tu022ro3_1280.png",
     "sourcePage": "https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath",
     "width": 1280,
     "height": 996,
-    "alt": "A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.",
-    "caption": "A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.",
+    "alt": "ロメロ村 (Romero), where the dead came back to life. The graves are broken, with deep holes beside them. Behind them stand houses with red and blue roofs, and the forest.",
+    "caption": "ロメロ村 (Romero), where the dead came back to life. The graves are broken, with deep holes beside them. Behind them stand houses with red and blue roofs, and the forest.",
     "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
     "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -162311,24 +162369,81 @@
       "locations"
     ],
     "subjects": [
-      "village",
-      "graves"
+      "ロメロ村 (Romero)"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-place-game-romero-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "ロメロ村",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/b45f5da78734855ff82f4323a4358a55.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53241/",
+    "width": 256,
+    "height": 224,
+    "alt": "ニーナ walks past the graves of ロメロ村 (Romero).",
+    "caption": "ニーナ walks past the graves of ロメロ村 (Romero).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃4).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ロメロ村"
+    ],
+    "language": "japanese",
+    "scene": "bof1-place-game-romero"
+  },
+  {
+    "id": "bof1-place-game-romero",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "Romero",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2005/3-001.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2005/",
+    "width": 480,
+    "height": 320,
+    "alt": "A villager of Romero tells Nina that the Wizard turns the dead into zombies.",
+    "caption": "A villager of Romero tells Nina that the Wizard turns the dead into zombies.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "locations"
+    ],
+    "subjects": [
+      "Nina",
+      "Romero"
+    ],
+    "language": "english",
+    "scene": "bof1-place-game-romero"
   },
   {
     "id": "bof1-place-green-hall",
     "gameId": "bof1",
     "file": "games/bof1/docs/assets/artwork.md",
     "section": "11022",
-    "title": "A green hall with a red creature",
+    "title": "The heart of the Stone Robot",
     "kind": "official-artwork",
     "imageUrl": "https://64.media.tumblr.com/4dfa46f04bc4a4f0174bc50e3249e673/tumblr_otn8eat5Ek1tu022ro4_1280.png",
     "sourcePage": "https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath",
     "width": 1280,
     "height": 899,
-    "alt": "A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.",
-    "caption": "A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.",
+    "alt": "The heart of the 巨人 (Stone Robot). It sits on a platform with steps in a hall of green stone, and its red veins run over the walls and the floor.",
+    "caption": "The heart of the 巨人 (Stone Robot). It sits on a platform with steps in a hall of green stone, and its red veins run over the walls and the floor.",
     "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
     "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
@@ -162338,9 +162453,67 @@
       "locations"
     ],
     "subjects": [
-      "green hall"
+      "巨人 (Stone Robot)"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof1-place-game-heart-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "心臓の前のしょうぐん",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/6480f39f7ea42b112f7b8ae5c717eda9.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53528/",
+    "width": 256,
+    "height": 224,
+    "alt": "しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.",
+    "caption": "しょうぐん (General) waits at the heart of the 巨人 (Stone Robot) with two guards.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "巨人"
+    ],
+    "language": "japanese",
+    "scene": "bof1-place-game-heart"
+  },
+  {
+    "id": "bof1-place-game-heart",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "The General at the heart",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2010/21-017.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2010/",
+    "width": 480,
+    "height": 320,
+    "alt": "The General wants the key in front of the heart of the Stone Robot.",
+    "caption": "The General wants the key in front of the heart of the Stone Robot.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "story",
+      "settlements"
+    ],
+    "subjects": [
+      "General",
+      "Stone Robot"
+    ],
+    "language": "english",
+    "scene": "bof1-place-game-heart"
   },
   {
     "id": "bof1-place-map",
