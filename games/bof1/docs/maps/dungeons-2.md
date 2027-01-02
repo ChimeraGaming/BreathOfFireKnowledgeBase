@@ -585,4 +585,4 @@ Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [
 | Laboratory: first floor, south side | **1** やくそう (Herb); **2** リフルエキス (Cure); **3** ラッきのえだ (L.Ptn); **4** すごいさお (Rod4) |
 | Laboratory: the mouse hole on the second floor | **1** ネズミのくすり (M-Cura); **2** やくそう (Herb) |
 
-[Dungeon maps, part 1](dungeons.md) | [Maps](index.md) | [Ways through the mazes](mazes.md) | [Treasure](../items/treasure.md) | [Walkthrough](../playing/walkthrough.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)
+[Dungeon maps, part 1](dungeons.md) | [Part 3](dungeons-3.md) | [Maps](index.md) | [Ways through the mazes](mazes.md) | [Treasure](../items/treasure.md) | [Walkthrough](../playing/walkthrough.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

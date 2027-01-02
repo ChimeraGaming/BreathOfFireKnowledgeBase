@@ -5927,6 +5927,81 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
 | Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: first floor, north side | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
 | Breath of Fire I: The valley north of 風の村 (Gust) and the laboratory: Laboratory: the mouse hole on the second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/50.html) |
+| Breath of Fire I: The first shrine from outside, in the woods south of トトール村 (Tuntar) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/26.html) |
+| Breath of Fire I: The first shrine inside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/26.html) |
+| Breath of Fire I: The second shrine, south of the hidden fort, outside and inside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/48.html) |
+| Breath of Fire I: The third shrine, on the island north of 風の村 (Gust), inside and outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/75.html) |
+| Breath of Fire I: 安らぎの洞窟, the cave of peace, and the fourth shrine: First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/83.html) |
+| Breath of Fire I: 安らぎの洞窟, the cave of peace, and the fourth shrine: First basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/83.html) |
+| Breath of Fire I: 安らぎの洞窟, the cave of peace, and the fourth shrine: Second basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/83.html) |
+| Breath of Fire I: 安らぎの洞窟, the cave of peace, and the fourth shrine: Third basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/83.html) |
+| Breath of Fire I: 安らぎの洞窟, the cave of peace, and the fourth shrine: Fourth basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/83.html) |
+| Breath of Fire I: 安らぎの洞窟, the cave of peace, and the fourth shrine: The fourth shrine at the bottom | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/83.html) |
+| Breath of Fire I: かえるの洞窟 (Frog Cave) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/51.html) |
+| Breath of Fire I: The cave south of グラモール (Gramor), first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/61.html) |
+| Breath of Fire I: The cave south of グラモール (Gramor), basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/61.html) |
+| Breath of Fire I: The hole north of カンタベル (Camlon) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/57.html) |
+| Breath of Fire I: The hole at the northeast end of the world map | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/58.html) |
+| Breath of Fire I: The hole northeast of チャム村 (Carmen) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/70.html) |
+| Breath of Fire I: The hole on the islet northeast of ロメロ村 (Romero) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/73.html) |
+| Breath of Fire I: The hole at the southeast end of 帝都 (Scande) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/74.html) |
+| Breath of Fire I: The plate just north of 光の町 (Auria) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/59.html) |
+| Breath of Fire I: The plate on the coast southwest of 風の村 (Gust) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/60.html) |
+| Breath of Fire I: The plate east of チャム村 (Carmen) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/69.html) |
+| Breath of Fire I: 夢魔の塔, first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/54.html) |
+| Breath of Fire I: 夢魔の塔, second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/54.html) |
+| Breath of Fire I: 夢魔の塔, third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/54.html) |
+| Breath of Fire I: 夢魔の塔, top floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/54.html) |
+| Breath of Fire I: トラウマの荒野 (Wilderness) | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/55.html) |
+| Breath of Fire I: The south cave | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/56.html) |
+| Breath of Fire I: 天の塔 (Spyre): First basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): Second basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): Second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): Third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): Fourth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): Fifth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: 天の塔 (Spyre): Sixth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/63.html) |
+| Breath of Fire I: The cave to 悪夢の塔 (Mare Tower) in the nightmare: first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/65.html) |
+| Breath of Fire I: The cave to 悪夢の塔 (Mare Tower) in the nightmare: first basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/65.html) |
+| Breath of Fire I: The cave to 悪夢の塔 (Mare Tower) in the nightmare: second basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/65.html) |
+| Breath of Fire I: The cave to 悪夢の塔 (Mare Tower) in the nightmare: third basement | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/65.html) |
+| Breath of Fire I: 悪夢の塔 (Mare Tower): first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/66.html) |
+| Breath of Fire I: 悪夢の塔 (Mare Tower): second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/66.html) |
+| Breath of Fire I: 悪夢の塔 (Mare Tower): third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/66.html) |
+| Breath of Fire I: 悪夢の塔 (Mare Tower): fourth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/66.html) |
+| Breath of Fire I: 悪夢の塔 (Mare Tower): fifth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/66.html) |
+| Breath of Fire I: 時空の塔 (Tock): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/71.html) |
+| Breath of Fire I: 時空の塔 (Tock): Second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/71.html) |
+| Breath of Fire I: 時空の塔 (Tock): Third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/71.html) |
+| Breath of Fire I: 時空の塔 (Tock): Fourth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/71.html) |
+| Breath of Fire I: 時空の塔 (Tock): Fifth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/71.html) |
+| Breath of Fire I: カーラの城 (South Castle): Outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/72.html) |
+| Breath of Fire I: カーラの城 (South Castle): First floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/72.html) |
+| Breath of Fire I: カーラの城 (South Castle): Second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/72.html) |
+| Breath of Fire I: 帝都 (Scande) from outside | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/76.html) |
+| Breath of Fire I: 帝都 (Scande): the houses of the town below the tower | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/76.html) |
+| Breath of Fire I: 帝都 (Scande): the digging site in the ruins | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/76.html) |
+| Breath of Fire I: 帝都 (Scande): the tower | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: The castle of 帝都 (Scande): first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: The castle of 帝都 (Scande): second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: The castle of 帝都 (Scande): third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: The castle of 帝都 (Scande): fourth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: The castle of 帝都 (Scande): fifth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: 帝都 (Scande): the pit | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: 帝都 (Scande): the hole of the 土喰族 and the way out | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/77.html) |
+| Breath of Fire I: 女神の塔 (Tyr's Tower): First floor, in two parts | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/78.html) |
+| Breath of Fire I: 女神の塔 (Tyr's Tower): Second floor, in two parts | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/78.html) |
+| Breath of Fire I: 女神の塔 (Tyr's Tower): Third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/78.html) |
+| Breath of Fire I: 女神の塔 (Tyr's Tower): Top floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/78.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): seventh floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/80.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): sixth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/80.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): fifth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/80.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): fourth floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/80.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): third floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): second floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): first floor | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
+| Breath of Fire I: 浮遊要塞 (Obelisk): the room of ジュダス (Jade) at the upper left, and the place of ミリア (Tyr) below it | Japanese Super Famicom version | Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/map/81.html) |
 <!-- illustrations:end -->
 
 ## Record details

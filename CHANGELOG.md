@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.225 - 2027-01-02
+
+- Breath of Fire I: added a third page of dungeon maps with every chest: the shrines, the digging places, the dragon plates, the dreams and the last dungeons up to the Obelisk.
+
 ## 0.3.224 - 2027-01-02
 
 - Breath of Fire I: added a second page of dungeon maps with every chest, from the Lake Cave to the laboratory near Gust.
