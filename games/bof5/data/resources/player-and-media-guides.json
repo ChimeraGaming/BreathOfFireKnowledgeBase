@@ -84,7 +84,7 @@
     "sourceCode": null,
     "documentation": "https://tartarus.rpgclassics.com/bof5/",
     "limitations": [
-      "Read the home, ant colony and D-Ratio pages. The other pages were not checked.",
+      "Read the home, ant colony, D-Ratio and bestiary pages. The other pages were not checked.",
       "The point tables were not tested in the game."
     ],
     "related": [],
@@ -92,7 +92,10 @@
     "evidence": [
       "https://tartarus.rpgclassics.com/bof5/",
       "https://tartarus.rpgclassics.com/bof5/antz.shtml",
-      "https://tartarus.rpgclassics.com/bof5/d-ratio.shtml"
+      "https://tartarus.rpgclassics.com/bof5/d-ratio.shtml",
+      "https://tartarus.rpgclassics.com/bof5/monsters/best.shtml",
+      "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+      "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml"
     ]
   },
   {

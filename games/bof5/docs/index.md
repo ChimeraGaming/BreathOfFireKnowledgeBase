@@ -53,6 +53,7 @@ Capcom USA article image; platform and revision not stated. Capcom (game imagery
 | D-Counter, combat and SOL | [Game systems](combat/index.md) |
 | Saving, traps, combos, D-Counter, SOL and D-Ratio explained | [Playing Breath of Fire V](combat/playing.md) |
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire V](combat/bosses.md) |
+| 72 ordinary enemies with weak points, items, places and pictures | [All ordinary enemies](combat/monsters.md) |
 | Every skill of Ryu, Nina and Lin, combinations, dragon form and shields | [Skills](combat/skills.md) |
 | Weapons, suits, shields and items with prices | [Equipment and items](combat/equipment.md) |
 | Treasure boxes, D-Ratio doors and what bosses carry | [Treasure](combat/treasure.md) |

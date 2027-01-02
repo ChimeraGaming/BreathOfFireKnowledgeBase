@@ -178607,5 +178607,1166 @@
       "Imperial castle"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof5-rpgclassics-odd-hychee",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Odd Hychee",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/oddhychee.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 225,
+    "height": 223,
+    "alt": "Odd Hychee, a fat pink grub with a round mouth. Places: 公社ラボ (BioCorp Labs), Genic Accumulator, 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector), 氷結廃道 (Frozen Road), 第一工業区 (First Industrial Sector), ライフライン (Lifeline).",
+    "caption": "Odd Hychee, a fat pink grub with a round mouth. Places: 公社ラボ (BioCorp Labs), Genic Accumulator, 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector), 氷結廃道 (Frozen Road), 第一工業区 (First Industrial Sector), ライフライン (Lifeline).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Odd Hychee"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-lillantern-bat",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "LilLantern Bat",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/llanternbat.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 240,
+    "height": 218,
+    "alt": "LilLantern Bat, a small bat with red wings and bare teeth. Places: バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector).",
+    "caption": "LilLantern Bat, a small bat with red wings and bare teeth. Places: バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "LilLantern Bat"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-lantern-bat",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Lantern Bat",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/lanternbat.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 235,
+    "height": 215,
+    "alt": "ランタンバット (Lantern Bat), a bat with red wings. Places: バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector).",
+    "caption": "ランタンバット (Lantern Bat), a bat with red wings. Places: バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Lantern Bat"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-kanaphage",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Kanaphage",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/kanaphage.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 245,
+    "height": 221,
+    "alt": "カナクイ (Kanaphage), a golden bug with red eyes. Places: 公社ラボ (BioCorp Labs), 放棄商業区 (Old TradeSector).",
+    "caption": "カナクイ (Kanaphage), a golden bug with red eyes. Places: 公社ラボ (BioCorp Labs), 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Kanaphage"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-patroller",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Patroller",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/patroller.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 224,
+    "height": 224,
+    "alt": "Patroller, a guard with a white helmet. Place: 公社ラボ (BioCorp Labs).",
+    "caption": "Patroller, a guard with a white helmet. Place: 公社ラボ (BioCorp Labs).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Patroller"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-hychee",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Hychee",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/hychee.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 246,
+    "height": 224,
+    "alt": "Hychee, a grub, half pink and half blue. Places: バイオ公社行きリフト (Lift to BioCorp), 公社ラボ (BioCorp Labs), Genic Accumulator, 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector), 氷結廃道 (Frozen Road), ライフライン (Lifeline), 電力供給ビル (PowerOne).",
+    "caption": "Hychee, a grub, half pink and half blue. Places: バイオ公社行きリフト (Lift to BioCorp), 公社ラボ (BioCorp Labs), Genic Accumulator, 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector), 氷結廃道 (Frozen Road), ライフライン (Lifeline), 電力供給ビル (PowerOne).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Hychee"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-buzz",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Buzz",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/buzz.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 248,
+    "height": 222,
+    "alt": "Buzz, a brown wasp with a long sting. Place: 公社ラボ (BioCorp Labs).",
+    "caption": "Buzz, a brown wasp with a long sting. Place: 公社ラボ (BioCorp Labs).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Buzz"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-duke-lancer",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Duke Lancer",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/dlancer.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 229,
+    "height": 224,
+    "alt": "邪公ザ・ランサー (Duke Lancer), a red beast with pointed ears. Places: バイオ公社行きリフト (Lift to BioCorp), 下層区行きリフト (the lift to LowSector).",
+    "caption": "邪公ザ・ランサー (Duke Lancer), a red beast with pointed ears. Places: バイオ公社行きリフト (Lift to BioCorp), 下層区行きリフト (the lift to LowSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Duke Lancer"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-gooplasma",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "GooPlasma",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/gooplasma.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 232,
+    "height": 223,
+    "alt": "グミプラズマ (GooPlasma), a yellow goo with two big eyes. Places: 公社ラボ (BioCorp Labs), 電力供給ビル (PowerOne).",
+    "caption": "グミプラズマ (GooPlasma), a yellow goo with two big eyes. Places: 公社ラボ (BioCorp Labs), 電力供給ビル (PowerOne).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "GooPlasma"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-gooruby",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "GooRuby",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/gooruby.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 233,
+    "height": 223,
+    "alt": "グミルビー (GooRuby), a red goo with two big eyes. Places: 公社ラボ (BioCorp Labs), 第一工業区 (First Industrial Sector).",
+    "caption": "グミルビー (GooRuby), a red goo with two big eyes. Places: 公社ラボ (BioCorp Labs), 第一工業区 (First Industrial Sector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "GooRuby"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-goosapphire",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "GooSapphire",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/goosapph.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 233,
+    "height": 222,
+    "alt": "GooSapphire, a blue goo with two big eyes. Places: 公社ラボ (BioCorp Labs), 氷結廃道 (Frozen Road).",
+    "caption": "GooSapphire, a blue goo with two big eyes. Places: 公社ラボ (BioCorp Labs), 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "GooSapphire"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-bouncer",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Bouncer",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/bouncer.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 233,
+    "height": 222,
+    "alt": "バウンサー (Bouncer), a guard with a helmet and a rifle. Place: 公社ラボ (BioCorp Labs).",
+    "caption": "バウンサー (Bouncer), a guard with a helmet and a rifle. Place: 公社ラボ (BioCorp Labs).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bouncer"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-deathcow",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Deathcow",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/deathcow.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 228,
+    "height": 220,
+    "alt": "カローヴァ (Deathcow), a white horned beast man with a weapon. Places: バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector), 氷結廃道 (Frozen Road).",
+    "caption": "カローヴァ (Deathcow), a white horned beast man with a weapon. Places: バイオ公社行きリフト (Lift to BioCorp), 最下層区行きリフト (Lift to EndSector), 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Deathcow"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-queen-buzz",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Queen Buzz",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/queenbuzz.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 260,
+    "height": 220,
+    "alt": "Queen Buzz, a yellow wasp with a red body. Place: 公社ラボ (BioCorp Labs).",
+    "caption": "Queen Buzz, a yellow wasp with a red body. Place: 公社ラボ (BioCorp Labs).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Queen Buzz"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-rafflesia",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51226",
+    "title": "Rafflesia",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/rafflesia.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 227,
+    "height": 224,
+    "alt": "ラフレシア (Rafflesia), a red beast that looks like a flower. Place: 公社ラボ (BioCorp Labs).",
+    "caption": "ラフレシア (Rafflesia), a red beast that looks like a flower. Place: 公社ラボ (BioCorp Labs).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Rafflesia"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-baby-rustphage",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Baby Rustphage",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/babyrustphage.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 223,
+    "height": 223,
+    "alt": "Baby Rustphage, a flat brown bug with a glowing head. Place: 廃物遺棄坑 (Waste Shaft).",
+    "caption": "Baby Rustphage, a flat brown bug with a glowing head. Place: 廃物遺棄坑 (Waste Shaft).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Baby Rustphage"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-bind-spider",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Bind Spider",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/bindspider.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 233,
+    "height": 224,
+    "alt": "Bind Spider, a thin spider. Places: 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector).",
+    "caption": "Bind Spider, a thin spider. Places: 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Bind Spider"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-duke-hunter",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Duke Hunter",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/dhunter.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 236,
+    "height": 223,
+    "alt": "邪公ザ・ハンター (Duke Hunter), a red beast with a blade. Place: 下層区行きリフト (the lift to LowSector).",
+    "caption": "邪公ザ・ハンター (Duke Hunter), a red beast with a blade. Place: 下層区行きリフト (the lift to LowSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Duke Hunter"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-worker-ant",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Worker Ant",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/workerant.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 223,
+    "height": 221,
+    "alt": "ワーカアント (Worker Ant), a brown ant that stands upright. Place: 廃物遺棄坑 (Waste Shaft).",
+    "caption": "ワーカアント (Worker Ant), a brown ant that stands upright. Place: 廃物遺棄坑 (Waste Shaft).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Worker Ant"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-hermit",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Hermit",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/hermit.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 229,
+    "height": 223,
+    "alt": "ハーミット (Hermit), a yellow metal crate on a purple foot. Place: 廃物遺棄坑 (Waste Shaft).",
+    "caption": "ハーミット (Hermit), a yellow metal crate on a purple foot. Place: 廃物遺棄坑 (Waste Shaft).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Hermit"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-gooelement",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "GooElement",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/gooelement.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 249,
+    "height": 240,
+    "alt": "グミエレメント (GooElement), two eyes over a goo that is nearly invisible. Places: 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector).",
+    "caption": "グミエレメント (GooElement), two eyes over a goo that is nearly invisible. Places: 廃物遺棄坑 (Waste Shaft), 下層区行きリフト (the lift to LowSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "GooElement"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-rustphage",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Rustphage",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/rustphage.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 246,
+    "height": 217,
+    "alt": "サビクイ (Rustphage), a flat bug with a glowing head. Places: 下層区行きリフト (the lift to LowSector), 放棄商業区 (Old TradeSector).",
+    "caption": "サビクイ (Rustphage), a flat bug with a glowing head. Places: 下層区行きリフト (the lift to LowSector), 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Rustphage"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-trickster",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Trickster",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/trickster.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 234,
+    "height": 222,
+    "alt": "Trickster, a crouching man with goggles. Place: 下層区行きリフト (the lift to LowSector).",
+    "caption": "Trickster, a crouching man with goggles. Place: 下層区行きリフト (the lift to LowSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Trickster"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-boss-ant",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Boss Ant",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/bossant.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 230,
+    "height": 224,
+    "alt": "Boss Ant, an ant with a big yellow abdomen and a gun. Place: 廃物遺棄坑 (Waste Shaft).",
+    "caption": "Boss Ant, an ant with a big yellow abdomen and a gun. Place: 廃物遺棄坑 (Waste Shaft).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Boss Ant"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-devolve",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "DeVolve",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/devolve.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 230,
+    "height": 224,
+    "alt": "ドヴォークゥ (DeVolve), a stooped man with long arms and a hood. Place: 廃物遺棄坑 (Waste Shaft).",
+    "caption": "ドヴォークゥ (DeVolve), a stooped man with long arms and a hood. Place: 廃物遺棄坑 (Waste Shaft).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "DeVolve"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-duke-battler",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51227",
+    "title": "Duke Battler",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/dbattler.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 233,
+    "height": 224,
+    "alt": "邪公ザ・バトラー (Duke Battler), a horned red beast with an axe and armor. Place: 下層区行きリフト (the lift to LowSector).",
+    "caption": "邪公ザ・バトラー (Duke Battler), a horned red beast with an axe and armor. Place: 下層区行きリフト (the lift to LowSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Duke Battler"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-aggrosser",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "Aggrosser",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/aggrosser.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 217,
+    "height": 218,
+    "alt": "アグロッサ (Aggrosser), a green frog with wings. Places: 氷結廃道 (Frozen Road), 放棄商業区 (Old TradeSector).",
+    "caption": "アグロッサ (Aggrosser), a green frog with wings. Places: 氷結廃道 (Frozen Road), 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Aggrosser"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-drillbug",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "Drillbug",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/drillbug.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 219,
+    "height": 223,
+    "alt": "Drillbug, a small brown bird with two feelers. Place: 氷結廃道 (Frozen Road).",
+    "caption": "Drillbug, a small brown bird with two feelers. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Drillbug"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-garpike",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "GarPike",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/garpike.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 229,
+    "height": 224,
+    "alt": "ガー・パイク (GarPike), a blue fish man with a trident. Places: 氷結廃道 (Frozen Road), 放棄商業区 (Old TradeSector).",
+    "caption": "ガー・パイク (GarPike), a blue fish man with a trident. Places: 氷結廃道 (Frozen Road), 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "GarPike"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-big-jack-box",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "Big Jack-Box",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/bigjackbox.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 237,
+    "height": 224,
+    "alt": "Big Jack-Box, a white crate on a spiky foot. Place: 氷結廃道 (Frozen Road).",
+    "caption": "Big Jack-Box, a white crate on a spiky foot. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Big Jack-Box"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-garsniper",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "GarSniper",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/garsniper.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 241,
+    "height": 222,
+    "alt": "ガー・スナイパー (GarSniper), a blue fish man with a long snout. Places: 氷結廃道 (Frozen Road), 放棄商業区 (Old TradeSector).",
+    "caption": "ガー・スナイパー (GarSniper), a blue fish man with a long snout. Places: 氷結廃道 (Frozen Road), 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "GarSniper"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-frogressor",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "FroGressor",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/frogressor.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 257,
+    "height": 223,
+    "alt": "FroGressor, a green frog with wings. Place: 氷結廃道 (Frozen Road).",
+    "caption": "FroGressor, a green frog with wings. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "FroGressor"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-ice-goo",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "Ice Goo",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/icegoo.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 233,
+    "height": 223,
+    "alt": "Ice Goo, a dark blue goo with two big eyes. Place: 氷結廃道 (Frozen Road).",
+    "caption": "Ice Goo, a dark blue goo with two big eyes. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Ice Goo"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-beak",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "Beak",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/beak.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 237,
+    "height": 223,
+    "alt": "ブィーク (Beak), a white horned beast man. Places: 最下層区行きリフト (Lift to EndSector), 氷結廃道 (Frozen Road).",
+    "caption": "ブィーク (Beak), a white horned beast man. Places: 最下層区行きリフト (Lift to EndSector), 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Beak"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-bugleader",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51228",
+    "title": "BugLeader",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/bugleader.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 237,
+    "height": 223,
+    "alt": "アナセミ (BugLeader), a round brown bird with long feelers. Place: 氷結廃道 (Frozen Road).",
+    "caption": "アナセミ (BugLeader), a round brown bird with long feelers. Place: 氷結廃道 (Frozen Road).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "BugLeader"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-wonderbox",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51229",
+    "title": "Wonderbox",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/wonderbox.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 217,
+    "height": 232,
+    "alt": "ワンダーBOX (Wonderbox), a blue chest on a brown foot. Places: 放棄商業区 (Old TradeSector), 第一工業区 (First Industrial Sector), ライフライン (Lifeline).",
+    "caption": "ワンダーBOX (Wonderbox), a blue chest on a brown foot. Places: 放棄商業区 (Old TradeSector), 第一工業区 (First Industrial Sector), ライフライン (Lifeline).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Wonderbox"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-petrophage",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51229",
+    "title": "Petrophage",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/petrophage.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 226,
+    "height": 221,
+    "alt": "アブラクイ (Petrophage), a lump of grey oil that crawls on the floor. Places: 放棄商業区 (Old TradeSector), 第一工業区 (First Industrial Sector).",
+    "caption": "アブラクイ (Petrophage), a lump of grey oil that crawls on the floor. Places: 放棄商業区 (Old TradeSector), 第一工業区 (First Industrial Sector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Petrophage"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-brokenheart",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51229",
+    "title": "Brokenheart",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/brokenheart.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 216,
+    "height": 228,
+    "alt": "ブレイクハート (Brokenheart), a green floating head with a heart on its forehead. Place: 放棄商業区 (Old TradeSector).",
+    "caption": "ブレイクハート (Brokenheart), a green floating head with a heart on its forehead. Place: 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Brokenheart"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-zombie",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51229",
+    "title": "Zombie",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/zombie.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 198,
+    "height": 226,
+    "alt": "ゾンビ (Zombie), a thin dead man with a red scarf. Place: 放棄商業区 (Old TradeSector).",
+    "caption": "ゾンビ (Zombie), a thin dead man with a red scarf. Place: 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Zombie"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-gigantis",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51229",
+    "title": "Gigantis",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/gigantis.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 176,
+    "height": 228,
+    "alt": "ギガンテス (Gigantis), a giant with a red hood and chained arms. Places: 放棄商業区 (Old TradeSector), ライフライン (Lifeline).",
+    "caption": "ギガンテス (Gigantis), a giant with a red hood and chained arms. Places: 放棄商業区 (Old TradeSector), ライフライン (Lifeline).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gigantis"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-worm-man",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51229",
+    "title": "Worm-Man",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/wormman.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_HtoZ.shtml",
+    "width": 220,
+    "height": 223,
+    "alt": "ワームマン (Worm-Man), a thin yellow figure with a long head. Place: 放棄商業区 (Old TradeSector).",
+    "caption": "ワームマン (Worm-Man), a thin yellow figure with a long head. Place: 放棄商業区 (Old TradeSector).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Worm-Man"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-buzz-militant",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51238",
+    "title": "Buzz Militant",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/buzzmilitant.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 279,
+    "height": 221,
+    "alt": "バズミリタント (Buzz Militant), a blue wasp with a red head. Place: 中央省庁区 (Centre).",
+    "caption": "バズミリタント (Buzz Militant), a blue wasp with a red head. Place: 中央省庁区 (Centre).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Buzz Militant"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-rpgclassics-darkstalker",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/combat/monsters.md",
+    "section": "51238",
+    "title": "Darkstalker",
+    "kind": "screenshot",
+    "imageUrl": "https://tartarus.rpgclassics.com/bof5/monsters/darkstalker.jpg",
+    "sourcePage": "https://tartarus.rpgclassics.com/bof5/monsters/monster_AtoG.shtml",
+    "width": 248,
+    "height": 180,
+    "alt": "ダークストーカ (Darkstalker), who hides as a black shadow on the floor. Place: 中央省庁区 (Centre).",
+    "caption": "ダークストーカ (Darkstalker), who hides as a black shadow on the floor. Place: 中央省庁区 (Centre).",
+    "version": "Picture of the enemy without text; region and revision not stated",
+    "credit": "Capcom (game imagery); Skankin Garbage and Walhalla (RPGClassics Dragon Quarter shrine).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Darkstalker"
+    ],
+    "language": "none"
   }
 ]

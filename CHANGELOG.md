@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.244 - 2027-01-02
+
+- Breath of Fire V: added a page with all ordinary enemies, their weak points, items, places and pictures.
+
 ## 0.3.243 - 2027-01-02
 
 - Breath of Fire IV: added a page with the treasure of each place in Japanese and English, and the Japanese names and places of the weapons of Ershin.
