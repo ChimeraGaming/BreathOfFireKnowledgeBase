@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.198 - 2027-01-02
+
+- Add when each of the 24 SOL scenes of Dragon Quarter appears, every enemy on the 50 floors of Kokon Horay, and the jobs, shops, tests and livestock of the colony, from a Japanese guide that is new to the resource list.
+
 ## 0.3.197 - 2027-01-02
 
 - Translate the Japanese text in 132 game pictures of Breath of Fire I, and say what the text means in 14 pictures of 6 and the phone games.

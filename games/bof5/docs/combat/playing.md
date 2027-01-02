@@ -430,6 +430,8 @@ A Japanese player lists what each category needs. Clear time and saves are the m
 
 The game shows the clear time, but not the share of Extra turns, the map or the chests. Two normal playthroughs gave this player 1/1024 both times. The article was written before reaching 1/4 and revised after it. ([FFTを遊び続ける！レトロゲームやりこみ部屋](https://ameblo.jp/outi-asobi/entry-12766058784.html)) Other guides differ in small points, see [D-Ratio categories](ranking-and-sol.md#51221).
 
+From the second run on, the ドラゴンブレード (Dragon Blade) sticks in the ground right below アジーン (Odjn), in the south of アプローチ. Its bonus depends on the D-Ratio, and 1/8 or better gives +9. ([真攻略園 華板口](http://infinifyashsoft.web.fc2.com/buresu5...sisutemukaisetu...2syuumeikounopurei.htm)) When each SOL scene appears is on [its own page](../story/sol-scenes.md).
+
 A D-Ratio of 1/256 is enough for every door and every SOL scene. ([part 29](https://lparchive.org/Breath-Of-Fire-Dragon-Quarter/Update%2029/))
 
 [Bosses](bosses.md) | [Combat and progression](index.md) | [Ant Colony](../fairy-colony/index.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

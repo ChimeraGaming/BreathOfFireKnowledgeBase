@@ -2181,5 +2181,67 @@
     "evidence": [
       "https://www.dragnier.net/breath-of-fire-v-dragon-quarter/breath-of-fire-v-dragon-quarter-gifs/"
     ]
+  },
+  {
+    "id": "bof5-shinkouryakuen",
+    "name": "ブレスオブファイア５ 攻略 真攻略園 華板口",
+    "author": "真攻略園 華板口",
+    "originalUrl": "http://infinifyashsoft.web.fc2.com/buresu5...index.htm",
+    "canonicalUrl": "http://infinifyashsoft.web.fc2.com/buresu5...index.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "A whole Japanese guide: the story in five parts, all 50 floors of ココン・ホレ (Kokon Horay), the jobs of the colony, items, skills, the SOL scenes and the D-Ratio.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://infinifyashsoft.web.fc2.com/buresu5...index.htm",
+    "limitations": [
+      "In Japanese.",
+      "Text only, without pictures of the game.",
+      "Some names are spelled differently from the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "http://infinifyashsoft.web.fc2.com/buresu5...index.htm"
+    ]
+  },
+  {
+    "id": "bof5-outi-asobi-third",
+    "name": "3周目プレイ日記/ブレスオブファイアⅤ//PS2",
+    "author": "FFTを遊び続ける！レトロゲームやりこみ部屋",
+    "originalUrl": "https://ameblo.jp/outi-asobi/entry-12766112336.html",
+    "canonicalUrl": "https://ameblo.jp/outi-asobi/entry-12766112336.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "The third playthrough, with remarks on what changed since the first two. It ends on B50F of ココン・ホレ (Kokon Horay).",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/outi-asobi/entry-12766112336.html",
+    "limitations": [
+      "Text only, without pictures of the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-01",
+    "evidence": [
+      "https://ameblo.jp/outi-asobi/entry-12766112336.html"
+    ]
   }
 ]

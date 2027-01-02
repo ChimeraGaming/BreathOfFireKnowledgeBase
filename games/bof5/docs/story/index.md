@@ -2,7 +2,7 @@
 
 In 2015 Capcom showed scenes from the series in たびのきろく (travel record) on its Japanese series site. This page lists 8 of them for Breath of Fire V: Dragon Quarter in story order, with the title that Capcom gave each scene. The text follows the published reports. This page has story spoilers.
 
-For more scenes in both languages, see the journey: [part 1](journey.md) | [part 2](journey-2.md) | [part 3, with the ending](journey-3.md)
+For more scenes in both languages, see the journey: [part 1](journey.md) | [part 2](journey-2.md) | [part 3, with the ending](journey-3.md) | [all SOL scenes and when they appear](sol-scenes.md)
 
 ## [52401] ゼノ隊長への報告
 

@@ -130,4 +130,70 @@ On B29F the guide has ラキエータ. Its price, attack, weight and accuracy ar
 | B49F | リギエーンダ+9 | Legend Blade+9 | The strongest enemies together. Fight them one at a time |
 | B50F | メコム | Ragnarok | ドヴァー (Dover) |
 
+## [51299] Every enemy, floor by floor
+
+A Japanese guide counts the enemies of each floor. English names are given where they are known.
+
+| Floor | Enemies |
+| --- | --- |
+| B1F | 8 ナゲット (Nugget), 1 ママナゲット (Mama Nugget), 1 パパナゲット (Papa Nugget) |
+| B2F | 3 邪公, 3 邪公ザ・コマンド, 1 グミエレメント (Goo Element) |
+| B3F | 4 アグロッサ, 4 ランタンバット |
+| B4F | 4 邪公ザ・ハンター, 2 邪公ザ・マギ, 1 邪公ザ・バトラー |
+| B5F | 3 ドヴォークゥ (De-Volve) |
+| B6F | 3 邪公ザ・ハンター, 3 邪公ザ・ランサー, 1 ワンダーBOX (Wonder Box) |
+| B7F | 1 ブィーク, 1 カローヴァ (Death Cow) |
+| B8F | 6 邪公ザ・マギ, 1 邪公ザ・バトラー |
+| B9F | 3 グミプラズマ, 3 グミルビー, 2 グミエレメント (Goo Element) |
+| B10F | 10 エボンファイア (Ebonfire), 1 バフォメット, 1 バドゥマハネバン (Mahadevan) |
+| B11F | 5 ブィーク, 3 ボスペティ |
+| B12F | 5 ブラックウィドウ, 3 ラフレシア (Rafflesia) |
+| B13F | 4 サビクイ (Rustphage), 1 ドヴォークゥ (De-Volve), 1 ギガンテス (Gigantis) |
+| B14F | 4 アグロッサ, 4 ワームマン (Worm-Man) |
+| B15F | 8 ガードアント |
+| B16F | 4 ガー・パイク (GarPike), 2 邪公ザ・ナイト (Duke Knight) |
+| B17F | 2 ガー・スナイパー (GarSniper), 3 邪公ザ・マギ, 1 カナクイ (Kanaphage) |
+| B18F | 2 ドヴォークゥ (De-Volve), 3 ワームマン (Worm-Man) |
+| B19F | 5 アグロッサ, 2 プリーマ, 1 ヘンハオチー |
+| B20F | 3 ブラックウィドウ, 3 アームストロング (Armstrong) |
+| B21F | 4 ガー・パイク (GarPike), 2 ガー・スナイパー (GarSniper), 2 ブィーク |
+| B22F | 2 カナクイ (Kanaphage), 3 カナクイDX (KanaphageDX), 2 グミプリズム (Goo Prism) |
+| B23F | 7 邪公ザ・ナイト (Duke Knight) |
+| B24F | 1 トライリザード (Trilizard), 6 ワームマン (Worm-Man) |
+| B25F | 4 ガー・スナイパー (GarSniper), 2 トライリザード (Trilizard), 1 邪公ザ・ロード (Duke Lord) |
+| B26F | 5 アブラクイ, 3 ギガンテス (Gigantis) |
+| B27F | 5 エボンファイア (Ebonfire), 2 バフォメット, 1 ケルベロス (Cerberus) |
+| B28F | 2 ワームマン (Worm-Man), 4 ギガンテス (Gigantis) |
+| B29F | 3 ガー・パイク (GarPike), 3 ガー・スナイパー (GarSniper), 1 トライリザード (Trilizard) |
+| B30F | 4 ワームマン (Worm-Man), 2 ナーヴマン (Nerveman) |
+| B31F | 2 ナーヴマン (Nerveman), 3 アームストロング (Armstrong) |
+| B32F | 3 カロン (Karon), 3 レッサーカロン |
+| B33F | 3 クラッシュハート (Crushedheart), 2 ガー・パイク (GarPike), 2 ガー・スナイパー (GarSniper) |
+| B34F | 3 グミプリズム (Goo Prism), 3 カナクイDX (KanaphageDX) |
+| B35F | 3 クラッシュハート (Crushedheart), 3 グミオウ (Goo King) |
+| B36F | 4 エボンファイア (Ebonfire), 3 バドゥマハネバン (Mahadevan) |
+| B37F | 3 クラッシュハート (Crushedheart), 4 邪公ザ・ナイト (Duke Knight) |
+| B38F | 6 ナーヴマン (Nerveman), 2 グミプリズム (Goo Prism) |
+| B39F | 3 クラッシュハート (Crushedheart), 2 邪公ザ・ロード (Duke Lord) |
+| B40F | 4 邪公ザ・ナイト (Duke Knight), 1 ガルガンチュア (Gargantua) |
+| B41F | 4 邪公ザ・ナイト (Duke Knight), 4 ナーヴマン (Nerveman) |
+| B42F | 1 グミプリズム (Goo Prism), 1 グミプリャーニャ, 1 グミリオート, 1 グミエレメント (Goo Element), 1 グミクリスタル, 1 グミオウ (Goo King) |
+| B43F | 4 クリープストーカ (Creepstalker) |
+| B44F | 8 クラッシュハート (Crushedheart) |
+| B45F | 3 邪公ザ・ナイト (Duke Knight), 2 邪公ザ・ロード (Duke Lord), 1 パンタグリエル (Pantagruel) |
+| B46F | 8 カナクイDX (KanaphageDX) |
+| B47F | 1 クリープストーカ (Creepstalker), 2 ダークストーカ (Darkstalker), 4 ナーヴマン (Nerveman) |
+| B48F | 4 ケルベロス (Cerberus), 3 邪公ザ・ロード (Duke Lord) |
+| B49F | 2 邪公ザ・ナイト (Duke Knight), 2 邪公ザ・ロード (Duke Lord), 1 ガルガンチュア (Gargantua), 1 パンタグリエル (Pantagruel) |
+| B50F | 1 ドヴァー (Dover) |
+
+Its advice for the whole climb:
+
+- Fill the Backpacks first. Bring 30 きつけ薬 (Tonic), 10 うまにく (Fresh Meat), 10 反応爆弾 (Prox Bomb) and the ミラージュ大爆弾 (Mirage Blast) of ニーナ (Nina), and leave some room for the treasure.
+- Go in from the last save point. Use the D-Counter almost to the end on the first try and aim for B45F, because strong weapons lie around B40F. Go for B50F on the second try.
+- The armor of a 邪公ザ・ナイト (Duke Knight) cracks after 15 physical hits. It has 800 HP, a 邪公ザ・ロード (Duke Lord) 1,200 and an アームストロング (Armstrong) 1,000.
+- Keep at least 20% of the D-Counter for ドヴァー (Dover). Hits in dragon form lower its defense until its next turn, so リュウ (Ryu) should act before リン (Lin).
+
+([真攻略園 華板口: B1F to B10F](http://infinifyashsoft.web.fc2.com/buresu5...kokonnhorekouryaku...b1-b10.htm), [B11F to B20F](http://infinifyashsoft.web.fc2.com/buresu5...kokonnhorekouryaku...b11-b20.htm), [B21F to B30F](http://infinifyashsoft.web.fc2.com/buresu5...kokonnhorekouryaku...b21-b30.htm), [B31F to B40F](http://infinifyashsoft.web.fc2.com/buresu5...kokonnhorekouryaku...b31-b40.htm), [B41F to B50F](http://infinifyashsoft.web.fc2.com/buresu5...kokonnhorekouryaku...b41-b50.htm), [what to bring](http://infinifyashsoft.web.fc2.com/buresu5...kokonnhorekouryaku...kouryakumenojyunnbi.htm))
+
 [Skills](skills.md) | [Equipment and items](equipment.md) | [Treasure](treasure.md) | [Playing](playing.md) | [Bosses](bosses.md) | [AP and turns](ap-and-turns.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

@@ -96,6 +96,88 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 
 The colony carries over after a SOL, so rooms from the first run stay useful. These are the findings of one player and were not tested here.
 
+## [51808] Ants and their jobs
+
+The fairy in 公社ラボ1F (BioCorp Labs 1F) gives the フェアリードロップ, which leads to the colony at any time and is never used up. Each ant has HP, INT and SEN, and each job needs some of them. The names in brackets say what the job means.
+
+| Job | Needs | Points to unlock it |
+| --- | --- | ---: |
+| 穴掘り (digging) | HP, INT, SEN | |
+| 研究所 (laboratory) | INT | |
+| 市場 (market) | INT | |
+| 酒場 (bar) | SEN | 3 |
+| 探検屋 (explorers) | HP | 3 |
+| 音楽屋 (musicians) | SEN | 5 |
+| 銀行 (bank) | INT | 5 |
+| 能力開発室 (training room) | | 10 |
+| 新聞屋 (newspaper) | HP, INT, SEN | 10 |
+| 検定屋 (tests) | INT | 15 |
+| 畜産屋 (livestock) | HP and INT or SEN | 20 |
+
+For the livestock the guide says SEN on one page and INT on another. A laboratory earns the points by job research. The higher the INT of its ants, the fewer enemies have to be beaten:
+
+| INT of the ants | Enemies for one point | Enemies for one new item | Enemies for one new thing in a market |
+| --- | ---: | ---: | ---: |
+| 0 to 59 | 4 | 40 | 32 |
+| 60 to 179 | 3 | 30 | 16 |
+| 180 to 230 | 2 | 20 | 12 |
+| 240 and more | 1 | 10 | 8 |
+
+([真攻略園 華板口: the colony](http://infinifyashsoft.web.fc2.com/buresu5...sisutemukaisetu...kyoudoutai.htm), [laboratory](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennkyuujyo.htm), [market](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...sijyou.htm))
+
+## [51809] What the laboratory and the markets offer
+
+Item research brings these in order: ジャンク, ゴールドEXP (Gold XP), ぬいぐるみ, おとしだま (Present), ミラージュ爆弾 (Mirage Bomb), 動体探知機 (Tracker), ハリセン and ミラージュ大爆弾 (Mirage Blast). The guide calls the last one the most important. Up to 20 ゴールドEXP (Gold XP) add to each other, so it also advises rebuilding the laboratory to get more of them.
+
+A market becomes one of four shops. Each list is in the order of the guide:
+
+| Shop | Goods |
+| --- | --- |
+| Skills | まじない (Hex), パダーマ (Fireblast), レイギル (Iceblast), ババル (Lightning), ウェポン強化 (Weapon Boost), シールド強化 (Shield Boost), カットスペース (Cutspace), バイン, ダール (Slow), かぶと割り |
+| リュウ (Ryu) | インパクトシール+3, バリアブルシェル, ルビーメーザー, プラズマメーザー (Plasma Maser), バリアブルガード, サファイアメーザ (Sapphire Maser), プロテクトスーツ (Protect Suit), 剛剣+8 (Strong Sword), チョバムプレート (ChobhamPlate), リギエーンダ (Legend Blade) |
+| ニーナ (Nina) | アンテナ+5 (Antenna), インパクチェック+3 (Impact Check), バリアブルリング (Bari Ring), ホーリーハート (Holy Heart), アンテナDX, バリアブルループ, ディバインコート+1 (Divine Coat), デモニックサイズ (Demonscythe), プラチナアーク (Platinum Arc), ウィザードワンド+1 (Wizard Wand) |
+| リン (Lin) | プラーミャルーチ+2 (Flame Cannon), バリアブルリボン+1, インパクプルーフ+2, グロームルーチ+3 (ThunderRifle), リオートルーチ+4 (IceCannon), バリアブルブレス, クイックガーター+6 (Quick Garter), セーブクイーン+1 (SaveQueen), スヴィエート (Lightwave), バムバルディ+1 (Grenade) |
+
+([真攻略園 華板口: laboratory](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennkyuujyo.htm), [market](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...sijyou.htm))
+
+## [51810] The tests of 検定屋
+
+The 検定屋 hands out prizes for feats. Choose a test first, or the feat does not count.
+
+| Test | Feat | Prize |
+| --- | --- | --- |
+| チキンランナー | Run away 9 times in a row | こっちにきな！ |
+| コンボマスター | Make a combo 9 times in a row | アフターマート+9 (AutoRifle) |
+| グミスレイヤー | Beat 9 グミ (Goo) | 30,000 zenny |
+| テクニシャン | Win without damage 9 times in a row | みねうち (Bladesmack) |
+| ジャッコウハンター | Beat 9 邪公 (Duke) | 1,000 experience |
+| ワンラウンドバトラー | Win within one turn 9 times in a row | なんてね (Kidding!) |
+| トライバスター | Beat 9 enemies with three heads | エンジェルコート+6 (Angel Coat) |
+| ハードパンチャー | Do 999 damage or more in one combo, without D-Dive | セルティス+9 |
+| ロボクラッシャー | Beat 9 robots | チョバムプレート (ChobhamPlate) |
+
+There are also stars for a D-Ratio of 1/256 or better, 3 clears, 40 hours in all, 15 saves, 300 fights, 500 beaten enemies and one ナゲット (Nugget) sold for 8,000 or more. All stars together bring ラキエータ+9 (Stinger). ([真攻略園 華板口: 検定屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennteiya...tikusannya.htm))
+
+## [51811] Raising a ナゲット (Nugget) worth 8,000
+
+The star for the best price is the hardest one. The guide goes about it like this:
+
+1. Bring the livestock room to level 4. The steps take 40, 80 and 120 beaten enemies with weak ants, and 10, 20 and 30 when INT and HP together reach 220.
+2. Wait until マツザ, カウベ or マエザ is for sale. These three are the best kinds, so buy one at any price.
+3. Feed it only Dドリンク, which appears at level 4, and give it about 5 うまにく (Fresh Meat).
+4. Sell it when it is grown, hardly improves any more and the market says とても高い (very high), which means 1.5 times the price. 高い (high) is 1.25 times and 少し高い (a little high) 1.1 times.
+
+| Item | Effect |
+| --- | --- |
+| うまにく (Fresh Meat) | Size, taste and toughness +1 |
+| くさったニク | Size, taste and toughness -1 |
+| こんらんキノコ (Confushroom) | Size +1 |
+| ねむりキノコ (Sleepyshroom) | Taste +1 |
+| 毒キノコ (Poisonshroom) | Makes it ill |
+| 万能薬 (Multimeds) | Cures it |
+
+Luck still plays a part, so save before the sale. ([真攻略園 華板口: 畜産屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...tikusan.htm))
+
 [Ranking and SOL](../combat/ranking-and-sol.md) | [Research](../research/index.md) | [Master index](../master-index.md)
 
 [labs]: https://famicom.doorblog.jp/archives/50299457.html
