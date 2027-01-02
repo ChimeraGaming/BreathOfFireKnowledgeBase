@@ -708,6 +708,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | gamebiz; Capcom (announcement) | [「たびのきろく」 update with 『II』 and 『III』 scenes](https://gamebiz.jp/news/152194), [カプコン、『ブレス オブ ファイア 6 白竜の守護者たち』で無料WEBコミックの第3話を公開　歴代シリーズから厳選した名場面を紹介する「たびのきろく」も追加](https://gamebiz.jp/news/149593) |
 | gbadev.net documentation contributors | [gbadoc: Memory Layout](https://gbadev.net/gbadoc/memory.html) |
 | glitch-in-the-herring | [Breath of Fire III Save Editor](https://github.com/glitch-in-the-herring/bof3-save-editor) |
+| ikire_b | [ブレスオブファイア３　感想](https://ikire-b.hatenablog.com/entry/2019/05/27/171109) |
 | ilapaj (writer); じゃぱり書庫 (personal site) | [ilapaj's Dragon Quarter system commentary](https://ilapaj.com/posts/2022-10-01-dragon-quarter/) |
 | kbj (report); Capcom (portal site); Dengeki Online (publication) | [「たびのきろく」 update with ディース and ペコロス](https://dengekionline.com/elem/000/001/130/1130105/) |
 | keyakilab; 思い出のレトロゲーム攻略 | [ブレスオブファイア 竜の戦士攻略日記① (walkthrough diary, part 1)](https://keyaki-lab.com/retorogame/superfamicom/925/) |
@@ -780,6 +781,7 @@ Capcom created Breath of Fire. The projects, guides and research below are credi
 | ピドリオ.com | [モンスター図鑑／SFC版ブレス オブ ファイア 竜の戦士攻略・全マップ完備](https://bof1.pidlio.com/ene01.html) |
 | ファミ通.com | [『ブレスオブファイア4』GOGにて9.99ドル（約1400円）で配信開始、カプコンが贈る名作RPGが現代のPC向けに調整されて登場。英語と日本語の2言語に対応](https://www.famitsu.com/article/202504/40839), [『ブレス オブ ファイアIV』Steam版が販売開始。カプコンの名作が強化されたグラフィックで蘇る。半額セールにて500円で購入可](https://www.famitsu.com/article/202604/70734) |
 | ブレスオブファイア3 完全攻略 | [【強敵攻略】マジックマスター](https://www.game-bof3.com/hard-enemy/hard-magicmaster/), [【強敵攻略】バーサーカー](https://www.game-bof3.com/hard-enemy/hard-berserker/), [【レベル上げ】目つぶし利用](https://www.game-bof3.com/level-up/lvup-metubusi/), [砂漠越えとアイテム(こうていの剣と命のよろいの場所)](https://www.game-bof3.com/tips/sabakukoe-item/), [【敵データ】通常](https://www.game-bof3.com/enemy-data/enemy-zako/), [ブレスオブファイア3 完全攻略](https://www.game-bof3.com/), [【レベル上げ】ズブロ火山](https://www.game-bof3.com/level-up/lvup-zuburokazan/) |
+| ブレスオブファイア3 完全攻略 (砂漠越えとアイテム(こうていの剣と命のよろいの場所)) | [Map of the 死せる砂漠 (Desert of Death) with six items](https://www.game-bof3.com/tips/sabakukoe-item/) |
 | ムニエル (motley notes) | [ブレス オブ ファイア 竜の戦士 プレイ日記](https://muuniel.livedoor.blog/archives/21777396.html) |
 | ヨシムネ; 電ファミニコゲーマー | [『ブレス オブ ファイアIV うつろわざるもの』復刻版がPC向けに配信。発売25周年の直前にいきなり帰ってきた](https://news.denfaminicogamer.jp/news/2504252r) |
 | ロックマンユニティ ウッチーのブログ (Capcom) | [ゲームアーカイブス「ブレス オブ ファイアIV うつろわざるもの」とは！](https://rockmanunity.blog.jp/archives/7178505.html) |

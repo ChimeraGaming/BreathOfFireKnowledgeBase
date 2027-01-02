@@ -203,7 +203,7 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 - **Shoulders in 光の町 (Auria).** An old man on the upper floor of a house asks a woman of the party if he may rub her shoulders. Yes brings 20,000 ゼニー.
 - **カンタベル (Camlon) rebuilt.** Once the party has the つけえら (Gills), the ruined town stands again, with a statue of リュウ (Ryu) and items in the dressers.
-- **The show of ジュダス (Jade).** Near the end he asks リュウ (Ryu) to serve him. Say yes and wait some seconds. He calls it ショータイム and sends one special enemy after another. Some of them are said to appear nowhere else.
+- **The show of ジュダス (Jade).** Near the end he asks リュウ (Ryu) to serve him. Say yes and wait some seconds. He calls it ショータイム and sends one special enemy after another. Some of them are said to appear nowhere else. The list of [ピドリオ.com](https://bof1.pidlio.com/neta.html): メイジリーパー (D.Flea), どうらくガニ (Crab), サラセニアン (Flower), ゴールドスライム (G.Slime), ゴールデンキング (M.Slime), リリフライ (Buzzer), プチオーム and マッスル (Ruga). The ゴールデンキング (M.Slime) gives 9,999 experience, so this is a good place to train before the last fight. The show goes on for as long as you wait.
 - **Too slow for the quake.** After the だいちのかぎ (E.Key) is taken the ground shakes. There are two warnings. Whoever still stays is lost.
 - **デボ (Debo) on land.** デボ works only under water. With デボ outside the battle group, lose a battle while the last save is somewhere other than マッカ (Prima), and the party wakes on land with デボ. The same way brings ランクル (Doof) under water.
 - **Hidden items.** Some lie where nothing can be seen:

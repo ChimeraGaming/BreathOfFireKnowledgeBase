@@ -769,7 +769,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 | ArchMage (マジックマスター) | Container Yard | 3,000 | 48,000 | 2,000 | Soul Gem | Holy Avenger | Benediction | [part 39](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-39.html) |
 
 - Berserker hits everyone with Fire Whip. ぐれんの指輪 takes away this damage, according to [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.kyouteki.htm). Its spear does not drop every time.
+- **A party that beat Berserker.** The [Japanese guide](https://www.game-bof3.com/hard-enemy/hard-berserker/) won with リュウ (Ryu) at level 47 and ニーナ (Nina) and モモ (Momo) at 46. All three wore ぐれんの指輪 against the fire and せいれい石 (Soul Gem), because one hit does over 300. Ryu stands alone in front, turns into ウォリアセカンド (Myrmidon) and only uses オーラスマッシュ (Aura) for about 1,200 to 1,500. Nina starts with バトルソング (War Shout), then heals with ヤプリフ (Cure) or casts ミカテクト (Shield). Momo starts with ハサート (Speed) and then gives Ryu his AP back. バーサーク (Berserk) means that Berserker is nearly done.
 - ArchMage gets 1,500 HP back each turn, so it has to fall quickly. SLTE writes that it always drops the Holy Avenger.
+- **A party that beat ArchMage.** The same three won in the [same guide](https://www.game-bof3.com/hard-enemy/hard-magicmaster/). ArchMage uses バルハラー (Myollnir) and more often マインドソード (Mind Sword). Three 雷の指輪 (Thunder Ring) take in the first, and せいれい石 (Soul Gem) saves from the second. Ryu turns into カイザードラゴン (Kaiser), whose HP goes up more than that of ウォリアセカンド (Myrmidon). He uses 気合ため (Focus) twice, then テラブレイク (Bonebreak) for about 2,700 and シャドウウォーク (Shadowwalk) for about 1,800 in the next turn. The author thinks that Shadowwalk right after the two Focus could be enough.
 
 ## [31428] Tactics from the Japanese walkthrough
 

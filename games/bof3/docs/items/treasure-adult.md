@@ -319,7 +319,15 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_プレイ日記11\_�
 
 ## [31397] Dragnier to Caer Xhan
 
-In the Desert of Death the way is counted in nights.
+In the Desert of Death the way is counted in nights. A [Japanese guide](https://www.game-bof3.com/tips/sabakukoe-item/) has the map below and this way to マンモ (Manmo): two nights north, three nights east and then north all the time. The guide calls one square one day of walking. Compared with the nights in our list below, that fits for north and south, but to the side one night is more than one square.
+
+<!-- illustration:bof3-desert-item-map -->
+![Map of the 死せる砂漠 (Desert of Death). Yellow is the start at the ファクトリー (Factory) and red is the boss マンモ (Manmo). 1 and 2 are つきのしずく (Moon Tears), 3 is こうていの剣 (Royal Sword), 4 is ファイナルブロー (Death Claws), 5 is 命のよろい (Life Armor) and 6 is いだてんのたび (Speed Boots).](https://www.game-bof3.com/wp-content/uploads/2019/03/bof3_sabaku_map.png)
+
+*Map of the 死せる砂漠 (Desert of Death). Yellow is the start at the ファクトリー (Factory) and red is the boss マンモ (Manmo). 1 and 2 are つきのしずく (Moon Tears), 3 is こうていの剣 (Royal Sword), 4 is ファイナルブロー (Death Claws), 5 is 命のよろい (Life Armor) and 6 is いだてんのたび (Speed Boots).*
+
+Japanese version. ブレスオブファイア3 完全攻略 (砂漠越えとアイテム(こうていの剣と命のよろいの場所)) [Source](https://www.game-bof3.com/tips/sabakukoe-item/).
+<!-- /illustration:bof3-desert-item-map -->
 
 <!-- illustration:bof3-journey-platform-in-31397-japanese -->
 ![At a computer in 古の都 (Caer Xhan), リュウ (Ryu) opens platform 1 to the 高空ステーション・ミリア (Orbital Station Myria). ガーランド (Garr) waits. The text: "Only platform 1 for Orbital Station Myria can be used. Is that all right?"](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848713)
@@ -387,6 +395,8 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 | 死せる砂漠 (Desert of Death) | こうていの剣 | Royal Sword | Sword two nights southwest and then three nights west of the Oasis |
 | 死せる砂漠 (Desert of Death) | 命のよろい | Life Armor | Armor three nights northwest and then one night west of the Factory |
 | 死せる砂漠 (Desert of Death) | いだてんのたび | Speed Boots | Body six nights east of the Factory |
+| 死せる砂漠 (Desert of Death) | つきのしずく | Moon Tears | North and a little east of the Factory, number 1 on the map of the desert |
+| 死せる砂漠 (Desert of Death) | つきのしずく | Moon Tears | North of the first one, close to マンモ (Manmo), number 2 on the map of the desert |
 | オアシス (Oasis) | ８００ゼニー | 800 zenny | Dresser in a house |
 | 古の都 (Caer Xhan) | プロテイン | Protein | Shelf in the building on the lower left |
 | 古の都 (Caer Xhan) | つきのしずく | Moon Tears | Chest surrounded by infrared rays |

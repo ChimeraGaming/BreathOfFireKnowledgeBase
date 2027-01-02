@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.227 - 2027-01-02
+
+- Breath of Fire III: added a map of the Desert of Death with its six items, two more treasures there, and how a Japanese player beat Berserker and ArchMage.
+- Breath of Fire I: added the eight enemies that Jade sends in his show.
+
 ## 0.3.226 - 2027-01-02
 
 - Breath of Fire I: added maps of every town and village, outside and inside the houses, with every treasure.

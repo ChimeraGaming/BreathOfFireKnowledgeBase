@@ -4288,5 +4288,36 @@
     "evidence": [
       "https://github.com/gagamilky-hub/BOF3"
     ]
+  },
+  {
+    "id": "bof3-ikireb-review",
+    "name": "ブレスオブファイア３　感想",
+    "author": "ikire_b",
+    "originalUrl": "https://ikire-b.hatenablog.com/entry/2019/05/27/171109",
+    "canonicalUrl": "https://ikire-b.hatenablog.com/entry/2019/05/27/171109",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation Vita"
+    ],
+    "description": "A review from 2019 after a run of about 35 hours on the Vita. The author loves the characters and the drawings, above all ティーポ (Teepo) as a child, and finds the camp, the camera and the party menu hard to use.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ikire-b.hatenablog.com/entry/2019/05/27/171109",
+    "limitations": [
+      "In Japanese.",
+      "An opinion, with spoilers. The second half quotes a customer review from Amazon."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://ikire-b.hatenablog.com/entry/2019/05/27/171109"
+    ]
   }
 ]
