@@ -76,6 +76,20 @@ export function renderIllustrations(source,records,file){
   return result;
 }
 
+// The series page shows pictures that already belong to a game page. It names the game in each caption.
+export function renderSeriesPictures(source,records,games,base){
+  const shown=new Set([...source.matchAll(/<!-- picture:([a-z0-9-]+) -->/g)].map(match=>match[1]));
+  const linked=source.replace(/\]\(\.\.\/games\/(bof[1-6])\/docs\/([a-z0-9/-]+)\.md(?:#(\d{5}))?\)/g,(_,game,page,section)=>`](${base}${game}/${page}.html${section?'#'+section:''})`);
+  return linked.replace(/<!-- picture:([a-z0-9-]+) -->/g,(_,id)=>{
+    const record=records.find(row=>row.id===id);
+    if(!record)throw Error(`Unknown series picture ${id}`);
+    const game=games.find(row=>row.id===record.gameId).name;
+    const row={...record,alt:`${game}. ${record.alt}`,caption:`${game}. ${record.caption}`};
+    if(record.scene&&!records.some(other=>other.scene===record.scene&&other.id!==id&&shown.has(other.id)))delete row.scene;
+    return renderIllustrations(illustrationMarkdown(row),[row]);
+  });
+}
+
 export function syncIllustrationSource(source,records){
   let result=source.replace(/\r\n/g,'\n').replace(/\n*<!-- illustration:([a-z0-9-]+) -->[\s\S]*?<!-- \/illustration:\1 -->\n*/g,'\n\n');
   if(/<!--\s*\/?illustration:/.test(result))throw Error('Unbalanced illustration markers.');

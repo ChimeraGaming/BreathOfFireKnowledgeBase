@@ -4,6 +4,8 @@ Technical documentation and references for the Breath of Fire series. Research i
 
 [Website](https://chimeragaming.github.io/BreathOfFireKnowledgeBase/)
 
+[What returns from game to game](docs/series.md): characters, places, magic, enemies and items side by side, in Japanese and English.
+
 | Game | Status | Documentation |
 | --- | --- | --- |
 | Breath of Fire I | In progress | [Open guide](games/bof1/README.md) |

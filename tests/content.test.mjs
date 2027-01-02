@@ -46,7 +46,7 @@ test('sitemap and resource shortcuts cover generated pages and keep the README t
   const sitemap=await fs.readFile(path.join(root,'dist/sitemap.xml'),'utf8');
   for(const page of manifest.pages)assert.ok(sitemap.includes(`<loc>${baseline.site.origin}${baseline.site.basePath}${page}</loc>`),page);
   assert.equal((sitemap.match(/<loc>/g)??[]).length,manifest.pages.length);
-  for(const file of ['index.html','search.html','other-games.html','resources.html','artwork.html'])assert.ok((await fs.readFile(path.join(root,'dist',file),'utf8')).includes(`<link rel="canonical" href="${baseline.site.origin}${baseline.site.basePath}${file}">`));
+  for(const file of ['index.html','search.html','series.html','other-games.html','resources.html','artwork.html'])assert.ok((await fs.readFile(path.join(root,'dist',file),'utf8')).includes(`<link rel="canonical" href="${baseline.site.origin}${baseline.site.basePath}${file}">`));
   const readme=await fs.readFile(path.join(root,'README.md'),'utf8');assert.doesNotMatch(readme,/<img|!\[|artwork-region|game-grid/);
 });
 

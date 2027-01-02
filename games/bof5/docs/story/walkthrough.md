@@ -69,4 +69,55 @@ The box on the way depends on both choices. From オルテンシア (Hortensia) 
 
 ([真攻略園 華板口, chart 5](http://infinifyashsoft.web.fc2.com/buresu5...kouryakutya-to...5.htm))
 
+## [52456] Places in both languages
+
+The names as our sources for the Japanese and the English game write them, roughly in the order of the story.
+
+| Japanese | English | What it is |
+| --- | --- | --- |
+| バイオ公社行きリフト | Lift to BioCorp | The freight line of the first mission |
+| 廃物遺棄坑 | Waste Shaft | Where リュウ (Ryu) meets ニーナ (Nina), and the home of the ants |
+| 最下層区 | EndSector | The lowest part |
+| 下層区行きリフト | Lift to LowSector | The way up with リン (Lin) |
+| 下層区街 | LowSector | A town, with the entrance to 共同体 (Fairy Colony) |
+| 公社ラボ | BioCorp Labs | The laboratory behind the item shop |
+| 氷結廃道 | Frozen Road | A road of ice |
+| 集積庫 | Storage | Three fights in a row against the Rangers |
+| 工業区 | Industrial Sector | Two parts, 第一工業区 and 第二工業区, with the fights against ネガティブ (Dark Rangers) |
+| 中層区 | MidSector | A town with a shopping mall |
+| 放棄商業区 | Old TradeSector | Abandoned shops full of the dead |
+| トリニティピット | Trinity Pit | The base of トリニティ (Trinity) |
+| ライフライン | Lifeline | The long way up |
+| 上層区街 | TopSector | A town high up |
+| 電力供給ビル | PowerOne | The power station with デモネド (Deamoned) on its roof |
+| 中央省庁区 | Centre | The seat of the メンバー (Regents) |
+| セメタリー | Cemetery | The last place to save |
+| メインゲート | Main gate | The gate to the sky |
+| ココン・ホレ | Kokon Horay | The [dungeon with 50 floors](../combat/kokon-horay.md) |
+
+## [52457] People in both languages
+
+| Japanese | English | Who it is |
+| --- | --- | --- |
+| リュウ | Ryu | The hero, a Ranger |
+| ニーナ | Nina | The girl with the wings |
+| リン | Lin | A member of トリニティ (Trinity) who joins them |
+| ボッシュ | Bosch | The partner of リュウ (Ryu) at the start, and the son of ヴェクサシオン (Vexacion) |
+| ゼノ | Zeno | The captain of the Rangers |
+| アジーン | Odjn | The dragon whose voice リュウ (Ryu) hears |
+| チェトレ | Chetyre | The dragon of the last fight |
+| メベト | Mebeth | The leader of トリニティ (Trinity) |
+| メンバー | Regents | The rulers |
+| エリュオン | Elyon | The オリジン (Origin), the highest of the Regents |
+| デモネド | Deamoned | A Regent, on the roof of 電力供給ビル (PowerOne) |
+| クピト | Cupid | A Regent, with the small creature オンコット (Oncotte) |
+| オルテンシア | Hortensia | A Regent |
+| ジェズイット | Jezuit | A Regent who can become invisible |
+| ヴェクサシオン | Vexacion | The strongest Regent, with リケド (Ryked) and ナラカ (Nalaka) at his side |
+| ネガティブ | Dark Rangers | タントラ (Tantra), ディゴン (Deegon) and ギーガギス (Geegagis) |
+| アシモフ | Asimov | An enemy in 集積庫 (Storage) |
+| ディク | Genic | The living machines |
+
+Names from other games that return here, such as ボッシュ, are on the page [What returns from game to game](https://chimeragaming.github.io/BreathOfFireKnowledgeBase/series.html).
+
 [Story scenes](index.md) | [The journey in pictures](journey.md) | [SOL scenes](sol-scenes.md) | [Bosses](../combat/bosses.md) | [Treasure](../combat/treasure.md) | [Introduction](../index.md) | [Master index](../master-index.md)

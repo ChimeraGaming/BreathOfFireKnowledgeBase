@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {illustrations,validateIllustrations,illustrationMarkdown,renderIllustrations,syncIllustrationSource,syncIllustrations} from '../scripts/illustrations.mjs';
+import {illustrations,validateIllustrations,illustrationMarkdown,renderIllustrations,syncIllustrationSource,syncIllustrations,renderSeriesPictures} from '../scripts/illustrations.mjs';
 import {root,readJSON} from '../scripts/lib.mjs';
 import {renderPlainGuide} from '../scripts/guide.mjs';
 import path from 'node:path';
@@ -98,4 +98,13 @@ test('published images cover the series and stay synchronized with their caption
     const source=await fs.readFile(path.join(root,record.file),'utf8');
     assert.ok(source.includes(illustrationMarkdown(record)),`${record.id}: stale caption or source`);
   }
+});
+
+test('the series page reuses game pictures, names the game and links to the site',()=>{
+  const games=[{id:'bof1',name:'Breath of Fire I'}],row={id:'one',gameId:'bof1',file:'games/bof1/docs/a.md',section:'10001',title:'One',kind:'screenshot',imageUrl:'https://example.test/one.png',sourcePage:'https://example.test/',width:400,height:300,alt:'Ryu.',caption:'Ryu.',version:'V',credit:'C.',language:'japanese',scene:'s'};
+  const html=renderSeriesPictures('[a](../games/bof1/docs/story/a.md#10001)\n\n<!-- picture:one -->',[row],games,'/base/');
+  assert.match(html,/\]\(\/base\/bof1\/story\/a\.html#10001\)/);
+  assert.match(html,/alt="Breath of Fire I\. Ryu\."/);
+  assert.doesNotMatch(html,/data-scene/);
+  assert.throws(()=>renderSeriesPictures('<!-- picture:two -->',[row],games,'/base/'),/Unknown series picture/);
 });

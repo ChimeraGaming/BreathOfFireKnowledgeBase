@@ -5,7 +5,7 @@ import {creditsMarkdown} from './credits.mjs';
 import {mapEditors} from './maps.mjs';
 import {otherGames,otherGameSearch} from './other-games.mjs';
 import {artwork} from './artwork.mjs';
-import {illustrations,renderIllustrations,illustrationCredits} from './illustrations.mjs';
+import {illustrations,renderIllustrations,renderSeriesPictures,illustrationCredits} from './illustrations.mjs';
 import {illustrationSearch,mainGameSearchKeywords} from './illustration-search.mjs';
 import {gameCards,otherGameCards,resourceNavigation,resourceOverview} from './homepage.mjs';
 import {themeToggle} from './theme-toggle.mjs';
@@ -128,7 +128,8 @@ function seriesPage(title,content,file='index.html',description=''){
   return `<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light">${headMetadata({title:file==='index.html'?site.name:`${title} | ${site.name}`,description,url:site.origin+seriesBase+file,siteName:site.name,base:seriesBase,version:site.version})}<title>${e(title)} | ${e(site.name)}</title><link rel="canonical" href="${e(site.origin+seriesBase+file)}"><link rel="stylesheet" href="${seriesBase}assets/style.css?v=${site.version}"><script src="${seriesBase}assets/theme.js?v=${site.version}"></script><script src="${seriesBase}assets/site.js?v=${site.version}" data-base="${seriesBase}" defer></script></head><body class="series-page${file==='index.html'?' homepage':''}"><a class="skip-link" href="#main">Skip to content</a><header class="masthead"><div class="masthead-title"><a href="${seriesBase}index.html">BREATH OF FIRE<span>KNOWLEDGE BASE</span></a></div><div class="masthead-meta">v${site.version} / ${site.maintainer}<br>Updated ${site.updated} UTC</div>${pictureLanguage}${themeToggle}</header><nav class="utility-bar" aria-label="Website"><a href="${seriesBase}index.html#games">All games</a><a href="${seriesBase}search.html">Search all games</a><a href="${site.repository}">GitHub and credits</a></nav><main id="main" tabindex="-1">${content}</main><footer>Original site code: MIT. Original documentation: CC BY 4.0. <a href="${site.repository}">Source records and credits</a>.</footer></body></html>`;
 }
 const gameList=gameCards(games,cards,covers,seriesBase);
-const otherList=`<hr><section aria-labelledby="other-games"><h2 id="other-games">Other official Breath of Fire games</h2>${otherGameCards(other,otherCards,covers,seriesBase)}<p><a href="${seriesBase}other-games.html">Release notes and sources</a></p></section>`;
+const seriesLink=`<p><a href="${seriesBase}series.html">What returns from game to game</a>: characters, places, magic, enemies and items side by side, in Japanese and English.</p>`;
+const otherList=`${seriesLink}<hr><section aria-labelledby="other-games"><h2 id="other-games">Other official Breath of Fire games</h2>${otherGameCards(other,otherCards,covers,seriesBase)}<p><a href="${seriesBase}other-games.html">Release notes and sources</a></p></section>`;
 const editorIndex=`<h2 id="map-editors">Map editors</h2>${table('Map editors by game',['Game','Map editor','Description'],editors.map(row=>[e(row.gameName),row.name?`<a href="${e(row.url)}">${e(row.name)}</a>`:'Still looking',`${e(row.description)}${row.guide?` <a href="${seriesBase}${e(row.guide)}">Details and sources</a>`:''}`]))}<p>Tool support depends on the game version. Check the linked guide before using an editor.</p>`;
 await fs.writeFile(path.join(out,'index.html'),seriesPage(site.name,`<h1>${e(site.name)}</h1><p>Technical notes, community projects and source references for the Breath of Fire series.</p>${searchForm()}${gameList}${otherList}${resourceNavigation(groups,seriesBase)}${editorIndex}`,'index.html','Technical notes, community projects and source references for the Breath of Fire series.'));
 await fs.writeFile(path.join(out,'resources.html'),seriesPage('Research and Resources',resourceOverview(groups,seriesResources,seriesBase,table),'resources.html','Guides, maps, tools, soundtracks and other resources for the Breath of Fire games, with credits and links.'));
@@ -136,6 +137,9 @@ for(const group of groups)siteSearch.push({title:group.title,context:'Research a
 const artSource=await fs.readFile(path.join(root,'docs/artwork.md'),'utf8');
 await fs.writeFile(path.join(out,'artwork.html'),seriesPage('Artwork Sources',markdown(seriesBase,site.repository,'docs').render(artSource,{file:'artwork.md'}),'artwork.html','Sources and credits for the box art, logos, screenshots and other pictures used on this site.'));
 siteSearch.push(...searchIndex([{file:'artwork.md',source:artSource,title:'Artwork Sources'}],[],[],seriesBase).map(entry=>({...entry,context:'Artwork / '+entry.context})));
+const seriesSource=await fs.readFile(path.join(root,'docs/series.md'),'utf8');
+await fs.writeFile(path.join(out,'series.html'),seriesPage('What Returns from Game to Game',markdown(seriesBase,site.repository,'docs').render(renderSeriesPictures(seriesSource,figures,games,seriesBase),{file:'series.md'}),'series.html','Characters, places, magic, enemies and items that return across the Breath of Fire games, with their Japanese and English names side by side.'));
+siteSearch.push(...searchIndex([{file:'series.md',source:seriesSource.replace(/<!-- picture:[a-z0-9-]+ -->/g,''),title:'What Returns from Game to Game'}],[],[],seriesBase).map(entry=>({...entry,context:'Series / '+entry.context})));
 const otherSource=await fs.readFile(path.join(root,'docs/other-games.md'),'utf8');
 await fs.writeFile(path.join(out,'other-games.html'),seriesPage('Other official Breath of Fire games',markdown(seriesBase,site.repository,'docs').render(renderIllustrations(otherSource,figures,'docs/other-games.md'),{file:'other-games.md'}),'other-games.html','Release notes and sources for the other official Breath of Fire games.'));
 siteSearch.push(...otherGameSearch(otherSource,other,seriesBase,figures));
@@ -145,7 +149,7 @@ siteSearch.push({title:'Map editors',context:'Website / Series index',url:`${ser
 for(const [file,title] of [['MIT.txt','MIT license'],['CC-BY-4.0.txt','CC BY 4.0 legal terms']])siteSearch.push({title,context:'Licenses',url:`${seriesBase}licenses/${file}`,text:await fs.readFile(path.join(root,'LICENSES',file),'utf8')});
 await fs.writeFile(path.join(out,'search-index.json'),JSON.stringify(siteSearch));
 const total=field=>summaries.reduce((count,game)=>count+game[field],0);
-const sitePages=['index.html','search.html','other-games.html','resources.html','artwork.html',...summaries.flatMap(game=>game.pages)];
+const sitePages=['index.html','search.html','series.html','other-games.html','resources.html','artwork.html',...summaries.flatMap(game=>game.pages)];
 await fs.writeFile(path.join(out,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitePages.map(file=>`<url><loc>${e(site.origin+seriesBase+file)}</loc><lastmod>${site.updated}</lastmod></url>`).join('')}</urlset>`);
 await fs.writeFile(path.join(out,'build-manifest.json'),JSON.stringify({version:site.version,base:seriesBase,games:summaries,pages:sitePages,searchEntries:siteSearch.length,resources:total('resources'),releases:total('releases'),findings:total('findings')},null,2));
 console.log(`Built series index and ${summaries.length} game guide${summaries.length===1?'':'s'}.`);
