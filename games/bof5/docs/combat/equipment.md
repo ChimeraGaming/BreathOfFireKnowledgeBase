@@ -1,6 +1,6 @@
 # [51294] Weapons, Suits, Shields and Items
 
-What the members can carry in Breath of Fire V: Dragon Quarter. Japanese names and numbers follow the guide of 銀の意思. English names come from the shops and menus in the playthrough by Scintilla and were matched by price, strength and owner. More of them come from the [item](https://tartarus.rpgclassics.com/bof5/items.shtml) and [weapon](https://tartarus.rpgclassics.com/bof5/weapons.shtml) lists of RPGClassics, which we matched by price, effect and meaning. An empty cell means that no source opened so far shows the name.
+What the members can carry in Breath of Fire V: Dragon Quarter. Japanese names and numbers follow the guide of 銀の意思. English names come from the shops and menus in the playthrough by Scintilla and were matched by price, strength and owner. More of them come from the [item](https://tartarus.rpgclassics.com/bof5/items.shtml) and [weapon](https://tartarus.rpgclassics.com/bof5/weapons.shtml) lists of RPGClassics, which we matched by price, effect and meaning. The resistance suits of リュウ (Ryu), the Life Kit and the Panacea follow the [armor](https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/resistance-armor/) and [item](https://almarsguides.com/retro/walkthroughs/ps2/games/breathoffirevdragonquarter/misc/lists/items/) lists of Almar's Guides, and six more names are in the drops of our [monster tables](monsters.md). An empty cell means that no source opened so far shows the name.
 
 Weapons, shields and suits can have a number from +1 to +9. In the English shops each step adds a tenth of the price. A weapon gains 3 attack or magic for each step, and a suit gains 1 defense and 1 movement. An item found in a box or left by an enemy has to be identified by Jaju before it can be worn.
 
@@ -80,6 +80,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | アンテナ | Antenna | 1,200 | 4 |  | 3 | 1 |  |  |
 | アンテナDX | DeluxAntenna | 6,800 | 4 |  | 3 | 1 |  | Holds バルハラー (Valhalla) |
 | ハリセン | Slapper | 320 | 1 | 42 |  | 2 | -25% | Hits like a physical weapon |
+| ブキ | Buki |  | 5 |  | 40 | 5 |  | Holds Mirage Bomb and Mirage Blast |
 
 ### Guns of リン (Lin)
 
@@ -137,20 +138,20 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | ストライダスーツ |  | 8,400 | 17 | 15 | Good balance of defense and weight |
 | スーパーライト | Superlight | 4,000 | 12 | 25 | Light, with decent defense |
 | スーパーヘビィ |  | 9,600 | 34 | 5 | Heavy, with the best defense |
-| ファイアシール |  | 3,300 | 16 | 5 | Fire damage is halved |
+| ファイアシール | Fire Gear | 3,300 | 16 | 5 | Fire damage is halved |
 | アイスシール | Ice Gear | 3,300 | 16 | 5 | Ice damage is halved |
 | プラズマシール | Plasma Gear | 3,300 | 16 | 5 | Electric damage is halved |
-| ポイゾンシール |  | 3,300 | 16 | 5 | Stops poison |
-| ウィルスシール |  | 3,300 | 16 | 5 | Stops virus |
-| カオスシール |  | 3,300 | 16 | 5 | Stops confusion |
-| スリープシール |  | 3,300 | 16 | 5 | Stops sleep |
-| ブラインドシール |  | 3,300 | 16 | 5 | Stops blind |
+| ポイゾンシール | Poison Gear | 3,300 | 16 | 5 | Stops poison |
+| ウィルスシール | Virus Gear | 3,300 | 16 | 5 | Stops virus |
+| カオスシール | Chaos Gear | 3,300 | 16 | 5 | Stops confusion |
+| スリープシール | Sleep Gear | 3,300 | 16 | 5 | Stops sleep |
+| ブラインドシール | Blind Gear | 3,300 | 16 | 5 | Stops blind |
 | バインドシール | Bind Gear | 3,300 | 16 | 5 | Stops bind |
-| スタンシール |  | 3,300 | 16 | 5 | Stops stun |
-| ロックシール |  | 3,300 | 16 | 5 | Stops lock |
-| ワースシール |  | 3,900 | 18 | 5 | Stops ワース (Death) |
-| インパクトシール |  | 3,600 | 17 | 5 | Cuts knockback by 75% |
-| エクセルスーツ |  | 10,000 | 14 | 10 | Status problems happen less often |
+| スタンシール | Stun Gear | 3,300 | 16 | 5 | Stops stun |
+| ロックシール | Lock Gear | 3,300 | 16 | 5 | Stops lock |
+| ワースシール | Death Gear | 3,900 | 18 | 5 | Stops ワース (Death) |
+| インパクトシール | Impact Gear | 3,600 | 17 | 5 | Cuts knockback by 75% |
+| エクセルスーツ | Excel Suit | 10,000 | 14 | 10 | Status problems happen less often |
 | プロテクトスーツ | Protect Suit | 60,000 | 12 | 5 | Stops every status problem |
 
 ### Suits of ニーナ (Nina)
@@ -167,8 +168,8 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | アイスチェック | Ice Check | 2,700 | 12 | 5 | Ice damage is halved |
 | プラズマチェック |  | 2,700 | 12 | 5 | Electric damage is halved |
 | ポイゾンチェック | Poison Check | 2,700 | 12 | 5 | Stops poison |
-| ウィルスチェック |  | 2,700 | 12 | 5 | Stops virus |
-| カオスチェック |  | 2,700 | 12 | 5 | Stops confusion |
+| ウィルスチェック | Virus Check | 2,700 | 12 | 5 | Stops virus |
+| カオスチェック | Chaos Check | 2,700 | 12 | 5 | Stops confusion |
 | スリープチェック | Sleep Check | 2,700 | 12 | 5 | Stops sleep |
 | ブラインチェック |  | 2,700 | 12 | 5 | Stops blind |
 | バインドチェック |  | 2,700 | 12 | 5 | Stops bind |
@@ -178,6 +179,8 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | インパクチェック | Impact Check | 3,000 | 13 | 5 | Cuts knockback by 75% |
 | エンジェルコート | Angel Coat | 9,200 | 10 | 5 | Status problems happen less often |
 | ディバインコート | Divine Coat | 48,000 | 8 | 5 | Stops every status problem |
+
+The suits of ニーナ (Nina) against elements and status problems all seem to end in Check, and those of リン (Lin) in proof. The empty cells are then probably Fire Check, Plasma Check, Blind Check, Bind Check, Stun Check, Lock Check and Death Check for Nina, and Poisonproof, Chaosproof, Sleepproof, Blindproof, Lockproof and Impactproof for Lin. That is our own conclusion from the names we know, not something a source shows.
 
 ### Suits of リン (Lin)
 
@@ -189,16 +192,16 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | ワイルドガーター |  | 8,100 | 15 | 15 | Good balance of defense and weight |
 | クイックガーター | Quick Garter | 3,900 | 10 | 25 | Light, with decent defense |
 | ヘビィガーター |  | 9,200 | 32 | 5 | Heavy, with the best defense |
-| ファイアプルーフ |  | 3,000 | 14 | 5 | Fire damage is halved |
+| ファイアプルーフ | Fireproof | 3,000 | 14 | 5 | Fire damage is halved |
 | アイスプルーフ | Iceproof | 3,000 | 14 | 5 | Ice damage is halved |
 | プラズマプルーフ | Plasmaproof | 3,000 | 14 | 5 | Electric damage is halved |
 | ポイゾンプルーフ |  | 3,000 | 14 | 5 | Stops poison |
-| ウィルスプルーフ |  | 3,000 | 14 | 5 | Stops virus |
+| ウィルスプルーフ | Virusproof | 3,000 | 14 | 5 | Stops virus |
 | カオスプルーフ |  | 3,000 | 14 | 5 | Stops confusion |
 | スリーププルーフ |  | 3,000 | 14 | 5 | Stops sleep |
 | ブラインプルーフ |  | 3,000 | 14 | 5 | Stops blind |
 | バインドプルーフ | Bindproof | 3,000 | 14 | 5 | Stops bind |
-| スタンプルーフ |  | 3,000 | 14 | 5 | Stops stun |
+| スタンプルーフ | Stunproof | 3,000 | 14 | 5 | Stops stun |
 | ロックプルーフ |  | 3,000 | 14 | 5 | Stops lock |
 | ワースプルーフ | Deathproof | 3,600 | 16 | 5 | Stops ワース (Death) |
 | インパクプルーフ |  | 3,300 | 15 | 5 | Cuts knockback by 75% |
@@ -239,7 +242,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 | --- | --- | --- | --- | --- | --- | --- |
 | ソリッドシェル | Solid Shell | リュウ (Ryu) | 800 |  |  | Physical attacks and shots -25% |
 | ソリッドガード |  | リュウ (Ryu) | 2,400 |  |  | Physical attacks and shots -50% |
-| アストラルシェル |  | リュウ (Ryu) | 800 |  |  | Magic -25% |
+| アストラルシェル | Astral Shell | リュウ (Ryu) | 800 |  |  | Magic -25% |
 | アストラルガード |  | リュウ (Ryu) | 2,400 |  |  | Magic -50% |
 | バリアブルシェル |  | リュウ (Ryu) | 5,000 |  |  | All damage -25% |
 | バリアブルガード |  | リュウ (Ryu) | 15,000 |  |  | All damage -50% |
@@ -330,7 +333,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | 大応急セット | Mega Aid Kit | 360 | 100 HP for everybody |
 | 救急セット | Med Kit | 240 | 200 HP |
 | 大救急セット | Trauma Kit | 720 | 200 HP for everybody |
-| 救命セット |  | 300 | All HP |
+| 救命セット | Life Kit | 300 | All HP |
 | チャージAP | AP Charge | 160 | One full AP bar |
 | フルチャージAP | Full AP | 320 | All AP |
 | 毒けし | Antidote | 20 | Cures poison |
@@ -341,7 +344,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | フットルース | Footloose | 20 | Cures bind |
 | 万能薬 | Multimeds | 100 | Cures every status problem except fainting |
 | きつけ薬 | Tonic | 500 | Revives a member with half of the HP |
-| 全能薬 |  | 500 | Cures every status problem and restores all HP |
+| 全能薬 | Panacea | 500 | Cures every status problem and restores all HP |
 | 大全能薬 | Mega Panacea | 1,500 | The same for everybody |
 | HPアップ | HP Plus | 300 | Highest HP +1 |
 | APアップ | AP Plus | 500 | Highest AP +1 |
@@ -362,6 +365,8 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | 動体探知機 | Tracker | 20 | Shows every enemy on the small map |
 | おとしだま | Present | 100 | Enemies leave items more often. More than one does not help |
 | ゴールドEXP | Gold XP | 300 | Experience +5% for each one carried, up to +100% |
+
+The name Life Kit is partly our conclusion. Almar's list has it between the Aid Kit and the AP Charge but describes it with the effect of the Tonic. The 救命セット is the only healing item that was left without an English name, and the words mean the same.
 
 These things are only good for selling. A shop pays a quarter of the price:
 

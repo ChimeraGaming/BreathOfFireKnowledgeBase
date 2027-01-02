@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.257 - 2027-01-02
+
+- Added 20 more English names of suits, shields, items and a weapon to Breath of Fire V, most of them the suits of リュウ (Ryu) against elements and status problems.
+
 ## 0.3.256 - 2027-01-02
 
 - Added 25 English names of items and weapons to Breath of Fire V, and a table of what Leo sells at each of 13 stops.

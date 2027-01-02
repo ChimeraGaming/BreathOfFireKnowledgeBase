@@ -47,14 +47,14 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | Floor | Japanese | English | Enemies and advice |
 | --- | --- | --- | --- |
 | B1F | おとしだま | Present | The パパナゲット (Papa Nugget) makes the others stronger, so fight it alone |
-| B2F | インパクトシール+4 |  |  |
+| B2F | インパクトシール+4 | Impact Gear+4 |  |
 | B3F | マジカルワンド+6 | Magic Wand+6 | Flying enemies. Attack from a distance or with electricity |
-| B4F | ブラインドシール+4 |  |  |
+| B4F | ブラインドシール+4 | Blind Gear+4 |  |
 | B5F | みねうち | Bladesmack | ドヴォークゥ (De-Volve), weak to ice |
 | B6F | ブラインチェック+5 |  | ワンダーBOX (Wonder Box). Hit it once from far away and leave |
 | B7F | アフターマート+7 | AutoRifle+7 | カローヴァ (Death Cow) |
 | B8F | スリープチェック+5 | Sleep Check+5 |  |
-| B9F | スタンプルーフ+4 |  | Invisible グミエレメント (Goo Elements) hide behind the others |
+| B9F | スタンプルーフ+4 | Stunproof+4 | Invisible グミエレメント (Goo Elements) hide behind the others |
 | B10F | テレポテーション | Teleport | バドゥマハネバン (Mahadevan) casts グレイゴル (Blizzard) again and again when it is the last one left |
 | B11F | サファイアメーザ+5 | Sapphire Maser+5 |  |
 | B12F | バインドチェック+4 |  | ラフレシア (Rafflesia) grows stronger from magic |
@@ -66,9 +66,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | B18F | プラーミャルーチ+5 | Flame Cannon+5 | ワームマン (Worm-Man) and ドヴォークゥ (De-Volve). Neither moves until the party comes close |
 | B19F | スヴィエート | Lightwave |  |
 | B20F | アクトディレイ | Act Delay | Three アームストロング (Armstrongs) |
-| B21F | エクセルスーツ+4 |  | A ガー・スナイパー (GarSniper) hides, and its shots do not pass through blocks |
+| B21F | エクセルスーツ+4 | Excel Suit+4 | A ガー・スナイパー (GarSniper) hides, and its shots do not pass through blocks |
 | B22F | ロックプルーフ+4 |  | グミプリズム (Goo Prism), hard to see |
-| B23F | ファイアプルーフ+5 |  | 邪公ザ・ナイト (Duke Knights) |
+| B23F | ファイアプルーフ+5 | Fireproof+5 | 邪公ザ・ナイト (Duke Knights) |
 | B24F | ミラージュ爆弾 | Mirage Bomb | トライリザード (Trilizard) changes its weak point every turn |
 | B25F | こいつはおまけさ | A Present! | 邪公ザ・ロード (Duke Lord), トライリザード (Trilizard) and ガー・スナイパー (GarSniper) |
 
@@ -115,7 +115,7 @@ On B29F the guide has ラキエータ. Its price, attack, weight and accuracy ar
 | B34F | プロテクション+3 |  | カナクイDX (KanaphageDX) and グミプリズム (Goo Prism) |
 | B35F | カットスペース | Cutspace | グミオウ (Goo King). Take the stealing skills off first, because it gets much stronger when its スポンジ (Sponge) is stolen |
 | B36F | イヴァーンギリィ+6 |  | バドゥマハネバン (Mahadevan) grows stronger when it is the last one left |
-| B37F | インパクトシール+8 |  | 邪公ザ・ナイト (Duke Knight) |
+| B37F | インパクトシール+8 | Impact Gear+8 | 邪公ザ・ナイト (Duke Knight) |
 | B38F | 動体探知機 | Tracker | The Tracker shows every enemy on the small map |
 | B39F | ウィザードワンド+7 | Wizard Wand+7 | 邪公ザ・ロード (Duke Lord) and クラッシュハート (Crushedheart) |
 | B40F | 活殺剛翔剣 | Deathcleaver | ガルガンチュア (Gargantua) with an Absolute Defense of 500 |
@@ -125,7 +125,7 @@ On B29F the guide has ラキエータ. Its price, attack, weight and accuracy ar
 | B44F | ウィザードワンド+9 | Wizard Wand+9 | Only クラッシュハート (Crushedhearts) |
 | B45F | バルハラー | Valhalla | 邪公ザ・ナイト (Duke Knight) and パンタグリエル (Pantagruel) |
 | B46F | スーパーヘビィ+7 |  | カナクイDX (KanaphageDX) casts パドラーム (Inferno) |
-| B47F | ブキ+7 |  | ダークストーカ (Darkstalker) steals items, and here they are not given back |
+| B47F | ブキ+7 | Buki+7 | ダークストーカ (Darkstalker) steals items, and here they are not given back |
 | B48F | バムバルディ+9 | Grenade+9 | ケルベロス (Cerberus) and 邪公ザ・ロード (Duke Lord) |
 | B49F | リギエーンダ+9 | Legend Blade+9 | The strongest enemies together. Fight them one at a time |
 | B50F | メコム | Ragnarok | ドヴァー (Dover) |
