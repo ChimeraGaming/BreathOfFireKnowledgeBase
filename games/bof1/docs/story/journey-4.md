@@ -119,17 +119,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-archers -->
 
 <!-- illustration:bof1-journey-powder-japanese -->
-![The しょうぐん (Knight) and his soldiers follow the party into the powder room.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/aca22d468b6804caca684ab5a7e57b22.png)
+![The しょうぐん (Knight) and his soldiers follow リュウ (Ryu), ニーナ (Nina), ギリアム (Bo), マニーロ (Gobi) and ダンク (Karn) into the powder room.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/aca22d468b6804caca684ab5a7e57b22.png)
 
-*The しょうぐん (Knight) and his soldiers follow the party into the powder room.*
+*The しょうぐん (Knight) and his soldiers follow リュウ (Ryu), ニーナ (Nina), ギリアム (Bo), マニーロ (Gobi) and ダンク (Karn) into the powder room.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14). [Source](https://studiopoppo.jp/poppoblog/game-play/53776/).
 <!-- /illustration:bof1-journey-powder-japanese -->
 
 <!-- illustration:bof1-journey-powder -->
-![The Knight and his soldiers follow the party into the powder room.](https://lparchive.org/Breath-of-Fire/Update%2018/47-037.png)
+![The Knight and his soldiers follow Ryu, Nina, Bo, Gobi and Karn into the powder room.](https://lparchive.org/Breath-of-Fire/Update%2018/47-037.png)
 
-*The Knight and his soldiers follow the party into the powder room.*
+*The Knight and his soldiers follow Ryu, Nina, Bo, Gobi and Karn into the powder room.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2018/).
 <!-- /illustration:bof1-journey-powder -->
@@ -143,9 +143,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-fuse-japanese -->
 
 <!-- illustration:bof1-journey-fuse -->
-![The beaten Knight wants to take the party down with him.](https://lparchive.org/Breath-of-Fire/Update%2018/50-040.png)
+![The beaten Knight wants to take Ryu, Nina, Bo, Karn and Gobi down with him.](https://lparchive.org/Breath-of-Fire/Update%2018/50-040.png)
 
-*The beaten Knight wants to take the party down with him.*
+*The beaten Knight wants to take Ryu, Nina, Bo, Karn and Gobi down with him.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2018/).
 <!-- /illustration:bof1-journey-fuse -->
@@ -519,9 +519,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-dare-japanese -->
 
 <!-- illustration:bof1-journey-dare -->
-![The ghost says that the party is powerless against him.](https://lparchive.org/Breath-of-Fire/Update%2020/26-020.png)
+![The ghost says that Bo, Ryu, Nina and Karn are powerless against him.](https://lparchive.org/Breath-of-Fire/Update%2020/26-020.png)
 
-*The ghost says that the party is powerless against him.*
+*The ghost says that Bo, Ryu, Nina and Karn are powerless against him.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
 <!-- /illustration:bof1-journey-dare -->
@@ -565,9 +565,9 @@ Then a survivor of a sunken boat is brought in, with a しにがみ at his bed. 
 ビルダー (Ox) breaks rocks and cracked walls, so now is the time to go back for what was out of reach.
 
 <!-- illustration:bof1-journey-oldbrang-japanese -->
-![With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png)
+![With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png)
 
-*With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).*
+*With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-oldbrang-japanese -->
@@ -605,9 +605,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-hidden-japanese -->
 
 <!-- illustration:bof1-journey-hidden -->
-![The party enters the hidden way in the storeroom of Gant.](https://lparchive.org/Breath-of-Fire/Update%2020/49-041.png)
+![Karn, Nina, Ryu and Ox enter the hidden way in the storeroom of Gant.](https://lparchive.org/Breath-of-Fire/Update%2020/49-041.png)
 
-*The party enters the hidden way in the storeroom of Gant.*
+*Karn, Nina, Ryu and Ox enter the hidden way in the storeroom of Gant.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
 <!-- /illustration:bof1-journey-hidden -->
@@ -661,17 +661,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-fusion -->
 
 <!-- illustration:bof1-journey-shin-japanese -->
-![ダンク (Karn) as シャイアン (Shin) leads the party in ガンツ (Gant).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/2e7b0e0ff4819bd93d5bed649e715120.png)
+![ダンク (Karn) as シャイアン (Shin) leads リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) in ガンツ (Gant).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/2e7b0e0ff4819bd93d5bed649e715120.png)
 
-*ダンク (Karn) as シャイアン (Shin) leads the party in ガンツ (Gant).*
+*ダンク (Karn) as シャイアン (Shin) leads リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) in ガンツ (Gant).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-journey-shin-japanese -->
 
 <!-- illustration:bof1-journey-shin -->
-![Karn as Shin leads the party in Gant.](https://lparchive.org/Breath-of-Fire/Update%2020/56-047.png)
+![Karn as Shin leads Ox, Ryu and Nina in Gant.](https://lparchive.org/Breath-of-Fire/Update%2020/56-047.png)
 
-*Karn as Shin leads the party in Gant.*
+*Karn as Shin leads Ox, Ryu and Nina in Gant.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
 <!-- /illustration:bof1-journey-shin -->

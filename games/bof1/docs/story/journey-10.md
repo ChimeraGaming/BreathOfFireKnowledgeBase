@@ -15,9 +15,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-worriedgobi-japanese -->
 
 <!-- illustration:bof1-journey-worriedgobi -->
-![The party in Carmen was worried about Ryu and Nina.](https://lparchive.org/Breath-of-Fire/Update%2038/5-002.png)
+![Gobi meets Ryu and Nina in Carmen and says that he was really worried.](https://lparchive.org/Breath-of-Fire/Update%2038/5-002.png)
 
-*The party in Carmen was worried about Ryu and Nina.*
+*Gobi meets Ryu and Nina in Carmen and says that he was really worried.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2038/).
 <!-- /illustration:bof1-journey-worriedgobi -->
@@ -237,9 +237,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-sorryalan -->
 
 <!-- illustration:bof1-journey-lastwish-japanese -->
-![The party wants to fulfill the last wish of カーラ (Cerl) and set the time of the village right.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/c1fce072140efdae7e22ba41ab0cc684.png)
+![リュウ (Ryu), ギリアム (Bo), ディース (Bleu) and ニーナ (Nina) want to fulfill the last wish of カーラ (Cerl) and set the time of the village right.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/c1fce072140efdae7e22ba41ab0cc684.png)
 
-*The party wants to fulfill the last wish of カーラ (Cerl) and set the time of the village right.*
+*リュウ (Ryu), ギリアム (Bo), ディース (Bleu) and ニーナ (Nina) want to fulfill the last wish of カーラ (Cerl) and set the time of the village right.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃29). [Source](https://studiopoppo.jp/poppoblog/game-play/55416/).
 <!-- /illustration:bof1-journey-lastwish-japanese -->
@@ -419,17 +419,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-carmenalive -->
 
 <!-- illustration:bof1-journey-doctor-japanese -->
-![The doctor of チャム村 (Carmen) asks what illness brings the party to him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/848702bd3c7b444eac543c650cbe4afa.png)
+![The doctor of チャム村 (Carmen) asks what illness brings ぷかぎゅる (Puka), モグ (Mogu), ディース (Bleu) and リュウ (Ryu) to him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/848702bd3c7b444eac543c650cbe4afa.png)
 
-*The doctor of チャム村 (Carmen) asks what illness brings the party to him.*
+*The doctor of チャム村 (Carmen) asks what illness brings ぷかぎゅる (Puka), モグ (Mogu), ディース (Bleu) and リュウ (Ryu) to him.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-doctor-japanese -->
 
 <!-- illustration:bof1-journey-doctor -->
-![The party visits the doctor of Carmen.](https://lparchive.org/Breath-of-Fire/Update%2039/22-012.png)
+![Ryu, Bleu, Puka and Mogu visit the doctor of Carmen.](https://lparchive.org/Breath-of-Fire/Update%2039/22-012.png)
 
-*The party visits the doctor of Carmen.*
+*Ryu, Bleu, Puka and Mogu visit the doctor of Carmen.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
 <!-- /illustration:bof1-journey-doctor -->
@@ -467,17 +467,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-palms -->
 
 <!-- illustration:bof1-journey-cnut-japanese -->
-![The party gets a わだヤシの実 (C.Nut) from the palm.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/a009a1b0cad544814479bc3e5834812b.png)
+![ビルダー (Ox), モグ (Mogu) and ディース (Bleu) get a わだヤシの実 (C.Nut) from the palm.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/a009a1b0cad544814479bc3e5834812b.png)
 
-*The party gets a わだヤシの実 (C.Nut) from the palm.*
+*ビルダー (Ox), モグ (Mogu) and ディース (Bleu) get a わだヤシの実 (C.Nut) from the palm.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-cnut-japanese -->
 
 <!-- illustration:bof1-journey-cnut -->
-![The party gets a C.Nut from the palm.](https://lparchive.org/Breath-of-Fire/Update%2039/28-017.png)
+![Bleu, Ryu, Mogu and Ox get a C.Nut from the palm.](https://lparchive.org/Breath-of-Fire/Update%2039/28-017.png)
 
-*The party gets a C.Nut from the palm.*
+*Bleu, Ryu, Mogu and Ox get a C.Nut from the palm.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
 <!-- /illustration:bof1-journey-cnut -->
@@ -499,17 +499,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-rootspot -->
 
 <!-- illustration:bof1-journey-root-japanese -->
-![The party finds a ホリの根っこ (Root) under the tree.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/95d0c3bcc00dec1e6eac01659bafc963.png)
+![モグ (Mogu), ぷかぎゅる (Puka), ディース (Bleu) and リュウ (Ryu) find a ホリの根っこ (Root) under the tree.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/95d0c3bcc00dec1e6eac01659bafc963.png)
 
-*The party finds a ホリの根っこ (Root) under the tree.*
+*モグ (Mogu), ぷかぎゅる (Puka), ディース (Bleu) and リュウ (Ryu) find a ホリの根っこ (Root) under the tree.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-root-japanese -->
 
 <!-- illustration:bof1-journey-root -->
-![The party finds a Root under the tree.](https://lparchive.org/Breath-of-Fire/Update%2039/31-019.png)
+![Mogu, Ryu, Bleu and Ox find a Root under the tree.](https://lparchive.org/Breath-of-Fire/Update%2039/31-019.png)
 
-*The party finds a Root under the tree.*
+*Mogu, Ryu, Bleu and Ox find a Root under the tree.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
 <!-- /illustration:bof1-journey-root -->
@@ -595,33 +595,33 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-pfish -->
 
 <!-- illustration:bof1-journey-searchhere-japanese -->
-![The man in the hood tells the party to search the ground in チャム村 (Carmen).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/73f87dc4af765e8260a51a6e8782b581.png)
+![The man in the hood tells ぷかぎゅる (Puka), モグ (Mogu) and ディース (Bleu) to search the ground in チャム村 (Carmen).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/73f87dc4af765e8260a51a6e8782b581.png)
 
-*The man in the hood tells the party to search the ground in チャム村 (Carmen).*
+*The man in the hood tells ぷかぎゅる (Puka), モグ (Mogu) and ディース (Bleu) to search the ground in チャム村 (Carmen).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-searchhere-japanese -->
 
 <!-- illustration:bof1-journey-searchhere -->
-![The man in the hood tells the party to search the ground in Carmen.](https://lparchive.org/Breath-of-Fire/Update%2040/27-018.png)
+![The man in the hood tells Ryu, Bleu, Puka and Mogu to search the ground in Carmen.](https://lparchive.org/Breath-of-Fire/Update%2040/27-018.png)
 
-*The man in the hood tells the party to search the ground in Carmen.*
+*The man in the hood tells Ryu, Bleu, Puka and Mogu to search the ground in Carmen.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2040/).
 <!-- /illustration:bof1-journey-searchhere -->
 
 <!-- illustration:bof1-journey-pass-japanese -->
-![The party finds a つうこうしょ (Pass) where the man in the hood stood.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/f2c63559c72ad607a532d32b83ece8d7.png)
+![ぷかぎゅる (Puka), モグ (Mogu) and ディース (Bleu) find a つうこうしょ (Pass) where the man in the hood stood.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/f2c63559c72ad607a532d32b83ece8d7.png)
 
-*The party finds a つうこうしょ (Pass) where the man in the hood stood.*
+*ぷかぎゅる (Puka), モグ (Mogu) and ディース (Bleu) find a つうこうしょ (Pass) where the man in the hood stood.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-pass-japanese -->
 
 <!-- illustration:bof1-journey-pass -->
-![The party finds a Pass where the man in the hood stood.](https://lparchive.org/Breath-of-Fire/Update%2040/30-020.png)
+![With Ryu in the lead, the party finds a Pass where the man in the hood stood.](https://lparchive.org/Breath-of-Fire/Update%2040/30-020.png)
 
-*The party finds a Pass where the man in the hood stood.*
+*With Ryu in the lead, the party finds a Pass where the man in the hood stood.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2040/).
 <!-- /illustration:bof1-journey-pass -->
@@ -642,17 +642,17 @@ The doctor of チャム村 (Carmen) needs four things for the オリザニン (T
 With the four things in hand, the party goes back to the doctor.
 
 <!-- illustration:bof1-journey-waitdoctor-japanese -->
-![The doctor of チャム村 (Carmen) tells the party to wait until the オリザニン (Tonic) is ready.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/b38ff51d31cffc348132d16be9a106f1.png)
+![The doctor of チャム村 (Carmen) tells ぷかぎゅる (Puka), モグ (Mogu) and ディース (Bleu) to wait until the オリザニン (Tonic) is ready.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/b38ff51d31cffc348132d16be9a106f1.png)
 
-*The doctor of チャム村 (Carmen) tells the party to wait until the オリザニン (Tonic) is ready.*
+*The doctor of チャム村 (Carmen) tells ぷかぎゅる (Puka), モグ (Mogu) and ディース (Bleu) to wait until the オリザニン (Tonic) is ready.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-waitdoctor-japanese -->
 
 <!-- illustration:bof1-journey-waitdoctor -->
-![The doctor of Carmen tells the party to wait while he makes the Tonic.](https://lparchive.org/Breath-of-Fire/Update%2039/35-023.png)
+![The doctor of Carmen tells Ryu and Bleu to wait while he makes the Tonic.](https://lparchive.org/Breath-of-Fire/Update%2039/35-023.png)
 
-*The doctor of Carmen tells the party to wait while he makes the Tonic.*
+*The doctor of Carmen tells Ryu and Bleu to wait while he makes the Tonic.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
 <!-- /illustration:bof1-journey-waitdoctor -->
@@ -722,17 +722,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-shesback -->
 
 <!-- illustration:bof1-journey-grownnina-japanese -->
-![The grown ニーナ (Nina) joins the party.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/113c5ca793b8a2e3c926d45c5fecb5e5.png)
+![The grown ニーナ (Nina) joins ディース (Bleu), リュウ (Ryu), ギリアム (Bo) and ダンク (Karn).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/113c5ca793b8a2e3c926d45c5fecb5e5.png)
 
-*The grown ニーナ (Nina) joins the party.*
+*The grown ニーナ (Nina) joins ディース (Bleu), リュウ (Ryu), ギリアム (Bo) and ダンク (Karn).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/).
 <!-- /illustration:bof1-journey-grownnina-japanese -->
 
 <!-- illustration:bof1-journey-grownnina -->
-![The grown Nina joins the party.](https://lparchive.org/Breath-of-Fire/Update%2039/43-031.png)
+![The grown Nina joins Bleu, Ryu, Bo and Karn.](https://lparchive.org/Breath-of-Fire/Update%2039/43-031.png)
 
-*The grown Nina joins the party.*
+*The grown Nina joins Bleu, Ryu, Bo and Karn.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/).
 <!-- /illustration:bof1-journey-grownnina -->

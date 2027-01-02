@@ -19,9 +19,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-hero-55038-04 -->
 
 <!-- illustration:bof1-hero-55038-06 -->
-![The party at the water south of カンタベル (Camlon), where fish can be seen.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/68936309ca59f578c9d07b39adfb2281.png)
+![リュウ (Ryu), ニーナ (Nina), ディース (Bleu) and ランクル (Doof), a fusion of ダンク (Karn), at the water south of カンタベル (Camlon), where fish can be seen.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/68936309ca59f578c9d07b39adfb2281.png)
 
-*The party at the water south of カンタベル (Camlon), where fish can be seen.*
+*リュウ (Ryu), ニーナ (Nina), ディース (Bleu) and ランクル (Doof), a fusion of ダンク (Karn), at the water south of カンタベル (Camlon), where fish can be seen.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/).
 <!-- /illustration:bof1-hero-55038-06 -->
@@ -150,9 +150,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-hero-08-055 -->
 
 <!-- illustration:bof1-hero-08-053 -->
-![With Bo in front the party walks straight through a forest.](https://lparchive.org/Breath-of-Fire/Update%2008/35-029.png)
+![With Bo in front, Ryu and Nina walk straight through a forest.](https://lparchive.org/Breath-of-Fire/Update%2008/35-029.png)
 
-*With Bo in front the party walks straight through a forest.*
+*With Bo in front, Ryu and Nina walk straight through a forest.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2008/).
 <!-- /illustration:bof1-hero-08-053 -->
@@ -311,9 +311,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-hero-20-075 -->
 
 <!-- illustration:bof1-hero-20-076-japanese -->
-![With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png)
+![With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5e408e59bd58c4b207921c31764f8560.png)
 
-*With ビルダー (Ox) in the lead the party gets the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).*
+*With ビルダー (Ox) in the lead リュウ (Ryu) and ニーナ (Nina) get the ふるいブーメラン (B.Rang) out of the rock in 盗人の墓 (Krypt).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-hero-20-076-japanese -->

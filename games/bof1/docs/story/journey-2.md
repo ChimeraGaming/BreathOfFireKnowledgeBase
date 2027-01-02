@@ -557,9 +557,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-lake -->
 
 <!-- illustration:bof1-journey-fall-japanese -->
-![The party goes down a waterfall on the way to the ring.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/32ce82413fdc26d3e5504a77ae8706f2.png)
+![Nina, Bo and Ryu go down a waterfall on the way to the ring.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/32ce82413fdc26d3e5504a77ae8706f2.png)
 
-*The party goes down a waterfall on the way to the ring.*
+*Nina, Bo and Ryu go down a waterfall on the way to the ring.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-journey-fall-japanese -->

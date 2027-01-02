@@ -55,17 +55,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-bullys -->
 
 <!-- illustration:bof1-journey-tower-japanese -->
-![Past the cave the party sees 光と闇の塔 (Tower of Darkness) on the right and 闇の町 (Bleak) at the bottom.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/198af6bcc5aa2a8815bc93280731c512.png)
+![Past the cave リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) see 光と闇の塔 (Tower of Darkness) on the right and 闇の町 (Bleak) at the bottom.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/198af6bcc5aa2a8815bc93280731c512.png)
 
-*Past the cave the party sees 光と闇の塔 (Tower of Darkness) on the right and 闇の町 (Bleak) at the bottom.*
+*Past the cave リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) see 光と闇の塔 (Tower of Darkness) on the right and 闇の町 (Bleak) at the bottom.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
 <!-- /illustration:bof1-journey-tower-japanese -->
 
 <!-- illustration:bof1-journey-tower -->
-![Past the cave the party sees the Tower of Darkness on the right.](https://lparchive.org/Breath-of-Fire/Update%2013/37-030.png)
+![Past the cave Bo, Nina and Ryu see the Tower of Darkness on the right.](https://lparchive.org/Breath-of-Fire/Update%2013/37-030.png)
 
-*Past the cave the party sees the Tower of Darkness on the right.*
+*Past the cave Bo, Nina and Ryu see the Tower of Darkness on the right.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
 <!-- /illustration:bof1-journey-tower -->
@@ -173,9 +173,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-desertcave -->
 
 <!-- illustration:bof1-journey-icicle-japanese -->
-![The party opens the こおりのせんす (Icicle) at the end of the cave against the heat.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d37d8bfb510257c4f81ac04aab24e6a3.png)
+![ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) open the こおりのせんす (Icicle) at the end of the cave against the heat.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/d37d8bfb510257c4f81ac04aab24e6a3.png)
 
-*The party opens the こおりのせんす (Icicle) at the end of the cave against the heat.*
+*ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) open the こおりのせんす (Icicle) at the end of the cave against the heat.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
 <!-- /illustration:bof1-journey-icicle-japanese -->
@@ -189,17 +189,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-icicle -->
 
 <!-- illustration:bof1-journey-desert-japanese -->
-![The party walks out of the mountains into the desert.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/8a18ff9fd4ff159d54b66079fb765bf1.png)
+![Bo, Nina and Ryu walk out of the mountains into the desert.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/8a18ff9fd4ff159d54b66079fb765bf1.png)
 
-*The party walks out of the mountains into the desert.*
+*Bo, Nina and Ryu walk out of the mountains into the desert.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
 <!-- /illustration:bof1-journey-desert-japanese -->
 
 <!-- illustration:bof1-journey-desert -->
-![The party walks out of the mountains into the desert.](https://lparchive.org/Breath-of-Fire/Update%2014/23-018.png)
+![Bo, Nina and Ryu walk out of the mountains into the desert.](https://lparchive.org/Breath-of-Fire/Update%2014/23-018.png)
 
-*The party walks out of the mountains into the desert.*
+*Bo, Nina and Ryu walk out of the mountains into the desert.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2014/).
 <!-- /illustration:bof1-journey-desert -->
@@ -463,17 +463,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-daughter -->
 
 <!-- illustration:bof1-journey-ldtower-japanese -->
-![The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c759a19d725e5d95a89b35768497a4a6.png)
+![ダンク (Karn), リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) come to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c759a19d725e5d95a89b35768497a4a6.png)
 
-*The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).*
+*ダンク (Karn), リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) come to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-ldtower-japanese -->
 
 <!-- illustration:bof1-journey-ldtower -->
-![The party stands at the door of the Tower of Darkness.](https://lparchive.org/Breath-of-Fire/Update%2016/6-001.png)
+![Ryu and Nina stand at the door of the Tower of Darkness.](https://lparchive.org/Breath-of-Fire/Update%2016/6-001.png)
 
-*The party stands at the door of the Tower of Darkness.*
+*Ryu and Nina stand at the door of the Tower of Darkness.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2016/).
 <!-- /illustration:bof1-journey-ldtower -->
@@ -763,25 +763,25 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-darkship -->
 
 <!-- illustration:bof1-journey-deck-japanese -->
-![A soldier on the deck of the 黒竜族 ship asks who the party is.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/ab6f5de395783eb39bd271188ee8bd2c.png)
+![A soldier on the deck of the 黒竜族 ship asks ギリアム (Bo), ニーナ (Nina) and the others who they are.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/ab6f5de395783eb39bd271188ee8bd2c.png)
 
-*A soldier on the deck of the 黒竜族 ship asks who the party is.*
+*A soldier on the deck of the 黒竜族 ship asks ギリアム (Bo), ニーナ (Nina) and the others who they are.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-deck-japanese -->
 
 <!-- illustration:bof1-journey-deck -->
-![The party stands on the deck of the Dark Dragon ship.](https://lparchive.org/Breath-of-Fire/Update%2017/40-031.png)
+![Ryu, Nina, Bo and Karn stand on the deck of the Dark Dragon ship.](https://lparchive.org/Breath-of-Fire/Update%2017/40-031.png)
 
-*The party stands on the deck of the Dark Dragon ship.*
+*Ryu, Nina, Bo and Karn stand on the deck of the Dark Dragon ship.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2017/).
 <!-- /illustration:bof1-journey-deck -->
 
 <!-- illustration:bof1-journey-knight-japanese -->
-![The しょうぐん (Knight) says that he will kill the party and then blow up the town.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/37cabf2f1cc0ff7611cb4f59c52fa347.png)
+![The しょうぐん (Knight) says that he will kill ニーナ (Nina), リュウ (Ryu) and ギリアム (Bo) and then blow up the town.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/37cabf2f1cc0ff7611cb4f59c52fa347.png)
 
-*The しょうぐん (Knight) says that he will kill the party and then blow up the town.*
+*The しょうぐん (Knight) says that he will kill ニーナ (Nina), リュウ (Ryu) and ギリアム (Bo) and then blow up the town.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-knight-japanese -->

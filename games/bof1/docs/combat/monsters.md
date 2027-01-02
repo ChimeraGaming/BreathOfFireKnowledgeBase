@@ -563,9 +563,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-d-flea-and-m-flea -->
 
 <!-- illustration:bof1-names-55006-03-japanese -->
-![The party lands a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a6fed68a067e802b2edd3765cc009c4f.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) land a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a6fed68a067e802b2edd3765cc009c4f.png)
 
-*The party lands a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) land a critical hit (ひっさつ) on one of two クロムデンデ (Nautulis) in the cave in the dream of ジグムト (Mote).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-names-55006-03-japanese -->
@@ -587,9 +587,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-phoenix -->
 
 <!-- illustration:bof1-names-54973-08-japanese -->
-![The party lands a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3ca7ab3938d4db9e778143792b872e32.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) land a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/3ca7ab3938d4db9e778143792b872e32.png)
 
-*The party lands a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) land a critical hit (ひっさつ) on a デビルゴースト (BlazeX) in 天の塔 (Spyre).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-names-54973-08-japanese -->

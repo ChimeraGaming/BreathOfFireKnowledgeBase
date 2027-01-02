@@ -7,17 +7,17 @@
 Go ashore west of マッカ (Prima) and follow the path southwest. The secret weapon was built in this fort.
 
 <!-- illustration:bof1-journey-fort-japanese -->
-![The party comes to the fort of the 黒竜族 west of マッカ (Prima), where the secret weapon is built.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/030a5e1d0f9372e19744014e080d30a0.png)
+![シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) come to the fort of the 黒竜族 west of マッカ (Prima), where the secret weapon is built.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/030a5e1d0f9372e19744014e080d30a0.png)
 
-*The party comes to the fort of the 黒竜族 west of マッカ (Prima), where the secret weapon is built.*
+*シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) come to the fort of the 黒竜族 west of マッカ (Prima), where the secret weapon is built.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-fort-japanese -->
 
 <!-- illustration:bof1-journey-fort -->
-![The party comes to the base of the Dark Dragons.](https://lparchive.org/Breath-of-Fire/Update%2021/7-003.png)
+![Ryu, Ox, Shin and Nina come to the base of the Dark Dragons.](https://lparchive.org/Breath-of-Fire/Update%2021/7-003.png)
 
-*The party comes to the base of the Dark Dragons.*
+*Ryu, Ox, Shin and Nina come to the base of the Dark Dragons.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2021/).
 <!-- /illustration:bof1-journey-fort -->
@@ -141,17 +141,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 The road to ナバルの城 (Nabal Castle) goes north through a forest full of コカトリス (GrimFowl). The soldiers at the castle let nobody in.
 
 <!-- illustration:bof1-journey-northroad-japanese -->
-![The party walks north between the mountains to the forest before ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/a75e53261635c1dfe40a6f44ed431087.png)
+![ビルダー (Ox), リュウ (Ryu), マニーロ (Gobi) and ニーナ (Nina) walk north between the mountains to the forest before ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/a75e53261635c1dfe40a6f44ed431087.png)
 
-*The party walks north between the mountains to the forest before ナバルの城 (Nabal Castle).*
+*ビルダー (Ox), リュウ (Ryu), マニーロ (Gobi) and ニーナ (Nina) walk north between the mountains to the forest before ナバルの城 (Nabal Castle).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-northroad-japanese -->
 
 <!-- illustration:bof1-journey-northroad -->
-![The party walks north between the mountains to Nabal.](https://lparchive.org/Breath-of-Fire/Update%2021/39-031.png)
+![Ryu, Ox, Shin and Nina walk north between the mountains to Nabal.](https://lparchive.org/Breath-of-Fire/Update%2021/39-031.png)
 
-*The party walks north between the mountains to Nabal.*
+*Ryu, Ox, Shin and Nina walk north between the mountains to Nabal.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2021/).
 <!-- /illustration:bof1-journey-northroad -->
@@ -173,9 +173,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-fowls -->
 
 <!-- illustration:bof1-journey-stranger-japanese -->
-![A stranger in the forest says that the party alone can never take the castle.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/9127cf2ef3e5fd4481ebbbc8e4fa14cf.png)
+![A stranger in the forest says that Ox, Ryu and Gobi alone can never take the castle.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/9127cf2ef3e5fd4481ebbbc8e4fa14cf.png)
 
-*A stranger in the forest says that the party alone can never take the castle.*
+*A stranger in the forest says that Ox, Ryu and Gobi alone can never take the castle.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃16). [Source](https://studiopoppo.jp/poppoblog/game-play/54291/).
 <!-- /illustration:bof1-journey-stranger-japanese -->
@@ -221,17 +221,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-gantback -->
 
 <!-- illustration:bof1-journey-eastcoast-japanese -->
-![The party walks along the coast east of ガンツ (Gant) to the house of the old man.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/395580d132a4995d01f5bb1875fdee36.png)
+![ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) walk along the coast east of ガンツ (Gant) to the house of the old man.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/395580d132a4995d01f5bb1875fdee36.png)
 
-*The party walks along the coast east of ガンツ (Gant) to the house of the old man.*
+*ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) walk along the coast east of ガンツ (Gant) to the house of the old man.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-eastcoast-japanese -->
 
 <!-- illustration:bof1-journey-eastcoast -->
-![The party walks along the coast east of Gant to the house of the old man.](https://lparchive.org/Breath-of-Fire/Update%2021/48-039.png)
+![Nina, Shin, Ox and Ryu walk along the coast east of Gant to the house of the old man.](https://lparchive.org/Breath-of-Fire/Update%2021/48-039.png)
 
-*The party walks along the coast east of Gant to the house of the old man.*
+*Nina, Shin, Ox and Ryu walk along the coast east of Gant to the house of the old man.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2021/).
 <!-- /illustration:bof1-journey-eastcoast -->
@@ -323,25 +323,25 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-follow -->
 
 <!-- illustration:bof1-journey-march-japanese -->
-![コカトリス (GrimFowl) follow the party to ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/1ba912775255ebdeb41e51e271e058f5.png)
+![コカトリス (GrimFowl) follow シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) to ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/1ba912775255ebdeb41e51e271e058f5.png)
 
-*コカトリス (GrimFowl) follow the party to ナバルの城 (Nabal Castle).*
+*コカトリス (GrimFowl) follow シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) to ナバルの城 (Nabal Castle).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-march-japanese -->
 
 <!-- illustration:bof1-journey-march -->
-![A GrimFowl follows the party to Nabal Castle.](https://lparchive.org/Breath-of-Fire/Update%2022/14-007.png)
+![A GrimFowl follows Ryu, Ox and Shin to Nabal Castle.](https://lparchive.org/Breath-of-Fire/Update%2022/14-007.png)
 
-*A GrimFowl follows the party to Nabal Castle.*
+*A GrimFowl follows Ryu, Ox and Shin to Nabal Castle.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2022/).
 <!-- /illustration:bof1-journey-march -->
 
 <!-- illustration:bof1-journey-throwegg-japanese -->
-![The party throws the egg of the コカトリス (GrimFowl) into ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/a60decce44bbb5d09151305d29016a35.png)
+![シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) throw the egg of the コカトリス (GrimFowl) into ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/a60decce44bbb5d09151305d29016a35.png)
 
-*The party throws the egg of the コカトリス (GrimFowl) into ナバルの城 (Nabal Castle).*
+*シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) throw the egg of the コカトリス (GrimFowl) into ナバルの城 (Nabal Castle).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-throwegg-japanese -->
@@ -451,9 +451,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-target -->
 
 <!-- illustration:bof1-journey-wife-japanese -->
-![The freed wife of ビルダー (Ox) begs the party to destroy the weapon.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/3bc53ffec77d1751588c8e36a59c70d9.png)
+![The freed wife of ビルダー (Ox) begs him, リュウ (Ryu) and マニーロ (Gobi) to destroy the weapon.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/3bc53ffec77d1751588c8e36a59c70d9.png)
 
-*The freed wife of ビルダー (Ox) begs the party to destroy the weapon.*
+*The freed wife of ビルダー (Ox) begs him, リュウ (Ryu) and マニーロ (Gobi) to destroy the weapon.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-wife-japanese -->
@@ -467,9 +467,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wife -->
 
 <!-- illustration:bof1-journey-shipleaves-japanese -->
-![The しょうぐん (General) says that he will deal with the party after he has wiped out マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f0b8cf657c46c19bc793b99eba2cf666.png)
+![The しょうぐん (General) says that he will deal with ビルダー (Ox), リュウ (Ryu), マニーロ (Gobi) and ダンク (Karn) after he has wiped out マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/f0b8cf657c46c19bc793b99eba2cf666.png)
 
-*The しょうぐん (General) says that he will deal with the party after he has wiped out マッカ (Prima).*
+*The しょうぐん (General) says that he will deal with ビルダー (Ox), リュウ (Ryu), マニーロ (Gobi) and ダンク (Karn) after he has wiped out マッカ (Prima).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-journey-shipleaves-japanese -->
@@ -569,17 +569,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-undertown -->
 
 <!-- illustration:bof1-journey-palace-japanese -->
-![The party reaches the building where ディース (Bleu) sleeps.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/72e61c9ffcdd4fd71c22dfb40912dee3.png)
+![With ビルダー (Ox) in the lead, the party reaches the building where ディース (Bleu) sleeps.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/72e61c9ffcdd4fd71c22dfb40912dee3.png)
 
-*The party reaches the building where ディース (Bleu) sleeps.*
+*With ビルダー (Ox) in the lead, the party reaches the building where ディース (Bleu) sleeps.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃18). [Source](https://studiopoppo.jp/poppoblog/game-play/54349/).
 <!-- /illustration:bof1-journey-palace-japanese -->
 
 <!-- illustration:bof1-journey-palace -->
-![The party reaches the palace where Bleu sleeps.](https://lparchive.org/Breath-of-Fire/Update%2023/18-011.png)
+![Ryu and Ox reach the palace where Bleu sleeps.](https://lparchive.org/Breath-of-Fire/Update%2023/18-011.png)
 
-*The party reaches the palace where Bleu sleeps.*
+*Ryu and Ox reach the palace where Bleu sleeps.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2023/).
 <!-- /illustration:bof1-journey-palace -->
@@ -593,9 +593,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-bolt-japanese -->
 
 <!-- illustration:bof1-journey-bolt -->
-![Lightning strikes the party when it comes near the bed of Bleu.](https://lparchive.org/Breath-of-Fire/Update%2023/21-014.png)
+![Lightning strikes Ryu, Ox, Nina and Shin when they come near the bed of Bleu.](https://lparchive.org/Breath-of-Fire/Update%2023/21-014.png)
 
-*Lightning strikes the party when it comes near the bed of Bleu.*
+*Lightning strikes Ryu, Ox, Nina and Shin when they come near the bed of Bleu.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2023/).
 <!-- /illustration:bof1-journey-bolt -->
@@ -703,33 +703,33 @@ A way under the town leads to the palace. Water that heals flows on its first fl
 Walk north from マッカ (Prima) over the sea floor. The egg grows when it lies in the crater.
 
 <!-- illustration:bof1-journey-seavolcano-japanese -->
-![The party stands at the foot of the かいていかざん (sea volcano) north of マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/022eb5bc50d0b09c347d2f47d1c5878f.png)
+![ビルダー (Ox), シャイアン (Shin), ニーナ (Nina) and リュウ (Ryu) stand at the foot of the かいていかざん (sea volcano) north of マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/022eb5bc50d0b09c347d2f47d1c5878f.png)
 
-*The party stands at the foot of the かいていかざん (sea volcano) north of マッカ (Prima).*
+*ビルダー (Ox), シャイアン (Shin), ニーナ (Nina) and リュウ (Ryu) stand at the foot of the かいていかざん (sea volcano) north of マッカ (Prima).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-seavolcano-japanese -->
 
 <!-- illustration:bof1-journey-seavolcano -->
-![The party stands at the foot of the sea volcano north of Prima.](https://lparchive.org/Breath-of-Fire/Update%2023/49-041.png)
+![Ryu, Ox, Nina and Shin stand at the foot of the sea volcano north of Prima.](https://lparchive.org/Breath-of-Fire/Update%2023/49-041.png)
 
-*The party stands at the foot of the sea volcano north of Prima.*
+*Ryu, Ox, Nina and Shin stand at the foot of the sea volcano north of Prima.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2023/).
 <!-- /illustration:bof1-journey-seavolcano -->
 
 <!-- illustration:bof1-journey-volcanocave-japanese -->
-![The party walks up inside the かいていかざん (sea volcano).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/eea9c1fd5522a5361dfb63ce9f92ae18.png)
+![ビルダー (Ox), シャイアン (Shin), ニーナ (Nina) and リュウ (Ryu) walk up inside the かいていかざん (sea volcano).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/eea9c1fd5522a5361dfb63ce9f92ae18.png)
 
-*The party walks up inside the かいていかざん (sea volcano).*
+*ビルダー (Ox), シャイアン (Shin), ニーナ (Nina) and リュウ (Ryu) walk up inside the かいていかざん (sea volcano).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-volcanocave-japanese -->
 
 <!-- illustration:bof1-journey-volcanocave -->
-![The party walks up inside the sea volcano.](https://lparchive.org/Breath-of-Fire/Update%2024/1-000.png)
+![Ryu, Ox, Nina and Shin walk up inside the sea volcano.](https://lparchive.org/Breath-of-Fire/Update%2024/1-000.png)
 
-*The party walks up inside the sea volcano.*
+*Ryu, Ox, Nina and Shin walk up inside the sea volcano.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2024/).
 <!-- /illustration:bof1-journey-volcanocave -->
@@ -767,9 +767,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-backsoon -->
 
 <!-- illustration:bof1-journey-onmove-japanese -->
-![At the inn of マッカ (Prima) the party hears that the 黒竜族 are on the move.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/64424346636429d1ae39f0b968498d10.png)
+![At the inn of マッカ (Prima) ビルダー (Ox) and シャイアン (Shin) hear that the 黒竜族 are on the move.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/64424346636429d1ae39f0b968498d10.png)
 
-*At the inn of マッカ (Prima) the party hears that the 黒竜族 are on the move.*
+*At the inn of マッカ (Prima) ビルダー (Ox) and シャイアン (Shin) hear that the 黒竜族 are on the move.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-onmove-japanese -->
@@ -783,17 +783,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-onmove -->
 
 <!-- illustration:bof1-journey-bigfish-japanese -->
-![A man of マッカ (Prima) turns into a big fish and lets the party ride on his back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/26b1b032413a846a859966a187833702.png)
+![A man of マッカ (Prima) turns into a big fish and lets ディース (Bleu), リュウ (Ryu), マニーロ (Gobi) and ビルダー (Ox) ride on his back.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/26b1b032413a846a859966a187833702.png)
 
-*A man of マッカ (Prima) turns into a big fish and lets the party ride on his back.*
+*A man of マッカ (Prima) turns into a big fish and lets ディース (Bleu), リュウ (Ryu), マニーロ (Gobi) and ビルダー (Ox) ride on his back.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-bigfish-japanese -->
 
 <!-- illustration:bof1-journey-bigfish -->
-![A man of Prima turns into a big fish and lets the party ride on his back.](https://lparchive.org/Breath-of-Fire/Update%2024/29-020.png)
+![A man of Prima turns into a big fish and lets Bleu, Ryu, Gobi and Ox ride on his back.](https://lparchive.org/Breath-of-Fire/Update%2024/29-020.png)
 
-*A man of Prima turns into a big fish and lets the party ride on his back.*
+*A man of Prima turns into a big fish and lets Bleu, Ryu, Gobi and Ox ride on his back.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2024/).
 <!-- /illustration:bof1-journey-bigfish -->
@@ -831,17 +831,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-sinking -->
 
 <!-- illustration:bof1-journey-seabattle-japanese -->
-![The しょうぐん (General) is furious that the party has wrecked his fleet.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/eff7f36e5ef6f91239b3995cb013e3a8.png)
+![The しょうぐん (General) is furious that リュウ (Ryu), ディース (Bleu) and マニーロ (Gobi) have wrecked his fleet.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/eff7f36e5ef6f91239b3995cb013e3a8.png)
 
-*The しょうぐん (General) is furious that the party has wrecked his fleet.*
+*The しょうぐん (General) is furious that リュウ (Ryu), ディース (Bleu) and マニーロ (Gobi) have wrecked his fleet.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-seabattle-japanese -->
 
 <!-- illustration:bof1-journey-seabattle -->
-![The General is furious that the party has destroyed his battalion.](https://lparchive.org/Breath-of-Fire/Update%2024/48-042.png)
+![The General is furious that Ryu and Bleu have destroyed his battalion.](https://lparchive.org/Breath-of-Fire/Update%2024/48-042.png)
 
-*The General is furious that the party has destroyed his battalion.*
+*The General is furious that Ryu and Bleu have destroyed his battalion.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2024/).
 <!-- /illustration:bof1-journey-seabattle -->
@@ -901,17 +901,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-four -->
 
 <!-- illustration:bof1-journey-farewell-japanese -->
-![The head of the merchants in マッカ (Prima) talks with the party about the great blast.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/323911ff87c736b4f1b2cd6421839daf.png)
+![The head of the merchants in マッカ (Prima) talks with リュウ (Ryu), ギリアム (Bo), ビルダー (Ox), ニーナ (Nina), ディース (Bleu) and ダンク (Karn) about the great blast.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/323911ff87c736b4f1b2cd6421839daf.png)
 
-*The head of the merchants in マッカ (Prima) talks with the party about the great blast.*
+*The head of the merchants in マッカ (Prima) talks with リュウ (Ryu), ギリアム (Bo), ビルダー (Ox), ニーナ (Nina), ディース (Bleu) and ダンク (Karn) about the great blast.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-farewell-japanese -->
 
 <!-- illustration:bof1-journey-farewell -->
-![The party says farewell to the Guild Owner in Prima.](https://lparchive.org/Breath-of-Fire/Update%2025/21-014.png)
+![Ryu, Bo, Ox, Nina, Bleu and Karn say farewell to the Guild Owner in Prima.](https://lparchive.org/Breath-of-Fire/Update%2025/21-014.png)
 
-*The party says farewell to the Guild Owner in Prima.*
+*Ryu, Bo, Ox, Nina, Bleu and Karn say farewell to the Guild Owner in Prima.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2025/).
 <!-- /illustration:bof1-journey-farewell -->
@@ -949,17 +949,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-license -->
 
 <!-- illustration:bof1-journey-sphere-japanese -->
-![The party takes the しょうにんだま (Sphere) out of the chest in マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/0abbf945f748b3ab910d92b39b50f816.png)
+![リュウ (Ryu), ニーナ (Nina), ディース (Bleu) and マニーロ (Gobi) take the しょうにんだま (Sphere) out of the chest in マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/0abbf945f748b3ab910d92b39b50f816.png)
 
-*The party takes the しょうにんだま (Sphere) out of the chest in マッカ (Prima).*
+*リュウ (Ryu), ニーナ (Nina), ディース (Bleu) and マニーロ (Gobi) take the しょうにんだま (Sphere) out of the chest in マッカ (Prima).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-journey-sphere-japanese -->
 
 <!-- illustration:bof1-journey-sphere -->
-![The party takes the Sphere out of the chest in Prima.](https://lparchive.org/Breath-of-Fire/Update%2025/35-022.png)
+![Gobi, Ryu, Nina and Bleu take the Sphere out of the chest in Prima.](https://lparchive.org/Breath-of-Fire/Update%2025/35-022.png)
 
-*The party takes the Sphere out of the chest in Prima.*
+*Gobi, Ryu, Nina and Bleu take the Sphere out of the chest in Prima.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2025/).
 <!-- /illustration:bof1-journey-sphere -->

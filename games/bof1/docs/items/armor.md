@@ -21,9 +21,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-dragonsh-in-11361-japanese -->
 
 <!-- illustration:bof1-gear-agua-chest -->
-![The party has opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.](https://lparchive.org/Breath-of-Fire/Update%2015/38-033.png)
+![Bo, Nina, Ryu and Karn have opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.](https://lparchive.org/Breath-of-Fire/Update%2015/38-033.png)
 
-*The party has opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.*
+*Bo, Nina, Ryu and Karn have opened a chest in Agua, the place where the LavaSH, the LifeAR and the IcyDR lie.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2015/).
 <!-- /illustration:bof1-gear-agua-chest -->
@@ -71,9 +71,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-gear-life-armor -->
 
 <!-- illustration:bof1-gear-prison-clothes-japanese -->
-![The party finds しゅうじんふく (PrisnCL) in the corner of the cell in ひかりのまち (Auria).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/f843ba37ed766b682b052593708d141c.png)
+![ギリアム (Bo), リュウ (Ryu) and ニーナ (Nina) find しゅうじんふく (PrisnCL) in the corner of the cell in ひかりのまち (Auria).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/f843ba37ed766b682b052593708d141c.png)
 
-*The party finds しゅうじんふく (PrisnCL) in the corner of the cell in ひかりのまち (Auria).*
+*ギリアム (Bo), リュウ (Ryu) and ニーナ (Nina) find しゅうじんふく (PrisnCL) in the corner of the cell in ひかりのまち (Auria).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-gear-prison-clothes-japanese -->

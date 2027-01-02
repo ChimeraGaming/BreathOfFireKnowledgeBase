@@ -228,9 +228,9 @@ Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将�
 <!-- /illustration:bof1-names-p3-2-japanese -->
 
 <!-- illustration:bof1-rpgfan-town-inn-in-12306-english -->
-![The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
+![Mogu, Puka, Bleu and Ryu walk through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
 
-*The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.*
+*Mogu, Puka, Bleu and Ryu walk through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-inn-in-12306-english -->

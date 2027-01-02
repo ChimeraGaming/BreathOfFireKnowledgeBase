@@ -19,9 +19,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-find-54291-05 -->
 
 <!-- illustration:bof1-find-54320-06 -->
-![The party finds a ばんのうやく (Life2) under a jar in ナバルの城 (Nabal Castle), while a soldier runs from a cockatrice.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/92749b28c290c6b1f06611e46cb4a3de.png)
+![ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) find a ばんのうやく (Life2) under a jar in ナバルの城 (Nabal Castle), while a soldier runs from a cockatrice.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/92749b28c290c6b1f06611e46cb4a3de.png)
 
-*The party finds a ばんのうやく (Life2) under a jar in ナバルの城 (Nabal Castle), while a soldier runs from a cockatrice.*
+*ビルダー (Ox), ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) find a ばんのうやく (Life2) under a jar in ナバルの城 (Nabal Castle), while a soldier runs from a cockatrice.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-find-54320-06 -->
@@ -86,9 +86,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-find-54451-06 -->
 
 <!-- illustration:bof1-find-32-088 -->
-![The party has opened the chest with the LightSH in the Wilderness.](https://lparchive.org/Breath-of-Fire/Update%2032/55-041.png)
+![Ryu, Nina, Bleu and Ox have opened the chest with the LightSH in the Wilderness.](https://lparchive.org/Breath-of-Fire/Update%2032/55-041.png)
 
-*The party has opened the chest with the LightSH in the Wilderness.*
+*Ryu, Nina, Bleu and Ox have opened the chest with the LightSH in the Wilderness.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2032/).
 <!-- /illustration:bof1-find-32-088 -->
@@ -147,9 +147,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 The あしゅらのけん (MystSD) of 時空の塔 (Tock) can only be reached after time runs again.
 
 <!-- illustration:bof1-find-55083-05 -->
-![The party finds the しろしかのつの (W.Ant) under a barrel in a house of チャム村 (Carmen), where time stands still.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/16c2401e470053a3f88edac4e9bc503e.png)
+![ぷかぎゅる (Puka), ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) find the しろしかのつの (W.Ant) under a barrel in a house of チャム村 (Carmen), where time stands still.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/16c2401e470053a3f88edac4e9bc503e.png)
 
-*The party finds the しろしかのつの (W.Ant) under a barrel in a house of チャム村 (Carmen), where time stands still.*
+*ぷかぎゅる (Puka), ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) find the しろしかのつの (W.Ant) under a barrel in a house of チャム村 (Carmen), where time stands still.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-find-55083-05 -->
@@ -197,17 +197,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 The last finds lie in the hall of ジュダス (Jade).
 
 <!-- illustration:bof1-journey-liftup-in-11395-japanese -->
-![The lift carries the party up the tower of 帝都 (Scande).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/fb8773e3215875824d1a375046119d05.png)
+![The lift carries ぷかぎゅる (Puka) and ニーナ (Nina) up the tower of 帝都 (Scande).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/fb8773e3215875824d1a375046119d05.png)
 
-*The lift carries the party up the tower of 帝都 (Scande).*
+*The lift carries ぷかぎゅる (Puka) and ニーナ (Nina) up the tower of 帝都 (Scande).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-liftup-in-11395-japanese -->
 
 <!-- illustration:bof1-find-43-012 -->
-![The party in Tyr's Tower, on the floor whose chest has the AgileAR.](https://lparchive.org/Breath-of-Fire/Update%2043/12-009.png)
+![Ryu, Nina, Puka and Bleu in Tyr's Tower, on the floor whose chest has the AgileAR.](https://lparchive.org/Breath-of-Fire/Update%2043/12-009.png)
 
-*The party in Tyr's Tower, on the floor whose chest has the AgileAR.*
+*Ryu, Nina, Puka and Bleu in Tyr's Tower, on the floor whose chest has the AgileAR.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2043/).
 <!-- /illustration:bof1-find-43-012 -->

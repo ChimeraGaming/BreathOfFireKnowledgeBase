@@ -7,9 +7,9 @@
 ニコル (Nicholie) has mended the bridge, but キュラ has struck him down.
 
 <!-- illustration:bof1-journey-cortbridge-japanese -->
-![キュラ (Cort) stands by the fallen ニコル (Nicholie) and asks how the party made him human again.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5aed6c497f0063f02c6c98a0ae1c0d38.png)
+![キュラ (Cort) stands by the fallen ニコル (Nicholie) and asks how シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) made him human again.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5aed6c497f0063f02c6c98a0ae1c0d38.png)
 
-*キュラ (Cort) stands by the fallen ニコル (Nicholie) and asks how the party made him human again.*
+*キュラ (Cort) stands by the fallen ニコル (Nicholie) and asks how シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) made him human again.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃23). [Source](https://studiopoppo.jp/poppoblog/game-play/54905/).
 <!-- /illustration:bof1-journey-cortbridge-japanese -->
@@ -31,9 +31,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-cortboast-japanese -->
 
 <!-- illustration:bof1-journey-cortboast -->
-![Cort says that the party broke the spell but will not break him.](https://lparchive.org/Breath-of-Fire/Update%2030/16-008.png)
+![Cort says that Ryu, Nina, Ox and Bleu broke the spell but will not break him.](https://lparchive.org/Breath-of-Fire/Update%2030/16-008.png)
 
-*Cort says that the party broke the spell but will not break him.*
+*Cort says that Ryu, Nina, Ox and Bleu broke the spell but will not break him.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2030/).
 <!-- /illustration:bof1-journey-cortboast -->
@@ -109,17 +109,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-moles -->
 
 <!-- illustration:bof1-journey-gramor-japanese -->
-![The party comes to グラモール (Gramor), the town of the moles below the ground.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ee205932d5b22f73ff326117581ff8d3.png)
+![シャイアン (Shin), ビルダー (Ox) and ニーナ (Nina) come to グラモール (Gramor), the town of the moles below the ground.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/ee205932d5b22f73ff326117581ff8d3.png)
 
-*The party comes to グラモール (Gramor), the town of the moles below the ground.*
+*シャイアン (Shin), ビルダー (Ox) and ニーナ (Nina) come to グラモール (Gramor), the town of the moles below the ground.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃23). [Source](https://studiopoppo.jp/poppoblog/game-play/54905/).
 <!-- /illustration:bof1-journey-gramor-japanese -->
 
 <!-- illustration:bof1-journey-gramor -->
-![The party comes to Gramor, the town of the Mole People below the ground.](https://lparchive.org/Breath-of-Fire/Update%2030/36-025.png)
+![Ryu, Nina, Ox and Bleu come to Gramor, the town of the Mole People below the ground.](https://lparchive.org/Breath-of-Fire/Update%2030/36-025.png)
 
-*The party comes to Gramor, the town of the Mole People below the ground.*
+*Ryu, Nina, Ox and Bleu come to Gramor, the town of the Mole People below the ground.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2030/).
 <!-- /illustration:bof1-journey-gramor -->
@@ -163,17 +163,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-governess -->
 
 <!-- illustration:bof1-journey-princess-japanese -->
-![The princess of 音楽の国 (Tunlan) asks what the party wants from her.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/6600730d22c7c6a87cf2d3118388bdc7.png)
+![The princess of 音楽の国 (Tunlan) asks what シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) want from her.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/6600730d22c7c6a87cf2d3118388bdc7.png)
 
-*The princess of 音楽の国 (Tunlan) asks what the party wants from her.*
+*The princess of 音楽の国 (Tunlan) asks what シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) want from her.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃23). [Source](https://studiopoppo.jp/poppoblog/game-play/54905/).
 <!-- /illustration:bof1-journey-princess-japanese -->
 
 <!-- illustration:bof1-journey-princess -->
-![The princess of Tunlan asks what the party wants from her.](https://lparchive.org/Breath-of-Fire/Update%2031/4-001.png)
+![The princess of Tunlan asks what Ryu and Nina want from her.](https://lparchive.org/Breath-of-Fire/Update%2031/4-001.png)
 
-*The princess of Tunlan asks what the party wants from her.*
+*The princess of Tunlan asks what Ryu and Nina want from her.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2031/).
 <!-- /illustration:bof1-journey-princess -->
@@ -195,17 +195,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-safeplan -->
 
 <!-- illustration:bof1-journey-sneak-japanese -->
-![At night the party slips into the rooms of the princess through a gap in the wall.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c2c92aae9e6aef5ff1c2c8d1c2263d7b.png)
+![At night Nina, Shin, Ryu and Ox slip into the rooms of the princess through a gap in the wall.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c2c92aae9e6aef5ff1c2c8d1c2263d7b.png)
 
-*At night the party slips into the rooms of the princess through a gap in the wall.*
+*At night Nina, Shin, Ryu and Ox slip into the rooms of the princess through a gap in the wall.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-sneak-japanese -->
 
 <!-- illustration:bof1-journey-sneak -->
-![At night the party slips into the rooms of the princess through a gap in the wall.](https://lparchive.org/Breath-of-Fire/Update%2031/20-012.png)
+![At night Bleu, Ryu, Nina and Bo slip into the rooms of the princess through a gap in the wall.](https://lparchive.org/Breath-of-Fire/Update%2031/20-012.png)
 
-*At night the party slips into the rooms of the princess through a gap in the wall.*
+*At night Bleu, Ryu, Nina and Bo slip into the rooms of the princess through a gap in the wall.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2031/).
 <!-- /illustration:bof1-journey-sneak -->
@@ -353,25 +353,25 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-backgramor-japanese -->
 
 <!-- illustration:bof1-journey-backgramor -->
-![The party is back at the bed of Mogu in Gramor.](https://lparchive.org/Breath-of-Fire/Update%2032/11-004.png)
+![Ryu, Nina, Bleu and Ox are back at the bed of Mogu in Gramor.](https://lparchive.org/Breath-of-Fire/Update%2032/11-004.png)
 
-*The party is back at the bed of Mogu in Gramor.*
+*Ryu, Nina, Bleu and Ox are back at the bed of Mogu in Gramor.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2032/).
 <!-- /illustration:bof1-journey-backgramor -->
 
 <!-- illustration:bof1-journey-intodream-japanese -->
-![With the セラピのまくら (Bolster) the party can enter the dream of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c9174b0c19275241c287ec6c7110e705.png)
+![With the セラピのまくら (Bolster) シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) can enter the dream of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c9174b0c19275241c287ec6c7110e705.png)
 
-*With the セラピのまくら (Bolster) the party can enter the dream of モグ (Mogu).*
+*With the セラピのまくら (Bolster) シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) can enter the dream of モグ (Mogu).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-intodream-japanese -->
 
 <!-- illustration:bof1-journey-intodream -->
-![With the Bolster the party can enter the dream of Mogu.](https://lparchive.org/Breath-of-Fire/Update%2032/13-005.png)
+![With the Bolster Ryu and Nina can enter the dream of Mogu.](https://lparchive.org/Breath-of-Fire/Update%2032/13-005.png)
 
-*With the Bolster the party can enter the dream of Mogu.*
+*With the Bolster Ryu and Nina can enter the dream of Mogu.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2032/).
 <!-- /illustration:bof1-journey-intodream -->
@@ -473,9 +473,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nowalls -->
 
 <!-- illustration:bof1-journey-scattered-japanese -->
-![The monster in the shape of a child asks if the party has come to beat him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b6ffb67a1f1408b9fefb53a7249ccf3b.png)
+![The monster in the shape of a child asks if Shin, Nina and Ox have come to beat him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b6ffb67a1f1408b9fefb53a7249ccf3b.png)
 
-*The monster in the shape of a child asks if the party has come to beat him.*
+*The monster in the shape of a child asks if Shin, Nina and Ox have come to beat him.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-scattered-japanese -->
@@ -527,17 +527,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-dreambridge -->
 
 <!-- illustration:bof1-journey-thorns-japanese -->
-![The party walks between the sharp rocks to the トラウマの荒野.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5a12439005ef7c88be9949fc0a6880ef.png)
+![シャイアン (Shin), ニーナ (Nina), リュウ (Ryu) and ビルダー (Ox) walk between the sharp rocks to the トラウマの荒野.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/5a12439005ef7c88be9949fc0a6880ef.png)
 
-*The party walks between the sharp rocks to the トラウマの荒野.*
+*シャイアン (Shin), ニーナ (Nina), リュウ (Ryu) and ビルダー (Ox) walk between the sharp rocks to the トラウマの荒野.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-thorns-japanese -->
 
 <!-- illustration:bof1-journey-thorns -->
-![The party walks between the sharp rocks to the Wilderness.](https://lparchive.org/Breath-of-Fire/Update%2032/50-036.png)
+![Ryu, Nina, Bleu and Ox walk between the sharp rocks to the Wilderness.](https://lparchive.org/Breath-of-Fire/Update%2032/50-036.png)
 
-*The party walks between the sharp rocks to the Wilderness.*
+*Ryu, Nina, Bleu and Ox walk between the sharp rocks to the Wilderness.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2032/).
 <!-- /illustration:bof1-journey-thorns -->
@@ -559,9 +559,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wilderness -->
 
 <!-- illustration:bof1-journey-courage-japanese -->
-![The courage of モグ (Mogu) sits in the cave and asks if the party is looking for courage.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/62aaa1bd6f6c4bc059dcb919b3cd6116.png)
+![The courage of モグ (Mogu) sits in the cave and asks if シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) are looking for courage.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/62aaa1bd6f6c4bc059dcb919b3cd6116.png)
 
-*The courage of モグ (Mogu) sits in the cave and asks if the party is looking for courage.*
+*The courage of モグ (Mogu) sits in the cave and asks if シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) are looking for courage.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-courage-japanese -->
@@ -599,9 +599,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-whole-japanese -->
 
 <!-- illustration:bof1-journey-whole -->
-![Mogu is not sure that he can win and asks the party for help.](https://lparchive.org/Breath-of-Fire/Update%2033/18-011.png)
+![Mogu is not sure that he can win and asks Bleu, Ox, Nina and Ryu for help.](https://lparchive.org/Breath-of-Fire/Update%2033/18-011.png)
 
-*Mogu is not sure that he can win and asks the party for help.*
+*Mogu is not sure that he can win and asks Bleu, Ox, Nina and Ryu for help.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-journey-whole -->
@@ -623,17 +623,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-mogustats -->
 
 <!-- illustration:bof1-journey-wayback-japanese -->
-![The party has to cross the トラウマの荒野 once more.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b6b96f83f7ce0451663ada9b5a7534fd.png)
+![With シャイアン (Shin) in the lead, the party has to cross the トラウマの荒野 once more.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b6b96f83f7ce0451663ada9b5a7534fd.png)
 
-*The party has to cross the トラウマの荒野 once more.*
+*With シャイアン (Shin) in the lead, the party has to cross the トラウマの荒野 once more.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-wayback-japanese -->
 
 <!-- illustration:bof1-journey-wayback -->
-![The party has to cross the Wilderness once more.](https://lparchive.org/Breath-of-Fire/Update%2033/22-014.png)
+![With Ryu in the lead, the party has to cross the Wilderness once more.](https://lparchive.org/Breath-of-Fire/Update%2033/22-014.png)
 
-*The party has to cross the Wilderness once more.*
+*With Ryu in the lead, the party has to cross the Wilderness once more.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-journey-wayback -->
@@ -645,17 +645,17 @@ Bones and steam block most of the ways through the トラウマの荒野 (Wilder
 With モグ (Mogu) in the party the monster flees to the top of the tower. The walls vanish there too.
 
 <!-- illustration:bof1-journey-foundcourage-japanese -->
-![The monster curses, for the party has found the courage of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/2da564caacbb75d1d9769ec16e027163.png)
+![The monster curses, for シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) have found the courage of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/2da564caacbb75d1d9769ec16e027163.png)
 
-*The monster curses, for the party has found the courage of モグ (Mogu).*
+*The monster curses, for シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) have found the courage of モグ (Mogu).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-foundcourage-japanese -->
 
 <!-- illustration:bof1-journey-foundcourage -->
-![The monster says that the party has not won just because they found Courage.](https://lparchive.org/Breath-of-Fire/Update%2033/24-016.png)
+![The monster says that Ryu, Nina and Bleu have not won just because they found Courage.](https://lparchive.org/Breath-of-Fire/Update%2033/24-016.png)
 
-*The monster says that the party has not won just because they found Courage.*
+*The monster says that Ryu, Nina and Bleu have not won just because they found Courage.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-journey-foundcourage -->

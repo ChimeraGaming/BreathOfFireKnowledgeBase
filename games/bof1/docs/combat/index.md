@@ -43,9 +43,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof1-rpgfan-underwater-battle -->
 
 <!-- illustration:bof1-poppo-underwater-battle -->
-![The party fights three enemies on the sea floor. ダンク (Karn) is ready to act.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/ff39135276f236b7426ed62f28749b08.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) fight three enemies on the sea floor. ダンク (Karn) is ready to act.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/ff39135276f236b7426ed62f28749b08.png)
 
-*The party fights three enemies on the sea floor. ダンク (Karn) is ready to act.*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) fight three enemies on the sea floor. ダンク (Karn) is ready to act.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-poppo-underwater-battle -->
@@ -57,9 +57,9 @@ All spells and abilities in Japanese and English are on the page for [magic and 
 rages4calm's [build_enemies](https://github.com/rages4calm/BreathOfFireSNESRecomp/blob/492eeecab2f93acaf41d04cde1f533c31d5c522a/src/bof_fieldguide.c) reads 31-byte records from CPU $8B:A000. These selected offsets are relative to one record:
 
 <!-- illustration:bof1-rpgfan-warlock-bar -->
-![Two Warlocks fight the party. Gobi is down with 0 HP, and the bar shows the health of one Warlock.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-01.gif)
+![Two Warlocks fight Ryu, who is a dragon, together with Mogu, Bo and Gobi. Gobi is down with 0 HP, and the bar shows the health of one Warlock.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-01.gif)
 
-*Two Warlocks fight the party. Gobi is down with 0 HP, and the bar shows the health of one Warlock.*
+*Two Warlocks fight Ryu, who is a dragon, together with Mogu, Bo and Gobi. Gobi is down with 0 HP, and the bar shows the health of one Warlock.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-warlock-bar -->

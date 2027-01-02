@@ -106,9 +106,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-secret-19-057 -->
 
 <!-- illustration:bof1-secret-53460-16 -->
-![The people of ロメロ村 (Romero) let the party keep the クラインのつぼ (WtrJr).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/96742c3f375a4cfc34e4a4b2b8908248.png)
+![The people of ロメロ村 (Romero) let リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) keep the クラインのつぼ (WtrJr).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/96742c3f375a4cfc34e4a4b2b8908248.png)
 
-*The people of ロメロ村 (Romero) let the party keep the クラインのつぼ (WtrJr).*
+*The people of ロメロ村 (Romero) let リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) keep the クラインのつぼ (WtrJr).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-secret-53460-16 -->
@@ -131,25 +131,25 @@ Sources: [裏ワザ・小ネタ情報](https://way78.com/sfc/1993/bof1/koneta.ht
 春麗 (Chun-Li) of Street Fighter II appears in 闇の町 (Bleak). In a house in the northwest a man offers to show a magic trick. Say yes each time he asks. When he tells you to look behind you, say no twice and then yes.
 
 <!-- illustration:bof1-secret-13-079 -->
-![The party in front of the house in Bleak where the magician lives.](https://lparchive.org/Breath-of-Fire/Update%2013/41-034.png)
+![Ryu, Nina and Bo in front of the house in Bleak where the magician lives.](https://lparchive.org/Breath-of-Fire/Update%2013/41-034.png)
 
-*The party in front of the house in Bleak where the magician lives.*
+*Ryu, Nina and Bo in front of the house in Bleak where the magician lives.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
 <!-- /illustration:bof1-secret-13-079 -->
 
 <!-- illustration:bof1-secret-13-085 -->
-![The magician tells the party to look behind them. Here the right answers are No, No and Yes.](https://lparchive.org/Breath-of-Fire/Update%2013/47-040.png)
+![The magician tells Ryu and Nina to look behind them. Here the right answers are No, No and Yes.](https://lparchive.org/Breath-of-Fire/Update%2013/47-040.png)
 
-*The magician tells the party to look behind them. Here the right answers are No, No and Yes.*
+*The magician tells Ryu and Nina to look behind them. Here the right answers are No, No and Yes.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
 <!-- /illustration:bof1-secret-13-085 -->
 
 <!-- illustration:bof1-secret-13-083 -->
-![After a No the magician asks if the party does not trust him.](https://lparchive.org/Breath-of-Fire/Update%2013/45-038.png)
+![After a No the magician asks if Ryu and Nina do not trust him.](https://lparchive.org/Breath-of-Fire/Update%2013/45-038.png)
 
-*After a No the magician asks if the party does not trust him.*
+*After a No the magician asks if Ryu and Nina do not trust him.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2013/).
 <!-- /illustration:bof1-secret-13-083 -->
@@ -169,17 +169,17 @@ Sources: [裏ワザ・小ネタ情報](https://way78.com/sfc/1993/bof1/koneta.ht
 ## [12326] More secrets
 
 <!-- illustration:bof1-secret-53618-23 -->
-![The old man in 光の町 (Auria) asks to rub the shoulders of the party's pretty lady.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/c296d8789bc6f621745cd30851c6b441.png)
+![The old man in 光の町 (Auria) calls ニーナ (Nina) a beauty and asks to rub her shoulders.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/c296d8789bc6f621745cd30851c6b441.png)
 
-*The old man in 光の町 (Auria) asks to rub the shoulders of the party's pretty lady.*
+*The old man in 光の町 (Auria) calls ニーナ (Nina) a beauty and asks to rub her shoulders.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-secret-53618-23 -->
 
 <!-- illustration:bof1-secret-53618-22 -->
-![Too many dressers searched in 光の町 (Auria): a guard comes to arrest the party.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/6a617fbc46435afa009edbc4d53fd821.png)
+![Too many dressers searched in 光の町 (Auria): a guard comes to arrest ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/6a617fbc46435afa009edbc4d53fd821.png)
 
-*Too many dressers searched in 光の町 (Auria): a guard comes to arrest the party.*
+*Too many dressers searched in 光の町 (Auria): a guard comes to arrest ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-secret-53618-22 -->
@@ -458,9 +458,9 @@ SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication an
 <!-- /illustration:bof1-guest-romero-chief -->
 
 <!-- illustration:bof1-guest-honda-statues -->
-![Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). The party walks between the fountains.](https://www.dragnier.net/wp-content/uploads/2026/09/Breath-of-Fire-SNES-Auria-Statues-4X-PAR.png)
+![Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). ダンク (Karn), ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) walk between the fountains.](https://www.dragnier.net/wp-content/uploads/2026/09/Breath-of-Fire-SNES-Auria-Statues-4X-PAR.png)
 
-*Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). The party walks between the fountains.*
+*Six grey statues of a sumo fighter stand in front of the house of ロズオータ (Ross) in 光の町 (Auria). ダンク (Karn), ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) walk between the fountains.*
 
 SNES version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-trivia/).
 <!-- /illustration:bof1-guest-honda-statues -->

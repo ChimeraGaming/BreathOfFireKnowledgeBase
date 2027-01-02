@@ -205,17 +205,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-behindfall -->
 
 <!-- illustration:bof1-journey-fallcave-japanese -->
-![The party walks through the cave behind the waterfall of 春の村 (Spring).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a43a03f2ae8b8806210fd60b08fc6d3f.png)
+![ぷかぎゅる (Puka), ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) walk through the cave behind the waterfall of 春の村 (Spring).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a43a03f2ae8b8806210fd60b08fc6d3f.png)
 
-*The party walks through the cave behind the waterfall of 春の村 (Spring).*
+*ぷかぎゅる (Puka), ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) walk through the cave behind the waterfall of 春の村 (Spring).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-fallcave-japanese -->
 
 <!-- illustration:bof1-journey-fallcave -->
-![The party walks through the cave behind the waterfall of Spring.](https://lparchive.org/Breath-of-Fire/Update%2036/15-006.png)
+![Ryu, Puka, Nina and Bleu walk through the cave behind the waterfall of Spring.](https://lparchive.org/Breath-of-Fire/Update%2036/15-006.png)
 
-*The party walks through the cave behind the waterfall of Spring.*
+*Ryu, Puka, Nina and Bleu walk through the cave behind the waterfall of Spring.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2036/).
 <!-- /illustration:bof1-journey-fallcave -->
@@ -323,33 +323,33 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-tock -->
 
 <!-- illustration:bof1-journey-arrowring-japanese -->
-![The arrows on the floor of 時空の塔 (Tock) carry the party two steps the way they point.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/9caa679f8a3bb328b5d6444be1006589.png)
+![The arrows on the floor of 時空の塔 (Tock) carry ぷかぎゅる (Puka), ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) two steps the way they point.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/9caa679f8a3bb328b5d6444be1006589.png)
 
-*The arrows on the floor of 時空の塔 (Tock) carry the party two steps the way they point.*
+*The arrows on the floor of 時空の塔 (Tock) carry ぷかぎゅる (Puka), ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) two steps the way they point.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-arrowring-japanese -->
 
 <!-- illustration:bof1-journey-arrowring -->
-![The arrows on the floor of Tock carry the party two steps the way they point.](https://lparchive.org/Breath-of-Fire/Update%2036/31-021.png)
+![The arrows on the floor of Tock carry Ryu, Puka, Nina and Bleu two steps the way they point.](https://lparchive.org/Breath-of-Fire/Update%2036/31-021.png)
 
-*The arrows on the floor of Tock carry the party two steps the way they point.*
+*The arrows on the floor of Tock carry Ryu, Puka, Nina and Bleu two steps the way they point.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2036/).
 <!-- /illustration:bof1-journey-arrowring -->
 
 <!-- illustration:bof1-journey-arrowwalls-japanese -->
-![The arrows in 時空の塔 (Tock) carry the party through walls.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/69c6734fb61ed9189ca3c66b5d373b81.png)
+![The arrows in 時空の塔 (Tock) carry リュウ (Ryu), ディース (Bleu), ニーナ (Nina) and ぷかぎゅる (Puka) through walls.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/69c6734fb61ed9189ca3c66b5d373b81.png)
 
-*The arrows in 時空の塔 (Tock) carry the party through walls.*
+*The arrows in 時空の塔 (Tock) carry リュウ (Ryu), ディース (Bleu), ニーナ (Nina) and ぷかぎゅる (Puka) through walls.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-arrowwalls-japanese -->
 
 <!-- illustration:bof1-journey-arrowwalls -->
-![The arrows in Tock carry the party through walls.](https://lparchive.org/Breath-of-Fire/Update%2036/35-025.png)
+![The arrows in Tock carry Ryu, Puka, Nina and Bleu through walls.](https://lparchive.org/Breath-of-Fire/Update%2036/35-025.png)
 
-*The arrows in Tock carry the party through walls.*
+*The arrows in Tock carry Ryu, Puka, Nina and Bleu through walls.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2036/).
 <!-- /illustration:bof1-journey-arrowwalls -->
@@ -527,17 +527,17 @@ Ryu has to fight alone on the way back. エラン (Alan) and カーラ (Cerl) we
 エラン has reached the top of 時空の塔 (Tock) before the party.
 
 <!-- illustration:bof1-journey-afteralan-japanese -->
-![The party follows エラン (Alan) to 時空の塔 (Tock).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/271b515fa80958e056298c1d905be908.png)
+![ぷかぎゅる (Puka), ディース (Bleu), ニーナ (Nina) and リュウ (Ryu) follow エラン (Alan) to 時空の塔 (Tock).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/271b515fa80958e056298c1d905be908.png)
 
-*The party follows エラン (Alan) to 時空の塔 (Tock).*
+*ぷかぎゅる (Puka), ディース (Bleu), ニーナ (Nina) and リュウ (Ryu) follow エラン (Alan) to 時空の塔 (Tock).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-afteralan-japanese -->
 
 <!-- illustration:bof1-journey-afteralan -->
-![The party follows Alan to Tock.](https://lparchive.org/Breath-of-Fire/Update%2037/21-013.png)
+![Ryu, Puka, Nina and Bleu follow Alan to Tock.](https://lparchive.org/Breath-of-Fire/Update%2037/21-013.png)
 
-*The party follows Alan to Tock.*
+*Ryu, Puka, Nina and Bleu follow Alan to Tock.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2037/).
 <!-- /illustration:bof1-journey-afteralan -->
@@ -607,17 +607,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-smartfish -->
 
 <!-- illustration:bof1-journey-castagain-japanese -->
-![Most of the party lands near チャム村 (Carmen) again.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a956e091c235855ab39fbef40f64a646.png)
+![ビルダー (Ox), ディース (Bleu), マニーロ (Gobi) and ギリアム (Bo) land near チャム村 (Carmen) again.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/a956e091c235855ab39fbef40f64a646.png)
 
-*Most of the party lands near チャム村 (Carmen) again.*
+*ビルダー (Ox), ディース (Bleu), マニーロ (Gobi) and ギリアム (Bo) land near チャム村 (Carmen) again.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-journey-castagain-japanese -->
 
 <!-- illustration:bof1-journey-castagain -->
-![Most of the party lands near Carmen again.](https://lparchive.org/Breath-of-Fire/Update%2037/45-035.png)
+![Ox, Bleu, Gobi and Bo land near Carmen again.](https://lparchive.org/Breath-of-Fire/Update%2037/45-035.png)
 
-*Most of the party lands near Carmen again.*
+*Ox, Bleu, Gobi and Bo land near Carmen again.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2037/).
 <!-- /illustration:bof1-journey-castagain -->

@@ -11,41 +11,41 @@ USA SNES-based native project at 492eeec; added interface. Capcom (original game
 <!-- /illustration:bof1-native-automap -->
 
 <!-- illustration:bof1-rpgfan-town-inn -->
-![The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
+![Mogu, Puka, Bleu and Ryu walk through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-015.gif)
 
-*The party walks through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.*
+*Mogu, Puka, Bleu and Ryu walk through Bleak, north of the INN. The small stone dome at the lower right is the Dragon Shrine, where the game is saved.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Bleak. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-town-inn -->
 
 <!-- illustration:bof1-poppo-town-inn -->
-![A woman in やみのまち, the Japanese name for Bleak, speaks to the party and asks for 200ゼニー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/48be7911f653fdd8a7ce18714828e5a6.png)
+![A woman in やみのまち, the Japanese name for Bleak, speaks to ギリアム (Bo), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) and asks for 200ゼニー.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/48be7911f653fdd8a7ce18714828e5a6.png)
 
-*A woman in やみのまち, the Japanese name for Bleak, speaks to the party and asks for 200ゼニー.*
+*A woman in やみのまち, the Japanese name for Bleak, speaks to ギリアム (Bo), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) and asks for 200ゼニー.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃11). [Source](https://studiopoppo.jp/poppoblog/game-play/53658/).
 <!-- /illustration:bof1-poppo-town-inn -->
 
 <!-- illustration:bof1-rpgfan-sea-floor -->
-![The party walks on the sea floor below the exit that leads up to the beach at Gust.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif)
+![Karn, Bleu, Ox and Ryu walk on the sea floor below the exit that leads up to the beach at Gust.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-010.gif)
 
-*The party walks on the sea floor below the exit that leads up to the beach at Gust.*
+*Karn, Bleu, Ox and Ryu walk on the sea floor below the exit that leads up to the beach at Gust.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Undersea. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-sea-floor -->
 
 <!-- illustration:bof1-poppo-sea-floor -->
-![The party walks on the sea floor below the same exit, which leads up to the land of 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/f191a2cc5a3ad25f0bb18fe248bb2cb7.png)
+![マニーロ (Gobi), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) walk on the sea floor below the same exit, which leads up to the land of 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/f191a2cc5a3ad25f0bb18fe248bb2cb7.png)
 
-*The party walks on the sea floor below the same exit, which leads up to the land of 風の村 (Gust).*
+*マニーロ (Gobi), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) walk on the sea floor below the same exit, which leads up to the land of 風の村 (Gust).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-poppo-sea-floor -->
 
 <!-- illustration:bof1-rpgfan-desert-tents -->
-![The party stands by the pond in Arad, the desert settlement of tents.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif)
+![Ryu, Bleu, Puka and Mogu stand by the pond in Arad, the desert settlement of tents.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-018.gif)
 
-*The party stands by the pond in Arad, the desert settlement of tents.*
+*Ryu, Bleu, Puka and Mogu stand by the pond in Arad, the desert settlement of tents.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Arad. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-desert-tents -->
@@ -83,9 +83,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof1-rpgfan-music-floor -->
 
 <!-- illustration:bof1-poppo-music-floor -->
-![The party stands between the waterfalls in 音楽の国, the Japanese name for Tunlan.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/97df54dd244fe38230d58937132b942c.png)
+![ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) stand between the waterfalls in 音楽の国, the Japanese name for Tunlan.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/97df54dd244fe38230d58937132b942c.png)
 
-*The party stands between the waterfalls in 音楽の国, the Japanese name for Tunlan.*
+*ダンク (Karn), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) stand between the waterfalls in 音楽の国, the Japanese name for Tunlan.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-poppo-music-floor -->
@@ -99,9 +99,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof1-rpgfan-forest-shrine -->
 
 <!-- illustration:bof1-poppo-forest-shrine -->
-![The party stands before a Dragon Training Shrine in the forest south of タタール (Tantar).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/8edae4ce0bf403bee160f4870c62acef.png)
+![リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) stand before a Dragon Training Shrine in the forest south of タタール (Tantar).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/8edae4ce0bf403bee160f4870c62acef.png)
 
-*The party stands before a Dragon Training Shrine in the forest south of タタール (Tantar).*
+*リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) stand before a Dragon Training Shrine in the forest south of タタール (Tantar).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/).
 <!-- /illustration:bof1-poppo-forest-shrine -->
@@ -211,17 +211,17 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-big-fish-travel -->
 
 <!-- illustration:bof1-original-bo-forest -->
-![Bo leads the party through the forest on the world map, east of Agua and north of Romero.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg)
+![Bo leads Nina and Ryu through the forest on the world map, east of Agua and north of Romero.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig9.jpg)
 
-*Bo leads the party through the forest on the world map, east of Agua and north of Romero.*
+*Bo leads Nina and Ryu through the forest on the world map, east of Agua and north of Romero.*
 
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: guide author. RetroMaggedon Gaming: publication. Individual image-capture credit not separately stated. Place identified by matching the VGMaps map: World. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-bo-forest -->
 
 <!-- illustration:bof1-poppo-bo-forest -->
-![ギリアム (Bo) leads the party through the same forest on the world map, east of the floating tower.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/da629b8b5572cd0937121a23588bf920.png)
+![ギリアム (Bo) leads ニーナ (Nina) and リュウ (Ryu) through the same forest on the world map, east of the floating tower.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/da629b8b5572cd0937121a23588bf920.png)
 
-*ギリアム (Bo) leads the party through the same forest on the world map, east of the floating tower.*
+*ギリアム (Bo) leads ニーナ (Nina) and リュウ (Ryu) through the same forest on the world map, east of the floating tower.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃7). [Source](https://studiopoppo.jp/poppoblog/game-play/53460/).
 <!-- /illustration:bof1-poppo-bo-forest -->

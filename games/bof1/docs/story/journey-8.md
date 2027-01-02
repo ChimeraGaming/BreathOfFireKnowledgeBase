@@ -23,17 +23,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-southcave -->
 
 <!-- illustration:bof1-journey-coldcave-japanese -->
-![The party walks through the cave to 春の村 (Spring).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e4faf8aadf487b3ed4cd122ba1e86747.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) walk through the cave to 春の村 (Spring).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e4faf8aadf487b3ed4cd122ba1e86747.png)
 
-*The party walks through the cave to 春の村 (Spring).*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) walk through the cave to 春の村 (Spring).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-coldcave-japanese -->
 
 <!-- illustration:bof1-journey-coldcave -->
-![The party walks through the cave to Spring.](https://lparchive.org/Breath-of-Fire/Update%2034/5-002.png)
+![Ryu, Puka, Nina and Bleu walk through the cave to Spring.](https://lparchive.org/Breath-of-Fire/Update%2034/5-002.png)
 
-*The party walks through the cave to Spring.*
+*Ryu, Puka, Nina and Bleu walk through the cave to Spring.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2034/).
 <!-- /illustration:bof1-journey-coldcave -->
@@ -63,9 +63,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-frozenspring-japanese -->
 
 <!-- illustration:bof1-journey-frozenspring -->
-![The party stands in the snow in Spring.](https://lparchive.org/Breath-of-Fire/Update%2034/14-009.png)
+![Ryu, Puka, Nina and Bleu stand in the snow in Spring.](https://lparchive.org/Breath-of-Fire/Update%2034/14-009.png)
 
-*The party stands in the snow in Spring.*
+*Ryu, Puka, Nina and Bleu stand in the snow in Spring.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2034/).
 <!-- /illustration:bof1-journey-frozenspring -->
@@ -221,17 +221,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-icefloor -->
 
 <!-- illustration:bof1-journey-skyfloor-japanese -->
-![The party stands in the middle of the sky in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a8c7d70b3737a179af3b45fb8618ce19.png)
+![リュウ (Ryu), ビルダー (Ox), シャイアン (Shin) and ニーナ (Nina) stand in the middle of the sky in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/a8c7d70b3737a179af3b45fb8618ce19.png)
 
-*The party stands in the middle of the sky in 天の塔 (Spyre).*
+*リュウ (Ryu), ビルダー (Ox), シャイアン (Shin) and ニーナ (Nina) stand in the middle of the sky in 天の塔 (Spyre).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-skyfloor-japanese -->
 
 <!-- illustration:bof1-journey-skyfloor -->
-![The party stands in the middle of the sky in Spyre.](https://lparchive.org/Breath-of-Fire/Update%2034/42-033.png)
+![Ryu, Puka, Nina and Bleu stand in the middle of the sky in Spyre.](https://lparchive.org/Breath-of-Fire/Update%2034/42-033.png)
 
-*The party stands in the middle of the sky in Spyre.*
+*Ryu, Puka, Nina and Bleu stand in the middle of the sky in Spyre.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2034/).
 <!-- /illustration:bof1-journey-skyfloor -->
@@ -253,9 +253,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-starfloor -->
 
 <!-- illustration:bof1-journey-mote-japanese -->
-![ジグムト (Mote), one of the 四天王, has been waiting for the party in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c36d70fd259f77e8d8b02dc96c30ea77.png)
+![ジグムト (Mote), one of the 四天王, has been waiting for リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) in 天の塔 (Spyre).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c36d70fd259f77e8d8b02dc96c30ea77.png)
 
-*ジグムト (Mote), one of the 四天王, has been waiting for the party in 天の塔 (Spyre).*
+*ジグムト (Mote), one of the 四天王, has been waiting for リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) in 天の塔 (Spyre).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-mote-japanese -->
@@ -269,17 +269,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-mote -->
 
 <!-- illustration:bof1-journey-invitation-japanese -->
-![ジグムト (Mote) invites the party to the world of dreams.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e779e7621c1d56e102c631cc7cb862ce.png)
+![ジグムト (Mote) invites リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) to the world of dreams.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/e779e7621c1d56e102c631cc7cb862ce.png)
 
-*ジグムト (Mote) invites the party to the world of dreams.*
+*ジグムト (Mote) invites リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and シャイアン (Shin) to the world of dreams.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-invitation-japanese -->
 
 <!-- illustration:bof1-journey-invitation -->
-![Mote has prepared a surprise for the party.](https://lparchive.org/Breath-of-Fire/Update%2034/49-039.png)
+![Mote has prepared a surprise for Bleu, Nina, Puka and Ryu.](https://lparchive.org/Breath-of-Fire/Update%2034/49-039.png)
 
-*Mote has prepared a surprise for the party.*
+*Mote has prepared a surprise for Bleu, Nina, Puka and Ryu.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2034/).
 <!-- /illustration:bof1-journey-invitation -->
@@ -291,17 +291,17 @@ The floors are wide open, and the stairs lie somewhere in them. ゼリーゴー�
 To get out, the party must beat ジグムト. Only his own conscience knows where he is.
 
 <!-- illustration:bof1-journey-nightmare-japanese -->
-![The party wakes up in a town in the nightmare of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c0fa70bcd8d3ee549c58b075dfb5fe79.png)
+![With シャイアン (Shin) in the lead, the party wakes up in a town in the nightmare of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/c0fa70bcd8d3ee549c58b075dfb5fe79.png)
 
-*The party wakes up in a town in the nightmare of ジグムト (Mote).*
+*With シャイアン (Shin) in the lead, the party wakes up in a town in the nightmare of ジグムト (Mote).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃25). [Source](https://studiopoppo.jp/poppoblog/game-play/54973/).
 <!-- /illustration:bof1-journey-nightmare-japanese -->
 
 <!-- illustration:bof1-journey-nightmare -->
-![The party wakes up in a town in the dream world of Mote.](https://lparchive.org/Breath-of-Fire/Update%2035/2-001.png)
+![With Ryu in the lead, the party wakes up in a town in the dream world of Mote.](https://lparchive.org/Breath-of-Fire/Update%2035/2-001.png)
 
-*The party wakes up in a town in the dream world of Mote.*
+*With Ryu in the lead, the party wakes up in a town in the dream world of Mote.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2035/).
 <!-- /illustration:bof1-journey-nightmare -->
@@ -355,17 +355,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nightcave -->
 
 <!-- illustration:bof1-journey-redcave-japanese -->
-![The party enters the cave in the nightmare of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5a01d583cc607f49ca5d62e8fcbaa653.png)
+![シャイアン (Shin), ビルダー (Ox), ニーナ (Nina) and リュウ (Ryu) enter the cave in the nightmare of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/5a01d583cc607f49ca5d62e8fcbaa653.png)
 
-*The party enters the cave in the nightmare of ジグムト (Mote).*
+*シャイアン (Shin), ビルダー (Ox), ニーナ (Nina) and リュウ (Ryu) enter the cave in the nightmare of ジグムト (Mote).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-redcave-japanese -->
 
 <!-- illustration:bof1-journey-redcave -->
-![The party enters the cave in the dream of Mote.](https://lparchive.org/Breath-of-Fire/Update%2035/21-012.png)
+![Ryu, Puka, Nina and Bleu enter the cave in the dream of Mote.](https://lparchive.org/Breath-of-Fire/Update%2035/21-012.png)
 
-*The party enters the cave in the dream of Mote.*
+*Ryu, Puka, Nina and Bleu enter the cave in the dream of Mote.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2035/).
 <!-- /illustration:bof1-journey-redcave -->
@@ -387,9 +387,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-fivechests -->
 
 <!-- illustration:bof1-journey-conscience-japanese -->
-![The conscience of ジグムト (Mote) greets the party in the cave.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/b02e39a8c4418951b1f5896da1d485b6.png)
+![The conscience of ジグムト (Mote) greets シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) in the cave.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/b02e39a8c4418951b1f5896da1d485b6.png)
 
-*The conscience of ジグムト (Mote) greets the party in the cave.*
+*The conscience of ジグムト (Mote) greets シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) in the cave.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-conscience-japanese -->
@@ -457,17 +457,17 @@ Walk around the edge of the land to the cave north of the town. Behind the consc
 Put ダンク (Karn) in front, because he finds the pits in the floor.
 
 <!-- illustration:bof1-journey-towerhall-japanese -->
-![The party enters the tower of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/f7dd0865f76c8da84e19a27140a003f6.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) enter the tower of ジグムト (Mote).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/f7dd0865f76c8da84e19a27140a003f6.png)
 
-*The party enters the tower of ジグムト (Mote).*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) enter the tower of ジグムト (Mote).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃26). [Source](https://studiopoppo.jp/poppoblog/game-play/55006/).
 <!-- /illustration:bof1-journey-towerhall-japanese -->
 
 <!-- illustration:bof1-journey-towerhall -->
-![The party enters the tower of Mote.](https://lparchive.org/Breath-of-Fire/Update%2035/44-033.png)
+![Ryu, Puka, Nina and Bleu enter the tower of Mote.](https://lparchive.org/Breath-of-Fire/Update%2035/44-033.png)
 
-*The party enters the tower of Mote.*
+*Ryu, Puka, Nina and Bleu enter the tower of Mote.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2035/).
 <!-- /illustration:bof1-journey-towerhall -->

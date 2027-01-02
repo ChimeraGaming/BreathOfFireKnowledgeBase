@@ -103,17 +103,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-rudraisle -->
 
 <!-- illustration:bof1-journey-rudradoor-japanese -->
-![The party stands in front of the third temple of the dragon.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bfab9b0d7f1cf798ff55cdf24da2db60.png)
+![Nina, Puka, Mogu and Ryu stand in front of the third temple of the dragon.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/bfab9b0d7f1cf798ff55cdf24da2db60.png)
 
-*The party stands in front of the third temple of the dragon.*
+*Nina, Puka, Mogu and Ryu stand in front of the third temple of the dragon.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
 <!-- /illustration:bof1-journey-rudradoor-japanese -->
 
 <!-- illustration:bof1-journey-rudradoor -->
-![The party stands in front of the temple of Rudra.](https://lparchive.org/Breath-of-Fire/Update%2040/6-002.png)
+![Ryu, Nina, Puka and Bleu stand in front of the temple of Rudra.](https://lparchive.org/Breath-of-Fire/Update%2040/6-002.png)
 
-*The party stands in front of the temple of Rudra.*
+*Ryu, Nina, Puka and Bleu stand in front of the temple of Rudra.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2040/).
 <!-- /illustration:bof1-journey-rudradoor -->
@@ -189,17 +189,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-intowater -->
 
 <!-- illustration:bof1-journey-downstairs-japanese -->
-![The party climbs down below the water.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/c69b8dfc052432cb7ad35d6e7d037cb7.png)
+![With Nina in the lead, the party climbs down below the water.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/c69b8dfc052432cb7ad35d6e7d037cb7.png)
 
-*The party climbs down below the water.*
+*With Nina in the lead, the party climbs down below the water.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
 <!-- /illustration:bof1-journey-downstairs-japanese -->
 
 <!-- illustration:bof1-journey-downstairs -->
-![The party climbs down below the water of Ease Cave.](https://lparchive.org/Breath-of-Fire/Update%2044/26-017.png)
+![Nina, Gobi and Ryu climb down below the water of Ease Cave.](https://lparchive.org/Breath-of-Fire/Update%2044/26-017.png)
 
-*The party climbs down below the water of Ease Cave.*
+*Nina, Gobi and Ryu climb down below the water of Ease Cave.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-downstairs -->
@@ -307,17 +307,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-showpass -->
 
 <!-- illustration:bof1-journey-goahead-japanese -->
-![The guard finds the party suspicious but lets them pass.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/52c2db986e0182b31b8e73ef7a1b60a4.png)
+![The guard finds Mogu, Ryu, Puka and Nina suspicious but lets them pass.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/52c2db986e0182b31b8e73ef7a1b60a4.png)
 
-*The guard finds the party suspicious but lets them pass.*
+*The guard finds Mogu, Ryu, Puka and Nina suspicious but lets them pass.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-goahead-japanese -->
 
 <!-- illustration:bof1-journey-goahead -->
-![The guard of Scande lets the party in.](https://lparchive.org/Breath-of-Fire/Update%2040/36-024.png)
+![The guard of Scande lets Bleu, Puka, Nina and Ryu in.](https://lparchive.org/Breath-of-Fire/Update%2040/36-024.png)
 
-*The guard of Scande lets the party in.*
+*The guard of Scande lets Bleu, Puka, Nina and Ryu in.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2040/).
 <!-- /illustration:bof1-journey-goahead -->
@@ -355,17 +355,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-partsfit -->
 
 <!-- illustration:bof1-journey-liftup-japanese -->
-![The lift carries the party up the tower of 帝都 (Scande).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/fb8773e3215875824d1a375046119d05.png)
+![The lift carries ぷかぎゅる (Puka) and ニーナ (Nina) up the tower of 帝都 (Scande).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/fb8773e3215875824d1a375046119d05.png)
 
-*The lift carries the party up the tower of 帝都 (Scande).*
+*The lift carries ぷかぎゅる (Puka) and ニーナ (Nina) up the tower of 帝都 (Scande).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-liftup-japanese -->
 
 <!-- illustration:bof1-journey-liftup -->
-![The lift carries the party up the tower of Scande.](https://lparchive.org/Breath-of-Fire/Update%2040/41-028.png)
+![The lift carries Nina and Ryu up the tower of Scande.](https://lparchive.org/Breath-of-Fire/Update%2040/41-028.png)
 
-*The lift carries the party up the tower of Scande.*
+*The lift carries Nina and Ryu up the tower of Scande.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2040/).
 <!-- /illustration:bof1-journey-liftup -->
@@ -441,17 +441,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wayclear -->
 
 <!-- illustration:bof1-journey-zogthrone-japanese -->
-![ゾーゴン (Zog) did not expect the party to come this far.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/479b0d2c817e613f86b669d40d3142a1.png)
+![ゾーゴン (Zog) did not expect ぷかぎゅる (Puka), ニーナ (Nina) and リュウ (Ryu) to come this far.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/479b0d2c817e613f86b669d40d3142a1.png)
 
-*ゾーゴン (Zog) did not expect the party to come this far.*
+*ゾーゴン (Zog) did not expect ぷかぎゅる (Puka), ニーナ (Nina) and リュウ (Ryu) to come this far.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-zogthrone-japanese -->
 
 <!-- illustration:bof1-journey-zogthrone -->
-![Zog is surprised to see the party and says that Ryu makes the Dragon Family proud.](https://lparchive.org/Breath-of-Fire/Update%2041/27-024.png)
+![Zog is surprised to see Ryu and Nina and says that Ryu makes the Dragon Family proud.](https://lparchive.org/Breath-of-Fire/Update%2041/27-024.png)
 
-*Zog is surprised to see the party and says that Ryu makes the Dragon Family proud.*
+*Zog is surprised to see Ryu and Nina and says that Ryu makes the Dragon Family proud.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2041/).
 <!-- /illustration:bof1-journey-zogthrone -->
@@ -473,17 +473,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-zogbeaten -->
 
 <!-- illustration:bof1-journey-castlebreaks-japanese -->
-![ゾーゴン (Zog) has exploded, and the party falls down the tower.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/8686d449ac33c661eb91a94b07a6662f.png)
+![ゾーゴン (Zog) has exploded, and モグ (Mogu), リュウ (Ryu), ニーナ (Nina) and ダンク (Karn) fall down the tower.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/8686d449ac33c661eb91a94b07a6662f.png)
 
-*ゾーゴン (Zog) has exploded, and the party falls down the tower.*
+*ゾーゴン (Zog) has exploded, and モグ (Mogu), リュウ (Ryu), ニーナ (Nina) and ダンク (Karn) fall down the tower.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-castlebreaks-japanese -->
 
 <!-- illustration:bof1-journey-castlebreaks -->
-![Zog has exploded, and the party falls down the tower.](https://lparchive.org/Breath-of-Fire/Update%2041/48-041.png)
+![Zog has exploded, and Puka, Bleu and Nina fall down the tower.](https://lparchive.org/Breath-of-Fire/Update%2041/48-041.png)
 
-*Zog has exploded, and the party falls down the tower.*
+*Zog has exploded, and Puka, Bleu and Nina fall down the tower.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2041/).
 <!-- /illustration:bof1-journey-castlebreaks -->

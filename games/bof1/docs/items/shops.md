@@ -21,9 +21,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-market-in-11369-japanese -->
 
 <!-- illustration:bof1-gear-flea-market -->
-![The party stands behind a counter in the Flea Market in Prima.](https://lparchive.org/Breath-of-Fire/Update%2025/46-031.png)
+![Bleu, Ryu and Gobi stand behind a counter in the Flea Market in Prima.](https://lparchive.org/Breath-of-Fire/Update%2025/46-031.png)
 
-*The party stands behind a counter in the Flea Market in Prima.*
+*Bleu, Ryu and Gobi stand behind a counter in the Flea Market in Prima.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2025/).
 <!-- /illustration:bof1-gear-flea-market -->

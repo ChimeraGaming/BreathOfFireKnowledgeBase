@@ -169,33 +169,33 @@ The European edition with three languages asks for English, French or German whe
 The American and European editions have stronger contrast than the Japanese one. Some colors changed entirely.
 
 <!-- illustration:bof1-diff-gba-auria-japanese -->
-![The party walks through 光の町 (Auria) in the Japanese colors. The wall is greenish gray.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-GBA-Auria-Color-Correction-4X.png)
+![ダンク (Karn), ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) walk through 光の町 (Auria) in the Japanese colors. The wall is greenish gray.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-GBA-Auria-Color-Correction-4X.png)
 
-*The party walks through 光の町 (Auria) in the Japanese colors. The wall is greenish gray.*
+*ダンク (Karn), ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) walk through 光の町 (Auria) in the Japanese colors. The wall is greenish gray.*
 
 Japanese Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
 <!-- /illustration:bof1-diff-gba-auria-japanese -->
 
 <!-- illustration:bof1-diff-gba-auria-english -->
-![The party walks through Auria in the American colors. The wall is lilac gray.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-GBA-Auria-Color-Correction-4X.png)
+![Karn, Bo, Nina and Ryu walk through Auria in the American colors. The wall is lilac gray.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-GBA-Auria-Color-Correction-4X.png)
 
-*The party walks through Auria in the American colors. The wall is lilac gray.*
+*Karn, Bo, Nina and Ryu walk through Auria in the American colors. The wall is lilac gray.*
 
 American Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
 <!-- /illustration:bof1-diff-gba-auria-english -->
 
 <!-- illustration:bof1-diff-gba-bleak-japanese -->
-![The party stands before the stairs and waterfalls of 闇の町 (Bleak) in the Japanese colors. The water is greenish.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-GBA-Bleak-Color-Correction-4X.png)
+![ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) stand before the stairs and waterfalls of 闇の町 (Bleak) in the Japanese colors. The water is greenish.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-Ryuu-no-Senshi-GBA-Bleak-Color-Correction-4X.png)
 
-*The party stands before the stairs and waterfalls of 闇の町 (Bleak) in the Japanese colors. The water is greenish.*
+*ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) stand before the stairs and waterfalls of 闇の町 (Bleak) in the Japanese colors. The water is greenish.*
 
 Japanese Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
 <!-- /illustration:bof1-diff-gba-bleak-japanese -->
 
 <!-- illustration:bof1-diff-gba-bleak-english -->
-![The party stands before the stairs and waterfalls of Bleak in the American colors. The water is bluer.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-GBA-Bleak-Color-Correction-4X.png)
+![Bo, Nina and Ryu stand before the stairs and waterfalls of Bleak in the American colors. The water is bluer.](https://www.dragnier.net/wp-content/uploads/2024/10/Breath-of-Fire-GBA-Bleak-Color-Correction-4X.png)
 
-*The party stands before the stairs and waterfalls of Bleak in the American colors. The water is bluer.*
+*Bo, Nina and Ryu stand before the stairs and waterfalls of Bleak in the American colors. The water is bluer.*
 
 American Game Boy Advance version, named by Dragnier. Capcom (game imagery); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-version-differences/).
 <!-- /illustration:bof1-diff-gba-bleak-english -->

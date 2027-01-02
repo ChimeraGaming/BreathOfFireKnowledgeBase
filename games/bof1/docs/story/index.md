@@ -47,17 +47,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Ryu escapes from a warship of the 黒竜族 (Dark Dragons) and lands on a desert island. He orders つけえら (Gills) from the merchant マニーロ (Gobi) for 1,000,000 ゼニー. マニーロ brings them and joins to collect his money. [Report](https://dengekionline.com/elem/000/001/120/1120904/).
 
 <!-- illustration:bof1-memory-gobi -->
-![マニーロ (Gobi) tells the party to work hard so that they can pay him back, on the desert island.](https://dengekionline.com/elem/000/001/120/1120911/blessoffire_005_cs1w1_700x524.jpg)
+![マニーロ (Gobi) tells ニーナ (Nina), ダンク (Karn) and リュウ (Ryu) to work hard so that they can pay him back, on the desert island.](https://dengekionline.com/elem/000/001/120/1120911/blessoffire_005_cs1w1_700x524.jpg)
 
-*マニーロ (Gobi) tells the party to work hard so that they can pay him back, on the desert island.*
+*マニーロ (Gobi) tells ニーナ (Nina), ダンク (Karn) and リュウ (Ryu) to work hard so that they can pay him back, on the desert island.*
 
 Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/120/1120904/).
 <!-- /illustration:bof1-memory-gobi -->
 
 <!-- illustration:bof1-memory-gobi-english -->
-![Gobi wishes the party luck and says he is counting on that money.](https://lparchive.org/Breath-of-Fire/Update%2020/21-015.png)
+![Gobi wishes Nina, Karn and Ryu luck and says he is counting on that money.](https://lparchive.org/Breath-of-Fire/Update%2020/21-015.png)
 
-*Gobi wishes the party luck and says he is counting on that money.*
+*Gobi wishes Nina, Karn and Ryu luck and says he is counting on that money.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2020/).
 <!-- /illustration:bof1-memory-gobi-english -->
@@ -147,17 +147,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Ryu enters the dream of モグ (Mogu) and meets his different feelings. [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof1-memory-mogu -->
-![モグ (Mogu) joins the party inside his dream.](https://dengekionline.com/elem/000/001/141/1141719/bof_003_cs1w1_700x544.jpg)
+![モグ (Mogu) joins ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) inside his dream.](https://dengekionline.com/elem/000/001/141/1141719/bof_003_cs1w1_700x544.jpg)
 
-*モグ (Mogu) joins the party inside his dream.*
+*モグ (Mogu) joins ニーナ (Nina), リュウ (Ryu) and シャイアン (Shin) inside his dream.*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof1-memory-mogu -->
 
 <!-- illustration:bof1-memory-mogu-english -->
-![Mogu joins the party inside his dream.](https://lparchive.org/Breath-of-Fire/Update%2033/20-012.png)
+![Mogu joins Ox, Ryu and Nina inside his dream.](https://lparchive.org/Breath-of-Fire/Update%2033/20-012.png)
 
-*Mogu joins the party inside his dream.*
+*Mogu joins Ox, Ryu and Nina inside his dream.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-memory-mogu-english -->

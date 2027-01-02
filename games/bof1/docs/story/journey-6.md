@@ -71,33 +71,33 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-slope -->
 
 <!-- illustration:bof1-journey-tunlanmap-japanese -->
-![The party stands before 音楽の国 (Tunlan) on its island.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/641df7b20cc60af7e42c6aff8e55243b.png)
+![マニーロ (Gobi), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) stand before 音楽の国 (Tunlan) on its island.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/641df7b20cc60af7e42c6aff8e55243b.png)
 
-*The party stands before 音楽の国 (Tunlan) on its island.*
+*マニーロ (Gobi), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) stand before 音楽の国 (Tunlan) on its island.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-tunlanmap-japanese -->
 
 <!-- illustration:bof1-journey-tunlanmap -->
-![The party stands before Tunlan on its island.](https://lparchive.org/Breath-of-Fire/Update%2025/51-035.png)
+![Ryu, Nina, Bleu and Gobi stand before Tunlan on its island.](https://lparchive.org/Breath-of-Fire/Update%2025/51-035.png)
 
-*The party stands before Tunlan on its island.*
+*Ryu, Nina, Bleu and Gobi stand before Tunlan on its island.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2025/).
 <!-- /illustration:bof1-journey-tunlanmap -->
 
 <!-- illustration:bof1-journey-tunlan-japanese -->
-![The people of 音楽の国 (Tunlan) speak in notes, and the party cannot understand them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c75d6f2e2680339bcf180157f5b26421.png)
+![The people of 音楽の国 (Tunlan) speak in notes, and マニーロ (Gobi), ニーナ (Nina) and ビルダー (Ox) cannot understand them.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c75d6f2e2680339bcf180157f5b26421.png)
 
-*The people of 音楽の国 (Tunlan) speak in notes, and the party cannot understand them.*
+*The people of 音楽の国 (Tunlan) speak in notes, and マニーロ (Gobi), ニーナ (Nina) and ビルダー (Ox) cannot understand them.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-tunlan-japanese -->
 
 <!-- illustration:bof1-journey-tunlan -->
-![The people of Tunlan speak in music, and the party cannot understand them.](https://lparchive.org/Breath-of-Fire/Update%2025/53-037.png)
+![The people of Tunlan speak in music, and Ryu and Nina cannot understand them.](https://lparchive.org/Breath-of-Fire/Update%2025/53-037.png)
 
-*The people of Tunlan speak in music, and the party cannot understand them.*
+*The people of Tunlan speak in music, and Ryu and Nina cannot understand them.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2025/).
 <!-- /illustration:bof1-journey-tunlan -->
@@ -151,17 +151,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-vault -->
 
 <!-- illustration:bof1-journey-vaultchest-japanese -->
-![The party goes to a chest beside the vault of 音楽の国 (Tunlan). The statues then push the party into a pit.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c97ea2cc7e462f35e2b48d49fdd0bb0c.png)
+![シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) go to a chest beside the vault of 音楽の国 (Tunlan). The statues then push them into a pit.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c97ea2cc7e462f35e2b48d49fdd0bb0c.png)
 
-*The party goes to a chest beside the vault of 音楽の国 (Tunlan). The statues then push the party into a pit.*
+*シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) go to a chest beside the vault of 音楽の国 (Tunlan). The statues then push them into a pit.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-vaultchest-japanese -->
 
 <!-- illustration:bof1-journey-vaultchest -->
-![The party goes to a chest beside the vault of Tunlan. The statues then come to life.](https://lparchive.org/Breath-of-Fire/Update%2026/6-001.png)
+![Gobi, Karn, Ryu and Nina go to a chest beside the vault of Tunlan. The statues then come to life.](https://lparchive.org/Breath-of-Fire/Update%2026/6-001.png)
 
-*The party goes to a chest beside the vault of Tunlan. The statues then come to life.*
+*Gobi, Karn, Ryu and Nina go to a chest beside the vault of Tunlan. The statues then come to life.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2026/).
 <!-- /illustration:bof1-journey-vaultchest -->
@@ -205,33 +205,33 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-gustcoast -->
 
 <!-- illustration:bof1-journey-gustmap-japanese -->
-![The party comes to 風の村 (Gust) between the cliffs.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/45ab391d62e37f750f5186c2e9a24c0f.png)
+![シャイアン (Shin), ニーナ (Nina), リュウ (Ryu) and ビルダー (Ox) come to 風の村 (Gust) between the cliffs.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/45ab391d62e37f750f5186c2e9a24c0f.png)
 
-*The party comes to 風の村 (Gust) between the cliffs.*
+*シャイアン (Shin), ニーナ (Nina), リュウ (Ryu) and ビルダー (Ox) come to 風の村 (Gust) between the cliffs.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-gustmap-japanese -->
 
 <!-- illustration:bof1-journey-gustmap -->
-![The party comes to Gust between the cliffs.](https://lparchive.org/Breath-of-Fire/Update%2027/10-008.png)
+![Shin, Nina, Ryu and Bleu come to Gust between the cliffs.](https://lparchive.org/Breath-of-Fire/Update%2027/10-008.png)
 
-*The party comes to Gust between the cliffs.*
+*Shin, Nina, Ryu and Bleu come to Gust between the cliffs.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2027/).
 <!-- /illustration:bof1-journey-gustmap -->
 
 <!-- illustration:bof1-journey-gust-japanese -->
-![A villager welcomes the party to 風の村 (Gust), a village with windmills.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/746e74f14104bdd67c74dcda7aaad178.png)
+![A villager welcomes ニーナ (Nina), シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) to 風の村 (Gust), a village with windmills.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/746e74f14104bdd67c74dcda7aaad178.png)
 
-*A villager welcomes the party to 風の村 (Gust), a village with windmills.*
+*A villager welcomes ニーナ (Nina), シャイアン (Shin), ビルダー (Ox) and リュウ (Ryu) to 風の村 (Gust), a village with windmills.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-gust-japanese -->
 
 <!-- illustration:bof1-journey-gust -->
-![The party enters Gust, a village with windmills.](https://lparchive.org/Breath-of-Fire/Update%2027/12-009.png)
+![Ryu, Shin, Nina and Bleu enter Gust, a village with windmills.](https://lparchive.org/Breath-of-Fire/Update%2027/12-009.png)
 
-*The party enters Gust, a village with windmills.*
+*Ryu, Shin, Nina and Bleu enter Gust, a village with windmills.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2027/).
 <!-- /illustration:bof1-journey-gust -->
@@ -269,17 +269,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-villager -->
 
 <!-- illustration:bof1-journey-flutemaster-japanese -->
-![In 風の村 (Gust) the party hears about a master flute maker, whose sound reached the heart without words.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/d446d2b8bc1b498d38e08a515999a6d3.png)
+![In 風の村 (Gust) ダンク (Karn), ニーナ (Nina) and ビルダー (Ox) hear about a master flute maker, whose sound reached the heart without words.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/d446d2b8bc1b498d38e08a515999a6d3.png)
 
-*In 風の村 (Gust) the party hears about a master flute maker, whose sound reached the heart without words.*
+*In 風の村 (Gust) ダンク (Karn), ニーナ (Nina) and ビルダー (Ox) hear about a master flute maker, whose sound reached the heart without words.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃20). [Source](https://studiopoppo.jp/poppoblog/game-play/54412/).
 <!-- /illustration:bof1-journey-flutemaster-japanese -->
 
 <!-- illustration:bof1-journey-flutemaster -->
-![In Gust the party hears that the master flute craftsman has gone mad.](https://lparchive.org/Breath-of-Fire/Update%2027/25-017.png)
+![In Gust Ryu and Shin hear that the master flute craftsman has gone mad.](https://lparchive.org/Breath-of-Fire/Update%2027/25-017.png)
 
-*In Gust the party hears that the master flute craftsman has gone mad.*
+*In Gust Ryu and Shin hear that the master flute craftsman has gone mad.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2027/).
 <!-- /illustration:bof1-journey-flutemaster -->
@@ -387,17 +387,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-labdoor -->
 
 <!-- illustration:bof1-journey-lab-japanese -->
-![The party enters the laboratory of キュラ (Cort).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/d21898a582fc04de9483d9fe12f3719d.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) enter the laboratory of キュラ (Cort).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/d21898a582fc04de9483d9fe12f3719d.png)
 
-*The party enters the laboratory of キュラ (Cort).*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) enter the laboratory of キュラ (Cort).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-lab-japanese -->
 
 <!-- illustration:bof1-journey-lab -->
-![The party enters the Lab of Cort.](https://lparchive.org/Breath-of-Fire/Update%2027/42-033.png)
+![Ryu, Shin, Nina and Bleu enter the Lab of Cort.](https://lparchive.org/Breath-of-Fire/Update%2027/42-033.png)
 
-*The party enters the Lab of Cort.*
+*Ryu, Shin, Nina and Bleu enter the Lab of Cort.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2027/).
 <!-- /illustration:bof1-journey-lab -->
@@ -435,17 +435,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-roguefight -->
 
 <!-- illustration:bof1-journey-cort-japanese -->
-![The party meets キュラ (Cort) on the second floor of his laboratory.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/7fd89564f77ee11f7ad48d7e4d2efc87.png)
+![With シャイアン (Shin) in the lead, the party meets キュラ (Cort) on the second floor of his laboratory.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/7fd89564f77ee11f7ad48d7e4d2efc87.png)
 
-*The party meets キュラ (Cort) on the second floor of his laboratory.*
+*With シャイアン (Shin) in the lead, the party meets キュラ (Cort) on the second floor of his laboratory.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-cort-japanese -->
 
 <!-- illustration:bof1-journey-cort -->
-![The party meets Cort in his Lab.](https://lparchive.org/Breath-of-Fire/Update%2027/54-045.png)
+![With Ryu in the lead, the party meets Cort in his Lab.](https://lparchive.org/Breath-of-Fire/Update%2027/54-045.png)
 
-*The party meets Cort in his Lab.*
+*With Ryu in the lead, the party meets Cort in his Lab.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2027/).
 <!-- /illustration:bof1-journey-cort -->
@@ -467,9 +467,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-cortface -->
 
 <!-- illustration:bof1-journey-shrunk-japanese -->
-![The drug of キュラ (Cort) has made the party tiny.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/e41787a36e47e03c6cf8d993733b3ad7.png)
+![The drug of キュラ (Cort) has made シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) tiny.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/e41787a36e47e03c6cf8d993733b3ad7.png)
 
-*The drug of キュラ (Cort) has made the party tiny.*
+*The drug of キュラ (Cort) has made シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) tiny.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-shrunk-japanese -->
@@ -539,25 +539,25 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-mice-japanese -->
 
 <!-- illustration:bof1-journey-mice -->
-![The party meets the mice in the walls of the Lab.](https://lparchive.org/Breath-of-Fire/Update%2028/10-006.png)
+![Bleu, Nina, Shin and Ryu meet the mice in the walls of the Lab.](https://lparchive.org/Breath-of-Fire/Update%2028/10-006.png)
 
-*The party meets the mice in the walls of the Lab.*
+*Bleu, Nina, Shin and Ryu meet the mice in the walls of the Lab.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-journey-mice -->
 
 <!-- illustration:bof1-journey-cheese-japanese -->
-![The ゴキブリ (K.Roach) sit among the cheese and ask if the party wants to take their food.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b26302bedfa4117bbba0bed7ce0f1c83.png)
+![The ゴキブリ (K.Roach) sit among the cheese and ask if シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) want to take their food.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b26302bedfa4117bbba0bed7ce0f1c83.png)
 
-*The ゴキブリ (K.Roach) sit among the cheese and ask if the party wants to take their food.*
+*The ゴキブリ (K.Roach) sit among the cheese and ask if シャイアン (Shin), ニーナ (Nina) and ビルダー (Ox) want to take their food.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-cheese-japanese -->
 
 <!-- illustration:bof1-journey-cheese -->
-![The K.Roaches sit among the cheese and ask if the party wants to steal their food.](https://lparchive.org/Breath-of-Fire/Update%2028/17-009.png)
+![The K.Roaches sit among the cheese and ask if Ryu and Shin want to steal their food.](https://lparchive.org/Breath-of-Fire/Update%2028/17-009.png)
 
-*The K.Roaches sit among the cheese and ask if the party wants to steal their food.*
+*The K.Roaches sit among the cheese and ask if Ryu and Shin want to steal their food.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-journey-cheese -->
@@ -579,9 +579,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-roachend -->
 
 <!-- illustration:bof1-journey-thanksmice-japanese -->
-![The mice thank the party and offer their medicine.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c0cb2b613aa3749c8fe691c67c041037.png)
+![The mice thank Ryu, Ox, Nina and Shin and offer their medicine.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/c0cb2b613aa3749c8fe691c67c041037.png)
 
-*The mice thank the party and offer their medicine.*
+*The mice thank Ryu, Ox, Nina and Shin and offer their medicine.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-thanksmice-japanese -->
@@ -595,33 +595,33 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-thanksmice -->
 
 <!-- illustration:bof1-journey-mcura-japanese -->
-![The party takes the ネズミのくすり (M.Cura).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/a98143b8c3d153fc596885d77762e8f6.png)
+![シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) take the ネズミのくすり (M.Cura).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/a98143b8c3d153fc596885d77762e8f6.png)
 
-*The party takes the ネズミのくすり (M.Cura).*
+*シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) take the ネズミのくすり (M.Cura).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-mcura-japanese -->
 
 <!-- illustration:bof1-journey-mcura -->
-![The party takes the M.Cura.](https://lparchive.org/Breath-of-Fire/Update%2028/24-016.png)
+![Ryu, Shin, Nina and Bleu take the M.Cura.](https://lparchive.org/Breath-of-Fire/Update%2028/24-016.png)
 
-*The party takes the M.Cura.*
+*Ryu, Shin, Nina and Bleu take the M.Cura.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-journey-mcura -->
 
 <!-- illustration:bof1-journey-bigagain-japanese -->
-![The party is back to its old size beside the hole in the wall.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/489296530523149df85018f28dbf9062.png)
+![With Shin in the lead, the party is back to its old size beside the hole in the wall.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/489296530523149df85018f28dbf9062.png)
 
-*The party is back to its old size beside the hole in the wall.*
+*With Shin in the lead, the party is back to its old size beside the hole in the wall.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-journey-bigagain-japanese -->
 
 <!-- illustration:bof1-journey-bigagain -->
-![The party is back to its old size beside the hole in the wall.](https://lparchive.org/Breath-of-Fire/Update%2028/27-019.png)
+![Ryu, Shin, Nina and Bleu are back to their old size beside the hole in the wall.](https://lparchive.org/Breath-of-Fire/Update%2028/27-019.png)
 
-*The party is back to its old size beside the hole in the wall.*
+*Ryu, Shin, Nina and Bleu are back to their old size beside the hole in the wall.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-journey-bigagain -->
@@ -657,9 +657,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-failure-japanese -->
 
 <!-- illustration:bof1-journey-failure -->
-![Cort threatens the party with his Poison Flower.](https://lparchive.org/Breath-of-Fire/Update%2028/39-030.png)
+![Cort threatens Nina, Ryu, Ox and Bleu with his Poison Flower.](https://lparchive.org/Breath-of-Fire/Update%2028/39-030.png)
 
-*Cort threatens the party with his Poison Flower.*
+*Cort threatens Nina, Ryu, Ox and Bleu with his Poison Flower.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-journey-failure -->
@@ -737,9 +737,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-tina-japanese -->
 
 <!-- illustration:bof1-journey-tina -->
-![Tina asks the party what they did to Nicholie near Gust.](https://lparchive.org/Breath-of-Fire/Update%2028/51-040.png)
+![Tina asks Ryu, Ox, Bo, Nina and Bleu what they did to Nicholie near Gust.](https://lparchive.org/Breath-of-Fire/Update%2028/51-040.png)
 
-*Tina asks the party what they did to Nicholie near Gust.*
+*Tina asks Ryu, Ox, Bo, Nina and Bleu what they did to Nicholie near Gust.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-journey-tina -->
@@ -855,9 +855,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-oil-japanese -->
 
 <!-- illustration:bof1-journey-oil -->
-![The party receives the Oil from the frog.](https://lparchive.org/Breath-of-Fire/Update%2029/22-015.png)
+![Ryu and Gobi receive the Oil from the frog.](https://lparchive.org/Breath-of-Fire/Update%2029/22-015.png)
 
-*The party receives the Oil from the frog.*
+*Ryu and Gobi receive the Oil from the frog.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2029/).
 <!-- /illustration:bof1-journey-oil -->
@@ -879,9 +879,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-oilback -->
 
 <!-- illustration:bof1-journey-urgent-japanese -->
-![ニコル (Nicholie) asks the party to beat the flower quickly.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/e78cb89501ad3a308448145f9ef3f268.png)
+![ニコル (Nicholie) asks シャイアン (Shin), ビルダー (Ox), リュウ (Ryu) and ニーナ (Nina) to beat the flower quickly.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/e78cb89501ad3a308448145f9ef3f268.png)
 
-*ニコル (Nicholie) asks the party to beat the flower quickly.*
+*ニコル (Nicholie) asks シャイアン (Shin), ビルダー (Ox), リュウ (Ryu) and ニーナ (Nina) to beat the flower quickly.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-urgent-japanese -->
@@ -903,9 +903,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-fortune-japanese -->
 
 <!-- illustration:bof1-journey-fortune -->
-![Bleu tells the party to dispose of the Flower while she watches over Nicholie.](https://lparchive.org/Breath-of-Fire/Update%2029/32-021.png)
+![Bleu tells Ryu and Gobi to dispose of the Flower while she watches over Nicholie.](https://lparchive.org/Breath-of-Fire/Update%2029/32-021.png)
 
-*Bleu tells the party to dispose of the Flower while she watches over Nicholie.*
+*Bleu tells Ryu and Gobi to dispose of the Flower while she watches over Nicholie.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2029/).
 <!-- /illustration:bof1-journey-fortune -->
@@ -1005,9 +1005,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-sorry-japanese -->
 
 <!-- illustration:bof1-journey-sorry -->
-![Tina asks the party to forgive her.](https://lparchive.org/Breath-of-Fire/Update%2029/47-035.png)
+![Tina asks Karn, Bleu and Nina to forgive her.](https://lparchive.org/Breath-of-Fire/Update%2029/47-035.png)
 
-*Tina asks the party to forgive her.*
+*Tina asks Karn, Bleu and Nina to forgive her.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2029/).
 <!-- /illustration:bof1-journey-sorry -->
@@ -1029,17 +1029,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-relapse -->
 
 <!-- illustration:bof1-journey-rugafight-japanese -->
-![かいぞうニコル (RugaX) fights the party in the house in 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/583f16b3a909d66aaf1de4b75fc70c9f.png)
+![かいぞうニコル (RugaX) fights リュウ (Ryu), ニーナ (Nina), マニーロ (Gobi) and ダンク (Karn) in the house in 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/583f16b3a909d66aaf1de4b75fc70c9f.png)
 
-*かいぞうニコル (RugaX) fights the party in the house in 風の村 (Gust).*
+*かいぞうニコル (RugaX) fights リュウ (Ryu), ニーナ (Nina), マニーロ (Gobi) and ダンク (Karn) in the house in 風の村 (Gust).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-rugafight-japanese -->
 
 <!-- illustration:bof1-journey-rugafight -->
-![RugaX fights the party in the house in Gust.](https://lparchive.org/Breath-of-Fire/Update%2029/50-038.png)
+![RugaX fights Ryu, Nina, Gobi and Karn in the house in Gust.](https://lparchive.org/Breath-of-Fire/Update%2029/50-038.png)
 
-*RugaX fights the party in the house in Gust.*
+*RugaX fights Ryu, Nina, Gobi and Karn in the house in Gust.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2029/).
 <!-- /illustration:bof1-journey-rugafight -->
@@ -1117,17 +1117,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-underbed -->
 
 <!-- illustration:bof1-journey-maestro-japanese -->
-![The party takes the めいじんのふえ (Maestro) from under the bed.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/8485addcd33c73673839b2f928cb1ce0.png)
+![マニーロ (Gobi), ディース (Bleu), ニーナ (Nina) and リュウ (Ryu) take the めいじんのふえ (Maestro) from under the bed.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/8485addcd33c73673839b2f928cb1ce0.png)
 
-*The party takes the めいじんのふえ (Maestro) from under the bed.*
+*マニーロ (Gobi), ディース (Bleu), ニーナ (Nina) and リュウ (Ryu) take the めいじんのふえ (Maestro) from under the bed.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-journey-maestro-japanese -->
 
 <!-- illustration:bof1-journey-maestro -->
-![The party takes the Maestro from under the bed.](https://lparchive.org/Breath-of-Fire/Update%2030/6-003.png)
+![Nina, Ryu, Bleu and Gobi take the Maestro from under the bed.](https://lparchive.org/Breath-of-Fire/Update%2030/6-003.png)
 
-*The party takes the Maestro from under the bed.*
+*Nina, Ryu, Bleu and Gobi take the Maestro from under the bed.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2030/).
 <!-- /illustration:bof1-journey-maestro -->

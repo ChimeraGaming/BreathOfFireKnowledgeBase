@@ -13,9 +13,9 @@ Contents: [swords](#11351), [rapiers](#11352), [bows](#11353), [knives](#11354),
 Swords are for リュウ (Ryu), and his boomerangs hit all enemies.
 
 <!-- illustration:bof1-gear-myst-sword -->
-![The party takes あしゅらのけん (MystSD) out of a chest in じくうのとう (Tock).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/25daa431dd50edce16b4c97cea7848b9.png)
+![ニーナ (Nina), ぷかぎゅる (Puka), ディース (Bleu) and リュウ (Ryu) take あしゅらのけん (MystSD) out of a chest in じくうのとう (Tock).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/03/25daa431dd50edce16b4c97cea7848b9.png)
 
-*The party takes あしゅらのけん (MystSD) out of a chest in じくうのとう (Tock).*
+*ニーナ (Nina), ぷかぎゅる (Puka), ディース (Bleu) and リュウ (Ryu) take あしゅらのけん (MystSD) out of a chest in じくうのとう (Tock).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃31). [Source](https://studiopoppo.jp/poppoblog/game-play/55504/).
 <!-- /illustration:bof1-gear-myst-sword -->
@@ -53,9 +53,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 Rapiers are for ニーナ (Nina).
 
 <!-- illustration:bof1-gear-winlan-chests-japanese -->
-![The party finds バーニンレイピア (FlameRP) in the locked room under the castle of ウインディア (Winlan).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5ef361364a40812450e6bec9e442dd31.png)
+![ダンク (Karn), リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) find バーニンレイピア (FlameRP) in the locked room under the castle of ウインディア (Winlan).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5ef361364a40812450e6bec9e442dd31.png)
 
-*The party finds バーニンレイピア (FlameRP) in the locked room under the castle of ウインディア (Winlan).*
+*ダンク (Karn), リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) find バーニンレイピア (FlameRP) in the locked room under the castle of ウインディア (Winlan).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-gear-winlan-chests-japanese -->

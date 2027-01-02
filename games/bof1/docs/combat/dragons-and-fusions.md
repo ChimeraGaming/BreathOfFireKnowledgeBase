@@ -375,9 +375,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-form-33-077 -->
 
 <!-- illustration:bof1-form-55038-05 -->
-![ランクル (Doof) leads the party at the dug up dragon mark.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/df6d667c2b4cd475872b9275a91851f3.png)
+![ランクル (Doof) leads ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) at the dug up dragon mark.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/df6d667c2b4cd475872b9275a91851f3.png)
 
-*ランクル (Doof) leads the party at the dug up dragon mark.*
+*ランクル (Doof) leads ニーナ (Nina), ディース (Bleu) and リュウ (Ryu) at the dug up dragon mark.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃27). [Source](https://studiopoppo.jp/poppoblog/game-play/55038/).
 <!-- /illustration:bof1-form-55038-05 -->
@@ -399,9 +399,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-form-33-082-japanese -->
 
 <!-- illustration:bof1-form-33-082 -->
-![Puka leads the party to the dragon plate north of Auria.](https://lparchive.org/Breath-of-Fire/Update%2033/60-047.png)
+![Puka leads Nina, Bleu and Ryu to the dragon plate north of Auria.](https://lparchive.org/Breath-of-Fire/Update%2033/60-047.png)
 
-*Puka leads the party to the dragon plate north of Auria.*
+*Puka leads Nina, Bleu and Ryu to the dragon plate north of Auria.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2033/).
 <!-- /illustration:bof1-form-33-082 -->

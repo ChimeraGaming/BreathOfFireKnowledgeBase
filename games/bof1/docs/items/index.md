@@ -3,9 +3,9 @@
 Selected USA SNES inventory, equipment and acquisition readers from rages4calm's recompilation at 492eeecab2f93acaf41d04cde1f533c31d5c522a. This is a format and behavior reference, not a complete item catalogue.
 
 <!-- illustration:bof1-rpgfan-shop-counter -->
-![The party stands at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-09.gif)
+![Ryu, Ox, Bleu and Karn stand at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-09.gif)
 
-*The party stands at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.*
+*Ryu, Ox, Bleu and Karn stand at the counter of a weapon shop. Nanai, Tantar and Spring share this shop layout, so the town cannot be told from the picture.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Layout compared with the VGMaps maps of Nanai, Tantar/Tuntar and Spring. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-shop-counter -->
@@ -136,9 +136,9 @@ English SNES guide image; exact region and revision unverified. Capcom: game ima
 <!-- /illustration:bof1-original-clog-find -->
 
 <!-- illustration:bof1-original-rod5-find -->
-![The party receives Rod5 inside a room in Tunlan.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig18.jpg)
+![Bleu, Nina, Ox and Ryu receive Rod5 inside a room in Tunlan.](https://retromaggedon.com/wp-content/uploads/2022/08/Breath-of-Fire-Guide-Fig18.jpg)
 
-*The party receives Rod5 inside a room in Tunlan.*
+*Bleu, Nina, Ox and Ryu receive Rod5 inside a room in Tunlan.*
 
 English SNES guide image; exact region and revision unverified. Capcom: game imagery. tankMage: original guide author. RetroMaggedon Gaming: publisher; individual capturer unstated. [Source](https://retromaggedon.com/index.php/breath-of-fire-walkthrough-snes-gba/).
 <!-- /illustration:bof1-original-rod5-find -->

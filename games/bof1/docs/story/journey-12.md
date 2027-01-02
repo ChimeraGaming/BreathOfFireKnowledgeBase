@@ -71,17 +71,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-herejade -->
 
 <!-- illustration:bof1-journey-molehelp-japanese -->
-![One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind the party.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/1f140cbb1e4eb651348916863ac901df.png)
+![One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind ダンク (Karn), ニーナ (Nina) and リュウ (Ryu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/09/1f140cbb1e4eb651348916863ac901df.png)
 
-*One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind the party.*
+*One of the 土喰い族 (Mole People) has dug in the wrong direction and comes up behind ダンク (Karn), ニーナ (Nina) and リュウ (Ryu).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃32). [Source](https://studiopoppo.jp/poppoblog/game-play/55546/).
 <!-- /illustration:bof1-journey-molehelp-japanese -->
 
 <!-- illustration:bof1-journey-molehelp -->
-![The Mole People ask if the party is trying to get out too.](https://lparchive.org/Breath-of-Fire/Update%2042/38-028.png)
+![The Mole People ask if Karn and Nina are trying to get out too.](https://lparchive.org/Breath-of-Fire/Update%2042/38-028.png)
 
-*The Mole People ask if the party is trying to get out too.*
+*The Mole People ask if Karn and Nina are trying to get out too.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2042/).
 <!-- /illustration:bof1-journey-molehelp -->
@@ -141,17 +141,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-wontlet -->
 
 <!-- illustration:bof1-journey-toolatejade-japanese -->
-![ジュダス (Jade) meets the party again at the top of パスラの浮島 (Agua).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/a4f0f0f4aec709ffb2df20659a748ed5.png)
+![ジュダス (Jade) meets ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) again at the top of パスラの浮島 (Agua).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/a4f0f0f4aec709ffb2df20659a748ed5.png)
 
-*ジュダス (Jade) meets the party again at the top of パスラの浮島 (Agua).*
+*ジュダス (Jade) meets ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) again at the top of パスラの浮島 (Agua).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-toolatejade-japanese -->
 
 <!-- illustration:bof1-journey-toolatejade -->
-![Jade says that the party is too late and that Tyr has been released.](https://lparchive.org/Breath-of-Fire/Update%2042/64-053.png)
+![Jade says that Ryu and Nina are too late and that Tyr has been released.](https://lparchive.org/Breath-of-Fire/Update%2042/64-053.png)
 
-*Jade says that the party is too late and that Tyr has been released.*
+*Jade says that Ryu and Nina are too late and that Tyr has been released.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2042/).
 <!-- /illustration:bof1-journey-toolatejade -->
@@ -195,17 +195,17 @@ The two towers in the sea are the place where ミリア (Tyr) was sealed. A hole
 The last barrier on the way is セイラ (Sara) herself.
 
 <!-- illustration:bof1-journey-inpagoda-japanese -->
-![The party follows ジュダス (Jade) into the tower of the goddess.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/d99519f6a926d6b88688d9a64710582b.png)
+![ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) follow ジュダス (Jade) into the tower of the goddess.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/d99519f6a926d6b88688d9a64710582b.png)
 
-*The party follows ジュダス (Jade) into the tower of the goddess.*
+*ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) follow ジュダス (Jade) into the tower of the goddess.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-inpagoda-japanese -->
 
 <!-- illustration:bof1-journey-inpagoda -->
-![The party follows Jade into Pagoda.](https://lparchive.org/Breath-of-Fire/Update%2043/1-000.png)
+![With Ryu in the lead, the party follows Jade into Pagoda.](https://lparchive.org/Breath-of-Fire/Update%2043/1-000.png)
 
-*The party follows Jade into Pagoda.*
+*With Ryu in the lead, the party follows Jade into Pagoda.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2043/).
 <!-- /illustration:bof1-journey-inpagoda -->
@@ -243,9 +243,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nobreak -->
 
 <!-- illustration:bof1-journey-hurrygo-japanese -->
-![セイラ (Sara) has come to her senses and taken the barrier down. She tells the party to hurry on.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/286a6c3dc3c4c6e3f125732cfdbcdcb1.png)
+![セイラ (Sara) has come to her senses and taken the barrier down. She tells ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) to hurry on.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/286a6c3dc3c4c6e3f125732cfdbcdcb1.png)
 
-*セイラ (Sara) has come to her senses and taken the barrier down. She tells the party to hurry on.*
+*セイラ (Sara) has come to her senses and taken the barrier down. She tells ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) to hurry on.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/).
 <!-- /illustration:bof1-journey-hurrygo-japanese -->
@@ -315,9 +315,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-pressure-japanese -->
 
 <!-- illustration:bof1-journey-pressure -->
-![A strong pressure pushes the party down in front of Jade.](https://lparchive.org/Breath-of-Fire/Update%2043/55-048.png)
+![A strong pressure pushes Ryu and Nina down in front of Jade.](https://lparchive.org/Breath-of-Fire/Update%2043/55-048.png)
 
-*A strong pressure pushes the party down in front of Jade.*
+*A strong pressure pushes Ryu and Nina down in front of Jade.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2043/).
 <!-- /illustration:bof1-journey-pressure -->
@@ -489,9 +489,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-hardfloor -->
 
 <!-- illustration:bof1-journey-masterdigger-japanese -->
-![The master digger of グラモール (Gramor) hears that the party wants to dig into the ふゆうようさい (Obelisk).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/42bd8ffabd06bc9eb6967b401e68961c.png)
+![The master digger of グラモール (Gramor) hears that マニーロ (Gobi), モグ (Mogu), ギリアム (Bo) and ニーナ (Nina) want to dig into the ふゆうようさい (Obelisk).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/42bd8ffabd06bc9eb6967b401e68961c.png)
 
-*The master digger of グラモール (Gramor) hears that the party wants to dig into the ふゆうようさい (Obelisk).*
+*The master digger of グラモール (Gramor) hears that マニーロ (Gobi), モグ (Mogu), ギリアム (Bo) and ニーナ (Nina) want to dig into the ふゆうようさい (Obelisk).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
 <!-- /illustration:bof1-journey-masterdigger-japanese -->
@@ -513,9 +513,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-55627-06-japanese -->
 
 <!-- illustration:bof1-journey-weaponlady-japanese -->
-![The old woman who collects weapons asks the party to find her somebody with the same hobby.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/32233f65792eeb3b1e44854db18206dd.png)
+![The old woman who collects weapons asks Nina, Mogu and Bo to find her somebody with the same hobby.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/32233f65792eeb3b1e44854db18206dd.png)
 
-*The old woman who collects weapons asks the party to find her somebody with the same hobby.*
+*The old woman who collects weapons asks Nina, Mogu and Bo to find her somebody with the same hobby.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
 <!-- /illustration:bof1-journey-weaponlady-japanese -->
@@ -553,9 +553,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-55627-08-japanese -->
 
 <!-- illustration:bof1-poppo-55627-10-japanese -->
-![The old woman on the island asks the party to take something to the old man, because she wants to show it to him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/133b20a3f5f2dfb100a0ab6c4cc8389f.png)
+![The old woman on the island asks Nina, Mogu and Bo to take something to the old man, because she wants to show it to him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/133b20a3f5f2dfb100a0ab6c4cc8389f.png)
 
-*The old woman on the island asks the party to take something to the old man, because she wants to show it to him.*
+*The old woman on the island asks Nina, Mogu and Bo to take something to the old man, because she wants to show it to him.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃34). [Source](https://studiopoppo.jp/poppoblog/game-play/55627/).
 <!-- /illustration:bof1-poppo-55627-10-japanese -->
@@ -585,9 +585,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-iclaw-japanese -->
 
 <!-- illustration:bof1-journey-iclaw -->
-![The master digger is glad that the party found the I.Claw.](https://lparchive.org/Breath-of-Fire/Update%2044/47-037.png)
+![The master digger is glad that Bleu, Nina and Ryu found the I.Claw.](https://lparchive.org/Breath-of-Fire/Update%2044/47-037.png)
 
-*The master digger is glad that the party found the I.Claw.*
+*The master digger is glad that Bleu, Nina and Ryu found the I.Claw.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-iclaw -->
@@ -650,17 +650,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-starpaths -->
 
 <!-- illustration:bof1-journey-newemperor-japanese -->
-![ゴダ (Goda) asks if the party wants to get in the way of ジュダス (Jade), the new emperor.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4ac1b2714611d422908c6adba0dcb7f7.png)
+![ゴダ (Goda) asks if リュウ (Ryu), ダンク (Karn) and ビルダー (Ox) want to get in the way of ジュダス (Jade), the new emperor.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4ac1b2714611d422908c6adba0dcb7f7.png)
 
-*ゴダ (Goda) asks if the party wants to get in the way of ジュダス (Jade), the new emperor.*
+*ゴダ (Goda) asks if リュウ (Ryu), ダンク (Karn) and ビルダー (Ox) want to get in the way of ジュダス (Jade), the new emperor.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-newemperor-japanese -->
 
 <!-- illustration:bof1-journey-newemperor -->
-![Goda will not let the party interfere with emperor Jade.](https://lparchive.org/Breath-of-Fire/Update%2044/55-045.png)
+![Goda will not let Ryu and Nina interfere with emperor Jade.](https://lparchive.org/Breath-of-Fire/Update%2044/55-045.png)
 
-*Goda will not let the party interfere with emperor Jade.*
+*Goda will not let Ryu and Nina interfere with emperor Jade.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2044/).
 <!-- /illustration:bof1-journey-newemperor -->
@@ -762,9 +762,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-jadehall -->
 
 <!-- illustration:bof1-journey-welldone-japanese -->
-![ジュダス (Jade) sits on his throne and is amused that the party has come this far.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/68b14366df839709f00baf612e04d9d9.png)
+![ジュダス (Jade) sits on his throne and is amused that ダンク (Karn), ビルダー (Ox), ギリアム (Bo) and リュウ (Ryu) have come this far.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/68b14366df839709f00baf612e04d9d9.png)
 
-*ジュダス (Jade) sits on his throne and is amused that the party has come this far.*
+*ジュダス (Jade) sits on his throne and is amused that ダンク (Karn), ビルダー (Ox), ギリアム (Bo) and リュウ (Ryu) have come this far.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-welldone-japanese -->
@@ -842,17 +842,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-emptythrone -->
 
 <!-- illustration:bof1-journey-goingdown-japanese -->
-![The floor in front of the throne carries the party down to ミリア (Tyr).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/45bb04e80151ee6f0520530fdf00c74f.png)
+![The floor in front of the throne carries ダンク (Karn) and リュウ (Ryu) down to ミリア (Tyr).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/45bb04e80151ee6f0520530fdf00c74f.png)
 
-*The floor in front of the throne carries the party down to ミリア (Tyr).*
+*The floor in front of the throne carries ダンク (Karn) and リュウ (Ryu) down to ミリア (Tyr).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-journey-goingdown-japanese -->
 
 <!-- illustration:bof1-journey-goingdown -->
-![The floor in front of the throne carries the party down to Tyr.](https://lparchive.org/Breath-of-Fire/Update%2045/35-028.png)
+![The floor in front of the throne carries Nina and Ryu down to Tyr.](https://lparchive.org/Breath-of-Fire/Update%2045/35-028.png)
 
-*The floor in front of the throne carries the party down to Tyr.*
+*The floor in front of the throne carries Nina and Ryu down to Tyr.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2045/).
 <!-- /illustration:bof1-journey-goingdown -->

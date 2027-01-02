@@ -185,9 +185,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-general-robot -->
 
 <!-- illustration:bof1-poppo-boss-general-robot -->
-![しょうぐん (General) and two ランサー (Lancers) fight the party at the heart of 巨人 (Stone Robot).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/5293acfeb01fdd6412b90fe2a65c9407.png)
+![しょうぐん (General) and two ランサー (Lancers) fight ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) at the heart of 巨人 (Stone Robot).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/5293acfeb01fdd6412b90fe2a65c9407.png)
 
-*しょうぐん (General) and two ランサー (Lancers) fight the party at the heart of 巨人 (Stone Robot).*
+*しょうぐん (General) and two ランサー (Lancers) fight ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) at the heart of 巨人 (Stone Robot).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃8). [Source](https://studiopoppo.jp/poppoblog/game-play/53528/).
 <!-- /illustration:bof1-poppo-boss-general-robot -->
@@ -288,17 +288,17 @@ The General also fights once more at the heart of the Stone Robot, with two Lanc
 The Dark Dragons want the LtKey, and the trail leads over two of their ships to Prima and Nabal.
 
 <!-- illustration:bof1-boss-knight-auria -->
-![The Knight and an archer fight the party at the harbor of Auria over the LtKey.](https://lparchive.org/Breath-of-Fire/Update%2017/20-012.png)
+![The Knight and an archer fight Ryu, Nina, Bo and Karn at the harbor of Auria over the LtKey.](https://lparchive.org/Breath-of-Fire/Update%2017/20-012.png)
 
-*The Knight and an archer fight the party at the harbor of Auria over the LtKey.*
+*The Knight and an archer fight Ryu, Nina, Bo and Karn at the harbor of Auria over the LtKey.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2017/).
 <!-- /illustration:bof1-boss-knight-auria -->
 
 <!-- illustration:bof1-poppo-boss-knight-auria -->
-![しょうぐん (Knight) and a シーボウマン fight the party at the harbor of 光の町 (Auria) over ひかりのかぎ (LtKey).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/55342dffd386dba4467afafc41f96608.png)
+![しょうぐん (Knight) and a シーボウマン fight ダンク (Karn), ニーナ (Nina), ギリアム (Bo) and リュウ (Ryu) at the harbor of 光の町 (Auria) over ひかりのかぎ (LtKey).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/55342dffd386dba4467afafc41f96608.png)
 
-*しょうぐん (Knight) and a シーボウマン fight the party at the harbor of 光の町 (Auria) over ひかりのかぎ (LtKey).*
+*しょうぐん (Knight) and a シーボウマン fight ダンク (Karn), ニーナ (Nina), ギリアム (Bo) and リュウ (Ryu) at the harbor of 光の町 (Auria) over ひかりのかぎ (LtKey).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-poppo-boss-knight-auria -->
@@ -312,9 +312,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-squid -->
 
 <!-- illustration:bof1-poppo-boss-squid -->
-![シーナイト (Squid) fights the party aboard the ship of 黒竜族 (Dark Dragons).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/0863918397cc3a7d1ce9e1cdcef591b6.png)
+![シーナイト (Squid) fights ギリアム (Bo), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) aboard the ship of 黒竜族 (Dark Dragons).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/0863918397cc3a7d1ce9e1cdcef591b6.png)
 
-*シーナイト (Squid) fights the party aboard the ship of 黒竜族 (Dark Dragons).*
+*シーナイト (Squid) fights ギリアム (Bo), ニーナ (Nina), リュウ (Ryu) and ダンク (Karn) aboard the ship of 黒竜族 (Dark Dragons).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-poppo-boss-squid -->
@@ -328,9 +328,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-octo -->
 
 <!-- illustration:bof1-poppo-boss-octo -->
-![テンタクルス (Octo) is the brother of シーナイト (Squid). He fights the party on the second ship.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5a719f2669ff3307dcb99c66fb01e23c.png)
+![テンタクルス (Octo) is the brother of シーナイト (Squid). He fights リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) on the second ship.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/5a719f2669ff3307dcb99c66fb01e23c.png)
 
-*テンタクルス (Octo) is the brother of シーナイト (Squid). He fights the party on the second ship.*
+*テンタクルス (Octo) is the brother of シーナイト (Squid). He fights リュウ (Ryu), ニーナ (Nina), ギリアム (Bo) and ダンク (Karn) on the second ship.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14). [Source](https://studiopoppo.jp/poppoblog/game-play/53776/).
 <!-- /illustration:bof1-poppo-boss-octo -->
@@ -344,9 +344,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-morteo -->
 
 <!-- illustration:bof1-poppo-boss-morteo -->
-![しにがみ (Morteo) fights the party in マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/3fe352ad7a318c7d18c8466b6cb23c6a.png)
+![しにがみ (Morteo) fights ギリアム (Bo), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) in マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/3fe352ad7a318c7d18c8466b6cb23c6a.png)
 
-*しにがみ (Morteo) fights the party in マッカ (Prima).*
+*しにがみ (Morteo) fights ギリアム (Bo), リュウ (Ryu), ダンク (Karn) and ニーナ (Nina) in マッカ (Prima).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃15). [Source](https://studiopoppo.jp/poppoblog/game-play/53816/).
 <!-- /illustration:bof1-poppo-boss-morteo -->
@@ -368,17 +368,17 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-boss-toad -->
 
 <!-- illustration:bof1-boss-grimfowl -->
-![The GrimFowl attacks when the party touches its egg in the GrimFowl Forest.](https://lparchive.org/Breath-of-Fire/Update%2022/10-004.png)
+![The GrimFowl attacks when Ryu, Ox, Shin and Nina touch its egg in the GrimFowl Forest.](https://lparchive.org/Breath-of-Fire/Update%2022/10-004.png)
 
-*The GrimFowl attacks when the party touches its egg in the GrimFowl Forest.*
+*The GrimFowl attacks when Ryu, Ox, Shin and Nina touch its egg in the GrimFowl Forest.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2022/).
 <!-- /illustration:bof1-boss-grimfowl -->
 
 <!-- illustration:bof1-poppo-boss-grimfowl -->
-![コカトリス (GrimFowl) attacks when the party touches its egg in the forest near ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/29be17956f02195489d3fdc435b8fab2.png)
+![コカトリス (GrimFowl) attacks when シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) touch its egg in the forest near ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/29be17956f02195489d3fdc435b8fab2.png)
 
-*コカトリス (GrimFowl) attacks when the party touches its egg in the forest near ナバルの城 (Nabal Castle).*
+*コカトリス (GrimFowl) attacks when シャイアン (Shin), リュウ (Ryu), ニーナ (Nina) and ビルダー (Ox) touch its egg in the forest near ナバルの城 (Nabal Castle).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-poppo-boss-grimfowl -->
@@ -392,17 +392,17 @@ Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニ
 <!-- /illustration:bof1-chihaya-c-51-japanese -->
 
 <!-- illustration:bof1-boss-slimex -->
-![Three SlimeX fight the party in Nabal Castle.](https://lparchive.org/Breath-of-Fire/Update%2022/27-019.png)
+![Three SlimeX fight Ryu, Ox, Shin and Nina in Nabal Castle.](https://lparchive.org/Breath-of-Fire/Update%2022/27-019.png)
 
-*Three SlimeX fight the party in Nabal Castle.*
+*Three SlimeX fight Ryu, Ox, Shin and Nina in Nabal Castle.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2022/).
 <!-- /illustration:bof1-boss-slimex -->
 
 <!-- illustration:bof1-poppo-boss-slimex -->
-![Three スライムデビル (SlimeX) fight the party in ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/13f6d34e7dde99e6288b963b828e1ab6.png)
+![Three スライムデビル (SlimeX) fight ビルダー (Ox), リュウ (Ryu), ニーナ (Nina) and シャイアン (Shin) in ナバルの城 (Nabal Castle).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/13f6d34e7dde99e6288b963b828e1ab6.png)
 
-*Three スライムデビル (SlimeX) fight the party in ナバルの城 (Nabal Castle).*
+*Three スライムデビル (SlimeX) fight ビルダー (Ox), リュウ (Ryu), ニーナ (Nina) and シャイアン (Shin) in ナバルの城 (Nabal Castle).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃17). [Source](https://studiopoppo.jp/poppoblog/game-play/54320/).
 <!-- /illustration:bof1-poppo-boss-slimex -->
@@ -455,9 +455,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-pincher -->
 
 <!-- illustration:bof1-poppo-boss-pincher -->
-![デスクラブ (Pincher) fights the party on the sea floor near マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/d9b2db6b5a689748db2c08c116521b6e.png)
+![デスクラブ (Pincher) fights リュウ (Ryu), ディース (Bleu), マニーロ (Gobi) and ビルダー (Ox) on the sea floor near マッカ (Prima).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/06/d9b2db6b5a689748db2c08c116521b6e.png)
 
-*デスクラブ (Pincher) fights the party on the sea floor near マッカ (Prima).*
+*デスクラブ (Pincher) fights リュウ (Ryu), ディース (Bleu), マニーロ (Gobi) and ビルダー (Ox) on the sea floor near マッカ (Prima).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃19). [Source](https://studiopoppo.jp/poppoblog/game-play/54382/).
 <!-- /illustration:bof1-poppo-boss-pincher -->
@@ -479,65 +479,65 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-boss-bain -->
 
 <!-- illustration:bof1-boss-kroach -->
-![Three K.Roaches fight the party over the food that they stole in the lab near Gust.](https://lparchive.org/Breath-of-Fire/Update%2028/19-011.png)
+![Three K.Roaches fight Ryu, Shin, Nina and Bleu over the food that they stole in the lab near Gust.](https://lparchive.org/Breath-of-Fire/Update%2028/19-011.png)
 
-*Three K.Roaches fight the party over the food that they stole in the lab near Gust.*
+*Three K.Roaches fight Ryu, Shin, Nina and Bleu over the food that they stole in the lab near Gust.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-boss-kroach -->
 
 <!-- illustration:bof1-poppo-boss-kroach -->
-![Three ゴキブリ (K.Roach) fight the party over the food that they stole from the mice.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/efe1064ca3de0a5b0c43d8f800d3997f.png)
+![Three ゴキブリ (K.Roach) fight シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) over the food that they stole from the mice.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/efe1064ca3de0a5b0c43d8f800d3997f.png)
 
-*Three ゴキブリ (K.Roach) fight the party over the food that they stole from the mice.*
+*Three ゴキブリ (K.Roach) fight シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) over the food that they stole from the mice.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-poppo-boss-kroach -->
 
 <!-- illustration:bof1-boss-rugax -->
-![RugaX is set on the party by Cort in the lab near Gust.](https://lparchive.org/Breath-of-Fire/Update%2028/37-028.png)
+![RugaX is set on Ryu, Shin, Nina and Bleu by Cort in the lab near Gust.](https://lparchive.org/Breath-of-Fire/Update%2028/37-028.png)
 
-*RugaX is set on the party by Cort in the lab near Gust.*
+*RugaX is set on Ryu, Shin, Nina and Bleu by Cort in the lab near Gust.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2028/).
 <!-- /illustration:bof1-boss-rugax -->
 
 <!-- illustration:bof1-poppo-boss-rugax -->
-![かいぞうニコル (RugaX) is set on the party by キュラ (Cort).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/2b60c4bd3fe21518ffb8dadb005cc064.png)
+![かいぞうニコル (RugaX) is set on シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) by キュラ (Cort).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/2b60c4bd3fe21518ffb8dadb005cc064.png)
 
-*かいぞうニコル (RugaX) is set on the party by キュラ (Cort).*
+*かいぞうニコル (RugaX) is set on シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) by キュラ (Cort).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃21). [Source](https://studiopoppo.jp/poppoblog/game-play/54451/).
 <!-- /illustration:bof1-poppo-boss-rugax -->
 
 <!-- illustration:bof1-boss-gfly -->
-![The small G.Fly fights the party in a cave near Gust.](https://lparchive.org/Breath-of-Fire/Update%2029/18-011.png)
+![The small G.Fly fights Ryu, Shin, Ox and Nina in a cave near Gust.](https://lparchive.org/Breath-of-Fire/Update%2029/18-011.png)
 
-*The small G.Fly fights the party in a cave near Gust.*
+*The small G.Fly fights Ryu, Shin, Ox and Nina in a cave near Gust.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2029/).
 <!-- /illustration:bof1-boss-gfly -->
 
 <!-- illustration:bof1-poppo-boss-gfly -->
-![きんばえ (G.Fly) fights the party in a cave near 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9e379fce3fa1938a77338880ea5fa00a.png)
+![きんばえ (G.Fly) fights シャイアン (Shin), ビルダー (Ox), ニーナ (Nina) and リュウ (Ryu) in a cave near 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/9e379fce3fa1938a77338880ea5fa00a.png)
 
-*きんばえ (G.Fly) fights the party in a cave near 風の村 (Gust).*
+*きんばえ (G.Fly) fights シャイアン (Shin), ビルダー (Ox), ニーナ (Nina) and リュウ (Ryu) in a cave near 風の村 (Gust).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-poppo-boss-gfly -->
 
 <!-- illustration:bof1-boss-flowerx -->
-![FlowerX, the flower of Cort, fights the party near Gust.](https://lparchive.org/Breath-of-Fire/Update%2029/39-027.png)
+![FlowerX, the flower of Cort, fights Ryu, Shin, Ox and Nina near Gust.](https://lparchive.org/Breath-of-Fire/Update%2029/39-027.png)
 
-*FlowerX, the flower of Cort, fights the party near Gust.*
+*FlowerX, the flower of Cort, fights Ryu, Shin, Ox and Nina near Gust.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2029/).
 <!-- /illustration:bof1-boss-flowerx -->
 
 <!-- illustration:bof1-poppo-boss-flowerx -->
-![コダイバナ (FlowerX), the flower of キュラ (Cort), fights the party near 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/8423aeac6a3f4f7161dbab09d321948b.png)
+![コダイバナ (FlowerX), the flower of キュラ (Cort), fights シャイアン (Shin), ビルダー (Ox), ニーナ (Nina) and リュウ (Ryu) near 風の村 (Gust).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/8423aeac6a3f4f7161dbab09d321948b.png)
 
-*コダイバナ (FlowerX), the flower of キュラ (Cort), fights the party near 風の村 (Gust).*
+*コダイバナ (FlowerX), the flower of キュラ (Cort), fights シャイアン (Shin), ビルダー (Ox), ニーナ (Nina) and リュウ (Ryu) near 風の村 (Gust).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/).
 <!-- /illustration:bof1-poppo-boss-flowerx -->
@@ -584,9 +584,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-mothro -->
 
 <!-- illustration:bof1-poppo-boss-mothro -->
-![ドリーマー (Mothro) fights the party at the top of the tower in the dream of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/67bcc1fb843ea75e45235249e5f10f80.png)
+![ドリーマー (Mothro) fights シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) at the top of the tower in the dream of モグ (Mogu).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/67bcc1fb843ea75e45235249e5f10f80.png)
 
-*ドリーマー (Mothro) fights the party at the top of the tower in the dream of モグ (Mogu).*
+*ドリーマー (Mothro) fights シャイアン (Shin), ニーナ (Nina), ビルダー (Ox) and リュウ (Ryu) at the top of the tower in the dream of モグ (Mogu).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-poppo-boss-mothro -->
@@ -640,9 +640,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-cerl -->
 
 <!-- illustration:bof1-poppo-boss-cerl -->
-![カーラ (Cerl) has changed her shape to fight the party in 時空の塔 (Tock).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/f0e6a700a129ace3344a14cae0594565.png)
+![カーラ (Cerl) has changed her shape to fight ぷかぎゅる (Puka), ディース (Bleu), ニーナ (Nina) and リュウ (Ryu) in 時空の塔 (Tock).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/08/f0e6a700a129ace3344a14cae0594565.png)
 
-*カーラ (Cerl) has changed her shape to fight the party in 時空の塔 (Tock).*
+*カーラ (Cerl) has changed her shape to fight ぷかぎゅる (Puka), ディース (Bleu), ニーナ (Nina) and リュウ (Ryu) in 時空の塔 (Tock).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃28). [Source](https://studiopoppo.jp/poppoblog/game-play/55083/).
 <!-- /illustration:bof1-poppo-boss-cerl -->
@@ -664,9 +664,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-boss-avian -->
 
 <!-- illustration:bof1-boss-zog -->
-![Zog, the emperor of the Dark Dragons, fights the party in Scande.](https://lparchive.org/Breath-of-Fire/Update%2041/35-030.png)
+![Zog, the emperor of the Dark Dragons, fights Ryu, Nina, Bleu and Puka in Scande.](https://lparchive.org/Breath-of-Fire/Update%2041/35-030.png)
 
-*Zog, the emperor of the Dark Dragons, fights the party in Scande.*
+*Zog, the emperor of the Dark Dragons, fights Ryu, Nina, Bleu and Puka in Scande.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2041/).
 <!-- /illustration:bof1-boss-zog -->
@@ -708,9 +708,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-boss-sara -->
 
 <!-- illustration:bof1-chihaya-e-41-japanese -->
-![The party has 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e0/6c/j/o1080071815711955997.jpg)
+![リュウ (Ryu), ビルダー (Ox), ダンク (Karn) and ギリアム (Bo) have 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.](https://stat.ameba.jp/user_images/20251108/16/chihayafuru0402/e0/6c/j/o1080071815711955997.jpg)
 
-*The party has 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.*
+*リュウ (Ryu), ビルダー (Ox), ダンク (Karn) and ギリアム (Bo) have 1 HP each in the fight against シスタードラゴン (Sara). The list calls ドラゴン・ソウル (D.Hrt) a legendary weapon.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/15…クリア『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949985136.html).
 <!-- /illustration:bof1-chihaya-e-41-japanese -->
@@ -740,9 +740,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-jade -->
 
 <!-- illustration:bof1-poppo-boss-jade -->
-![ジュダス (Jade) has changed his shape to fight the party in 浮遊要塞 (Obelisk).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/cf5012abef32fdb968388bb79e614aee.png)
+![ジュダス (Jade) has changed his shape to fight リュウ (Ryu), ダンク (Karn), ビルダー (Ox) and ギリアム (Bo) in 浮遊要塞 (Obelisk).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/cf5012abef32fdb968388bb79e614aee.png)
 
-*ジュダス (Jade) has changed his shape to fight the party in 浮遊要塞 (Obelisk).*
+*ジュダス (Jade) has changed his shape to fight リュウ (Ryu), ダンク (Karn), ビルダー (Ox) and ギリアム (Bo) in 浮遊要塞 (Obelisk).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-poppo-boss-jade -->
@@ -764,9 +764,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-boss-tyr -->
 
 <!-- illustration:bof1-poppo-boss-tyr -->
-![The goddess ミリア (Tyr) floats in a ring of light before the party.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/e7d6217299e2c98d2be76b1618075d14.png)
+![The goddess ミリア (Tyr) floats in a ring of light before リュウ (Ryu), ダンク (Karn), ビルダー (Ox) and ギリアム (Bo).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/e7d6217299e2c98d2be76b1618075d14.png)
 
-*The goddess ミリア (Tyr) floats in a ring of light before the party.*
+*The goddess ミリア (Tyr) floats in a ring of light before リュウ (Ryu), ダンク (Karn), ビルダー (Ox) and ギリアム (Bo).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃35). [Source](https://studiopoppo.jp/poppoblog/game-play/55658/).
 <!-- /illustration:bof1-poppo-boss-tyr -->

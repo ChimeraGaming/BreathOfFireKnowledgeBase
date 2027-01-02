@@ -267,9 +267,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-find-09-082 -->
 
 <!-- illustration:bof1-find-11-023 -->
-![The party stands in the water on the way to the shrine upstream. A chest lies on the left bank.](https://lparchive.org/Breath-of-Fire/Update%2011/19-015.png)
+![Bo, Nina and Ryu stand in the water on the way to the shrine upstream. A chest lies on the left bank.](https://lparchive.org/Breath-of-Fire/Update%2011/19-015.png)
 
-*The party stands in the water on the way to the shrine upstream. A chest lies on the left bank.*
+*Bo, Nina and Ryu stand in the water on the way to the shrine upstream. A chest lies on the left bank.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2011/).
 <!-- /illustration:bof1-find-11-023 -->
@@ -333,9 +333,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-find-53618-18 -->
 
 <!-- illustration:bof1-find-16-096 -->
-![The party stands between eight chests in the vault of Auria. Most of them hold a Herb.](https://lparchive.org/Breath-of-Fire/Update%2016/45-038.png)
+![Ryu, Nina, Bo and Karn stand between eight chests in the vault of Auria. Most of them hold a Herb.](https://lparchive.org/Breath-of-Fire/Update%2016/45-038.png)
 
-*The party stands between eight chests in the vault of Auria. Most of them hold a Herb.*
+*Ryu, Nina, Bo and Karn stand between eight chests in the vault of Auria. Most of them hold a Herb.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2016/).
 <!-- /illustration:bof1-find-16-096 -->
@@ -414,9 +414,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 The chests on the ship can only be reached during the event at the cape.
 
 <!-- illustration:bof1-journey-ldtower-in-11387-japanese -->
-![The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c759a19d725e5d95a89b35768497a4a6.png)
+![ダンク (Karn), リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) come to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/c759a19d725e5d95a89b35768497a4a6.png)
 
-*The party comes to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).*
+*ダンク (Karn), リュウ (Ryu), ニーナ (Nina) and ギリアム (Bo) come to 光と闇の塔 (Tower of Darkness) north of 闇の町 (Bleak).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/).
 <!-- /illustration:bof1-journey-ldtower-in-11387-japanese -->
