@@ -372,4 +372,7 @@ English fan translation, shown in a playthrough; not the official English text. 
 
 The game is saved by talking to the priest of a church (教会) or at a 竜神のほこら (dragon god shrine). With four or more characters in the party, the shrine can also swap members.
 
+
+The way through the whole game in order is in the [walkthrough](walkthrough.md).
+
 [Side trips](side-trips.md) | [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Bosses](bosses.md) | [Master index](../master-index.md)

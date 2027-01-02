@@ -73,6 +73,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Changes to the game | [Translations and patches](modding/index.md) and [existing tools](tools/index.md) |
 | Evidence and unfinished questions | [Research register](research/index.md) |
 | Menus, battle, fishing, hunting and Dragon's Tear colors | [Playing the game](playing/index.md) |
+| The way through the game in order | [Walkthrough](playing/walkthrough.md) |
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
 | Side trips: who can move into TownShip, cooking, treasure from the sea and hidden shops | [Side trips](playing/side-trips.md) |
 | Tips and secrets: tricks in battle, formations, shortcuts and everyone who can live in TownShip | [Tips and secrets](playing/tips-and-secrets.md) |
