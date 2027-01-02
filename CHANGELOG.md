@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.264 - 2027-01-02
+
+- Added a plan for going through Breath of Fire I without ordinary battles to the walkthrough.
+
 ## 0.3.263 - 2027-01-02
 
 - Added a page to Breath of Fire I with the words that the Japanese battle screen shows for each spell, what Mogu digs up at each place, fruit from trees and the towns that Warp cannot reach. Added rules for fusing on the Super Famicom and for armor against magic.

@@ -6692,6 +6692,7 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: わだヤシの実 | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃30). [Source](https://studiopoppo.jp/poppoblog/game-play/55451/) |
 | Breath of Fire I: C.Nut | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2039/) |
 | Breath of Fire I: ヒュール | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃22). [Source](https://studiopoppo.jp/poppoblog/game-play/54871/) |
+| Breath of Fire I: The item shop in ドラグニール (Drogen) | Japanese version on Nintendo Switch | Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html) |
 <!-- illustrations:end -->
 
 ## Record details

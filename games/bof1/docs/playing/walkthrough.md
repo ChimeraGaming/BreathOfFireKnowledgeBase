@@ -2,7 +2,7 @@
 
 The way through the game in order, with what to bring and what is easy to miss. It follows the eight charts of the Japanese site RRPG for the Super Famicom version, retold in short. The details are on other pages: [where to go on the world map](tips-and-secrets.md#12329), [bosses](../combat/bosses.md), [treasure](../items/treasure.md) and [fusions](../combat/fusions.md). It gives away the story.
 
-One rule helps in the whole game: most bosses get up again when their bar is empty. Keep something to heal with for that second part.
+One rule helps in the whole game: most bosses get up again when their bar is empty. Keep something to heal with for that second part. Who wants to fight as little as possible finds a plan [at the end of this page](#12349).
 
 ## [12341] From ドラグニール (Drogen) to ウインディア (Winlan)
 
@@ -637,5 +637,37 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 9. For the good ending, undo the fusion of ダンク (Karn) first. Use さいごのちから (Agni) at once, and again when ミリア (Tyr) shows her true form. Without it the game ends badly.
 
 ([RRPG, 攻略チャート 8](https://rrpg.jp/breath_of_fire/chart_8.html))
+## [12349] Going through without ordinary battles
+
+The Japanese guide 表裏一体 plays the whole story this way: the まもりけむり (Mrbl3) keeps ordinary enemies away, and the party reaches each boss with full HP and AP. Battles are then only for money and levels.
+
+<!-- illustration:bof1-diary-m21840041-3-in-12349 -->
+![The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.](https://livedoor.blogimg.jp/muuniel/imgs/0/4/047246ab.jpg)
+
+*The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.*
+
+Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや). [Source](https://muuniel.livedoor.blog/archives/21840041.html).
+<!-- /illustration:bof1-diary-m21840041-3-in-12349 -->
+
+On the Super Famicom only three places sell it: ドラグニール (Drogen), ウインディア (Winlan) and マッカ (Prima). On the Game Boy Advance nearly every town does, so you need to carry far fewer there.
+
+| Before | Carry |
+| --- | --- |
+| Leaving ドラグニール (Drogen) for the first time | 24, with 9 やくそう (Herb) |
+| ナナイ王国 (Nanai) | 18, with 18 やくそう (Herb) |
+| ニーナ (Nina) leaves ウインディア (Winlan) with her two soldiers | 27 |
+| Leaving ウインディア (Winlan) for タタール村 (Tantar) | 36, because the next villages do not sell it |
+| Each dungeon around タタール村 (Tantar) and ロメロ村 (Romero) | At least 18, or go back for more |
+| The round for treasure once ダンク (Karn) has joined | 36, or about 18 if ニーナ (Nina) has ヒュール (Warp) |
+| The sea with マニーロ (Gobi) alone | At least 1, and about 5 from マッカ (Prima) to ガンツ (Gant) |
+| Each dungeon around マッカ (Prima) | About 18 |
+| The dream of モグ (Mogu), and the nightmare of ジグムト (Mote) | About 27 each. The shops in the dreams do not sell it on the Super Famicom |
+| 時空の塔 (Tock) | About 18. Take 5 along even if you do fight, because リュウ (Ryu) ends up alone on the map |
+
+- **The first levels:** Fight beside the healing spring of カンタベル (Camlon) until リュウ (Ryu) is at level 4, then go on to ブリーブ (Frog). The level for every later boss is on [What each boss does](../combat/boss-attacks.md).
+- **When levels are needed:** Let the leader wear a タイトミニ (Gown) or a ゴージャスメイル (SageML), which bring more battles. Fight where the enemies are strongest and an inn is near, and win fast, since quick wins give more experience.
+- **No まもりけむり (Mrbl3) left at sea:** Run from every fight, or lose one on purpose. マニーロ (Gobi) then wakes up in マッカ (Prima), with less money.
+
+Sources: [hints](https://omoteura.com/breath-of-fire/point-story.html), [levels](https://omoteura.com/breath-of-fire/point-level.html) and the charts of the story, such as the [first](https://omoteura.com/breath-of-fire/chart-story01.html) and the [fifth](https://omoteura.com/breath-of-fire/chart-story05.html), at 表裏一体.
 
 [Playing the game](index.md) | [The eight heroes](heroes.md) | [Tips and secrets](tips-and-secrets.md) | [Bosses](../combat/bosses.md) | [Treasure](../items/treasure.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)

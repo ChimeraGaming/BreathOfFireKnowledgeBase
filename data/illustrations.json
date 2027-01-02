@@ -192700,5 +192700,33 @@
       "ニーナ"
     ],
     "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-diary-m21840041-3-in-12349",
+    "file": "games/bof1/docs/playing/walkthrough.md",
+    "section": "12349",
+    "title": "The item shop in ドラグニール (Drogen)",
+    "imageUrl": "https://livedoor.blogimg.jp/muuniel/imgs/0/4/047246ab.jpg",
+    "sourcePage": "https://muuniel.livedoor.blog/archives/21840041.html",
+    "width": 1280,
+    "height": 720,
+    "alt": "The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.",
+    "caption": "The item shop in the burned village of ドラグニール (Drogen) sells まもりけむり, やくそう, どくけし, ベムのなみだ, りんご, きつけやく and リフルエキス.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); motley notes (ブレスオブファイア 竜の戦士 プレイ日記 #3 〜初の戦闘でてんやわんや).",
+    "topics": [
+      "shops",
+      "items"
+    ],
+    "subjects": [
+      "リュウ",
+      "まもりけむり"
+    ],
+    "language": "japanese"
   }
 ]
