@@ -174971,5 +174971,135 @@
       "リュウ (Ryu)"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-guide-cover-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/versions/books-and-music.md",
+    "section": "10352",
+    "title": "Breath of Fire: Authorized Game Secrets",
+    "kind": "official-artwork",
+    "imageUrl": "https://covers.openlibrary.org/b/id/786996-L.jpg",
+    "sourcePage": "https://openlibrary.org/works/OL2582539W",
+    "width": 370,
+    "height": 475,
+    "alt": "The cover of Breath of Fire: Authorized Game Secrets, the American guide book. Ryu reaches out with his hand between two walls of rock, with his companions behind him.",
+    "caption": "The cover of Breath of Fire: Authorized Game Secrets, the American guide book. Ryu reaches out with his hand between two walls of rock, with his companions behind him.",
+    "version": "Front cover of the American guide book",
+    "credit": "Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Guide book"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof2-guide-cover-english",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/books-and-music.md",
+    "section": "20341",
+    "title": "Breath of Fire II: Authorized Game Secrets",
+    "kind": "official-artwork",
+    "imageUrl": "https://covers.openlibrary.org/b/id/3822371-L.jpg",
+    "sourcePage": "https://openlibrary.org/works/OL2999563W",
+    "width": 128,
+    "height": 170,
+    "alt": "The cover of Breath of Fire II: Authorized Game Secrets, the American guide book. Ryu swings his sword with a shout, and Bow stands in front at the right.",
+    "caption": "The cover of Breath of Fire II: Authorized Game Secrets, the American guide book. Ryu swings his sword with a shout, and Bow stands in front at the right.",
+    "version": "Front cover of the American guide book",
+    "credit": "Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Guide book"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof3-guide-cover-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/books-and-music.md",
+    "section": "30344",
+    "title": "Breath of Fire III: Prima's Official Strategy Guide",
+    "kind": "official-artwork",
+    "imageUrl": "https://covers.openlibrary.org/b/id/508946-L.jpg",
+    "sourcePage": "https://openlibrary.org/works/OL2764738W",
+    "width": 346,
+    "height": 475,
+    "alt": "The cover of Breath of Fire III: Prima's Official Strategy Guide. A sword with its point down stands before a fire.",
+    "caption": "The cover of Breath of Fire III: Prima's Official Strategy Guide. A sword with its point down stands before a fire.",
+    "version": "Front cover of the American guide book",
+    "credit": "Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Guide book"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof4-guide-cover-english",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/books-and-music.md",
+    "section": "40353",
+    "title": "Breath of Fire IV: Prima's Official Strategy Guide",
+    "kind": "official-artwork",
+    "imageUrl": "https://covers.openlibrary.org/b/id/510251-L.jpg",
+    "sourcePage": "https://openlibrary.org/works/OL20981385W",
+    "width": 372,
+    "height": 475,
+    "alt": "The cover of Breath of Fire IV: Prima's Official Strategy Guide. Fou-Lu stands in front, and behind him is the face of Ryu with his sword.",
+    "caption": "The cover of Breath of Fire IV: Prima's Official Strategy Guide. Fou-Lu stands in front, and behind him is the face of Ryu with his sword.",
+    "version": "Front cover of the American guide book",
+    "credit": "Capcom (characters); Prima Games (book and cover); Open Library (cover image host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Guide book"
+    ],
+    "language": "english"
+  },
+  {
+    "id": "bof5-guide-cover-english",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/books-and-music.md",
+    "section": "50341",
+    "title": "Breath of Fire: Dragon Quarter Official Strategy Guide",
+    "kind": "official-artwork",
+    "imageUrl": "https://covers.openlibrary.org/b/id/481527-L.jpg",
+    "sourcePage": "https://openlibrary.org/works/OL14929673W",
+    "width": 391,
+    "height": 500,
+    "alt": "The cover of the American guide book to Dragon Quarter by BradyGames. Lin with her gun, Ryu with his sword and Nina stand inside rings of light.",
+    "caption": "The cover of the American guide book to Dragon Quarter by BradyGames. Lin with her gun, Ryu with his sword and Nina stand inside rings of light.",
+    "version": "Front cover of the American guide book",
+    "credit": "Capcom (characters); BradyGames (book and cover); Open Library (cover image host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Guide book"
+    ],
+    "language": "english"
   }
 ]

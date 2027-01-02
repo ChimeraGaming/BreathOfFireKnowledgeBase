@@ -1,10 +1,10 @@
 # [30340] The Novel, the Drama CD, Books and Music
 
-Breath of Fire III was also told as a novel and as a radio play on CD.
+Breath of Fire III was also told as a novel and as a radio play on CD, and it has a book of comics, a book of drawings and a memorial book.
 
 ## [30341] The novel
 
-**ブレスオブファイアIII 幼年期編** is by 飯野文彦 (Fumihiko Iino) and was published by ゼスト.
+**ブレスオブファイアIII 幼年期編** is by 飯野文彦 (Fumihiko Iino) and was published by ゼスト on [December 18, 1997](https://shopping.bookoff.co.jp/used/0012433228).
 
 - It tells the story from the day リュウ (Ryu) meets レイ (Rei) to the fight with スタリオン (Stallion).
 - It also has a story about レイ (Rei) and ティーポ (Teepo) before they find リュウ (Ryu).
@@ -22,7 +22,7 @@ In I and II your party can hunt animals. In III it cannot. In the interview in t
 
 ## [30343] The drama CD
 
-The drama CD comes from ファーストスマイルエンタテインメント. ニーナ (Nina) looks back on the story from childhood to the beginning of the adult years. Some voices are not those of the game:
+[ブレス オブ ファイア Ⅲ ドラマ・アルバム](https://shopping.bookoff.co.jp/used/0001108397) is a radio play on one CD. ファーストスマイルエンタテインメント published it on October 17, 1997, five weeks after the game, as FSCA-10019. ニーナ (Nina) looks back on the story from childhood to the beginning of the adult years. Some voices are not those of the game:
 
 | Character | Game | Drama CD |
 | --- | --- | --- |
@@ -31,16 +31,34 @@ The drama CD comes from ファーストスマイルエンタテインメント. 
 | ペコロス (Peco) | かみむら愛 | 松浦有希子 |
 | ガーランド (Garr) | 藤本幸弘 | 大塚明夫 |
 
-Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2III), [RENOTE, page 19](https://renote.net/articles/322948/page/19). We have not found the date yet.
+Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2III), [RENOTE, page 19](https://renote.net/articles/322948/page/19).
 
-## [30344] Guide books
+## [30344] Guide books, drawings and comics
 
-| Title | Published by | Date |
-| --- | --- | --- |
-| ブレス オブ ファイアIII 公式ガイドブック | in the list of KADOKAWA | [October 25, 1997](https://www.kadokawa.co.jp/product/200700004288/) |
-| ブレスオブファイア3公式ガイドブック, by ファミコン通信編集部 | カプコン | July 2000, [openBD](https://api.openbd.jp/v1/get?isbn=9784757701199) |
-| Breath of Fire III, by Chip Daniels | Prima Publishing | 1998, [Open Library](https://openlibrary.org/works/OL2764738W) |
-| Breath of Fire III with Trading Cards | Prima Games | June 10, 1998, 184 pages, [Open Library](https://openlibrary.org/works/OL8495146W) |
+<!-- illustration:bof3-guide-cover-english -->
+![The cover of Breath of Fire III: Prima's Official Strategy Guide. A sword with its point down stands before a fire.](https://covers.openlibrary.org/b/id/508946-L.jpg)
+
+*The cover of Breath of Fire III: Prima's Official Strategy Guide. A sword with its point down stands before a fire.*
+
+Front cover of the American guide book. Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL2764738W).
+<!-- /illustration:bof3-guide-cover-english -->
+
+| Title | By | Published by | Date |
+| --- | --- | --- | --- |
+| [ブレス オブ ファイア3 公式設定資料集](https://shopping.bookoff.co.jp/used/0012426930) | murmur's GROUP | カプコン, アスペクト | September 18, 1997 |
+| [ブレス オブ ファイアIII 公式ガイドブック](https://www.kadokawa.co.jp/product/200700004288/) | not stated | カプコン, アスペクト | October 25, 1997 at KADOKAWA, [December 31, 1997](https://shopping.bookoff.co.jp/used/0015368235) at ブックオフ |
+| [ブレスオブファイアⅢカーニバル](https://shopping.bookoff.co.jp/used/0015653975) | 光栄出版部 | 光栄 | December 12, 1997 |
+| [ブレスオブファイア3 メモリアルブック 失われた竜を求めて](https://shopping.bookoff.co.jp/used/0012430685) | 光栄出版部 | 光栄 | December 15, 1997 |
+| [ブレスオブファイア3 ゲームの歩き方BOOKS](https://shopping.bookoff.co.jp/used/0015934572) | not stated | 徳間書店 | December 20, 1997 |
+| [ブレス・オブ・ファイア3 公式ガイドブック](https://shopping.bookoff.co.jp/used/0015317584) | ファミコン通信編集部 | カプコン, エンターブレイン | July 1, 2000 |
+| [ブレス オブ ファイア3 オフィシャルコンプリートガイド](https://shopping.bookoff.co.jp/used/0015417083) | カプコン | カプコン | September 22, 2005 |
+| [Breath of Fire III: Prima's Official Strategy Guide](https://openlibrary.org/works/OL2764738W) | Chip Daniels, P.D. Joyce | Prima Publishing | 1998 |
+| [Breath of Fire III with Trading Cards](https://openlibrary.org/works/OL8495146W) | Prima Games | Prima Games | June 10, 1998, 184 pages |
+
+- 公式設定資料集 is the book of official drawings and notes. It came out one week after the game.
+- カーニバル is a comic.
+- The guide of 2005 came out four weeks after the PSP version.
+- The dates of the Japanese books are those of ブックオフ (Bookoff), a chain of second-hand shops. Each title links to its page there.
 
 The art book ブレス オブ ファイア オフィシャルコンプリートワークス covers the whole series. Capcom published it in September 2005, and again in a smaller size in July 2010. [openBD](https://api.openbd.jp/v1/get?isbn=9784862330017), [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2II_%E4%BD%BF%E5%91%BD%E3%81%AE%E5%AD%90).
 

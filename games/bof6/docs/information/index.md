@@ -368,6 +368,15 @@ Japanese promotional image published July 15, 2016. Capcom (game imagery and ann
 | ブレス オブ ファイア 6 受け継がれし力 | Web comic | Leads into the game. The インシディア帝国 army closes in on ドラグニール村, a small village beside 未明の森. |
 | ブレス オブ ファイア 6 The Empire SIDE | Web novel | Runs at the same time as the game. ロイ, a new second lieutenant of インシディア帝国, must bring a mysterious girl named アウラ to the front line with バロウズ, フレイア and チャドラ. |
 
+The game also has a printed comic and a music CD:
+
+| Title | By | Published by | Date |
+| --- | --- | --- | --- |
+| [ブレスオブファイア6 ボタニカル・クロニクル](https://shopping.bookoff.co.jp/used/0018633859) | 無糖党 | KADOKAWA | March 26, 2016 |
+| [ブレス オブ ファイア 6 オリジナル・サウンドトラック -脈動-](https://shopping.bookoff.co.jp/used/0017414600) |  | カプコン, CPCA-10391 | February 24, 2016, the day of the PC start |
+
+ボタニカル・クロニクル ran in the magazine 電撃マオウ. The web novel The Empire SIDE, by 安曽了 with pictures by クロノ, became an electronic book on September 1, 2016. [Japanese Wikipedia on the series](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2).
+
 ## [60105] ゼロの使い魔 event
 
 An event with the light novel series ゼロの使い魔 ran from March 29 to April 12, 2016. ルイズ and タバサ could be summoned as ★5 フェロー with their own voices. シュシュ appeared in ドラグニール村 for the event and collects costumes. The event also had [weapons, accessories and costumes](../combat/equipment-and-rewards.md#61225). [Announcement](https://www.4gamer.net/games/227/G022777/20160329037/).

@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.233 - 2027-01-02
+
+- Books and music of Breath of Fire I to VI: about 20 more guide books, comics and art books, the days they came out, and the covers of the five American guide books.
+- Breath of Fire III: the day and the number of the drama CD.
+
 ## 0.3.232 - 2027-01-02
 
 - New pages on the books and the music of Breath of Fire I to V: comics, novels, the drama CD, guide books and CDs.

@@ -1,14 +1,14 @@
 # [10350] Books, Comics and Music
 
-The first game has two comics, a third one that carries on from them, and a song for its television advertisement.
+The first game has two comics, a third one that carries on from them, four guide books and a song for its television advertisement.
 
 ## [10351] Comics
 
 | Title | By | Published | What it is |
 | --- | --- | --- | --- |
-| ブレス オブ ファイア -竜の戦士- | 八雲ひろし | 徳間書店, two books | The story of the game as a comic. It ran in the magazine ファミリーコンピュータMagazine |
-| ブレス オブ ファイア -翼の王女- | 沢村烈 (story), ハヤトコウジ (drawings) | 集英社, two books, the second in December 1994 | A story after the game, with ニーナ (Nina) as the heroine. It ran in 月刊少年ジャンプ |
-| ブレス オブ ファイア PART II -小さな冒険者- | ハヤトコウジ | 集英社, one book, July 1995 | A side story to 翼の王女 |
+| ブレス オブ ファイア -竜の戦士- | 八雲ひろし | 徳間書店, two books: [November 1, 1993](https://shopping.bookoff.co.jp/used/0015016582) and [May 1, 1994](https://shopping.bookoff.co.jp/used/0015016555) | The story of the game as a comic. It ran in the magazine ファミリーコンピュータMagazine |
+| ブレス オブ ファイア -翼の王女- | 沢村烈 (story), ハヤトコウジ (drawings) | 集英社, two books: [新たな危機の章](https://shopping.bookoff.co.jp/used/0011414859) (a new danger), September 2, 1994, and [決戦の章](https://shopping.bookoff.co.jp/used/0011414860) (the decisive battle), December 2, 1994 | A story after the game, with ニーナ (Nina) as the heroine. It ran in 月刊少年ジャンプ |
+| ブレス オブ ファイア PART II -小さな冒険者- | ハヤトコウジ | 集英社, one book, [July 4, 1995](https://shopping.bookoff.co.jp/used/0015118764) | A side story to 翼の王女 |
 
 - 沢村烈 is another name of 三条陸 (Riku Sanjo), who wrote ドラゴンクエスト ダイの大冒険 (Dragon Quest: The Adventure of Dai) at the same time.
 - The comic had to show people from the game but was not allowed to give its story away. So Sanjo made Nina the heroine and set the story after the game.
@@ -18,8 +18,24 @@ Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E
 
 ## [10352] Guide books
 
-- **Breath of Fire**, by Rusel DeMaria. Prima Publishing, 1994, 160 pages. [Open Library](https://openlibrary.org/works/OL2582539W).
-- **ブレス オブ ファイア 竜の戦士**. 集英社, August 1, 2001. [Netoff](https://www.netoff.co.jp/detail/0001005870) sells it and does not say what is inside. The date is less than a month after the Game Boy Advance version, so we conclude that it is a guide to that version.
+Japan had one guide book for the Super Famicom and two for the Game Boy Advance. America had one.
+
+<!-- illustration:bof1-guide-cover-english -->
+![The cover of Breath of Fire: Authorized Game Secrets, the American guide book. Ryu reaches out with his hand between two walls of rock, with his companions behind him.](https://covers.openlibrary.org/b/id/786996-L.jpg)
+
+*The cover of Breath of Fire: Authorized Game Secrets, the American guide book. Ryu reaches out with his hand between two walls of rock, with his companions behind him.*
+
+Front cover of the American guide book. Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL2582539W).
+<!-- /illustration:bof1-guide-cover-english -->
+
+| Title | By | Published by | Date |
+| --- | --- | --- | --- |
+| [ブレスオブファイアのすべて](https://shopping.bookoff.co.jp/used/0012262271) | HIPPON SUPER！編集部 | JICC出版局 | June 25, 1993 |
+| [ブレスオブファイア 竜の戦士 公式ガイドブック(ゲームボーイアドバンス版)](https://shopping.bookoff.co.jp/used/0012569989) | ファミ通書籍編集部 | エンターブレイン | August 11, 2001 |
+| [GBA ブレス オブ ファイア 竜の戦士](https://shopping.bookoff.co.jp/used/0020367889) | 集英社 | 集英社 | August 15, 2001 |
+| [Breath of Fire: Authorized Game Secrets](https://openlibrary.org/works/OL2582539W) | Rusel DeMaria | Prima Publishing | 1994, 160 pages |
+
+The dates of the Japanese books are those of ブックオフ (Bookoff), a chain of second-hand shops. Each title links to its page there.
 
 ## [10353] Music
 

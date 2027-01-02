@@ -4,16 +4,26 @@ Five Japanese guide books, an American one, a music CD and a song belong to Brea
 
 ## [20341] Guide books
 
-| Title | Published by | Date | For |
-| --- | --- | --- | --- |
-| ブレス オブ ファイア2 使命の子のすべて | 宝島社 | December 1994 | Super Famicom |
-| ブレス オブ ファイアII 完全攻略本 | 徳間書店 | January 1995 | Super Famicom |
-| ブレス オブ ファイアII 使命の子 必勝攻略法 | 双葉社 | January 20, 1995 | Super Famicom |
-| ブレス オブ ファイアII 使命の子 公式ガイドブック | エンターブレイン | December 2001 | Game Boy Advance |
-| ブレス オブ ファイアII 使命の子 アルティメットアームズガイド | 集英社 | December 2001 | Game Boy Advance |
-| Breath of Fire II, by Ray Greer | Prima Publishing | 1996, 199 pages | SNES |
+All the Japanese guide books are for one version only, and the year shows which.
 
-Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2II_%E4%BD%BF%E5%91%BD%E3%81%AE%E5%AD%90), and [Open Library](https://openlibrary.org/works/OL2999563W) for the American book.
+<!-- illustration:bof2-guide-cover-english -->
+![The cover of Breath of Fire II: Authorized Game Secrets, the American guide book. Ryu swings his sword with a shout, and Bow stands in front at the right.](https://covers.openlibrary.org/b/id/3822371-L.jpg)
+
+*The cover of Breath of Fire II: Authorized Game Secrets, the American guide book. Ryu swings his sword with a shout, and Bow stands in front at the right.*
+
+Front cover of the American guide book. Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL2999563W).
+<!-- /illustration:bof2-guide-cover-english -->
+
+| Title | By | Published by | Date |
+| --- | --- | --- | --- |
+| [ブレスオブファイア2 使命の子のすべて](https://shopping.bookoff.co.jp/used/0012299858) | ヘッドルーム | 宝島社 | January 20, 1995 |
+| [ブレスオブファイア2 使命の子 必勝攻略法](https://shopping.bookoff.co.jp/used/0012301213) | ファイティングスタジオ | 双葉社 | January 20, 1995 |
+| ブレス オブ ファイアII 完全攻略本 | not stated | 徳間書店 | January 1995 |
+| [ブレス・オブ・ファイア2 使命の子 公式ガイドブック](https://shopping.bookoff.co.jp/used/0012578334) | ファミ通書籍編集部 | エンターブレイン | December 24, 2001 |
+| [GBA ブレスオブファイア2 使命の子 アルティメットアームズガイド](https://shopping.bookoff.co.jp/used/0020367890) | 集英社 | 集英社 | December 26, 2001 |
+| [Breath of Fire II: Authorized Game Secrets](https://openlibrary.org/works/OL2999563W) | Ray Greer | Prima Publishing | 1996, 199 pages |
+
+The books of 1995 are for the Super Famicom and those of 2001 for the Game Boy Advance. The dates of the Japanese books are those of ブックオフ (Bookoff), a chain of second-hand shops. Each title links to its page there. [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2II_%E4%BD%BF%E5%91%BD%E3%81%AE%E5%AD%90) has the book of 徳間書店 and gives December 1994 for that of 宝島社.
 
 ## [20342] Music
 

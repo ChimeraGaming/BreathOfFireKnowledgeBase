@@ -4,14 +4,28 @@ Guide books in Japan and America, a book of drawings and a music CD belong to Dr
 
 ## [50341] Books
 
-| Title | Published by | Date | What is in it |
-| --- | --- | --- | --- |
-| ブレス オブ ファイアV ドラゴンクォーター 最速攻略本 FOR BEGINNERS | デジキューブ | not found | How the game works, and the way to about the middle of it |
-| ブレスオブファイアV ドラゴンクォーター 完全攻略ガイド, by ファイティングスタジオ | not stated | not found | Guide book |
-| ブレス オブ ファイア V ドラゴンクォーター 公式設定資料集 | エンターブレイン | April 2003, [openBD](https://api.openbd.jp/v1/get?isbn=9784757714410) | Official drawings and notes. On the cover リュウ (Ryu), ニーナ (Nina) and リン (Lin) lie on their backs in the grass |
-| Breath of Fire: Dragon Quarter | BradyGames | February 18, 2003, 160 pages, [Open Library](https://openlibrary.org/works/OL14929673W) | American guide book |
+The first guide book came out on the same day as the game.
 
-Source of the Japanese titles: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2V_%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC).
+<!-- illustration:bof5-guide-cover-english -->
+![The cover of the American guide book to Dragon Quarter by BradyGames. Lin with her gun, Ryu with his sword and Nina stand inside rings of light.](https://covers.openlibrary.org/b/id/481527-L.jpg)
+
+*The cover of the American guide book to Dragon Quarter by BradyGames. Lin with her gun, Ryu with his sword and Nina stand inside rings of light.*
+
+Front cover of the American guide book. Capcom (characters); BradyGames (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL14929673W).
+<!-- /illustration:bof5-guide-cover-english -->
+
+| Title | By | Published by | Date |
+| --- | --- | --- | --- |
+| [ブレス・オブ・ファイアV ドラゴンクォーター 最速攻略本 FOR BEGINNERS](https://shopping.bookoff.co.jp/used/0015338494) | not stated | デジキューブ | November 14, 2002 |
+| [ブレスオブファイア5 ドラゴンクォーター 完全攻略ガイド](https://shopping.bookoff.co.jp/used/0012641540) | ファイティングスタジオ | カプコン, 双葉社 | January 10, 2003 |
+| [ブレス・オブ・ファイア5 ドラゴンクォーター 公式ガイドブック](https://shopping.bookoff.co.jp/used/0012667140) | ファミ通書籍編集部 | カプコン, エンターブレイン | January 14, 2003 |
+| [ブレス・オブ・ファイア5 ドラゴンクォーター 公式設定資料集](https://shopping.bookoff.co.jp/used/0012687264) | ファミ通書籍編集部, カプコン | カプコン, エンターブレイン | March 31, 2003 |
+| [ブレスオブファイアV ドラゴンクォーター 公式設定資料集](https://shopping.bookoff.co.jp/used/0019060601) | カプコン | 復刊ドットコム | April 21, 2018 |
+| [Breath of Fire: Dragon Quarter Official Strategy Guide](https://openlibrary.org/works/OL14929673W) | Casey Loe, Michael Lummis | BradyGames | February 18, 2003, 160 pages |
+
+- FOR BEGINNERS explains how the game works and the way to about the middle of it.
+- 公式設定資料集 is the book of official drawings and notes. On its cover リュウ (Ryu), ニーナ (Nina) and リン (Lin) lie on their backs in the grass. 復刊ドットコム printed it again in 2018. [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2V_%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC).
+- The dates of the Japanese books are those of ブックオフ (Bookoff), a chain of second-hand shops. Each title links to its page there. For 公式設定資料集, [openBD](https://api.openbd.jp/v1/get?isbn=9784757714410) gives April 2003.
 
 The art book ブレス オブ ファイア オフィシャルコンプリートワークス covers the whole series. Capcom published it in September 2005, and again in a smaller size in July 2010. [openBD](https://api.openbd.jp/v1/get?isbn=9784862330017), [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2II_%E4%BD%BF%E5%91%BD%E3%81%AE%E5%AD%90).
 

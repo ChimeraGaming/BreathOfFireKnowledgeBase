@@ -6086,6 +6086,11 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire V: Dragon Quarter: The counter of the 検定屋 in 共同体 (Fairy Colony) | Japanese PlayStation 2 version | Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2) |
 | Breath of Fire V: Dragon Quarter: A huge ナゲット (Nugget) at the 畜産屋 | Japanese PlayStation 2 version | Capcom (game imagery); 中邑フエコ (ドラクォ２周目 活動記録⑥) [Source](https://note.com/n_fe/n/n2030133d68b2) |
 | Breath of Fire I: ブレス オブ ファイア オフィシャルコンプリートワークス | Front cover of the Japanese art book, 2005 | Capcom (book and cover); openBD (book data and cover image host). [Source](https://api.openbd.jp/v1/get?isbn=9784862330017) |
+| Breath of Fire I: Breath of Fire: Authorized Game Secrets | Front cover of the American guide book | Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL2582539W) |
+| Breath of Fire II: Breath of Fire II: Authorized Game Secrets | Front cover of the American guide book | Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL2999563W) |
+| Breath of Fire III: Breath of Fire III: Prima's Official Strategy Guide | Front cover of the American guide book | Capcom (characters); Prima Publishing (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL2764738W) |
+| Breath of Fire IV: Breath of Fire IV: Prima's Official Strategy Guide | Front cover of the American guide book | Capcom (characters); Prima Games (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL20981385W) |
+| Breath of Fire V: Dragon Quarter: Breath of Fire: Dragon Quarter Official Strategy Guide | Front cover of the American guide book | Capcom (characters); BradyGames (book and cover); Open Library (cover image host). [Source](https://openlibrary.org/works/OL14929673W) |
 <!-- illustrations:end -->
 
 ## Record details
