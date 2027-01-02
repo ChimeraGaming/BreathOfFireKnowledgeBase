@@ -843,7 +843,7 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-29.html).
 <!-- /illustration:bof3-boss-gaist-in-31428-english -->
 
-How often each boss uses each attack is on its own page: [What each boss does](boss-behavior.md).
+How often each boss uses each attack is on its own page: [What each boss does](boss-behavior.md). A plan for a party at a low level is on [Bosses at a low level](../walkthroughs/low-level-bosses.md).
 
 | Boss | Weak point | Advice |
 | --- | --- | --- |

@@ -193523,5 +193523,266 @@
       "スピリチュアル"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof3-botaoka-boss-emitai-in-32591-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32591",
+    "title": "エミタイ and his マッスルゴーレム",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1770534545-FT6zSnXKd1O0G5qD2Cvh8LPm.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/nca9926c3a42a",
+    "width": 1200,
+    "height": 675,
+    "alt": "エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.",
+    "caption": "エミタイ (Emitai) and his two マッスルゴーレム (Golems) fight ニーナ (Nina), モモ (Momo) and Ryu as a dragon in the Null Magic Hall in 闘都 (Genmel). The move name くうきうち is on screen.",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "エミタイ",
+      "マッスルゴーレム",
+      "ニーナ",
+      "モモ",
+      "くうきうち"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-emitai-in-32591-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-emitai-in-32591-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32591",
+    "title": "Emitai and his Golems",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrvAPJmIUR94MTWWwJN3JJ72Huc1gQLx955ezFYkQaI4gNr7sjGRRbZzYQJKwHya624q5GaElZdw-WsKdZ5dnl2-6soI3QfRGGue-Cf7I5clyOBP8avlH7EH4l5GmThqI-stKAlNexnn3U9oXdMXhsVzpCKWzZOqyIJoK4i0RILR2x4wTtd-cnaSlZ/s1440/ULES00193_00362.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-16.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Emitai stands behind his two Golems in the Null Magic Hall in Genmel, across from Nina, Momo and Ryu.",
+    "caption": "Emitai stands behind his two Golems in the Null Magic Hall in Genmel, across from Nina, Momo and Ryu.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Emitai",
+      "Golem",
+      "Null Magic Hall",
+      "Genmel",
+      "Ryu",
+      "Nina",
+      "Momo"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-emitai-in-32591-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-dolphin-in-32591-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32591",
+    "title": "かんさいイルカ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827549-tvHVspS4yDOlXC1amcbxUj7P.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).",
+    "caption": "かんさいイルカ (Dolphin) fights Ryu as a blue dragon, ニーナ (Nina) and モモ (Momo) on the shore of the 妖精の村 (faerie village).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "かんさいイルカ",
+      "ニーナ",
+      "モモ",
+      "Dragon form"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-dolphin-in-32591-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-dolphin-in-32591-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32591",
+    "title": "Dolphin",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9CDLXERlvBb9vCF_VaETygtphY0rxg8SGzbT2Xonl_eoFCqYK_yEVy2yvJNYQVpvjz7R5um-nEhz17yxqlVaS30oCnAdMCvBIC-WNbMjKL8hYWyJRhacPHWbxJSaYEetr4XOzyO8IlR_kXjm5e_6MnXxlewdzgRk70caeNNb9sHsq3H9CSXNDLI95/s1440/ULES00193_00476.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-19.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.",
+    "caption": "Dolphin comes up to the shore of the faerie village to fight Ryu, Momo and Nina.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Dolphin",
+      "Faerie village",
+      "Ryu",
+      "Nina",
+      "Momo"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-dolphin-in-32591-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-angler-in-32592-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32592",
+    "title": "アングラ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-CL1kx7AEi3r4Zt58NDUsaYpv.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "アングラ (Angler) fights Ryu, ペコロス (Peco) and ガーランド (Garr) on the 機械浜 (Steel Beach).",
+    "caption": "アングラ (Angler) fights Ryu, ペコロス (Peco) and ガーランド (Garr) on the 機械浜 (Steel Beach).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アングラ",
+      "ペコロス",
+      "ガーランド"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-angler-in-32592-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-angler-in-32592-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32592",
+    "title": "Angler",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkISW2xVJx4BfJ1kC8s6HumQbL-4L6FUBS5uN1YYTgxGaFW7uWevF7FhLoGkp5lAf2GMDMUHoEbuP2cXLdFjGXX38HSuCw4BG3yTWdr0c0ZfLQg1_RgPMu1fWuNf1GEhJjDa7sPfQTPui6OWofE5CmUi3j0vJbj3rgE1WrlZv7iIOY8TPnildwsQk-/s1440/ULES00193_00730.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-30.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Angler, a giant fish, faces Ryu, Garr and Nina on Steel Beach.",
+    "caption": "Angler, a giant fish, faces Ryu, Garr and Nina on Steel Beach.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Angler",
+      "Steel Beach",
+      "Ryu",
+      "Garr",
+      "Nina"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-angler-in-32592-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-ammonite-in-32592-japanese",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32592",
+    "title": "Two アンモナイカ",
+    "kind": "screenshot",
+    "imageUrl": "https://assets.st-note.com/img/1771827551-IeDL9U1EYcgM8T67qXs0NJZV.png?width=1200",
+    "sourcePage": "https://note.com/quirky_mimosa779/n/n3fede5319a16",
+    "width": 1200,
+    "height": 675,
+    "alt": "Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).",
+    "caption": "Two アンモナイカ (Ammonites) fight Ryu, ニーナ (Nina) and レイ (Rei) on the deck of the 黒い船 (Black Ship).",
+    "version": "Japanese PlayStation version",
+    "credit": "Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "アンモナイカ",
+      "ニーナ",
+      "レイ"
+    ],
+    "language": "japanese",
+    "scene": "bof3-botaoka-boss-ammonite-in-32592-english"
+  },
+  {
+    "id": "bof3-botaoka-boss-ammonite-in-32592-english",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/walkthroughs/low-level-bosses.md",
+    "section": "32592",
+    "title": "Two Ammonites",
+    "kind": "screenshot",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggwcCt3Gc2ooy8dhoCE1Twqi-pLraECXPTQd8wSKsuYlAsDWnaJbTXhgp8RdWzTDQm4VJccBEG_rAonsO1ftPXUPWPMqmXqXmPN96ATEymNfsKVGUkLuWOrypFIiAmvdgU6rIr-IEHmtlnYbFdIbrHVVsUWldTXRC6HLBuK6Gryy7vIuN_sjBitOJC/s1440/ULES00193_00790.jpg",
+    "sourcePage": "https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-part-32.html",
+    "width": 1440,
+    "height": 816,
+    "alt": "Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.",
+    "caption": "Two Ammonites fight Ryu, Peco and Garr on the deck of the Black Ship.",
+    "version": "Guide image labeled ULES00193; executable revision unverified",
+    "credit": "Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2026-12-31",
+    "topics": [
+      "bosses",
+      "combat",
+      "characters",
+      "locations"
+    ],
+    "subjects": [
+      "Ammonite",
+      "Black Ship",
+      "Ryu",
+      "Peco",
+      "Garr"
+    ],
+    "language": "english",
+    "scene": "bof3-botaoka-boss-ammonite-in-32592-english"
   }
 ]

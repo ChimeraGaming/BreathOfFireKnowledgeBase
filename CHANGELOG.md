@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.268 - 2027-01-02
+
+- Added a page on the bosses at a low level to Breath of Fire III, and 47 text guides for Breath of Fire III, IV and Dragon Quarter as new resources.
+
 ## 0.3.267 - 2027-01-02
 
 - Added a page with a plan for every boss at a low level to Breath of Fire IV, with what the last two bosses do in each turn.

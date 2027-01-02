@@ -2465,5 +2465,125 @@
     "evidence": [
       "https://retrogame-urawaza.xyz/breathoffire5-dragonquarter/"
     ]
+  },
+  {
+    "id": "bof5-alexandria-1",
+    "name": "Breath of Fire: Dragon Quarter: D-Ratio FAQ, final version",
+    "author": "Kouli (Ken)",
+    "originalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_1.txt",
+    "canonicalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_1.txt",
+    "category": "Player guides",
+    "versions": [
+      "English version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "How the D-Ratio is calculated from seven categories.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_1.txt",
+    "limitations": [
+      "A plain text file. Its author may have published a later version elsewhere."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_1.txt"
+    ]
+  },
+  {
+    "id": "bof5-alexandria-2",
+    "name": "Breath of Fire: Dragon Quarter: Kokon Horay Information FAQ, final version",
+    "author": "Kouli (Ken)",
+    "originalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_2.txt",
+    "canonicalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_2.txt",
+    "category": "Player guides",
+    "versions": [
+      "English version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "The secret dungeon with 50 floors, and what lies in the chests.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_2.txt",
+    "limitations": [
+      "A plain text file. Its author may have published a later version elsewhere."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_2.txt"
+    ]
+  },
+  {
+    "id": "bof5-alexandria-3",
+    "name": "Breath of Fire: Dragon Quarter: Character Skill FAQ, final version",
+    "author": "Kouli (Ken)",
+    "originalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_3.txt",
+    "canonicalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_3.txt",
+    "category": "Player guides",
+    "versions": [
+      "English version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "The skills of each character and how to get them, and the skills for shields.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_3.txt",
+    "limitations": [
+      "A plain text file. Its author may have published a later version elsewhere."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_3.txt"
+    ]
+  },
+  {
+    "id": "bof5-alexandria-4",
+    "name": "Breath of Fire: Dragon Quarter: Tips and Tricks, version 1.0",
+    "author": "Elkayhm",
+    "originalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt",
+    "canonicalUrl": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt",
+    "category": "Player guides",
+    "versions": [
+      "English version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Ways to repeat fights for AP, HP and money, the best equipment, a trick for the strongest save, and how to reach a D-Ratio of 1/4.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt",
+    "limitations": [
+      "A plain text file. Its author may have published a later version elsewhere."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt"
+    ]
   }
 ]
