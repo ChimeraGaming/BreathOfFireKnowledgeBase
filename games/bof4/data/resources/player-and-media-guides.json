@@ -4612,5 +4612,67 @@
     "evidence": [
       "http://infinifyashsoft.web.fc2.com/buresu4...index.htm"
     ]
+  },
+  {
+    "id": "bof4-game-daihouko-tips",
+    "name": "【PS裏技】ブレス オブ ファイアIV うつろわざるもの",
+    "author": "GAME大宝庫, 裏技宝典",
+    "originalUrl": "https://urawaza.in/ps/bresfaia4.htm",
+    "canonicalUrl": "https://urawaza.in/ps/bresfaia4.htm",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A long Japanese list of tips: last places to learn each skill, all masters, treasure trades, fishing spots, the mixes for armor, and where every seed comes from.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://urawaza.in/ps/bresfaia4.htm",
+    "limitations": [
+      "In Japanese.",
+      "Text only. The tips were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://urawaza.in/ps/bresfaia4.htm"
+    ]
+  },
+  {
+    "id": "bof4-uw-tips",
+    "name": "ブレス オブ ファイアⅣ うつろわざるもの裏技一覧",
+    "author": "Writer not named; uw.netlify.app (publication)",
+    "originalUrl": "https://uw.netlify.app/details/ps/2646",
+    "canonicalUrl": "https://uw.netlify.app/details/ps/2646",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "Five Japanese tips: the fishing spot of Chamba, the weapon 保険, the treasure trades and the special combos.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://uw.netlify.app/details/ps/2646",
+    "limitations": [
+      "In Japanese.",
+      "Text only. The tips were not tested."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://uw.netlify.app/details/ps/2646"
+    ]
   }
 ]

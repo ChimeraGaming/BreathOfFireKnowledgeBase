@@ -2243,5 +2243,37 @@
     "evidence": [
       "https://ameblo.jp/outi-asobi/entry-12766112336.html"
     ]
+  },
+  {
+    "id": "bof5-uw-tips",
+    "name": "ブレス オブ ファイアⅤ ドラゴンクォーター裏技一覧",
+    "author": "Writer not named; uw.netlify.app (publication)",
+    "originalUrl": "https://uw.netlify.app/details/ps2/2458",
+    "canonicalUrl": "https://uw.netlify.app/details/ps2/2458",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Japanese tips on the D-Ratio doors, the SOL scene with Lin, Kokon Horay and the nine tests with their prizes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://uw.netlify.app/details/ps2/2458",
+    "limitations": [
+      "In Japanese.",
+      "Text only. The tips were not tested.",
+      "Some prizes differ from those on our page for the colony."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://uw.netlify.app/details/ps2/2458"
+    ]
   }
 ]

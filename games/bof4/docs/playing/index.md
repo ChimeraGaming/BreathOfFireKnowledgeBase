@@ -817,5 +817,21 @@ These can be missed:
 | せいどうのたて (BronzeShield) | From ハチ (BeeTroop) in the doghouse in キリア村 (Kyria). Use only wind and earth, so that the shield does not break |
 
 The source also lists the other kinds one by one, with the place of each.
+## [42318] Small secrets from Japanese tip pages
+
+These come from two collections of tips. We have not tried them in the game.
+
+| Where | Secret |
+| --- | --- |
+| グーの火山 (Mt. Glom), the smith | A bug: let the smith make any armor, do not leave the dungeon, and start a battle. Change the weapon in battle and hold R1 until the cursor is at the bottom. There is a weapon called 保険 (insurance). It always misses. In a スーパーコンボ (Super Combo), miss the first hit and then press nothing, and it strikes until the enemy falls. It sells for 16,542 zenny. Armor without a name can be had in the same way. Some copies of the game may not have this bug ([list of tips](https://uw.netlify.app/details/ps/2646), [GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| The sea シオの海 | The ディバインヘルム (Divine Helm) has no sign and no hint. Sail a little east of リプ (Lyp) to four rocks in a slanted row, and search the one at the top ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| 運河 (the canal) | Some treasure lies under water. Let the water out, go to another map and come back. The water is still gone, but the boxes stand where they were at first, so the ladder can be used ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| フォウル (Fou-Lu), before ヨギ火山 (Mt. Yogy) | Talk to マミ (Mami) before leaving, and she gives rice balls. This is the only time ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| The raft | Some items can only be reached by failing on purpose. The ride can be repeated as often as you like ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| エン・ジュ (En Jhou) | ミミック (Mimic) shrugs off almost every attack, but あいうち (Timed Blow) beats it ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| The faerie village | Odd faeries come back from a search more often than others. Save before you enter, because a search can end with a lost faerie ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| The faerie village, 遊び屋 (Games) | The rock, paper, scissors game gives the オトシ玉 (Midas Stone), which is found nowhere else. The other game, ケチャ, gives 知力の実 (Wisdom Fruit), せいれい石 (Soul Gem) and ハーモニクス (HarmonicRing) ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| Fishing | With patience, even the たけざお (Bamboo Rod) reaches the spot of いさな (Whale) ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
+| The last fight with フォウル (Fou-Lu) | Sell spare weapons and buy 99 せいれい石 (Soul Gem). When one breaks, put on the next. It is slow, but safe ([GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm)) |
 
 [Bosses](../bosses/index.md) | [Combat](../combat/index.md) | [Dragon transformations](../dragons/index.md) | [Master index](../master-index.md)

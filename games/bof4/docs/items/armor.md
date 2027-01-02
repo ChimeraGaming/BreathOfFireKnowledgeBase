@@ -140,10 +140,10 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | ワールウインド | Whirlwind | 30 | 5 | Protects against wind | 3 Dirty Filter |
 | ハイドロパシー | Water Rig | 30 | 5 | Protects against water | 3 Rusty Pipe |
 | マッドギア | Earth Rig | 30 | 5 | Protects against earth | 3 Old Tire |
-| オリハルコン | Orihalcyon | 30 | 5 | More critical hits | Glass Shard + Bent Screw + Burnt Plug or Dirty Filter or Rusty Pipe or Old Tire |
-| アンティマ | Defender | 30 | 5 | Casts Barrier at the start of battle | Glass Shard + Bent Screw + Burnt Plug or Dirty Filter or Rusty Pipe or Old Tire |
+| オリハルコン | Orihalcyon | 30 | 5 | More critical hits | Iron Scraps + Bent Screw + Burnt Plug or Dirty Filter or Rusty Pipe or Old Tire |
+| アンティマ | Defender | 30 | 5 | Casts Barrier at the start of battle | Glass Shard + Iron Scraps + Burnt Plug or Dirty Filter or Rusty Pipe or Old Tire |
 | クイックシルバー | Quicksilver | 30 | 5 | Casts Speed at the start of battle | Glass Shard + Bent Screw + Burnt Plug or Dirty Filter or Rusty Pipe or Old Tire |
 
-The Japanese guide gives the same parts for オリハルコン, アンティマ and クイックシルバー. Which plain parts lead to which armor is on [Items and crafting](index.md#41403).
+オリハルコン, アンティマ and クイックシルバー each need another pair of plain parts. The [table of all mixes](https://bof4.kouryaku.red/entry24.html) and [GAME大宝庫](https://urawaza.in/ps/bresfaia4.htm) agree on them. The rules behind the mixes are on [Items and crafting](index.md#41403).
 
 [Weapons](weapons.md) | [Helmets, boots and accessories](accessories.md) | [Shops](shops.md) | [Items and crafting](index.md) | [How the effects work](armor-consumers.md) | [Masters, trades and smiths](../playing/index.md) | [Master index](../master-index.md)

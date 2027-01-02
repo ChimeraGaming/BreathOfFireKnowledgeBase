@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.210 - 2027-01-02
+
+- Breath of Fire IV: corrected the parts for two armors of Ershin, Orihalcyon and Defender.
+- Breath of Fire IV: added where every seed and drink comes from, thirteen missing Japanese names, and a list of small secrets.
+- Added three Japanese tip pages for Breath of Fire IV and V to the resources.
+
 ## 0.3.209 - 2027-01-02
 
 - Breath of Fire II: added how to get through sixteen more places, from Mt. Rocco to the last dungeon.
