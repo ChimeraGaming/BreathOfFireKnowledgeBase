@@ -163329,6 +163329,285 @@
     "language": "english"
   },
   {
+    "id": "bof2-art-shamans-in-22391",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22391",
+    "title": "The six shamans",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/10-bof2-shaman.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 980,
+    "height": 470,
+    "alt": "All six shamans, who join with the heroes in 共同体 (TownShip).",
+    "caption": "All six shamans, who join with the heroes in 共同体 (TownShip).",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Shamans"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-bow-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "ボッシュ (Bow), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/1-bof2-meta-bow.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 360,
+    "height": 500,
+    "alt": "ボッシュ (Bow) after joining with shamans: a knight in full armor with a cannon on one arm. This body needs holy and devil.",
+    "caption": "ボッシュ (Bow) after joining with shamans: a knight in full armor with a cannon on one arm. This body needs holy and devil.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Bow",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-katt-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "リンプー (Katt), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/3-bof2-meta-katt.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 400,
+    "height": 600,
+    "alt": "リンプー (Katt) after joining with shamans, with long blonde hair and no staff. This body needs devil, alone or with fire, water or wind.",
+    "caption": "リンプー (Katt) after joining with shamans, with long blonde hair and no staff. This body needs devil, alone or with fire, water or wind.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Katt",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-rand-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "ランド (Rand), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/2-bof2-meta-rand.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 340,
+    "height": 470,
+    "alt": "ランド (Rand) after joining with shamans, with a long tail and horns. This body needs earth and one of fire, water or holy.",
+    "caption": "ランド (Rand) after joining with shamans, with a long tail and horns. This body needs earth and one of fire, water or holy.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Rand",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-nina-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "ニーナ (Nina), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/4-bof2-meta-nina.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 350,
+    "height": 550,
+    "alt": "ニーナ (Nina) after joining with shamans, with larger wings and a ball gown. This body needs wind and holy.",
+    "caption": "ニーナ (Nina) after joining with shamans, with larger wings and a ball gown. This body needs wind and holy.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Nina",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-sten-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "ステン (Sten), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/5-bof2-meta-sten.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 440,
+    "height": 520,
+    "alt": "ステン (Sten) after joining with shamans. His hands float and his hair is fire. This body needs fire and wind.",
+    "caption": "ステン (Sten) after joining with shamans. His hands float and his hair is fire. This body needs fire and wind.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Sten",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-jean-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "タペタ (Jean), joined",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/6-bof2-meta-jean.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 360,
+    "height": 610,
+    "alt": "タペタ (Jean) after joining with shamans: a slim knight with a large sword. This body needs holy, alone or with water or wind.",
+    "caption": "タペタ (Jean) after joining with shamans: a slim knight with a large sword. This body needs holy, alone or with water or wind.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Jean",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-spar-dragon-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "アスパー (Spar), joined: dragon",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/9-bof2-meta-spar2.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 400,
+    "height": 550,
+    "alt": "The first of three joined forms of アスパー (Spar): a dragon made of leaves. This body needs fire and devil.",
+    "caption": "The first of three joined forms of アスパー (Spar): a dragon made of leaves. This body needs fire and devil.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Spar",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-spar-mushroom-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "アスパー (Spar), joined: mushroom girl",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/8-bof2-meta-spar1.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 250,
+    "height": 510,
+    "alt": "The second joined form of アスパー (Spar): a girl with a mushroom as a hat. This body needs water, alone or with wind, holy or devil.",
+    "caption": "The second joined form of アスパー (Spar): a girl with a mushroom as a hat. This body needs water, alone or with wind, holy or devil.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Spar",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof2-art-fused-spar-bulb-in-22392",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "アスパー (Spar), joined: bulb",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-II/Update%2097/7-bof2-meta-spar3.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-II/Update%2097/",
+    "width": 300,
+    "height": 320,
+    "alt": "The third joined form of アスパー (Spar): a bulb on two feet. This body needs earth, alone or with water or holy.",
+    "caption": "The third joined form of アスパー (Spar): a bulb on two feet. This body needs earth, alone or with water or holy.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters",
+      "transformations"
+    ],
+    "subjects": [
+      "Spar",
+      "Shaman fusion"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof2-journey-fusiontest-in-21240-english",
     "gameId": "bof2",
     "file": "games/bof2/docs/combat/shaman-union.md",

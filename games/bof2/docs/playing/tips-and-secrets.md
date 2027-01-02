@@ -954,7 +954,7 @@ RRPG goes through the whole game in seven charts. These are the points that our 
 
 - **The fight with アーガス (Augus).** リンプー (Katt) falls from a single blow of his, and better equipment does not change that. She falls even so without harm to the story: the writer of a [diary from 2004](http://amatsu.sakura.ne.jp/note/notep4.htm) lost her there, won with ランド (Rand), and レイ (Ray) brought her back.
 - **Spells in good order.** The menu keeps the order in which リュウ (Ryu) learns things. Who wants アプリフ (Cure 2) to stand before the stronger dragons takes only the chests behind the waterfall at first, and comes back for the dragons when リュウ (Ryu) has the spell.
-- **Cooking.** こんじょうだま (GutsBL) also comes from four きす (Unagi). They cost more than two かきごおり (ShaveIce), but nine of them fit in one place of the bag, so fewer trips are needed. Two かみなりおこし (Frizbee) were enough for a ハードせんべい (Biscuit) here, while RRPG says four.
+- **Cooking.** こんじょうだま (GutsBL) also comes from four きす (Unagi). They cost more than two かきごおり (ShaveIce), but nine of them fit in one place of the bag, so fewer trips are needed.
 - **Shopping.** ガンツ (Guntz) is the best place for the ingredients as soon as the whale carries the party. The storage is next to the item shop, and both are open at night.
 - **Only for a time.** バロウズ (Barose) and the オートボウ (AutoBW) in the tower of memory are both out of reach once that part of the story is over.
 - **ハバルク (Habaruku).** Behind ゲイト村 (Gate) he used nothing but マレクタ (Drain), in 2008 and in 2020. The second time he fell without having done any damage.
@@ -974,5 +974,7 @@ After the fight with 団長 (M-C-Tusk) the second member of the party speaks, fi
 | ディース (Bleu) | The world must be full of such people | You have courage, staying there on purpose |
 
 The lines of ディース (Bleu) can be heard only when she joins right after the くじらベル (W.Bell) is found.
+
+[Two years later](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93) the same writer played once more, and chose differently in two things. ニーナ (Nina) got せんぎり (Chopchop), because her plain attack does almost no damage and she can keep her AP for healing. ヘッケラー (Heckler) might have been the better neighbor than ケイ (Kay): only he sells the ファイアボウ (FireBW) and the ヒートスタッフ (HeatST), the only fire weapons of ボッシュ (Bow) and リンプー (Katt).
 
 [Playing the game](index.md) | [Side trips](side-trips.md) | [Bosses](bosses.md) | [All shops](../items/shops.md) | [Treasure](../items/treasure.md) | [Master index](../master-index.md)

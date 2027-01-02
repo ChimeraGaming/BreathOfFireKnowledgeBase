@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.240 - 2027-01-02
+
+- Breath of Fire II: added a page on the shamans, with every ultimate and smaller union, the values they add, and the 16 teams in which all three friends can have a new body at once.
+- Breath of Fire II: added the equipment and accessories of another player, and removed a wrong recipe for the Biscuit that the previous version had added.
+
 ## 0.3.239 - 2027-01-02
 
 - Breath of Fire II: added findings from two Japanese players (how to learn Thunder from Barose, cooking, things that go away) and what each friend says after the fight in the circus.

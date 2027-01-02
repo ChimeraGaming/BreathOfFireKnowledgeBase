@@ -260,7 +260,7 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2035/).
 <!-- /illustration:bof2-side-heckler-in-22306-english -->
 
-Six shamans (シャーマン) can be brought there. At the 合体小屋 a party member unites with one or two of them. Some pairs fail. The union ends at the 合体小屋, with the item かいじょだま, or after taking a certain amount of damage in battle. Source: [共同体 page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html). The numbers are in [Shaman Union Calculations](../combat/shaman-union.md).
+Six shamans (シャーマン) can be brought there. At the 合体小屋 a party member unites with one or two of them. Some pairs fail. The union ends at the 合体小屋, with the item かいじょだま, or after taking a certain amount of damage in battle. Source: [共同体 page](https://www.nintendo.co.jp/wii/vc/vc_bof2/vc_bof2_08.html). Which shamans suit whom is on the page [Shamans: Who Can Join With Whom](unions.md). How the game calculates it is in [Shaman Union Calculations](../combat/shaman-union.md).
 
 ## [22307] Day and night
 
@@ -397,4 +397,4 @@ The game is saved by talking to the priest of a church (教会) or at a 竜神�
 
 The way through the whole game in order is in the [walkthrough](walkthrough.md).
 
-[Side trips](side-trips.md) | [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Bosses](bosses.md) | [Master index](../master-index.md)
+[Side trips](side-trips.md) | [Shamans and unions](unions.md) | [Combat](../combat/index.md) | [Maps](../maps/index.md) | [Bosses](bosses.md) | [Master index](../master-index.md)

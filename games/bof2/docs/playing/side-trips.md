@@ -618,4 +618,6 @@ These powers use all AP of Ryu, so the guide keeps them for bosses. Their damage
 
 ([Finding Ryu's Dragon Powers in Breath of Fire 2](https://almarsguides.com/retro/walkthroughs/snes/games/breathoffire2/quests/dragonpowers/))
 
+Which shaman suits which friend is on the page [Shamans: Who Can Join With Whom](unions.md).
+
 [Playing](index.md) | [Bosses](bosses.md) | [Equipment and Items](../items/index.md) | [The Journey](../story/journey.md) | [Master index](../master-index.md)

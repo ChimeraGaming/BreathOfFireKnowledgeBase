@@ -58,4 +58,24 @@ The small island at the north edge of the map is the best place to gain levels i
 
 ([guide](http://infinifyashsoft.web.fc2.com/buresu2...kiwameru...kyodaiseibutunosimahe.htm))
 
+## [21398] What another player wears, with accessories
+
+薙 wrote down the equipment for the end of the game in [思想V](http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93) in 2022. Weapons and shields are nearly the same as in the table above. Armor that can stop magic, the ホーリープレート (SacredSH) and the ぎんのティアラ (SilverHT), comes before plain defense here.
+
+| Character | Body | Head | Accessories |
+| --- | --- | --- | --- |
+| リュウ (Ryu) | ホーリープレート (SacredSH) | ドラゴンヘルム (DragonHT) | そっこうのくつ (FastShoe), あいのうでわ (LoveBR) |
+| ニーナ (Nina) | ディアナのドレス (Noe'sRB) | ぎんのティアラ (SilverHT) | いのちのうでわ (LifeBR), ひかりのうでわ (ShinyBR) |
+| ボッシュ (Bow) | ホーリープレート (SacredSH) | かがやきのかぶと (ShinyHT) | あいのうでわ (LoveBR), そっこうのくつ (FastShoe) or ゆうきのベルト (HeroBT) |
+| リンプー (Katt) | マンモのけがわ (MamothCL) | ぎんのティアラ (SilverHT) | いのちのうでわ (LifeBR), そっこうのくつ (FastShoe) |
+| ランド (Rand) | マンモのけがわ (MamothCL) | バンダナ (Bandana) or せいどうのかぶと (BronzeHT) | あいのうでわ (LoveBR), よみのうでわ (DreamBR) |
+| ステン (Sten) | ホーリープレート (SacredSH) or しのびしょうぞく (NinjaML) | かがやきのかぶと (ShinyHT) | あいのうでわ (LoveBR), かぜのうでわ (WindBR) |
+| タペタ (Jean) | ホーリープレート (SacredSH) or いのちのよろい (LifeAR) | はじゃのかんむり (KingHT) | あいのうでわ (LoveBR), せいなるスカーフ (HolySF) or そっこうのくつ (FastShoe) |
+| アスパー (Spar) | にじのはごろも (RainbwRB) | ぎんのティアラ (SilverHT) | いのちのうでわ (LifeBR), そっこうのくつ (FastShoe) or せいなるスカーフ (HolySF) |
+
+- **Without the bracelets:** buy several そっこうのくつ (FastShoe). They can be bought, and they help everybody to act first.
+- **ランド (Rand)** cannot wear either piece that stops magic, so he gets the よみのうでわ (DreamBR).
+- **あいのうでわ (LoveBR) and いのちのうでわ (LifeBR):** the healing with each step does not add up when somebody wears both.
+- **ステン (Sten)** has a fire knife, the ぐれんのナイフ (BananaDR), and a holy one, the ぎんのナイフ (SilverDR). The writer found the ぎんのナイフ good enough even for the last dungeon.
+
 [Equipment and items](index.md) | [Weapons](weapons.md) | [Armor](armor.md) | [Shops](shops.md) | [Sea chests and secrets](../playing/tips-and-secrets.md) | [Master index](../master-index.md)

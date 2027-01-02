@@ -3525,5 +3525,67 @@
     "evidence": [
       "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AA%E9%9B%91%E6%96%87%E3%82%92%E5%9E%82%E3%82%8C%E6%B5%81%E3%81%99"
     ]
+  },
+  {
+    "id": "bof2-shisou-v-union-teams",
+    "name": "ブレスオブファイア2の究極合体パーティまとめ",
+    "author": "薙",
+    "originalUrl": "http://holicsisou.blog.shinobi.jp/%E6%9C%AA%E9%81%B8%E6%8A%9E/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E7%A9%B6%E6%A5%B5%E5%90%88%E4%BD%93%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%BE%E3%81%A8%E3%82%81",
+    "canonicalUrl": "http://holicsisou.blog.shinobi.jp/%E6%9C%AA%E9%81%B8%E6%8A%9E/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E7%A9%B6%E6%A5%B5%E5%90%88%E4%BD%93%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%BE%E3%81%A8%E3%82%81",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "A list from 2022 of the teams in which all three friends can have an ultimate union, sorted by friend, with the shamans that are left over.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://holicsisou.blog.shinobi.jp/%E6%9C%AA%E9%81%B8%E6%8A%9E/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E7%A9%B6%E6%A5%B5%E5%90%88%E4%BD%93%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%BE%E3%81%A8%E3%82%81",
+    "limitations": [
+      "In Japanese.",
+      "One possible team, ランド, ステン and アスパー, is missing in the list."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "http://holicsisou.blog.shinobi.jp/%E6%9C%AA%E9%81%B8%E6%8A%9E/%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%81%AE%E7%A9%B6%E6%A5%B5%E5%90%88%E4%BD%93%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%BE%E3%81%A8%E3%82%81"
+    ]
+  },
+  {
+    "id": "bof2-shisou-v-third-play",
+    "name": "何回ブレスオブファイア2やるねん",
+    "author": "薙",
+    "originalUrl": "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93",
+    "canonicalUrl": "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "description": "Notes from 2022 on another play: who lives in the town, which spells to give to whom, recipes, and the equipment of eight heroes.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93",
+    "limitations": [
+      "In Japanese.",
+      "It is the choice of one player, not a calculation."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "http://holicsisou.blog.shinobi.jp/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%93%E3%81%A8/%E4%BD%95%E5%9B%9E%E3%83%96%E3%83%AC%E3%82%B9%E3%82%AA%E3%83%96%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A22%E3%82%84%E3%82%8B%E3%81%AD%E3%82%93"
+    ]
   }
 ]
