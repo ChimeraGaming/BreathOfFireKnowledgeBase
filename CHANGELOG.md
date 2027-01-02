@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.211 - 2027-01-02
+
+- Breath of Fire V: corrected the test コンボマスター, which asks for one combo of 9 hits, and added good places for six tests and what Vexacion, Nalaka and Ryked carry.
+- Breath of Fire: added two money bugs of the GBA version.
+- Breath of Fire III: added how the first Japanese discs copy a weapon.
+
 ## 0.3.210 - 2027-01-02
 
 - Breath of Fire IV: corrected the parts for two armors of Ershin, Orihalcyon and Defender.

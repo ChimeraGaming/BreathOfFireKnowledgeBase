@@ -272,6 +272,8 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 - **命のうでわ (Ivory Charm)** comes from faerie explorers sent far away. It took about 15 tries with 8 faeries. The copy shop of the village made a second one.
 - **Money** comes from きんのたまご (Gold Egg) in the ファクトリー (Factory): 20,000 ゼニー for each.
 
+**Copying a weapon in the first Japanese release.** This is a bug, and the list of tips says that only the first discs have it. The weapon must have an effect when it is used as an item. Give it to the member who acts first, in a party of two or three. In battle choose 道具 (items) and 使う (use), pick that weapon and a target, and then take the order back with ×. Another copy of the weapon is there each time. We have not tried it. ([ブレス オブ ファイアⅢ裏技一覧](https://uw.netlify.app/details/ps/2645), [GAME大宝庫](https://urawaza.in/ps/bresfaia3.htm))
+
 Sources: [プレイ日記11](https://ameblo.jp/pu2014/entry-11921092937.html), [12](https://ameblo.jp/pu2014/entry-11921538222.html), [13](https://ameblo.jp/pu2014/entry-11924420426.html), [18](https://ameblo.jp/pu2014/entry-11952839257.html), [19](https://ameblo.jp/pu2014/entry-11953705270.html), [20](https://ameblo.jp/pu2014/entry-11956558528.html).
 
 ## [32555] Counts and small finds

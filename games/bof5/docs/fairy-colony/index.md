@@ -92,7 +92,7 @@ Japanese PlayStation 2 version; exact revision not stated.. Capcom (game imagery
 1. Collect ants in one team and let them dig, so that there is space for more rooms.
 2. Build a 研究所 (laboratory) first. The 動体探知機 from its item research makes exploring easier.
 3. Build a 市場 (market) next, as a スキル屋 (skill shop). It sells the level 2 magic of ニーナ (Nina) and buys consumable items.
-4. The 銀行 (bank) pays off in a second run. Its last stage is マカ取引, trading in マカ. The rate moves between about 100 and 250, so buying low and selling high roughly doubles the money.
+4. The 銀行 (bank) pays off in a second run. Its last stage is マカ取引, trading in マカ. The rate moves between about 100 and 250, so buying low and selling high roughly doubles the money. The rate changes with the number of fights. One player bought at 91 and [sold at 284](http://paralyze.cocolog-nifty.com/library/2008/02/19-8a0f.html).
 
 The colony carries over after a SOL, so rooms from the first run stay useful. These are the findings of one player and were not tested here.
 
@@ -147,7 +147,7 @@ The 検定屋 hands out prizes for feats. Choose a test first, or the feat does 
 | Test | Feat | Prize |
 | --- | --- | --- |
 | チキンランナー | Run away 9 times in a row | こっちにきな！ |
-| コンボマスター | Make a combo 9 times in a row | アフターマート+9 (AutoRifle) |
+| コンボマスター | Make a combo of 9 hits | アフターマート+9 (AutoRifle) |
 | グミスレイヤー | Beat 9 グミ (Goo) | 30,000 zenny |
 | テクニシャン | Win without damage 9 times in a row | みねうち (Bladesmack) |
 | ジャッコウハンター | Beat 9 邪公 (Duke) | 1,000 experience |
@@ -157,6 +157,17 @@ The 検定屋 hands out prizes for feats. Choose a test first, or the feat does 
 | ロボクラッシャー | Beat 9 robots | チョバムプレート (ChobhamPlate) |
 
 There are also stars for a D-Ratio of 1/256 or better, 3 clears, 40 hours in all, 15 saves, 300 fights, 500 beaten enemies and one ナゲット (Nugget) sold for 8,000 or more. All stars together bring ラキエータ+9 (Stinger). ([真攻略園 華板口: 検定屋](http://infinifyashsoft.web.fc2.com/buresu5...kyoudoutai...kennteiya...tikusannya.htm))
+
+The diary of [あやかし屋備忘録](http://paralyze.cocolog-nifty.com/library/2008/02/post-ea31.html) shows where these tests go fast in a second run:
+
+| Test | Good place |
+| --- | --- |
+| ジャッコウハンター | The バイオ公社行きリフト (the lift to BioCorp) at the start, which is full of 邪公 (Duke) |
+| グミスレイヤー | 公社ラボ (BioCorp Labs), which is full of グミ (Goo) |
+| トライバスター | The way behind the D-Ratio door in ライフライン (Lifeline), which is full of トライリザード (Trilizard) |
+| ロボクラッシャー | 工業区 (Industrial Sector) |
+| チキンランナー | A door with a row of バウンサー behind it. Strike first, run away through the door and come back |
+| コンボマスター | The fight with デモネド (Deamoned). ニーナ (Nina) gives リュウ (Ryu) AP with タクレマ, and リュウ uses all his skills in a row |
 
 ## [51811] Raising a ナゲット (Nugget) worth 8,000
 

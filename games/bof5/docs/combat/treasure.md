@@ -86,7 +86,9 @@ Some bosses carry a skill that is easily missed. It can be taken with かすめ�
 | タントラ (Tantra) with the power of both | クリムソンレイド (Crimson Raid) |
 | ボッシュ (Bosch) at the top of ライフライン (Lifeline) | 突き (Thrust) |
 | デモネド (Deamoned) | 怒り (Anger) |
-| ヴェクサシオン (Vexacion) | テラ＝ブレイク (Terabreak) |
+| ヴェクサシオン (Vexacion) | テラ＝ブレイク (Terabreak) and マンダウパサー+9 (Mandau Blade), in a [second run](http://paralyze.cocolog-nifty.com/library/2008/02/21-e817.html) |
+| ナラカ (Nalaka), beside Vexacion | 剛剣+5 (Strong Sword) and ソリッドリング+8 (Solid Ring), in the same run |
+| リケド (Ryked), beside Vexacion | 剛剣+9 (Strong Sword) and ソリッドシェル+7 (Solid Shell), in the same run |
 | ドヴァー (Dover) | Dragon Tear, only with the combination of リン (Lin) that steals |
 
 ## [51274] Enemies that look like boxes
