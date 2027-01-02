@@ -284,7 +284,7 @@ SNES version; exact region not stated. Capcom (game imagery); David Morris, Guar
 Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap01.html).
 <!-- /illustration:bof1-pidlio-world-map -->
 
-Some places never open in the normal game. They have their own page: [DrWarp and places you cannot reach](warp-and-unused-places.md). Three towers with mazes have floor maps and routes: [Ways through the mazes](mazes.md).
+Some places never open in the normal game. They have their own page: [DrWarp and places you cannot reach](warp-and-unused-places.md). The first eleven dungeons have [maps with every chest](dungeons.md). Three towers with mazes have floor maps and routes: [Ways through the mazes](mazes.md).
 
 
 
@@ -436,5 +436,54 @@ Japanese guide map for the Super Famicom version. Capcom (game imagery); drink59
 
 The wells need the たくみのさお (the rod from 音楽の国 or the free market). The short list at the end of the guide swaps the bracelets of 鳴2 and 鳴3. Its own walkthrough, and our [list of equipment](../items/armor.md), have them as shown here.
 
+## [10993] 海底, the sea floor
+
+マニーロ (Gobi) can walk under the sea from the start. The others need the つけえら (Gills). The map is from [ピドリオ.com](https://bof1.pidlio.com/wmap02.html).
+
+<!-- illustration:bof1-pidlio-sea-world -->
+![The sea floor of Breath of Fire I. 1 is マッカ (Prima) and 2 is 海底火山, the undersea volcano. The letters are beaches where you can walk up to the land. The dark blue trench in the middle divides the two halves.](https://bof1.pidlio.com/img/sfc/wmap02.png)
+
+*The sea floor of Breath of Fire I. 1 is マッカ (Prima) and 2 is 海底火山, the undersea volcano. The letters are beaches where you can walk up to the land. The dark blue trench in the middle divides the two halves.*
+
+Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap02.html).
+<!-- /illustration:bof1-pidlio-sea-world -->
+
+| Beach | Leads up to |
+| --- | --- |
+| A | An empty island |
+| B | The side of ガンツ (Gant) |
+| C | The side of ヂューン (Arad) |
+| D | The side of the hidden fort of the 黒竜族 (Dark Dragons) |
+| E | The small island with the house of the old woman |
+| F | The side of カンタベル (Camlon) |
+| G | 音楽の国 (Tunlan) |
+| H | The side of 風の村 (Gust) |
+| I | The side of かえるの洞窟 (Frog Cave) |
+
+To cross the trench in the middle, マニーロ (Gobi) turns into the big fish. He can do that once he has the しょうにんだま (Sphere).
+
+## [10994] The world in the dream of モグ (Mogu)
+
+The セラピのまくら (Bolster) leads into this world. Take everything with you, because there is no way back once モグ (Mogu) is free. The map is from [ピドリオ.com](https://bof1.pidlio.com/wmap04.html). For the tower see [the ways through the mazes](mazes.md#10951).
+
+<!-- illustration:bof1-pidlio-dream-world -->
+![The world in the dream of モグ (Mogu): 1 夢の町 (Dream Town), 2 夢魔の塔, the tower of the dream, 3 トラウマの荒野 (Wilderness) and 4 the south cave.](https://bof1.pidlio.com/img/sfc/wmap04.png)
+
+*The world in the dream of モグ (Mogu): 1 夢の町 (Dream Town), 2 夢魔の塔, the tower of the dream, 3 トラウマの荒野 (Wilderness) and 4 the south cave.*
+
+Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap04.html).
+<!-- /illustration:bof1-pidlio-dream-world -->
+
+## [10995] The world in the nightmare
+
+ジグムト (Mote) sends the party here from 天の塔 (Spyre). This world is closed for good after the fight too. The map is from [ピドリオ.com](https://bof1.pidlio.com/wmap05.html). For the tower see [the ways through the mazes](mazes.md#10952).
+
+<!-- illustration:bof1-pidlio-nightmare-world -->
+![The world of the nightmare: 1 悪夢の町 (Mare Town), 2 the cave on the way to the tower and 3 悪夢の塔 (Mare Tower).](https://bof1.pidlio.com/img/sfc/wmap05.png)
+
+*The world of the nightmare: 1 悪夢の町 (Mare Town), 2 the cave on the way to the tower and 3 悪夢の塔 (Mare Tower).*
+
+Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap05.html).
+<!-- /illustration:bof1-pidlio-nightmare-world -->
 
 [DrWarp and places you cannot reach](warp-and-unused-places.md) | [Engine and events](../engine/index.md) | [Combat tables](../combat/index.md) | [Research pass](../research/pass-2026-12-30.md) | [Master index](../master-index.md)
