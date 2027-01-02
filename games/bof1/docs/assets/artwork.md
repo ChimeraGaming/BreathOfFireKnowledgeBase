@@ -1,8 +1,8 @@
 # [11010] Concept Art and Official Artwork
 
-Concept art comes first, then the finished drawings of the heroes, villains, monsters and keys of Breath of Fire. Most of the finished ones were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The pictures of bosses and the last shapes are story spoilers.
+Concept art comes first, then the finished drawings of the heroes, villains, monsters and keys of Breath of Fire. Most of the finished ones were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The pictures of bosses and the last shapes are story spoilers. Weapons, armor and items have [a page of their own](item-drawings.md).
 
-Contents: [concept art from 1991](#11018), [concept art of the American box](#11020), [advertising and sales sheets](#11021), [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [sketches for the Game Boy Advance version](#11019).
+Contents: [concept art from 1991](#11018), [concept art of the American box](#11020), [advertising and sales sheets](#11021), [painted places](#11022), [the drawn world map](#11023), [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [sketches for the Game Boy Advance version](#11019).
 
 ## [11018] Concept art from 1991
 
@@ -177,6 +177,77 @@ Pocket Games no. 9, summer 2002, page 29. Capcom (publisher); Tatsuya Yoshikawa 
 - The newsletter says that Capcom made the game for players in Japan. The game testers of Square liked it so much that Square decided to bring it to America. It names August 1994 as the date.
 - The sales sheet promises more than 65 hours of play, a 12-megabit cartridge and three saved games. It calls the 黒竜族 (Dark Dragons) Night Dragons.
 - Capcom itself advertised the two Game Boy Advance versions.
+
+## [11022] Painted places
+
+Capcom had places of the game painted too. The source does not name them. The town of [Winlan](#11017) is in the same post.
+
+<!-- illustration:bof1-place-tower -->
+![A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.](https://64.media.tumblr.com/7c2ec7ce2dd0afdf443e3e13e6724966/tumblr_otn8eat5Ek1tu022ro1_1280.png)
+
+*A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.*
+
+Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath).
+<!-- /illustration:bof1-place-tower -->
+
+<!-- illustration:bof1-place-graves -->
+![A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.](https://64.media.tumblr.com/1379e987927bcd15797dac8e3edcd900/tumblr_otn8eat5Ek1tu022ro3_1280.png)
+
+*A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.*
+
+Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath).
+<!-- /illustration:bof1-place-graves -->
+
+<!-- illustration:bof1-place-green-hall -->
+![A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.](https://64.media.tumblr.com/4dfa46f04bc4a4f0174bc50e3249e673/tumblr_otn8eat5Ek1tu022ro4_1280.png)
+
+*A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.*
+
+Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath).
+<!-- /illustration:bof1-place-green-hall -->
+
+The village may be ロメロ村 (Romero), where the dead leave their graves in the game. That is a guess from the story, not from the source.
+
+## [11023] The drawn world map
+
+The map writes the Japanese names in Latin letters. This table gives them as they stand on the map.
+
+<!-- illustration:bof1-place-map -->
+![The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The text wishes that the protection of the 竜の神 (dragon god) may always be with you.](https://64.media.tumblr.com/0da87ea53ef8a9ba2d36ffb64f03268c/tumblr_otn8ijCZzW1tu022ro1_1280.jpg)
+
+*The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The text wishes that the protection of the 竜の神 (dragon god) may always be with you.*
+
+Printed map of the Japanese version on the Video Game Art Archive; the post does not say where it was printed. Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there. [Source](https://videogameartarchive.com/post/166304702915/our-very-final-update-for-capcomunitys-breath).
+<!-- /illustration:bof1-place-map -->
+
+| On the map | Japanese name | English game |
+| --- | --- | --- |
+| Doraguniru | ドラグニール | Drogen |
+| Kantaberu Jyou | カンタベル | Camlon |
+| Nanai Koku | ナナイ王国 | Nanai |
+| Uindia | ウインディア | Winlan |
+| Romoro Mura | ロメロ村 | Romero |
+| Kāma no Tou | カーマの塔 | Karma |
+| Pasura no Ukisima | パスラの浮島 | Agua |
+| Tatāru Mura | タタール村 | Tantar |
+| Totōru Mura | トトール村 | Tuntar |
+| Hikari no Machi | 光の町 | Auria |
+| Yami no Machi | 闇の町 | Bleak |
+| Hikari to Yami no Tou | 光と闇の塔 | Tower of Darkness |
+| Jyūn | ヂューン | Arad |
+| Daitouzoku no Haka | 盗賊の墓 | Krypt |
+| Gantsu | ガンツ | Gant |
+| Nabaru no Shiro | ナバルの城 | Nabal Castle |
+| Ongaku no Kuni | 音楽の国 | Tunlan |
+| Kaze no Mura | 風の村 | Gust |
+| Guramōru | グラモール | Gramor |
+| Haru no Mura | 春の村 | Spring |
+| Ten no Tou | 天の塔 | Spyre |
+| Chamu Mura | チャム村 | Carmen |
+| Jikū no Tou | 時空の塔 | Tock |
+| Teito | 帝都 | Scande |
+
+The map also shows Kita no Sanjyou in the west. We have not matched this name to a place yet.
 
 ## [11011] The heroes
 

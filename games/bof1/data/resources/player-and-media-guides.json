@@ -3145,5 +3145,38 @@
     "evidence": [
       "https://www.dragnier.net/breath-of-fire/breath-of-fire-gifs/"
     ]
+  },
+  {
+    "id": "bof1-video-game-art-archive",
+    "name": "Video Game Art Archive: Breath of Fire",
+    "author": "Video Game Art Archive",
+    "originalUrl": "https://videogameartarchive.com/tagged/breath+of+fire",
+    "canonicalUrl": "https://videogameartarchive.com/tagged/breath+of+fire",
+    "category": "Community reference",
+    "versions": [
+      "Super Famicom",
+      "SNES",
+      "Game Boy Advance"
+    ],
+    "platforms": [
+      "SNES",
+      "GBA"
+    ],
+    "description": "More than 40 posts with official artwork: heroes, fusions, dragons, enemies, bosses, items, four painted places, the drawn world map, the covers and the sketches for the Game Boy Advance.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The artwork belongs to Capcom.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://videogameartarchive.com/tagged/breath+of+fire",
+    "limitations": [
+      "All pictures of these posts were opened. The posts do not name the items and places or the books in which they were printed."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://videogameartarchive.com/tagged/breath+of+fire"
+    ]
   }
 ]

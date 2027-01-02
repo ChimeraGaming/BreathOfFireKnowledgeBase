@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.183 - 2027-01-02
+
+- Breath of Fire I: three painted places, the drawn world map with its names, and 42 drawings of weapons, armor and items on a page of their own.
+
 ## 0.3.182 - 2027-01-02
 
 - Breath of Fire I: the finished picture of the American box, Square's advertisement, newsletter and sales sheet of 1994, an advertisement of 2002, and the Game Boy Advance sketch of Nina.

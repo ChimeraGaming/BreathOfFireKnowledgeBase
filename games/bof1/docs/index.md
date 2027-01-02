@@ -88,6 +88,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Resource directory](resources/index.md) | Existing work and its creators |
 | [Game versions](versions/index.md) | Distinct target images and fingerprints |
 | [Concept art and official artwork](assets/artwork.md) | The concept art from 1991, the drafts of the American box, the sketches for the Game Boy Advance, and drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys |
+| [Drawings of weapons, armor and items](assets/item-drawings.md) | 42 official drawings of swords, shields, food and tools |
 | [How the Game Was Made](versions/making-of.md) | The plan, the first heroes and the way to America |
 | [Native ports](ports/index.md) | SNES and GBA recompilation projects |
 | [Decompilation](decompilation/index.md) | GBA disassembly and matching projects |

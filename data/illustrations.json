@@ -161743,5 +161743,1202 @@
       "Breath of Fire II"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-place-tower",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "A tower by the water",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/7c2ec7ce2dd0afdf443e3e13e6724966/tumblr_otn8eat5Ek1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.",
+    "caption": "A tall, narrow tower stands by the water, overgrown with moss and grass. Dark clouds hang behind it and a path leads to its door.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "tower"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-place-graves",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "A village with broken graves",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/1379e987927bcd15797dac8e3edcd900/tumblr_otn8eat5Ek1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath",
+    "width": 1280,
+    "height": 996,
+    "alt": "A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.",
+    "caption": "A village with red and blue roofs in front of a forest. The graves before it are broken, and deep holes lie open beside them.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "village",
+      "graves"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-place-green-hall",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11022",
+    "title": "A green hall with a red creature",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/4dfa46f04bc4a4f0174bc50e3249e673/tumblr_otn8eat5Ek1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166300673378/some-additional-artwork-for-capcomunitys-breath",
+    "width": 1280,
+    "height": 899,
+    "alt": "A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.",
+    "caption": "A hall of green stone. Red veins grow over its walls and floor to a creature like a heart with legs, on a platform with steps.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations"
+    ],
+    "subjects": [
+      "green hall"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-place-map",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11023",
+    "title": "The drawn map of the world",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/0da87ea53ef8a9ba2d36ffb64f03268c/tumblr_otn8ijCZzW1tu022ro1_1280.jpg",
+    "sourcePage": "https://videogameartarchive.com/post/166304702915/our-very-final-update-for-capcomunitys-breath",
+    "width": 1280,
+    "height": 1092,
+    "alt": "The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The text wishes that the protection of the 竜の神 (dragon god) may always be with you.",
+    "caption": "The drawn world map of the Japanese version, with the names of 24 places in Latin letters. The text wishes that the protection of the 竜の神 (dragon god) may always be with you.",
+    "version": "Printed map of the Japanese version on the Video Game Art Archive; the post does not say where it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "world-maps"
+    ],
+    "subjects": [
+      "world map"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-item-art-01",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A thin sword",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/0bf2ebf2202d70e4b1e893130218f06c/tumblr_otn6zbPvuA1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A thin sword with a blue and red guard like two wings.",
+    "caption": "A thin sword with a blue and red guard like two wings.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A thin sword"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-02",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A bow",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/b530c3be66032f89456e83a93a9ddc1a/tumblr_otn6zbPvuA1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A red bow with an arrow laid across it.",
+    "caption": "A red bow with an arrow laid across it.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A bow"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-03",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A glove with claws",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/a9232c94838bcc7c9db97a9cbb68556d/tumblr_otn6vizFbD1tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166159489381/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1118,
+    "height": 1118,
+    "alt": "A glove of metal and leather with three long claws and cords to tie it.",
+    "caption": "A glove of metal and leather with three long claws and cords to tie it.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A glove with claws"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-04",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A long sword",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/0fc4bc9b9c0f5050bd3b31f01d2217c4/tumblr_otn6vizFbD1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166159489381/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A long, narrow sword with a plain guard and a golden grip.",
+    "caption": "A long, narrow sword with a plain guard and a golden grip.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A long sword"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-05",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A knife",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/790d953824d7390136dde76c2a834edd/tumblr_otn6vizFbD1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166159489381/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1101,
+    "height": 1101,
+    "alt": "A broad knife with a golden handle.",
+    "caption": "A broad knife with a golden handle.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A knife"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-06",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A dagger with a skull",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/9a4f121593e57b8c4c399311feb5d78a/tumblr_otn6vizFbD1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166159489381/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1221,
+    "height": 1221,
+    "alt": "A dagger with a dark grip, a skull and two red horns.",
+    "caption": "A dagger with a dark grip, a skull and two red horns.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A dagger with a skull"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-07",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A green blade",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/15d9598ef44e43b4d70e35f3bed6c45c/tumblr_otn6vizFbD1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166159489381/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1050,
+    "height": 1050,
+    "alt": "A short sword with a green blade and a wrapped grip.",
+    "caption": "A short sword with a green blade and a wrapped grip.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A green blade"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-08",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A dark sword",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/5f41d5c0e22c0b008e56752dacafe9bf/tumblr_otn6vizFbD1tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166159489381/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A dark sword with a guard like thorns.",
+    "caption": "A dark sword with a guard like thorns.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A dark sword"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-09",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A blue glove with claws",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/ee0f057e572be70e65468f5673f35058/tumblr_otn6t2niaJ1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1041,
+    "height": 1041,
+    "alt": "A blue and gold glove with a gem and long, white claws.",
+    "caption": "A blue and gold glove with a gem and long, white claws.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A blue glove with claws"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-10",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A wooden staff",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/ebd1a1edcc2b1c07c6ee8bfc1f07769f/tumblr_otn6t2niaJ1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A wooden staff that holds a clear ball.",
+    "caption": "A wooden staff that holds a clear ball.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A wooden staff"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-11",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A boomerang",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/b847572ff544a602e1d015985ee6d218/tumblr_otn6t2niaJ1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1134,
+    "height": 1134,
+    "alt": "A wooden boomerang with letters cut into it.",
+    "caption": "A wooden boomerang with letters cut into it.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A boomerang"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-12",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A curved sword",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/460cae730862f8955315be9dc24ebff8/tumblr_otn6t2niaJ1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A curved sword with a black back and a guard around the hand.",
+    "caption": "A curved sword with a black back and a guard around the hand.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A curved sword"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-13",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A weapon with several blades",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/c0fdcfaea3fd38798d476da9a5684711/tumblr_otn6t2niaJ1tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 925,
+    "height": 925,
+    "alt": "A weapon with several curved blades on a yellow and green grip.",
+    "caption": "A weapon with several curved blades on a yellow and green grip.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A weapon with several blades"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-14",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11025",
+    "title": "A yellow hammer",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/7543429fb76eead07c853ed7ae688f29/tumblr_otn6t2niaJ1tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166155437109/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1041,
+    "height": 1041,
+    "alt": "A yellow hammer with two small horns, a smiling face and a red handle.",
+    "caption": "A yellow hammer with two small horns, a smiling face and a red handle.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A yellow hammer"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-15",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A red robe",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/0c8523b36c5cb7e90e793f24e5ad5671/tumblr_otn75rsXJa1tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1076,
+    "height": 1076,
+    "alt": "A red robe with a short cape and golden borders.",
+    "caption": "A red robe with a short cape and golden borders.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A red robe"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-16",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A dress",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/3d3dd2733d0f252723180742c4fa719f/tumblr_otn75rsXJa1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 950,
+    "height": 950,
+    "alt": "A pink and blue dress with a yellow sash.",
+    "caption": "A pink and blue dress with a yellow sash.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A dress"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-17",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A band with wings",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/502fadc8b850f8286708b4dc80186818/tumblr_otn75rsXJa1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1137,
+    "height": 1137,
+    "alt": "A band for the head with white wings, a red gem and red cords.",
+    "caption": "A band for the head with white wings, a red gem and red cords.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A band with wings"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-18",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A red jacket",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/3ea86059b7359cb4dfd96bacd5f59408/tumblr_otn75rsXJa1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1164,
+    "height": 1164,
+    "alt": "A short, dark red jacket with silver borders.",
+    "caption": "A short, dark red jacket with silver borders.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A red jacket"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-19",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "An iron glove",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/e12b2d259c1817d52f415f65cd70dc70/tumblr_otn75rsXJa1tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1064,
+    "height": 1064,
+    "alt": "A glove made of iron plates.",
+    "caption": "A glove made of iron plates.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "An iron glove"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-20",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A helmet like an animal",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/0614496777e5f769cd5917c4d0f1b26d/tumblr_otn7225hdT1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 729,
+    "height": 729,
+    "alt": "A brown helmet in the shape of an animal head.",
+    "caption": "A brown helmet in the shape of an animal head.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A helmet like an animal"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-21",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A cape",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/7f807df2e70824cbc17bd5b521117b6b/tumblr_otn7225hdT1tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1012,
+    "height": 1012,
+    "alt": "A golden yellow cape with a clasp.",
+    "caption": "A golden yellow cape with a clasp.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A cape"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-22",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A silver shield",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/85e4d7a9de74b92c086f62e4322e5c7d/tumblr_otn7225hdT1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 795,
+    "height": 795,
+    "alt": "A silver shield with a brown rim at the top and side.",
+    "caption": "A silver shield with a brown rim at the top and side.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A silver shield"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-23",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A red shield",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/c8826cef79b6f524b1a2a71caae5fda2/tumblr_otn7225hdT1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 950,
+    "height": 950,
+    "alt": "A red shield with a silver rim and a silver ornament.",
+    "caption": "A red shield with a silver rim and a silver ornament.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A red shield"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-24",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A shield with a face",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/78a57037ef44b84af0a7e2a58991fc13/tumblr_otn7225hdT1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1266,
+    "height": 1266,
+    "alt": "A pointed shield, painted green, yellow and red like a face.",
+    "caption": "A pointed shield, painted green, yellow and red like a face.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A shield with a face"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-25",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A shirt",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/90210694f924094cc46107e346278678/tumblr_otn7225hdT1tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166187749069/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 797,
+    "height": 797,
+    "alt": "A plain light shirt with a blue belt.",
+    "caption": "A plain light shirt with a blue belt.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A shirt"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-26",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A closed helmet",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/523251ef29aacf88b4c1274cc0c89748/tumblr_otn6zbPvuA1tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 950,
+    "height": 950,
+    "alt": "A closed iron helmet with a long spike.",
+    "caption": "A closed iron helmet with a long spike.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A closed helmet"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-27",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A cap with a feather",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/5337e35710bb95094312cc4fb014fd6c/tumblr_otn6zbPvuA1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1102,
+    "height": 1102,
+    "alt": "A brown cap with a feather and white cloth at the neck.",
+    "caption": "A brown cap with a feather and white cloth at the neck.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A cap with a feather"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-28",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A helmet with horns",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/7bb157a0fc11a241005f1394f563430e/tumblr_otn6zbPvuA1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 811,
+    "height": 811,
+    "alt": "An iron helmet with two white horns.",
+    "caption": "An iron helmet with two white horns.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A helmet with horns"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-29",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A green shield",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/699997545f273796e3db2f67fc1c2826/tumblr_otn6zbPvuA1tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166183273953/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 779,
+    "height": 779,
+    "alt": "A green shield with carved lines and straight edges.",
+    "caption": "A green shield with carved lines and straight edges.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A green shield"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-30",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11026",
+    "title": "A yellow hood",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/49c351658412a9322bdbeb1d232da462/tumblr_otn7alro981tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 709,
+    "height": 709,
+    "alt": "A yellow, padded hood with the ears of a cat.",
+    "caption": "A yellow, padded hood with the ears of a cat.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "equipment"
+    ],
+    "subjects": [
+      "A yellow hood"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-31",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A round fish",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/dc0c08530186ac947856eae2773c48f0/tumblr_otn7alro981tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 819,
+    "height": 819,
+    "alt": "A round fish with a blue back, yellow rings and a white belly.",
+    "caption": "A round fish with a blue back, yellow rings and a white belly.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A round fish"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-32",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "An egg",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/8124ef0b3f931e44ec66e8d079921d2f/tumblr_otn7alro981tu022ro2_640.png",
+    "sourcePage": "https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 601,
+    "height": 601,
+    "alt": "A white egg with red and violet spots.",
+    "caption": "A white egg with red and violet spots.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "An egg"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-33",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A jar",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/8582b38c4810e7026ab72676302342e8/tumblr_otn7alro981tu022ro3_640.png",
+    "sourcePage": "https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 587,
+    "height": 587,
+    "alt": "A glass jar full of white pills, with a red and blue label.",
+    "caption": "A glass jar full of white pills, with a red and blue label.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A jar"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-34",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "Meat",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/ee89502ebc8615245f3c416aa354505f/tumblr_otn7alro981tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 817,
+    "height": 817,
+    "alt": "A big piece of roast meat on the bone.",
+    "caption": "A big piece of roast meat on the bone.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Meat"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-35",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "Gold bars",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/aad5d95bd600f52f1a86c36c12826020/tumblr_otn7alro981tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166220868182/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1075,
+    "height": 1075,
+    "alt": "A stack of gold bars with letters on them.",
+    "caption": "A stack of gold bars with letters on them.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "Gold bars"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-36",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A round plate",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/7de76e614b203f093d013bc24f726f56/tumblr_otn781uOFP1tu022ro6_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 923,
+    "height": 923,
+    "alt": "A round, gray plate with letters and a picture.",
+    "caption": "A round, gray plate with letters and a picture.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A round plate"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-37",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A cushion",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/58f5d5ce1555f0be04244ca152ac4c7b/tumblr_otn781uOFP1tu022ro3_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 987,
+    "height": 987,
+    "alt": "A colorful cushion with an eye in a ring and tassels at the corners.",
+    "caption": "A colorful cushion with an eye in a ring and tassels at the corners.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A cushion"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-38",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A root",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/45c4d88fc84f5f74029f538eb96629a5/tumblr_otn781uOFP1tu022ro4_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1280,
+    "height": 1280,
+    "alt": "A root with many thin hairs and two curled shoots.",
+    "caption": "A root with many thin hairs and two curled shoots.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A root"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-39",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A bottle",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/02686846d7a4f662d08e59e9e46e2ef5/tumblr_otn781uOFP1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 748,
+    "height": 748,
+    "alt": "A slim bottle of glass with a pointed stopper.",
+    "caption": "A slim bottle of glass with a pointed stopper.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A bottle"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-40",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A comb",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/18f0e5a4356fe6bef889fe6b325dcd5e/tumblr_otn781uOFP1tu022ro5_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1257,
+    "height": 1257,
+    "alt": "A golden comb with a carved head on its handle.",
+    "caption": "A golden comb with a carved head on its handle.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A comb"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-41",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A flute",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/4513c46e0cd1f0eabb9dc1013fda862a/tumblr_otn781uOFP1tu022ro2_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166196869128/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 1222,
+    "height": 1222,
+    "alt": "A white flute with a small winged figure and a green ribbon at its end.",
+    "caption": "A white flute with a small winged figure and a green ribbon at its end.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A flute"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-item-art-42",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/item-drawings.md",
+    "section": "11027",
+    "title": "A leaf",
+    "kind": "official-artwork",
+    "imageUrl": "https://64.media.tumblr.com/2f7034cdbe29795798bf476464373a0c/tumblr_otn75rsXJa1tu022ro1_1280.png",
+    "sourcePage": "https://videogameartarchive.com/post/166192437358/artwork-of-some-of-the-items-from-capcomunitys",
+    "width": 703,
+    "height": 703,
+    "alt": "A green leaf with several points.",
+    "caption": "A green leaf with several points.",
+    "version": "Printed artwork of Breath of Fire on the Video Game Art Archive; the post does not say in which book it was printed",
+    "credit": "Capcom (artwork); Video Game Art Archive (publication and host). Artist not named there.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "items"
+    ],
+    "subjects": [
+      "A leaf"
+    ],
+    "language": "none"
   }
 ]
