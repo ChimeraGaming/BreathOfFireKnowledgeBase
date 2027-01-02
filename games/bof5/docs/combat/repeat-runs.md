@@ -154,5 +154,38 @@ In the seventh game the same player did this with Nina and brought her to level 
 
 Sources: outi-asobi, [ninth game](https://ameblo.jp/outi-asobi/entry-12770566763.html) and [seventh game](https://ameblo.jp/outi-asobi/entry-12768603183.html). We have not tried it.
 
+## [51288] How long each part takes
+
+The time counts for the [D-Ratio](playing.md#51237), and the full ten points need eight hours. The same player, outi-asobi, tried for 1/4 in the fifth and the sixth game and noted the clock at every stop. Both times the white boxes were broken for Party XP.
+
+| Part | Fifth game | Sixth game |
+| --- | --- | --- |
+| Start to the end of バイオ公社行きリフト (Lift to BioCorp) | 0:29 | 0:45 |
+| 廃物遺棄坑 (Waste Shaft) | 0:42 | 0:45 |
+| 下層区行きリフト (the lift to LowSector) | 0:37 | 0:38 |
+| 公社ラボ (BioCorp Labs) | 1:18 | 1:30 |
+| 氷結廃道 (Frozen Road) | 0:46 | 0:40 |
+| The three fights in 集積庫 (Storage) | 0:22 | 0:23 |
+| 第一工業区 (First Industrial Sector) | 0:48 | 0:50 |
+| 第二工業区 (Second Industrial Sector) | 0:17 | 0:27 |
+| 放棄商業区 (Old TradeSector), A and B | 0:40 | 0:47 |
+| The fight for ニーナ (Nina) in the Trinity Pit | 0:09 | 0:09 |
+| ライフライン (Lifeline) | 0:55 | 1:17 |
+| メインシャフト (Main Shaft) | 1:01 | 1:05 |
+| ココン・ホレ (Kokon Horay) | | 6:42 |
+| 電気供給ビル (PowerOne) | 0:48 | 0:58 |
+| 中央省庁区 (Centre) | 0:48 | 0:51 |
+
+We worked the times out from the clock at the start and the end of each part. The sixth game took 18 hours and 16 minutes in all. All three heroes reached level 50, and the result was 1/8. The player blames the time and missed EX Turns.
+
+What cost EX Turns, and what helped:
+
+- Spiders drop from the ceiling onto the party. Let リュウ (Ryu), who is fast, start those fights.
+- Some enemies do not care for bait and run into the party. In the same rooms of the next game other enemies can wait.
+- Against クピト (Cupid), ジェズイット (Jezuit) and デモネド (Deamoned), turn into the dragon, charge three times and use タルナーダ (Twister).
+- Change the armor before each place: against ice before 氷結廃道 (Frozen Road), for example.
+
+Sources: outi-asobi, [plan and times of the fifth game](https://ameblo.jp/outi-asobi/entry-12767764863.html) and [of the sixth game](https://ameblo.jp/outi-asobi/entry-12768160573.html).
+
 
 [Playing](playing.md) | [Equipment and items](equipment.md) | [Kokon Horay](kokon-horay.md) | [Treasure](treasure.md) | [Enemies](monsters.md) | [Combat and progression](index.md) | [Master index](../master-index.md)

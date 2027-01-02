@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.288 - 2027-01-02
+
+- Added to Dragon Quarter how long each part of the game took a Japanese player who tried for a D-Ratio of 1/4.
+
 ## 0.3.287 - 2027-01-02
 
 - Added to Dragon Quarter how much Party XP each place can give, from a Japanese player who gave all of it to Ryu.
