@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.250 - 2027-01-02
+
+- Added 52 scenes, each in Japanese and in English, to the walkthrough pages of Breath of Fire and Breath of Fire II, which had no pictures. Every chapter now also links to its story scenes.
+
 ## 0.3.249 - 2027-01-02
 
 - Added 20 English screenshots to Breath of Fire III. Four parts of the page on puzzles had no picture at all: モモの塔 (Momo's Tower), the training of ベイト (Beyd) and making Shisu, ファクトリー (Factory) and the desert, and ミリア (Station Myria).
