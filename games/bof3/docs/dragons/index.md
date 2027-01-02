@@ -145,6 +145,8 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. (game image, explicitly credited by source image title); SLTE (guide author); ArrPeeGeeZ / Blogger (publication and image host). Screenshot capturer not separately identified. [Source](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html).
 <!-- /illustration:bof3-play-frost-in-31505-english -->
 
+The HP, breaths and attacks of every form are on [Attacks and HP of every dragon form](forms.md).
+
 The [form restoration and action-state reference](restoration.md) traces saved human HP, AP/KO exits, party return, Kaiser control and Weretiger targeting.
 
 Use [RRPG's Japanese guide](https://rrpg.jp/breath_of_fire_3/dragon.html) or the [PAL gene guide](https://www.rpgsoluce.com/soluces/ps1/bof3/dragons/) for localized acquisition directions. They place optional genes across locations such as the gorge, lighthouse, crash site, colony and container yard. A release-specific, internally identified treasure/map database has not yet been established here.

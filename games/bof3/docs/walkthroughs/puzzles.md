@@ -309,6 +309,7 @@ English version; region and revision not stated. Capcom (game imagery); Almar's 
 
 - Turn off the gas in the room of ヘテロキメラ (Chimera) first.
 - Ryu can walk over the electric floor. When he is confused, the directions change. Use a Panacea on the other side.
+- There is also a way over the electric floor without harm. Three panels, one in the first room and two in the second, each move a pattern of charges left and right. Plus and minus cancel each other. Not every field has to go out: a path two fields wide is enough. Joe Monson got a free path three fields wide with two bends, and drew the three patterns in a [short guide](https://alexandria.rpgclassics.com/PSX/breathoffire3/breathoffire3_6.txt). Once the lift has gone down, the floor stays off.
 - After the fight with ティーポ (Teepo), Card Key A opens the last door in the room with the colored floor.
 - In the maze behind it, a white light over a door means that you have been there, and a red one that you have not.
 

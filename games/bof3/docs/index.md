@@ -26,6 +26,7 @@ Publisher image from an August 31, 2015 series announcement; pictured platform a
 | [Research status](research/index.md) | Findings, audit reports, open questions, and priorities |
 | [Existing applications](applications/index.md) | Community applications and their documented features |
 | [Recent updates](revisions/index.md) | Changes to this knowledge base |
+| [Attacks and HP of Every Dragon Form](dragons/forms.md) | HP, breaths, attacks with their AP, and what each gene adds |
 | [Playing Breath of Fire III](walkthroughs/playing.md) | Where to find every master, dragon gene and shop, with the dragon forms |
 | [Puzzles and hidden ways](walkthroughs/puzzles.md) | Solutions for the puzzles, in the order of the story, with pictures |
 | [Training and rare items](walkthroughs/training.md) | Which masters to choose for each hero, quick levels and the rarest items |

@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.273 - 2027-01-02
+
+- Added a page on the HP, breaths and attacks of every dragon form to Breath of Fire III, and the way over the electric floor of Station Myria.
+
 ## 0.3.272 - 2027-01-02
 
 - Added a section on how to do the harder tasks of the masters to Breath of Fire IV, and the English names of all the skills that they teach.

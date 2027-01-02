@@ -819,6 +819,7 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 
 - Hybrids by party: Tiger for Rei with Nina or Momo, Bird for Nina with Peco or Garr, Knight for Momo with Nina or Peco, Onion for Peco with Garr or Rei, and Whelp for Garr with Momo or Rei.
 - SLTE calls the Kaiser the strongest form. GAME大宝庫 disagrees and finds ウォリアセカンド more useful for its AP.
+- What each attack does and costs, and the HP of every form: [Attacks and HP of every dragon form](../dragons/forms.md).
 - The Eldritch gene adds spells: Inferno with Flame, Blizzard with Frost, Myollnir with Thunder, Death with Shadow and Resurrect with Radiance.
 
 Sources: [SLTE](https://www.arrpeegeez.com/2023/02/breath-of-fire-iii-walkthrough-dragon.html), [GAME大宝庫](https://game.daihouko.com/bof/3/bof3.doragon.htm).
