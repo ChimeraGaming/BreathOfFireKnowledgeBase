@@ -4195,5 +4195,35 @@
     "evidence": [
       "https://www.game-bof3.com/tips/sabakukoe-item/"
     ]
+  },
+  {
+    "id": "bof3-dragnier-yoshikawa-exhibit",
+    "name": "Tatsuya Yoshikawa Celebrates 15 Years of Freelancing with Art Exhibit",
+    "author": "Odjn Ryu; Dragnier",
+    "originalUrl": "https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/",
+    "canonicalUrl": "https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/",
+    "category": "Community reference",
+    "versions": [
+      "PlayStation game; region not stated in the checked passage"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "description": "A report on the exhibition Xv in Shibuya, October 16 to 19, 2026, with translated notes from interviews with the artist by Boundless Art Media and 4Gamer about Breath of Fire III, IV and V.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The text belongs to Dragnier and the pictures to their owners.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/",
+    "limitations": [
+      "The notes are a selection in English. The Japanese interviews themselves were not read."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/"
+    ]
   }
 ]

@@ -2,7 +2,7 @@
 
 Official drawings and early sketches for Breath of Fire V: Dragon Quarter. Scintilla collected them as bonus art at the end of the playthrough parts at the Let's Play Archive. The source does not say in which book they were printed. Some pictures give away the story.
 
-Contents: [the party](#51061), [Rangers, トリニティ (Trinity) and others](#51062), [the Regents](#51063), [dragons and fights](#51064), [early sketches and unused places](#51065), [the early Nina](#51066), [monsters](#51067).
+Contents: [the party](#51061), [Rangers, トリニティ (Trinity) and others](#51062), [the Regents](#51063), [dragons and fights](#51064), [early sketches and unused places](#51065), [the early Nina](#51066), [monsters](#51067), [logos](#51068).
 
 ## [51061] The party
 
@@ -63,6 +63,14 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2029/).
 <!-- /illustration:bof5-art-box -->
+
+<!-- illustration:bof5-art-nina-model -->
+![The 3D model of ニーナ (Nina) from the side, with red wings and a heavy ring around her ankle.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-03.jpg)
+
+*The 3D model of ニーナ (Nina) from the side, with red wings and a heavy ring around her ankle.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-art-nina-model -->
 
 Two more drawings are on the [first page of this guide](../index.md#50004). For the story, see [The journey](../story/journey.md). Pictures from playthrough parts [1](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/), [5](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2005/), [7](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2007/), [8](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2008/), [29](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2029/), [32](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2032/), [37](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2037/).
 
@@ -491,5 +499,25 @@ The official art book has pages with drawings of monsters. This photo comes from
 
 Photo of the book Breath of Fire: Official Complete Works, English edition of 2014. Capcom (artwork); Teoh Yi Chie (photo); Parka Blogs (publication and host). [Source](https://www.parkablogs.com/content/book-review-breath-of-fire-official-complete-works).
 <!-- /illustration:bof5-book-monsters -->
+
+## [51068] Logos
+
+RPGFan keeps two logos in its [artwork gallery](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/). The American title has no number.
+
+<!-- illustration:bof5-art-logo-early -->
+![The early Japanese logo, as RPGFan names it, with the number V: BREATH OF FIRE V DRAGON QUARTER.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-Logo-JP-Early.jpg)
+
+*The early Japanese logo, as RPGFan names it, with the number V: BREATH OF FIRE V DRAGON QUARTER.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-art-logo-early -->
+
+<!-- illustration:bof5-art-logo-us -->
+![The American logo. It leaves out the number V and has a shining star in the letter Q.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-Logo-US-scaled.jpg)
+
+*The American logo. It leaves out the number V and has a shining star in the letter Q.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/).
+<!-- /illustration:bof5-art-logo-us -->
 
 [Graphics and model drawing](index.md) | [The journey](../story/journey.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)

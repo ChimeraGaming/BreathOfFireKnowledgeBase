@@ -132,6 +132,11 @@ Japanese version; release not stated. Capcom (game imagery); そるらっぴー 
 - Yoshikawa likes the designs of the sea dragon and of the wind dragon ラーウィ (P'ung Ryong). The favorite hero of Yoshikawa is ニーナ (Nina).
 - クレイ (Cray) took a lot of effort, because レイ (Rei) had been so popular.
 - The view from the train between Nara and Osaka gave Yoshikawa ideas for monsters.
+- Yoshikawa began to draw before the story was settled, and had much time to try out ideas. The world grew out of the drawings, not out of written notes.
+- Yoshikawa wanted the whole game in pixel art, with the backgrounds, as a farewell to the pixel art of Capcom. The heads of Capcom pressed for 3D.
+- Yoshikawa is proud of the result and says that the style was refined to the limit.
+
+The last three points come from [Dragnier's notes from interviews of October 2026](https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/).
 
 Design sheets and drawings are under [Design sheets](../index.md#40005) and [Character artwork](../index.md#40003).
 

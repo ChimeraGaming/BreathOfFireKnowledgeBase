@@ -50,6 +50,10 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2020/).
 <!-- /illustration:bof5-making-sketch-lin -->
 
+Yoshikawa found that 3D makes the viewer ask for more: how the seams look, whether the leather has marks, whether the edges are worn. So the first designs already had more detail. With 3D the camera could also move around the characters, which the earlier games could not do. Source: [Dragnier's notes from interviews of October 2026](https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/).
+
+
+
 - The team first wanted cel shading, the flat look of a cartoon. Many games had it at that time, and figures looked different in the field and in scenes. So the figures have normal shading with a special outline.
 - One person built each main figure and one person moved it. That took six months to a year for each.
 - Later the people of the towns looked better than the heroes, so the heroes were built a second time.

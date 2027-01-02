@@ -79,7 +79,8 @@ Artwork from an RPGFan gallery; original publication and date not stated there. 
 <!-- /illustration:bof3-making-ryu -->
 
 - The new drawings came late. The figures in the game still follow the old ones, and only the ending shows the new look.
-- Yoshikawa credits Akira Yasuda, known as Akiman, with help on the way to the new style.
+- Yoshikawa credits Akira Yasuda, known as Akiman, with help on the way to the new style. Akiman taught Yoshikawa how the skeleton of the human body works, and said that there is a line which a drawing must reach before a customer will pay for it.
+- Yoshikawa calls this time very hard, but also very rewarding. Source: [Dragnier's notes from interviews of October 2026](https://www.dragnier.net/tatsuya-yoshikawa-celebrates-15-years-of-freelancing-with-art-exhibit/).
 - The music was first meant for an orchestra. Kaida thought that pop and jazz suit the bright colors better.
 - Both composers sing in the last song, Pure Again. The Japanese commercial used the song 街 (Machi) by the band SOPHIA.
 

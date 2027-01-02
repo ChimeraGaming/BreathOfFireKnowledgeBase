@@ -144407,6 +144407,32 @@
     "language": "none"
   },
   {
+    "id": "bof5-art-nina-model",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51061",
+    "title": "Nina from the side",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-art-03.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 400,
+    "height": 911,
+    "alt": "The 3D model of ニーナ (Nina) from the side, with red wings and a heavy ring around her ankle.",
+    "caption": "The 3D model of ニーナ (Nina) from the side, with red wings and a heavy ring around her ankle.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ (Nina)"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof5-art-bosch",
     "gameId": "bof5",
     "file": "games/bof5/docs/graphics/artwork.md",
@@ -163574,5 +163600,57 @@
       "Cyclops"
     ],
     "language": "none"
+  },
+  {
+    "id": "bof5-art-logo-early",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51068",
+    "title": "Early Japanese logo",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-Logo-JP-Early.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 400,
+    "height": 90,
+    "alt": "The early Japanese logo, as RPGFan names it, with the number V: BREATH OF FIRE V DRAGON QUARTER.",
+    "caption": "The early Japanese logo, as RPGFan names it, with the number V: BREATH OF FIRE V DRAGON QUARTER.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "logo"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof5-art-logo-us",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/graphics/artwork.md",
+    "section": "51068",
+    "title": "American logo",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-Dragon-Quarter-Logo-US-scaled.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-dragon-quarter-artwork/",
+    "width": 2560,
+    "height": 527,
+    "alt": "The American logo. It leaves out the number V and has a shining star in the letter Q.",
+    "caption": "The American logo. It leaves out the number V and has a shining star in the letter Q.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "logo"
+    ],
+    "language": "english"
   }
 ]

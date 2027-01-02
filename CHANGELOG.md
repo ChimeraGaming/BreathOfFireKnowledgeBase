@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.186 - 2027-01-02
+
+- Breath of Fire III, IV and V: what Tatsuya Yoshikawa said in 2026 about drawing the games. Breath of Fire V: two logos and Nina from the side.
+
 ## 0.3.185 - 2027-01-02
 
 - Breath of Fire II, III, IV and V: seven photos of the official art book with rough sketches, concept art, towns and monsters.
