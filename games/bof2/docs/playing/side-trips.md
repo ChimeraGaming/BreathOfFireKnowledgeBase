@@ -47,9 +47,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-73743-12-japanese -->
 
 <!-- illustration:bof2-pu2014-73743-15-japanese -->
-![A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures.](https://stat.ameba.jp/user_images/20141015/22/pu2014/ab/4a/p/o0360024013099238846.png)
+![A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures. The text: "You are amazing! You have got 99 treasures!"](https://stat.ameba.jp/user_images/20141015/22/pu2014/ab/4a/p/o0360024013099238846.png)
 
-*A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures.*
+*A visitor in 共同体 (TownShip) admires リュウ (Ryu) for having found 99 treasures. The text: "You are amazing! You have got 99 treasures!"*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記18\_グッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11939573743.html).
 <!-- /illustration:bof2-pu2014-73743-15-japanese -->
@@ -201,9 +201,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-side-spot-life -->
 
 <!-- illustration:bof2-side-bracelet -->
-![リュウ (Ryu) finds the てつのうでわ (iron bracelet) in a chest from the sea north of 共同体 (TownShip).](https://stat.ameba.jp/user_images/20141004/18/pu2014/96/61/p/o0360024013087348970.png)
+![リュウ (Ryu) finds the てつのうでわ (iron bracelet) in a chest from the sea north of 共同体 (TownShip). The text: "You got the iron bracelet."](https://stat.ameba.jp/user_images/20141004/18/pu2014/96/61/p/o0360024013087348970.png)
 
-*リュウ (Ryu) finds the てつのうでわ (iron bracelet) in a chest from the sea north of 共同体 (TownShip).*
+*リュウ (Ryu) finds the てつのうでわ (iron bracelet) in a chest from the sea north of 共同体 (TownShip). The text: "You got the iron bracelet."*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-side-bracelet -->
@@ -329,9 +329,9 @@ pu2014 calls it a thing only for collectors. The playthrough points to the odd n
 In the 盗人の墓 the strange faces in the wall start fights, and now and then one of them gives the スターブリンガー.
 
 <!-- illustration:bof2-side-star -->
-![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.](https://stat.ameba.jp/user_images/20141008/21/pu2014/be/ea/p/o0360024013091783915.png)
+![ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓. The text: "What luck! You have found the legendary weapon Starbringer!"](https://stat.ameba.jp/user_images/20141008/21/pu2014/be/ea/p/o0360024013091783915.png)
 
-*ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓.*
+*ニーナ (Nina) finds the legendary weapon スターブリンガー at the faces in the wall of the 盗人の墓. The text: "What luck! You have found the legendary weapon Starbringer!"*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記13\_エブライへの道). [Source](https://ameblo.jp/pu2014/entry-11936362053.html).
 <!-- /illustration:bof2-side-star -->
@@ -343,9 +343,9 @@ It is strong against the ghosts in バンドオ教会 (Bando) and makes the last
 If サマナー from the land of music moves into 共同体 (TownShip), he plays the music of the game.
 
 <!-- illustration:bof2-side-sound -->
-![サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち.](https://stat.ameba.jp/user_images/20141008/21/pu2014/00/d0/p/o0360024013091783062.png)
+![サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち. The question at the top means "which one do you want to hear?", and the title means "our departure".](https://stat.ameba.jp/user_images/20141008/21/pu2014/00/d0/p/o0360024013091783062.png)
 
-*サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち.*
+*サマナー plays music in 共同体 (TownShip). Number 15 is ぼくたちのたびだち. The question at the top means "which one do you want to hear?", and the title means "our departure".*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-side-sound -->

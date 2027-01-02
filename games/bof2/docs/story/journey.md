@@ -20,9 +20,9 @@ The fan translation uses names of its own. This page uses the official English n
 リュウ (Ryu) and ボッシュ (Bow) are rangers, and their job is to find a lost pet.
 
 <!-- illustration:bof2-journey-spring-japanese -->
-![The water of the spring on フタビ山 (Mt. Fubi) gives リュウ (Ryu) and ボッシュ (Bow) their strength back.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163019.jpg)
+![The water of the spring on フタビ山 (Mt. Fubi) gives リュウ (Ryu) and ボッシュ (Bow) their strength back. The text: "Everyone takes a sip of the strangely clear water and is fit again at once!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163019.jpg)
 
-*The water of the spring on フタビ山 (Mt. Fubi) gives リュウ (Ryu) and ボッシュ (Bow) their strength back.*
+*The water of the spring on フタビ山 (Mt. Fubi) gives リュウ (Ryu) and ボッシュ (Bow) their strength back. The text: "Everyone takes a sip of the strangely clear water and is fit again at once!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/13/164343).
 <!-- /illustration:bof2-journey-spring-japanese -->
@@ -52,9 +52,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-roaches -->
 
 <!-- illustration:bof2-journey-suzie-japanese -->
-![The lost pet, the pig スージー, is back with ミイナ (Mina).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163010.jpg)
+![The lost pet, the pig スージー, is back with ミイナ (Mina). The text: "Oink, oink, oink!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240713/20240713163010.jpg)
 
-*The lost pet, the pig スージー, is back with ミイナ (Mina).*
+*The lost pet, the pig スージー, is back with ミイナ (Mina). The text: "Oink, oink, oink!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/13/164343).
 <!-- /illustration:bof2-journey-suzie-japanese -->
@@ -304,9 +304,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-lookout -->
 
 <!-- illustration:bof2-journey-lickboots-japanese -->
-![ジョーカー (Joker) orders ニーナ (Nina) to kiss his shoe. His men hold ミイナ (Mina).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163656.jpg)
+![ジョーカー (Joker) orders ニーナ (Nina) to kiss his shoe. His men hold ミイナ (Mina). The text: "Come on, say it. Say it and kiss my shoe!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163656.jpg)
 
-*ジョーカー (Joker) orders ニーナ (Nina) to kiss his shoe. His men hold ミイナ (Mina).*
+*ジョーカー (Joker) orders ニーナ (Nina) to kiss his shoe. His men hold ミイナ (Mina). The text: "Come on, say it. Say it and kiss my shoe!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/21/165010).
 <!-- /illustration:bof2-journey-lickboots-japanese -->
@@ -328,9 +328,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-04-13-japanese -->
 
 <!-- illustration:bof2-journey-jokershape-japanese -->
-![ジョーカー (Joker) has turned into a monster and orders ニーナ (Nina) to kneel.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163701.jpg)
+![ジョーカー (Joker) has turned into a monster and orders ニーナ (Nina) to kneel. The text: "Ho ho! Kneel, Nina! I will let you lick my shoe! I will love you!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163701.jpg)
 
-*ジョーカー (Joker) has turned into a monster and orders ニーナ (Nina) to kneel.*
+*ジョーカー (Joker) has turned into a monster and orders ニーナ (Nina) to kneel. The text: "Ho ho! Kneel, Nina! I will let you lick my shoe! I will love you!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/21/165010).
 <!-- /illustration:bof2-journey-jokershape-japanese -->
@@ -390,9 +390,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-05-06-japanese -->
 
 <!-- illustration:bof2-journey-sten-japanese -->
-![ステン (Sten) tries to calm the young lady in ウインディア (Windia) after his trick.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163704.jpg)
+![ステン (Sten) tries to calm the young lady in ウインディア (Windia) after his trick. The text: "Now, now, do not be so angry, young lady."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163704.jpg)
 
-*ステン (Sten) tries to calm the young lady in ウインディア (Windia) after his trick.*
+*ステン (Sten) tries to calm the young lady in ウインディア (Windia) after his trick. The text: "Now, now, do not be so angry, young lady."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/21/165010).
 <!-- /illustration:bof2-journey-sten-japanese -->
@@ -436,17 +436,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-carpenter -->
 
 <!-- illustration:bof2-erio-06-16-japanese -->
-![レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him.](https://eriomura.sakura.ne.jp/images/games/burefai2/6/bure130.jpg)
+![レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him. The text: "Ngh... It seems that I have stopped it..."](https://eriomura.sakura.ne.jp/images/games/burefai2/6/bure130.jpg)
 
-*レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him.*
+*レイ (Ray) holds back the water in the dry well of カペタン村 (Capitan) with a wall of light. リュウ (Ryu), リンプー (Katt), ステン (Sten) and ニーナ (Nina) stand behind him. The text: "Ngh... It seems that I have stopped it..."*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第六話). [Source](https://eriomura.com/blog/4531).
 <!-- /illustration:bof2-erio-06-16-japanese -->
 
 <!-- illustration:bof2-journey-newhome-japanese -->
-![ボッシュ (Bow) welcomes リュウ (Ryu) in front of the repaired house.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173506.jpg)
+![ボッシュ (Bow) welcomes リュウ (Ryu) in front of the repaired house. The text: "Welcome back, Ryu!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173506.jpg)
 
-*ボッシュ (Bow) welcomes リュウ (Ryu) in front of the repaired house.*
+*ボッシュ (Bow) welcomes リュウ (Ryu) in front of the repaired house. The text: "Welcome back, Ryu!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
 <!-- /illustration:bof2-journey-newhome-japanese -->
@@ -476,9 +476,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-whospell -->
 
 <!-- illustration:bof2-erio-07-14-japanese -->
-![レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house.](https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure151.jpg)
+![レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house. The text: "You will be able to use the magic Renew..."](https://eriomura.sakura.ne.jp/images/games/burefai2/7/bure151.jpg)
 
-*レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house.*
+*レイ (Ray) gives リュウ (Ryu) the magic リバル (Renew) in the repaired house. The text: "You will be able to use the magic Renew..."*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第七話). [Source](https://eriomura.com/blog/5198).
 <!-- /illustration:bof2-erio-07-14-japanese -->
@@ -500,9 +500,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-fusiontest -->
 
 <!-- illustration:bof2-journey-dragonfire-japanese -->
-![オババ cries out, because the power of リュウ (Ryu) is far too big. The shadow of a dragon appears in the flames.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173511.jpg)
+![オババ cries out, because the power of リュウ (Ryu) is far too big. The shadow of a dragon appears in the flames. The text: "Whoa!? What is this power? This power is far too big!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240728/20240728173511.jpg)
 
-*オババ cries out, because the power of リュウ (Ryu) is far too big. The shadow of a dragon appears in the flames.*
+*オババ cries out, because the power of リュウ (Ryu) is far too big. The shadow of a dragon appears in the flames. The text: "Whoa!? What is this power? This power is far too big!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/28/174732).
 <!-- /illustration:bof2-journey-dragonfire-japanese -->
@@ -578,9 +578,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-09-07-japanese -->
 
 <!-- illustration:bof2-journey-statue-japanese -->
-![セソ, the shaman of water, had been turned to stone after she picked a fight with the witch.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163513.jpg)
+![セソ, the shaman of water, had been turned to stone after she picked a fight with the witch. The text: "I picked a fight with the witch... and was turned to stone... Huh?"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163513.jpg)
 
-*セソ, the shaman of water, had been turned to stone after she picked a fight with the witch.*
+*セソ, the shaman of water, had been turned to stone after she picked a fight with the witch. The text: "I picked a fight with the witch... and was turned to stone... Huh?"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/04/164741).
 <!-- /illustration:bof2-journey-statue-japanese -->
@@ -610,9 +610,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-afraid -->
 
 <!-- illustration:bof2-journey-witchcries-japanese -->
-![The beaten ニムフ (Nimufu) cries, because only the frog has ever liked her.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163530.jpg)
+![The beaten ニムフ (Nimufu) cries, because only the frog has ever liked her. The text: "Boo hoo! I am so beautiful, and only a frog ever falls in love with me!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240804/20240804163530.jpg)
 
-*The beaten ニムフ (Nimufu) cries, because only the frog has ever liked her.*
+*The beaten ニムフ (Nimufu) cries, because only the frog has ever liked her. The text: "Boo hoo! I am so beautiful, and only a frog ever falls in love with me!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/04/164741).
 <!-- /illustration:bof2-journey-witchcries-japanese -->

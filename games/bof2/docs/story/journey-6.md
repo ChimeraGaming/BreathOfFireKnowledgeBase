@@ -23,9 +23,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-itrustyou -->
 
 <!-- illustration:bof2-journey-gateprice-japanese -->
-![ランド (Rand) understands that バレリー, the mother of リュウ (Ryu), who stands at the gate, means to die.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170010.jpg)
+![ランド (Rand) understands that バレリー, the mother of リュウ (Ryu), who stands at the gate, means to die. The text: "...She means to die."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170010.jpg)
 
-*ランド (Rand) understands that バレリー, the mother of リュウ (Ryu), who stands at the gate, means to die.*
+*ランド (Rand) understands that バレリー, the mother of リュウ (Ryu), who stands at the gate, means to die. The text: "...She means to die."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
 <!-- /illustration:bof2-journey-gateprice-japanese -->
@@ -45,9 +45,9 @@ She is his mother バレリー. Only the death of one of the dragon people opens
 The 無限の塔 leads down to the town where the dragon people have waited since the time of the first game.
 
 <!-- illustration:bof2-journey-dragontown-japanese -->
-![リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154710.jpg)
+![リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people. The text: "Ooh..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154710.jpg)
 
-*リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people.*
+*リュウ (Ryu) comes out at the foot of the tower in ドラグニール, the town of the dragon people. The text: "Ooh..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
 <!-- /illustration:bof2-journey-dragontown-japanese -->
@@ -83,9 +83,9 @@ The elder tells that the goddess of the first game left something behind when sh
 The player walks through the past as バレリー, the mother of リュウ (Ryu).
 
 <!-- illustration:bof2-journey-firstsight-japanese -->
-![バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154655.jpg)
+![バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too. The text: "...Because I had fallen in love too, with a man I had never met!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154655.jpg)
 
-*バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too.*
+*バレリー meets the priest ガナー (Ganer) in the church of ゲイト村 (Gate). She has fallen in love with him too. The text: "...Because I had fallen in love too, with a man I had never met!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
 <!-- /illustration:bof2-journey-firstsight-japanese -->
@@ -115,9 +115,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-childroom -->
 
 <!-- illustration:bof2-journey-monstersgate-japanese -->
-![A monster stops バレリー on her way through the fields behind ゲイト村 (Gate).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154703.jpg)
+![A monster stops バレリー on her way through the fields behind ゲイト村 (Gate). The monster roars a word that sounds like ぶれいぞ, which means "how rude".](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250907/20250907154703.jpg)
 
-*A monster stops バレリー on her way through the fields behind ゲイト村 (Gate).*
+*A monster stops バレリー on her way through the fields behind ゲイト村 (Gate). The monster roars a word that sounds like ぶれいぞ, which means "how rude".*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/09/07/155859).
 <!-- /illustration:bof2-journey-monstersgate-japanese -->
@@ -177,9 +177,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-barubaryback -->
 
 <!-- illustration:bof2-pu2014-49200-05-japanese -->
-![リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him.](https://stat.ameba.jp/user_images/20141011/14/pu2014/25/41/p/o0360024013094407701.png)
+![リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him. The text: "The great power of the dragon, Anfini!"](https://stat.ameba.jp/user_images/20141011/14/pu2014/25/41/p/o0360024013094407701.png)
 
-*リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him.*
+*リュウ (Ryu) is offered the great power of the dragon, アンフィニ (Anfini), below ドラグニール. ニーナ (Nina) stands beside him. The text: "The great power of the dragon, Anfini!"*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記15\_ノーマルエンディング). [Source](https://ameblo.jp/pu2014/entry-11937549200.html).
 <!-- /illustration:bof2-pu2014-49200-05-japanese -->

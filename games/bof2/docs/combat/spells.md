@@ -174,9 +174,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 リュウ (Ryu) turns into a dragon with seven of these, and each one takes all of his AP.
 
 <!-- illustration:bof2-gear-dragonlist -->
-![The skills of リュウ (Ryu): ラーク (Smoke), ファイアドラゴン (FireDrgn), アイスドラゴン (IceDrgn), サンダードラゴン (T.Drgn) and カイザードラゴン (G.Drgn).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172611.jpg)
+![The skills of リュウ (Ryu): ラーク (Smoke), ファイアドラゴン (FireDrgn), アイスドラゴン (IceDrgn), サンダードラゴン (T.Drgn) and カイザードラゴン (G.Drgn). The line at the top means "can be used in battle".](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172611.jpg)
 
-*The skills of リュウ (Ryu): ラーク (Smoke), ファイアドラゴン (FireDrgn), アイスドラゴン (IceDrgn), サンダードラゴン (T.Drgn) and カイザードラゴン (G.Drgn).*
+*The skills of リュウ (Ryu): ラーク (Smoke), ファイアドラゴン (FireDrgn), アイスドラゴン (IceDrgn), サンダードラゴン (T.Drgn) and カイザードラゴン (G.Drgn). The line at the top means "can be used in battle".*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/02/11/190153).
 <!-- /illustration:bof2-gear-dragonlist -->

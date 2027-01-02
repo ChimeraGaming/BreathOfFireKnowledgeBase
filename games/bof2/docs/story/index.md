@@ -69,9 +69,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 Capcom gives this scene only its title, which means a cooking contest. [Report](https://dengekionline.com/elem/000/001/130/1130105/).
 
 <!-- illustration:bof2-memory-cooking -->
-![Ryu feels sick at the table during the cooking contest in スイマー城.](https://dengekionline.com/elem/000/001/130/1130117/bof_011_cs1w1_700x525.jpg)
+![Ryu feels sick at the table during the cooking contest in スイマー城. The text: "Urgh..."](https://dengekionline.com/elem/000/001/130/1130117/bof_011_cs1w1_700x525.jpg)
 
-*Ryu feels sick at the table during the cooking contest in スイマー城.*
+*Ryu feels sick at the table during the cooking contest in スイマー城. The text: "Urgh..."*
 
 Japanese picture from たびのきろく on the series site, published September 29, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/130/1130105/).
 <!-- /illustration:bof2-memory-cooking -->
@@ -89,9 +89,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 タペタ proves that he is the real prince and defeats the false one. He leaves his royal duties to his sister and travels with Ryu. [Report](https://dengekionline.com/elem/000/001/120/1120904/).
 
 <!-- illustration:bof2-memory-tapeta-joins -->
-![タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城.](https://dengekionline.com/elem/000/001/120/1120918/blessoffire_012_cs1w1_700x519.jpg)
+![タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城. The text: "Jean has joined you again."](https://dengekionline.com/elem/000/001/120/1120918/blessoffire_012_cs1w1_700x519.jpg)
 
-*タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城.*
+*タペタ joins リュウ (Ryu), ランド (Rand) and リンプー (Katt) again in front of the king of スイマー城. The text: "Jean has joined you again."*
 
 Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/120/1120904/).
 <!-- /illustration:bof2-memory-tapeta-joins -->
@@ -149,9 +149,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 The party defeats the leader of the 見世物小屋 (a freak show) and frees アスパー (Spar), one of the 草の人, from the cage. [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof2-memory-spar -->
-![アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋.](https://dengekionline.com/elem/000/001/141/1141722/bof_006_cs1w1_700x543.jpg)
+![アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋. The text: "Spar has joined you!"](https://dengekionline.com/elem/000/001/141/1141722/bof_006_cs1w1_700x543.jpg)
 
-*アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋.*
+*アスパー (Spar) joins リュウ (Ryu) and ランド (Rand) beside the cage in the 見世物小屋. The text: "Spar has joined you!"*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof2-memory-spar -->

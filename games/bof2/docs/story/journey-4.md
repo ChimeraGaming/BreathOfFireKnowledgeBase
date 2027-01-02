@@ -165,9 +165,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-kiroe-240929-11-japanese -->
 
 <!-- illustration:bof2-kiroe-240929-13-japanese -->
-![リンプー (Katt) remembers in 共同体 (TownShip) that リュウ (Ryu) had no mother either.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929175043.jpg)
+![リンプー (Katt) remembers in 共同体 (TownShip) that リュウ (Ryu) had no mother either. The text: "Come to think of it... You had no mother either, Ryu."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240929/20240929175043.jpg)
 
-*リンプー (Katt) remembers in 共同体 (TownShip) that リュウ (Ryu) had no mother either.*
+*リンプー (Katt) remembers in 共同体 (TownShip) that リュウ (Ryu) had no mother either. The text: "Come to think of it... You had no mother either, Ryu."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/29/184401).
 <!-- /illustration:bof2-kiroe-240929-13-japanese -->
@@ -281,9 +281,9 @@ A man of the エバ church shows a letter in her own hand. ランド fights him 
 ニーナ (Nina) knows of a power that could carry the party through the air, and goes home to ウインディア (Windia).
 
 <!-- illustration:bof2-journey-letherin-japanese -->
-![The queen ヒーナ lets ニーナ (Nina) into the castle of ウインディア (Windia), although the guard refuses.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161822.jpg)
+![The queen ヒーナ lets ニーナ (Nina) into the castle of ウインディア (Windia), although the guard refuses. The text: "That one may pass... Come in."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161822.jpg)
 
-*The queen ヒーナ lets ニーナ (Nina) into the castle of ウインディア (Windia), although the guard refuses.*
+*The queen ヒーナ lets ニーナ (Nina) into the castle of ウインディア (Windia), although the guard refuses. The text: "That one may pass... Come in."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/27/164503).
 <!-- /illustration:bof2-journey-letherin-japanese -->
@@ -297,9 +297,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-letherin -->
 
 <!-- illustration:bof2-journey-haswings-japanese -->
-![As a child ニーナ (Nina) proudly shows her father that she has grown wings.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161859.jpg)
+![As a child ニーナ (Nina) proudly shows her father that she has grown wings. The text: "Look, Father! Nina has grown wings!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161859.jpg)
 
-*As a child ニーナ (Nina) proudly shows her father that she has grown wings.*
+*As a child ニーナ (Nina) proudly shows her father that she has grown wings. The text: "Look, Father! Nina has grown wings!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/27/164503).
 <!-- /illustration:bof2-journey-haswings-japanese -->
@@ -359,9 +359,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-goodbyenina -->
 
 <!-- illustration:bof2-journey-firstnina-japanese -->
-![ニーナ (Nina) meets the ニーナ of the first game.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161852.jpg)
+![ニーナ (Nina) meets the ニーナ of the first game. The text: "Ah! Who are you!?"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161852.jpg)
 
-*ニーナ (Nina) meets the ニーナ of the first game.*
+*ニーナ (Nina) meets the ニーナ of the first game. The text: "Ah! Who are you!?"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/27/164503).
 <!-- /illustration:bof2-journey-firstnina-japanese -->
@@ -491,9 +491,9 @@ She locks herself in and becomes the great bird in the place of ニーナ (Nina)
 The artist サルバドル can live in 共同体 (TownShip) and makes statues of the party.
 
 <!-- illustration:bof2-journey-mouthprince-japanese -->
-![The statue of タペタ (Jean) by サルバドル is called "The prince with the big mouth".](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161841.jpg)
+![The statue of タペタ (Jean) by サルバドル is called "The prince with the big mouth". The text: "'The prince with the big mouth', made by Salvador"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241027/20241027161841.jpg)
 
-*The statue of タペタ (Jean) by サルバドル is called "The prince with the big mouth".*
+*The statue of タペタ (Jean) by サルバドル is called "The prince with the big mouth". The text: "'The prince with the big mouth', made by Salvador"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/27/164503).
 <!-- /illustration:bof2-journey-mouthprince-japanese -->
@@ -507,9 +507,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-mouthprince -->
 
 <!-- illustration:bof2-journey-vegetable-japanese -->
-![The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called "Vegetable".](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241117/20241117173724.jpg)
+![The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called "Vegetable". The text: "'Vegetable', made by Salvador"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241117/20241117173724.jpg)
 
-*The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called "Vegetable".*
+*The statue of アスパー (Spar) stands beside a house in 共同体 (TownShip) and is called "Vegetable". The text: "'Vegetable', made by Salvador"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/11/17/174401).
 <!-- /illustration:bof2-journey-vegetable-japanese -->
@@ -545,9 +545,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-evrai -->
 
 <!-- illustration:bof2-journey-evraidark-japanese -->
-![Later the same greeting breaks off, and the ドラゴンズティア is black.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215160012.jpg)
+![Later the same greeting breaks off, and the ドラゴンズティア is black. The text: "Welcome to Evrai... This is..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215160012.jpg)
 
-*Later the same greeting breaks off, and the ドラゴンズティア is black.*
+*Later the same greeting breaks off, and the ドラゴンズティア is black. The text: "Welcome to Evrai... This is..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-journey-evraidark-japanese -->
@@ -561,9 +561,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-evraidark -->
 
 <!-- illustration:bof2-journey-noexit-japanese -->
-![The gate of エブライ (Evrai) leads back into the town.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155946.jpg)
+![The gate of エブライ (Evrai) leads back into the town. The text: "You cannot leave the town!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155946.jpg)
 
-*The gate of エブライ (Evrai) leads back into the town.*
+*The gate of エブライ (Evrai) leads back into the town. The text: "You cannot leave the town!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-journey-noexit-japanese -->
@@ -647,9 +647,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-threerocks -->
 
 <!-- illustration:bof2-journey-nomoney-japanese -->
-![ティガ (Tiga) admits that his group has no money.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215160009.jpg)
+![ティガ (Tiga) admits that his group has no money. The text: "To be honest... I have no money."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215160009.jpg)
 
-*ティガ (Tiga) admits that his group has no money.*
+*ティガ (Tiga) admits that his group has no money. The text: "To be honest... I have no money."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-journey-nomoney-japanese -->

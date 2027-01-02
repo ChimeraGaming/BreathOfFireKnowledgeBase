@@ -61,9 +61,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-onlyfriends -->
 
 <!-- illustration:bof2-journey-tigaduel-japanese -->
-![リュウ (Ryu) has lost the duel with ティガ (Tiga). This fight cannot be won.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163145.jpg)
+![リュウ (Ryu) has lost the duel with ティガ (Tiga). This fight cannot be won. The text: "The party was wiped out."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250112/20250112163145.jpg)
 
-*リュウ (Ryu) has lost the duel with ティガ (Tiga). This fight cannot be won.*
+*リュウ (Ryu) has lost the duel with ティガ (Tiga). This fight cannot be won. The text: "The party was wiped out."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/01/12/175717).
 <!-- /illustration:bof2-journey-tigaduel-japanese -->
@@ -347,9 +347,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-foretold -->
 
 <!-- illustration:bof2-journey-lastbomb-japanese -->
-![A villager has put a bomb at the head of the dragon behind ゲイト村 (Gate).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165945.jpg)
+![A villager has put a bomb at the head of the dragon behind ゲイト村 (Gate). The text: "I have set the bomb!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165945.jpg)
 
-*A villager has put a bomb at the head of the dragon behind ゲイト村 (Gate).*
+*A villager has put a bomb at the head of the dragon behind ゲイト村 (Gate). The text: "I have set the bomb!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
 <!-- /illustration:bof2-journey-lastbomb-japanese -->

@@ -203,9 +203,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-71062-04-japanese -->
 
 <!-- illustration:bof2-erio-12-18-japanese -->
-![かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina).](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure274.jpg)
+![かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina). The name かんごく みはり means prison guard.](https://eriomura.sakura.ne.jp/images/games/burefai2/12/bure274.jpg)
 
-*かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina).*
+*かんごく みはり (Jailer) guards the cell of タペタ (Jean) in スイマー城 (SimaFort). He fights ランド (Rand), リュウ (Ryu), リンプー (Katt) and ニーナ (Nina). The name かんごく みはり means prison guard.*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第12話). [Source](https://eriomura.com/blog/5450).
 <!-- /illustration:bof2-erio-12-18-japanese -->
@@ -315,9 +315,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-boss-trout -->
 
 <!-- illustration:bof2-erio-19-21-japanese -->
-![トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure480.jpg)
+![トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house. The text: "Trout snatched 10 zenny and ran!"](https://eriomura.sakura.ne.jp/images/games/burefai2/19/bure480.jpg)
 
-*トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house.*
+*トラウト (Trout) snatches 10 ゼニー in the fight against リュウ (Ryu) and ボッシュ (Bow) in the cellar of his house. The text: "Trout snatched 10 zenny and ran!"*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第19話). [Source](https://eriomura.com/blog/6756).
 <!-- /illustration:bof2-erio-19-21-japanese -->

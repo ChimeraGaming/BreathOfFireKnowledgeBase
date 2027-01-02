@@ -129,9 +129,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-monster-76-010 -->
 
 <!-- illustration:bof2-monster-jp68 -->
-![Three アムドキャンサー (Cancer) have beaten リュウ (Ryu), タペタ (Jean), リンプー (Katt) and ボッシュ (Bow) near the hideout of ディース (Bleu).](https://stat.ameba.jp/user_images/20141004/18/pu2014/6b/2a/p/o0360024013087347968.png)
+![Three アムドキャンサー (Cancer) have beaten リュウ (Ryu), タペタ (Jean), リンプー (Katt) and ボッシュ (Bow) near the hideout of ディース (Bleu). The text: "The party was wiped out."](https://stat.ameba.jp/user_images/20141004/18/pu2014/6b/2a/p/o0360024013087347968.png)
 
-*Three アムドキャンサー (Cancer) have beaten リュウ (Ryu), タペタ (Jean), リンプー (Katt) and ボッシュ (Bow) near the hideout of ディース (Bleu).*
+*Three アムドキャンサー (Cancer) have beaten リュウ (Ryu), タペタ (Jean), リンプー (Katt) and ボッシュ (Bow) near the hideout of ディース (Bleu). The text: "The party was wiped out."*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記09\_寄り道). [Source](https://ameblo.jp/pu2014/entry-11934392182.html).
 <!-- /illustration:bof2-monster-jp68 -->

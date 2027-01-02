@@ -91,9 +91,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp90 -->
 
 <!-- illustration:bof2-monster-jp62 -->
-![ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep.](https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png)
+![ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep. The text: "Sleeeeeep..."](https://stat.ameba.jp/user_images/20140927/14/pu2014/29/05/p/o0360024013079795385.png)
 
-*ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep.*
+*ムンマー (Munmar) inside the whale puts リュウ (Ryu), ボッシュ (Bow), リンプー (Katt) and タペタ (Jean) to sleep. The text: "Sleeeeeep..."*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
 <!-- /illustration:bof2-monster-jp62 -->
@@ -131,9 +131,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-monster-jp78 -->
 
 <!-- illustration:bof2-monster-jp76 -->
-![ウパルパ (Uparupa) strikes back.](https://stat.ameba.jp/user_images/20141004/22/pu2014/d1/8b/p/o0360024013087593391.png)
+![ウパルパ (Uparupa) strikes back. The word はんげき means counterattack.](https://stat.ameba.jp/user_images/20141004/22/pu2014/d1/8b/p/o0360024013087593391.png)
 
-*ウパルパ (Uparupa) strikes back.*
+*ウパルパ (Uparupa) strikes back. The word はんげき means counterattack.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記10\_名人の笛). [Source](https://ameblo.jp/pu2014/entry-11934489966.html).
 <!-- /illustration:bof2-monster-jp76 -->

@@ -11,17 +11,17 @@ Contents: [Gate to Mt. Rocco](#21382), [Windia to the waterfall](#21383), [SimaF
 The two chests in the cave of フタビ山 (Mt. Fubi) can only be taken at the start of the game.
 
 <!-- illustration:bof2-prologue-savings-in-21382-japanese -->
-![リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).](https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png)
+![リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown). The text: "Ryu got 100 zenny."](https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png)
 
-*リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).*
+*リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown). The text: "Ryu got 100 zenny."*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
 <!-- /illustration:bof2-prologue-savings-in-21382-japanese -->
 
 <!-- illustration:bof2-erio-18-20-japanese -->
-![リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure452.jpg)
+![リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお. The text: "Erio got the Antdt."](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure452.jpg)
 
-*リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.*
+*リュウ (Ryu) takes a どくけし (Antdt) from the shelf in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお. The text: "Erio got the Antdt."*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
 <!-- /illustration:bof2-erio-18-20-japanese -->
@@ -43,9 +43,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-find-02-053 -->
 
 <!-- illustration:bof2-erio-18-22-japanese -->
-![リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure454.jpg)
+![リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお. The text: "Erio got the Cake."](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure454.jpg)
 
-*リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお.*
+*リュウ (Ryu) finds a くじらまんじゅう (Cake) in the chest in the house of トラウト (Trout) in モトの町 (HomeTown). Here the hero is called えりお. The text: "Erio got the Cake."*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
 <!-- /illustration:bof2-erio-18-22-japanese -->

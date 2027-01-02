@@ -135,9 +135,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-secret-68-025 -->
 
 <!-- illustration:bof2-pu2014-48489-03-japanese -->
-![リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort).](https://stat.ameba.jp/user_images/20140927/08/pu2014/68/f1/p/o0360024013079519867.png)
+![リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort). The text: "Ryu got 1,000 zenny."](https://stat.ameba.jp/user_images/20140927/08/pu2014/68/f1/p/o0360024013079519867.png)
 
-*リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort).*
+*リュウ (Ryu) finds 1,000 zenny in the wall of the mill room in スイマー城 (SimaFort). The text: "Ryu got 1,000 zenny."*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記07\_真犯人確保). [Source](https://ameblo.jp/pu2014/entry-11930848489.html).
 <!-- /illustration:bof2-pu2014-48489-03-japanese -->

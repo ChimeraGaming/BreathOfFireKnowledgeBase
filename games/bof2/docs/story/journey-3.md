@@ -45,9 +45,9 @@ The chief of the circus wants a lot of money for him, 900,000 Zenny in the playt
 An ウパルパ comes out only for a certain fruit, and the fruit grows in the wood behind the house of the hunters.
 
 <!-- illustration:bof2-journey-hunterdiary-japanese -->
-![リュウ (Ryu) finds the diary of a monster hunter in the empty house of the hunters.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173743.jpg)
+![リュウ (Ryu) finds the diary of a monster hunter in the empty house of the hunters. The text: "It seems to be the diary of a monster hunter..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173743.jpg)
 
-*リュウ (Ryu) finds the diary of a monster hunter in the empty house of the hunters.*
+*リュウ (Ryu) finds the diary of a monster hunter in the empty house of the hunters. The text: "It seems to be the diary of a monster hunter..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
 <!-- /illustration:bof2-journey-hunterdiary-japanese -->
@@ -77,9 +77,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-singinggirl -->
 
 <!-- illustration:bof2-journey-diaryends-japanese -->
-![The diary of the monster hunter breaks off here.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173759.jpg)
+![The diary of the monster hunter breaks off here. The text: "The diary breaks off here..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173759.jpg)
 
-*The diary of the monster hunter breaks off here.*
+*The diary of the monster hunter breaks off here. The text: "The diary breaks off here..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
 <!-- /illustration:bof2-journey-diaryends-japanese -->
@@ -147,9 +147,9 @@ The hunters are gone. Their diary tells of a girl who sings, and that girl is �
 Back in the circus the chief turns into a monster, and the party has to fight him.
 
 <!-- illustration:bof2-journey-tusk-japanese -->
-![The chief of the circus has turned into a monster.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173739.jpg)
+![The chief of the circus has turned into a monster. The name over the text is チーフ (chief), and he only roars.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240906/20240906173739.jpg)
 
-*The chief of the circus has turned into a monster.*
+*The chief of the circus has turned into a monster. The name over the text is チーフ (chief), and he only roars.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/06/175849).
 <!-- /illustration:bof2-journey-tusk-japanese -->
@@ -319,9 +319,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-secretweapon -->
 
 <!-- illustration:bof2-journey-jealous-japanese -->
-![トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey, ステン (Sten), over him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154222.jpg)
+![トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey, ステン (Sten), over him. The text: "To think that the princess passed me over and chose such a soggy monkey. It is a shame!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154222.jpg)
 
-*トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey, ステン (Sten), over him.*
+*トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey, ステン (Sten), over him. The text: "To think that the princess passed me over and chose such a soggy monkey. It is a shame!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/08/160946).
 <!-- /illustration:bof2-journey-jealous-japanese -->
@@ -357,9 +357,9 @@ He was a commander and ran away after a terrible battle. The party meets the gen
 シュプケー (Shupukay) wants to use the feelings of the princess to wake an old weapon under ハイランド城 (Highfort), a flying fortress.
 
 <!-- illustration:bof2-journey-wrongmonkey-japanese -->
-![ステン (Sten) threatens シュプケー (Shupukay) with a spanking in front of the princess.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154138.jpg)
+![ステン (Sten) threatens シュプケー (Shupukay) with a spanking in front of the princess. The text: "I am going to spank you, so get ready... Shupukay!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154138.jpg)
 
-*ステン (Sten) threatens シュプケー (Shupukay) with a spanking in front of the princess.*
+*ステン (Sten) threatens シュプケー (Shupukay) with a spanking in front of the princess. The text: "I am going to spank you, so get ready... Shupukay!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/08/160946).
 <!-- /illustration:bof2-journey-wrongmonkey-japanese -->
@@ -507,9 +507,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-gedstick -->
 
 <!-- illustration:bof2-journey-queenill-japanese -->
-![In 音楽の国 (Tunlan) they have heard that more and more people turn into monsters.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164340.jpg)
+![In 音楽の国 (Tunlan) they have heard that more and more people turn into monsters. The text: "I have heard that lately more and more people turn into monsters..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240915/20240915164340.jpg)
 
-*In 音楽の国 (Tunlan) they have heard that more and more people turn into monsters.*
+*In 音楽の国 (Tunlan) they have heard that more and more people turn into monsters. The text: "I have heard that lately more and more people turn into monsters..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/15/165841).
 <!-- /illustration:bof2-journey-queenill-japanese -->
@@ -649,9 +649,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-gatememory -->
 
 <!-- illustration:bof2-journey-treeawake-japanese -->
-![大賢樹 still cannot remember everything.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171051.jpg)
+![大賢樹 still cannot remember everything. The text: "And... I cannot remember!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240923/20240923171051.jpg)
 
-*大賢樹 still cannot remember everything.*
+*大賢樹 still cannot remember everything. The text: "And... I cannot remember!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/23/172408).
 <!-- /illustration:bof2-journey-treeawake-japanese -->

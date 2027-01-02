@@ -7,9 +7,9 @@ The story goes on with the prince who was a frog. The Japanese pictures are phot
 タペタ (Jean) comes home and finds another prince on the throne.
 
 <!-- illustration:bof2-journey-carried-japanese -->
-![The soldiers of スイマー城 (SimaFort) carry their own prince タペタ (Jean) away. He finds it fun to be carried.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140107.jpg)
+![The soldiers of スイマー城 (SimaFort) carry their own prince タペタ (Jean) away. He finds it fun to be carried. The text: "Ooh! It is fun to be carried by my hands and feet, but..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140107.jpg)
 
-*The soldiers of スイマー城 (SimaFort) carry their own prince タペタ (Jean) away. He finds it fun to be carried.*
+*The soldiers of スイマー城 (SimaFort) carry their own prince タペタ (Jean) away. He finds it fun to be carried. The text: "Ooh! It is fun to be carried by my hands and feet, but..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
 <!-- /illustration:bof2-journey-carried-japanese -->
@@ -31,9 +31,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-10-23-japanese -->
 
 <!-- illustration:bof2-journey-petape-japanese -->
-![ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140059.jpg)
+![ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort). The text: "Hmm... Do your best, Petape!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140059.jpg)
 
-*ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort).*
+*ペタペ, the sister of タペタ (Jean), pushes a heavy stone toward the water outside スイマー城 (SimaFort). The text: "Hmm... Do your best, Petape!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
 <!-- /illustration:bof2-journey-petape-japanese -->
@@ -55,9 +55,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-12-06-japanese -->
 
 <!-- illustration:bof2-journey-worms-japanese -->
-![リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140044.jpg)
+![リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort). The text: "It is full of worms."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140044.jpg)
 
-*リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort).*
+*リュウ (Ryu), ランド (Rand) and the others stand at a pen full of worms in the kitchens of スイマー城 (SimaFort). The text: "It is full of worms."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
 <!-- /illustration:bof2-journey-worms-japanese -->
@@ -125,17 +125,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-toilet -->
 
 <!-- illustration:bof2-erio-13-19-japanese -->
-![The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand.](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure302.jpg)
+![The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand. The text: "The ring was washed away!"](https://eriomura.sakura.ne.jp/images/games/burefai2/13/bure302.jpg)
 
-*The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand.*
+*The ring floats away on the water below the やまねこレストラン, after it slipped out of a hand. The text: "The ring was washed away!"*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第13話). [Source](https://eriomura.com/blog/5455).
 <!-- /illustration:bof2-erio-13-19-japanese -->
 
 <!-- illustration:bof2-journey-nuts-japanese -->
-![ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140105.jpg)
+![ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing. The text: "Is it not strange to jump into a toilet for such a thing!?"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240812/20240812140105.jpg)
 
-*ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing.*
+*ニムフ (Nimufu) finds it strange that anybody would jump into a toilet for such a thing. The text: "Is it not strange to jump into a toilet for such a thing!?"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/12/141436).
 <!-- /illustration:bof2-journey-nuts-japanese -->
@@ -291,9 +291,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-17-16-japanese -->
 
 <!-- illustration:bof2-journey-brother-japanese -->
-![タペタ (Jean) is happy that his sister ペタペ is not angry any more.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163301.jpg)
+![タペタ (Jean) is happy that his sister ペタペ is not angry any more. The text: "...So you are not angry. That is a good thing."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240815/20240815163301.jpg)
 
-*タペタ (Jean) is happy that his sister ペタペ is not angry any more.*
+*タペタ (Jean) is happy that his sister ペタペ is not angry any more. The text: "...So you are not angry. That is a good thing."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/15/164633).
 <!-- /illustration:bof2-journey-brother-japanese -->
@@ -377,9 +377,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-18-18-japanese -->
 
 <!-- illustration:bof2-erio-18-26-japanese -->
-![キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught.](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure458.jpg)
+![キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught. The text: "...I see, the real culprit! I am glad!"](https://eriomura.sakura.ne.jp/images/games/burefai2/18/bure458.jpg)
 
-*キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught.*
+*キルゴア is glad in front of the house of トラウト (Trout) in モトの町 (HomeTown) that the real thief has been caught. The text: "...I see, the real culprit! I am glad!"*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第18話). [Source](https://eriomura.com/blog/6730).
 <!-- /illustration:bof2-erio-18-26-japanese -->
@@ -519,9 +519,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-20-09-japanese -->
 
 <!-- illustration:bof2-journey-sylvia-japanese -->
-![シルビア comes in with the news that the rich トラウト (Trout) was a monster.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164821.jpg)
+![シルビア comes in with the news that the rich トラウト (Trout) was a monster. The text: "I have just heard it. Mr. Trout, the richest man in this town... He was a monster!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164821.jpg)
 
-*シルビア comes in with the news that the rich トラウト (Trout) was a monster.*
+*シルビア comes in with the news that the rich トラウト (Trout) was a monster. The text: "I have just heard it. Mr. Trout, the richest man in this town... He was a monster!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
 <!-- /illustration:bof2-journey-sylvia-japanese -->
@@ -669,9 +669,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-21-10-japanese -->
 
 <!-- illustration:bof2-journey-uvula-japanese -->
-![リュウ (Ryu) finds the uvula of the whale グランパ.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163427.jpg)
+![リュウ (Ryu) finds the uvula of the whale グランパ. The text: "This is... the uvula!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163427.jpg)
 
-*リュウ (Ryu) finds the uvula of the whale グランパ.*
+*リュウ (Ryu) finds the uvula of the whale グランパ. The text: "This is... the uvula!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-uvula-japanese -->
@@ -685,9 +685,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-uvula -->
 
 <!-- illustration:bof2-journey-inscription-japanese -->
-![Words are written on the stone doll in the belly of the whale. It is ムマ (Munmar).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163409.jpg)
+![Words are written on the stone doll in the belly of the whale. It is ムマ (Munmar). The text: "Words are written on the doll..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163409.jpg)
 
-*Words are written on the stone doll in the belly of the whale. It is ムマ (Munmar).*
+*Words are written on the stone doll in the belly of the whale. It is ムマ (Munmar). The text: "Words are written on the doll..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-inscription-japanese -->
@@ -717,9 +717,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-happyface -->
 
 <!-- illustration:bof2-journey-cansleep-japanese -->
-![The beaten ムマ (Munmar) is happy that it can finally sleep.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163401.jpg)
+![The beaten ムマ (Munmar) is happy that it can finally sleep. The text: "I am so happy... Now I can sleep at last..."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163401.jpg)
 
-*The beaten ムマ (Munmar) is happy that it can finally sleep.*
+*The beaten ムマ (Munmar) is happy that it can finally sleep. The text: "I am so happy... Now I can sleep at last..."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-cansleep-japanese -->
@@ -741,9 +741,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-21-24-japanese -->
 
 <!-- illustration:bof2-journey-whalebell-japanese -->
-![マイヨール is happy in his cave that he can play with グランパ again.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163436.jpg)
+![マイヨール is happy in his cave that he can play with グランパ again. The text: "Good, good. Now I can play with Grandpa again."](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240825/20240825163436.jpg)
 
-*マイヨール is happy in his cave that he can play with グランパ again.*
+*マイヨール is happy in his cave that he can play with グランパ again. The text: "Good, good. Now I can play with Grandpa again."*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822).
 <!-- /illustration:bof2-journey-whalebell-japanese -->

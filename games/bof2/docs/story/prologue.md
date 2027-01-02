@@ -107,9 +107,9 @@ From here on the picture has color. The child リュウ (Ryu) cannot win the fig
 When リュウ (Ryu) wakes up and goes home, his father and his sister are gone and nobody remembers them.
 
 <!-- illustration:bof2-prologue-stranger-japanese -->
-![A woman of ゲイト村 (Gate) has never heard of リュウ (Ryu), ユア or the priest ガナー (Ganer). The player named the hero じゃんく.](https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/8e/83/j/o0854048013961376524.jpg)
+![A woman of ゲイト村 (Gate) has never heard of リュウ (Ryu), ユア or the priest ガナー (Ganer). The player named the hero じゃんく. The text: "Janku? Yua? Father Ganer!? What are you talking about?"](https://stat.ameba.jp/user_images/20170615/19/junkjunkgame/8e/83/j/o0854048013961376524.jpg)
 
-*A woman of ゲイト村 (Gate) has never heard of リュウ (Ryu), ユア or the priest ガナー (Ganer). The player named the hero じゃんく.*
+*A woman of ゲイト村 (Gate) has never heard of リュウ (Ryu), ユア or the priest ガナー (Ganer). The player named the hero じゃんく. The text: "Janku? Yua? Father Ganer!? What are you talking about?"*
 
 Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part1～20年越しに無念を晴らす). [Source](https://ameblo.jp/junkjunkgame/entry-12284011556.html).
 <!-- /illustration:bof2-prologue-stranger-japanese -->
@@ -139,9 +139,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-01-22-japanese -->
 
 <!-- illustration:bof2-erio-01-25-japanese -->
-![ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate).](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure025.jpg)
+![ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate). The text: "I am Bow, nice to meet you! Bow has joined you!"](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure025.jpg)
 
-*ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate).*
+*ボッシュ (Bow) joins the child リュウ (Ryu) at night in the church of ゲイト村 (Gate). The text: "I am Bow, nice to meet you! Bow has joined you!"*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-25-japanese -->
@@ -161,9 +161,9 @@ Another priest, ハルク, now leads the church and says that it is the church o
 Rain drives the two children into a cave, where they follow the tail of something large.
 
 <!-- illustration:bof2-erio-01-26-japanese -->
-![Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter.](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure026.jpg)
+![Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter. The text: "Whoa, here it comes! It is pouring! Is there nowhere to get out of the rain?"](https://eriomura.sakura.ne.jp/images/games/burefai2/1/bure026.jpg)
 
-*Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter.*
+*Heavy rain falls on リュウ (Ryu) and ボッシュ (Bow) after they ran away from ゲイト村 (Gate). ボッシュ looks for shelter. The text: "Whoa, here it comes! It is pouring! Is there nowhere to get out of the rain?"*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2). [Source](https://eriomura.com/blog/3513).
 <!-- /illustration:bof2-erio-01-26-japanese -->
@@ -201,9 +201,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-01-33-japanese -->
 
 <!-- illustration:bof2-kiroe-240707-10-japanese -->
-![The title of the game appears after the scene in the cave. The story goes on ten years later.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205000.jpg)
+![The title of the game appears after the scene in the cave. The story goes on ten years later. The subtitle 使命の子 means "the child with a mission".](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240707/20240707205000.jpg)
 
-*The title of the game appears after the scene in the cave. The story goes on ten years later.*
+*The title of the game appears after the scene in the cave. The story goes on ten years later. The subtitle 使命の子 means "the child with a mission".*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
 <!-- /illustration:bof2-kiroe-240707-10-japanese -->
@@ -231,9 +231,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-prologue-rangers -->
 
 <!-- illustration:bof2-prologue-savings-japanese -->
-![リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).](https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png)
+![リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown). The text: "Ryu got 100 zenny."](https://stat.ameba.jp/user_images/20140923/13/pu2014/a5/5e/p/o0360024013075613160.png)
 
-*リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown).*
+*リュウ (Ryu) finds 100 Zenny in the room that he rents with ボッシュ (Bow) in モトの町 (HomeTown). The text: "Ryu got 100 zenny."*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記02\_コロシアムまで). [Source](https://ameblo.jp/pu2014/entry-11927929324.html).
 <!-- /illustration:bof2-prologue-savings-japanese -->
@@ -299,9 +299,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-02-03-japanese -->
 
 <!-- illustration:bof2-prologue-eaten-japanese -->
-![ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー.](https://stat.ameba.jp/user_images/20170621/06/junkjunkgame/c8/26/j/o0854048013965411623.jpg)
+![ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー. The text: "Maybe... little Suzy... was just eaten by those things!"](https://stat.ameba.jp/user_images/20170621/06/junkjunkgame/c8/26/j/o0854048013965411623.jpg)
 
-*ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー.*
+*ボッシュ (Bow) fears on フタビ山 (Mt. Fubi) that the harpies have eaten the lost pet スージー. The text: "Maybe... little Suzy... was just eaten by those things!"*
 
 Japanese Super Famicom version, played on a Retro Freak; photo of the screen. Capcom (game imagery); junkjunkgame (ブレス オブ ファイアII 使命の子(SFC)-Part2～蘇る記憶). [Source](https://ameblo.jp/junkjunkgame/entry-12285680809.html).
 <!-- /illustration:bof2-prologue-eaten-japanese -->

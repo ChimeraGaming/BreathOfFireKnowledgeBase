@@ -25,9 +25,9 @@ Contents: [selection](#21241), [coefficient addresses](#21242), [bonus arithmeti
 ShamanUnite starts at file 0x3E2C8, CPU $C3:E2C8. It obtains one or two values from data_shaman_menu_list using menu selections $27 and $28; a negative second selection skips the second value. It ORs the values, reads the index table at file 0x58A30, then subtracts one.
 
 <!-- illustration:bof2-gamespark-katt-union -->
-![リンプー (Katt) after joining with the 魔 Shaman. おばば reacts to the new form.](https://www.gamespark.jp/imgs/zoom/78152.jpg)
+![リンプー (Katt) after joining with the 魔 Shaman. おばば reacts to the new form. The text: "Ooh... That form!"](https://www.gamespark.jp/imgs/zoom/78152.jpg)
 
-*リンプー (Katt) after joining with the 魔 Shaman. おばば reacts to the new form.*
+*リンプー (Katt) after joining with the 魔 Shaman. おばば reacts to the new form. The text: "Ooh... That form!"*
 
 Japanese Super Famicom version, pictured in a 2014 article. Capcom (game imagery); 河合 律子 (article writer); Game\*Spark (publication and host). Photographer or capturer not separately named. [Source](https://www.gamespark.jp/article/2014/10/09/52161.html).
 <!-- /illustration:bof2-gamespark-katt-union -->

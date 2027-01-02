@@ -15,17 +15,17 @@ Contents: [swords](#21311), [bows](#21312), [staffs](#21313), [knuckles](#21314)
 Swords are for リュウ (Ryu), and タペタ (Jean) can use a few of them.
 
 <!-- illustration:bof2-erio-17-30-in-21311-japanese -->
-![リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお.](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg)
+![リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお. The text: "Erio and the others got the SoleSD."](https://eriomura.sakura.ne.jp/images/games/burefai2/17/bure431.jpg)
 
-*リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお.*
+*リュウ (Ryu) has pulled the ソルブレイド (SoleSD) out with all his strength, under スイマー城 (SimaFort). Here the hero is called えりお. The text: "Erio and the others got the SoleSD."*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第17話). [Source](https://eriomura.com/blog/6723).
 <!-- /illustration:bof2-erio-17-30-in-21311-japanese -->
 
 <!-- illustration:bof2-gear-starbringer -->
-![リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb).](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155950.jpg)
+![リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20241215/20241215155950.jpg)
 
-*リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb).*
+*リュウ (Ryu) finds the legendary weapon スターブリンガー (StarrSD) at the faces in the wall of the 盗人の墓 (Thieves' Tomb). The text: "What luck! You have found the legendary weapon Starbringer!"*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/12/15/164646).
 <!-- /illustration:bof2-gear-starbringer -->
@@ -204,9 +204,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Rings are for ニーナ (Nina) and ディース (Bleu).
 
 <!-- illustration:bof2-erio-09-14-in-21316-japanese -->
-![ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina).](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure204.jpg)
+![ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina). The text: "Rand got the WiseRB."](https://eriomura.sakura.ne.jp/images/games/burefai2/9/bure204.jpg)
 
-*ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina).*
+*ランド (Rand) takes the けんじゃのローブ (WiseRB) from one of two chests in the 魔女の塔 (Witch's Tower). The other one holds the ソーサラーリング (WizardRG) for ニーナ (Nina). The text: "Rand got the WiseRB."*
 
 Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com (ニンテンドースイッチオンライン　ブレスオブファイア2　第九話). [Source](https://eriomura.com/blog/5426).
 <!-- /illustration:bof2-erio-09-14-in-21316-japanese -->
