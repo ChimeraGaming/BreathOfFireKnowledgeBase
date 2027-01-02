@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.261 - 2027-01-02
+
+- Added a page to Breath of Fire I with the attacks of every boss, the damage of their magic, their weaknesses and the level at which the writer of the Japanese guide 表裏一体 won.
+
 ## 0.3.260 - 2027-01-02
 
 - Added a page to Breath of Fire I on who should fight which boss, what to wear in the last dungeons and which things to use in battle, and the Japanese guide of 表裏一体 as a resource.

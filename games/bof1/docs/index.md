@@ -99,6 +99,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Maps](maps/index.md) | SNES layers/walk attributes and GBA map readers |
 | [Combat](combat/index.md) | Enemy records, HP and reward consumers |
 | [Bosses](combat/bosses.md) | Every boss with place, HP, Japanese name and advice, in Japanese and English pictures |
+| [What each boss does](combat/boss-attacks.md) | The attacks of every boss with the damage of their magic, weaknesses, and the level one player won at |
 | [Monsters](combat/monsters.md) | 80 ordinary enemies with HP, experience, drops and place, and the Japanese names of all enemies |
 | [Dragons and fusions](combat/dragons-and-fusions.md) | Every dragon of リュウ (Ryu) and every fusion of ダンク (Karn), with strength, place and way to get it |
 | [Weapons](items/weapons.md), [armor](items/armor.md), [items](items/list.md), [shops](items/shops.md) | Full lists with the Japanese and English names |

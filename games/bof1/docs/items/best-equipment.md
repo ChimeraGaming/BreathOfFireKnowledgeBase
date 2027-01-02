@@ -125,4 +125,4 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 Sources: [party and equipment](https://omoteura.com/breath-of-fire/point-party-equipment.html), [hints](https://omoteura.com/breath-of-fire/point-story.html), [money](https://omoteura.com/breath-of-fire/point-money.html) and [levels](https://omoteura.com/breath-of-fire/point-level.html) at 表裏一体.
 
-[Items](index.md) | [Weapons](weapons.md) | [Armor](armor.md) | [Items that run out](limited.md) | [Treasure](treasure.md) | [The eight heroes](../playing/heroes.md) | [Bosses](../combat/bosses.md) | [Master index](../master-index.md)
+[Items](index.md) | [Weapons](weapons.md) | [Armor](armor.md) | [Items that run out](limited.md) | [Treasure](treasure.md) | [The eight heroes](../playing/heroes.md) | [Bosses](../combat/bosses.md) | [What each boss does](../combat/boss-attacks.md) | [Master index](../master-index.md)

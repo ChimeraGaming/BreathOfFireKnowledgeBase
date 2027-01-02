@@ -6676,6 +6676,13 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire I: だいちのかぎ (E.Key) against てしたムゾー (Mortea) | Japanese version on Nintendo Switch | Capcom (game imagery); 第0惑星 (【姫をお守りします！】ブレスオブファイア【画像多めのプレイ日記⑥】). [Source](https://planet0.website/game-diary/breath-of-fire-play6/) |
 | Breath of Fire I: The dresser in the inn of ナナイ王国 (Nanai) | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/) |
 | Breath of Fire I: S.Ptn | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2003/) |
+| Breath of Fire I: しょうぐん (Knight) heals himself | Japanese version on Nintendo Switch | Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】). [Source](https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/) |
+| Breath of Fire I: マッスル | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9). [Source](https://studiopoppo.jp/poppoblog/game-play/53582/) |
+| Breath of Fire I: Gremlin | English screenshot with Game Boy Advance colors from a playthrough; region not stated | Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2011/) |
+| Breath of Fire I: サンダーパピー against シーナイト | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13). [Source](https://studiopoppo.jp/poppoblog/game-play/53725/) |
+| Breath of Fire I: One HP against デスクラブ (Pincher) | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html) |
+| Breath of Fire I: ドリーマー (Mothro) and the words じかんよ とまれ | Japanese Game Boy Advance version | Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328875.html) |
+| Breath of Fire I: さいごのちから against シスタードラゴン | Japanese Super Famicom version | Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33). [Source](https://studiopoppo.jp/poppoblog/game-play/55590/) |
 <!-- illustrations:end -->
 
 ## Record details

@@ -3,6 +3,7 @@
 Every boss of the game in the order of the story, with the Japanese name that the battle screen shows. HP, attack, experience, gold and places are from the [boss list of the RPGClassics shrine](https://shrines.rpgclassics.com/snes/bof1/bosses/index.shtml). Advice is from Scintilla's [playthrough](https://lparchive.org/Breath-of-Fire/), and Japanese names and pictures are from the play diary at [ぽっぽブログ](https://studiopoppo.jp/poppoblog/game-play/52832/), who named Ryu あずさ.
 
 - Most bosses keep fighting after the HP bar is empty. Scintilla calls this a second wind. The Japanese diary describes it too: ブリーブ holds on once when his HP runs out.
+- What each boss casts, how much it hurts and at which level one player won is on [What each boss does](boss-attacks.md).
 - The list gives no number where a field shows a dash.
 - The Japanese game calls Wisp, Cloud and Myst by one name, ガーディアン. The Knight and the General are both しょうぐん.
 

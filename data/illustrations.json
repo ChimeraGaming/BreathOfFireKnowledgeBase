@@ -192236,5 +192236,210 @@
     ],
     "language": "english",
     "scene": "bof1-poppo-52875-19-in-11339-english"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-planet0-general-heals-in-11249",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11249",
+    "title": "しょうぐん (Knight) heals himself",
+    "imageUrl": "https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-genkininare.jpg",
+    "sourcePage": "https://planet0.website/game-diary/https-planet0-website-uncategorized-breath-of-fire-play4/",
+    "width": 1280,
+    "height": 720,
+    "alt": "しょうぐん (Knight) heals himself under ナナイ王国 (Nanai). The name of the move, げんきになれ, means \"get well\". リュウ (Ryu) has 43 HP.",
+    "caption": "しょうぐん (Knight) heals himself under ナナイ王国 (Nanai). The name of the move, げんきになれ, means \"get well\". リュウ (Ryu) has 43 HP.",
+    "version": "Japanese version on Nintendo Switch",
+    "credit": "Capcom (game imagery); 第0惑星 (【将軍リベンジ！！】ブレスオブファイア【画像多めのプレイ日記④】).",
+    "topics": [
+      "bosses",
+      "abilities"
+    ],
+    "subjects": [
+      "しょうぐん",
+      "Knight",
+      "リュウ",
+      "Ryu"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-poppo-boss-gremlin-in-11258-japanese",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11258",
+    "title": "マッスル",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/04/db6ca9f488ec8e2a1891df944b84006c.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53582/",
+    "width": 256,
+    "height": 224,
+    "alt": "しょうぐん (General) has turned into マッスル (Gremlin) and fights Ryu, ニーナ (Nina) and ギリアム (Bo) in 巨人 (Stone Robot).",
+    "caption": "しょうぐん (General) has turned into マッスル (Gremlin) and fights Ryu, ニーナ (Nina) and ギリアム (Bo) in 巨人 (Stone Robot).",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃9).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "マッスル",
+      "しょうぐん",
+      "ニーナ",
+      "ギリアム",
+      "巨人"
+    ],
+    "language": "japanese",
+    "scene": "bof1-poppo-boss-gremlin-in-11258-english"
+  },
+  {
+    "id": "bof1-poppo-boss-gremlin-in-11258-english",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11258",
+    "title": "Gremlin",
+    "kind": "screenshot",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire/Update%2011/47-040.png",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire/Update%2011/",
+    "width": 480,
+    "height": 320,
+    "alt": "The General has turned into the Gremlin and fights Ryu, Nina and Bo in the head of the Stone Robot.",
+    "caption": "The General has turned into the Gremlin and fights Ryu, Nina and Bo in the head of the Stone Robot.",
+    "version": "English screenshot with Game Boy Advance colors from a playthrough; region not stated",
+    "credit": "Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "bosses",
+      "enemies",
+      "combat"
+    ],
+    "subjects": [
+      "Gremlin",
+      "General",
+      "Ryu",
+      "Nina",
+      "Bo",
+      "Stone Robot"
+    ],
+    "language": "english",
+    "scene": "bof1-poppo-boss-gremlin-in-11258-english"
+  },
+  {
+    "id": "bof1-form-53725-16-in-11259",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11259",
+    "title": "サンダーパピー against シーナイト",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/dba93214adeb8acc157f31a0fb4ce155.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/53725/",
+    "width": 256,
+    "height": 224,
+    "alt": "Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.",
+    "caption": "Ryu as サンダーパピー (ThrDr) hits シーナイト (Squid) for 390 on the ship of the 黒竜族 (Dark Dragons). The word ひっさつ marks a critical hit.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃13).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "サンダーパピー against シーナイト"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-c-76-in-11267",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11267",
+    "title": "One HP against デスクラブ (Pincher)",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/80/04/j/o1080072515708979134.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328861.html",
+    "width": 1080,
+    "height": 725,
+    "alt": "リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor. The menu offers たたかう (fight), いれかえ (change places), とくのう (special skills), アイテム (items), とつげき (charge) and てったい (retreat).",
+    "caption": "リュウ (Ryu) has 1 HP left and ビルダー (Ox) has fallen in the fight against デスクラブ (Pincher) on the sea floor. The menu offers たたかう (fight), いれかえ (change places), とくのう (special skills), アイテム (items), とつげき (charge) and てったい (retreat).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "combat",
+      "bosses"
+    ],
+    "subjects": [
+      "デスクラブ"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "id": "bof1-chihaya-d-47-in-11268",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11268",
+    "title": "ドリーマー (Mothro) and the words じかんよ とまれ",
+    "imageUrl": "https://stat.ameba.jp/user_images/20251105/22/chihayafuru0402/7f/ec/j/o1080073015710423366.jpg",
+    "sourcePage": "https://ameblo.jp/chihayafuru0402/entry-12949328875.html",
+    "width": 1080,
+    "height": 730,
+    "alt": "The words じかんよ とまれ, \"stop, time\", stand over the fight against ドリーマー (Mothro) in the dream of モグ (Mogu).",
+    "caption": "The words じかんよ とまれ, \"stop, time\", stand over the fight against ドリーマー (Mothro) in the dream of モグ (Mogu).",
+    "version": "Japanese Game Boy Advance version",
+    "credit": "Capcom (game imagery); 千早 (12/13…モグで8人全員加入『GBA：ブレスオブファイア』).",
+    "topics": [
+      "bosses",
+      "combat"
+    ],
+    "subjects": [
+      "ドリーマー"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof1-form-55590-06-in-11269",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/combat/boss-attacks.md",
+    "section": "11269",
+    "title": "さいごのちから against シスタードラゴン",
+    "kind": "screenshot",
+    "imageUrl": "https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/10/4852fc937b2ff199a43a52738724b0af.png",
+    "sourcePage": "https://studiopoppo.jp/poppoblog/game-play/55590/",
+    "width": 256,
+    "height": 224,
+    "alt": "シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55. The box names the attack いかずち, which means thunder.",
+    "caption": "シスタードラゴン (Sara) hits さいごのちから (Agni) for only 55. The box names the attack いかずち, which means thunder.",
+    "version": "Japanese Super Famicom version",
+    "credit": "Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃33).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "transformations",
+      "combat"
+    ],
+    "subjects": [
+      "さいごのちから against シスタードラゴン"
+    ],
+    "language": "japanese"
   }
 ]
