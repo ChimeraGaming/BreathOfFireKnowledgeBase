@@ -323,9 +323,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-48489-09-japanese -->
 
 <!-- illustration:bof2-pu2014-89422-01-japanese -->
-![Back in 共同体 (TownShip), one of the friends tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina), リンプー (Katt) and タペタ (Jean) are there.](https://stat.ameba.jp/user_images/20140927/14/pu2014/10/00/p/o0360024013079794831.png)
+![Back in 共同体 (TownShip), リンプー (Katt) tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina) and タペタ (Jean) are there too.](https://stat.ameba.jp/user_images/20140927/14/pu2014/10/00/p/o0360024013079794831.png)
 
-*Back in 共同体 (TownShip), one of the friends tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina), リンプー (Katt) and タペタ (Jean) are there.*
+*Back in 共同体 (TownShip), リンプー (Katt) tells リュウ (Ryu) not to speak to her with the mouth that ate a cockroach. ニーナ (Nina) and タペタ (Jean) are there too.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html).
 <!-- /illustration:bof2-pu2014-89422-01-japanese -->

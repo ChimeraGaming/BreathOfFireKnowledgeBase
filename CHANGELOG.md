@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.266 - 2027-01-02
+
+- Added a page with what the heroes say in TownShip after each event to Breath of Fire II, and named リンプー (Katt) in a caption that did not say who speaks.
+
 ## 0.3.265 - 2027-01-02
 
 - Added a page on a planned speedrun to Breath of Fire II, with a way to beat each boss and a warning about a save that may block the game.

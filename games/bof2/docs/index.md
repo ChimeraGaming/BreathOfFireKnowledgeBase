@@ -76,6 +76,7 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 | Menus, battle, fishing, hunting and Dragon's Tear colors | [Playing the game](playing/index.md) |
 | The way through the game in order | [Walkthrough](playing/walkthrough.md) |
 | A planned speedrun, with a way to beat each boss | [A fast run](playing/fast-run.md) |
+| What the friends say at home after each event | [What the heroes say in TownShip](playing/township-talks.md) |
 | Bosses with HP, Japanese names, advice and pictures | [Bosses of Breath of Fire II](playing/bosses.md) |
 | Shamans: who can join with whom, and teams that fit | [Shamans and unions](playing/unions.md) |
 | Side trips: who can move into TownShip, cooking, treasure from the sea and hidden shops | [Side trips](playing/side-trips.md) |

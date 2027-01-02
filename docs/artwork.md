@@ -6699,6 +6699,17 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire II: シュプケー | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/08/160946) |
 | Breath of Fire II: Shupukay | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2054/) |
 | Breath of Fire II: カイザードラゴン (G.Drgn) against レイ (Ray) | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記14\_バッドエンディング). [Source](https://ameblo.jp/pu2014/entry-11937470404.html) |
+| Breath of Fire II: リンプー (Katt) or ニーナ (Nina) | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記04\_西の大陸へ). [Source](https://ameblo.jp/pu2014/entry-11929787544.html) |
+| Breath of Fire II: After the meal | Japanese Game Boy Advance version | Capcom (game imagery); pu2014 (BOF2\_プレイ日記08\_くじらベルを鳴らしました). [Source](https://ameblo.jp/pu2014/entry-11930989422.html) |
+| Breath of Fire II: 見すてないでね | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/25/164822) |
+| Breath of Fire II: Please bring me along | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2045/) |
+| Breath of Fire II: れいせいをよそおって | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/14/185810) |
+| Breath of Fire II: Is Rand all right? | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2069/) |
+| Breath of Fire II: わたくしたちだけのものでは | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/10/27/164503) |
+| Breath of Fire II: Not ours alone | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2073/) |
+| Breath of Fire II: ランド (Rand) is ready for anything | Japanese Game Boy Advance version; photo of the screen | Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248) |
+| Breath of Fire II: 巨大カエルが変身 | Japanese picture from たびのきろく on the series site, published September 14, 2015; platform not stated | Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/120/1120904/) |
+| Breath of Fire II: Katt and the frog | English fan translation, shown in a playthrough; not the official English text | Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2023/) |
 <!-- illustrations:end -->
 
 ## Record details
