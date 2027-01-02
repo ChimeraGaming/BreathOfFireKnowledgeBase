@@ -504,41 +504,41 @@ Ryu turns into dragons, ダンク (Karn) fuses with other members of the party, 
 The source sorts these by how far the game had come.
 
 <!-- illustration:bof1-art-mob1 -->
-![Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: Beak, Gloom and マッドマン (Creep).](https://lparchive.org/Breath-of-Fire/Update%2047/3-bof1-mob01.jpg)
+![Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: ガンヘッド (Beak), サンダークライ (Gloom) and マッドマン (Creep).](https://lparchive.org/Breath-of-Fire/Update%2047/3-bof1-mob01.jpg)
 
-*Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: Beak, Gloom and マッドマン (Creep).*
+*Upper row: スライム (Slime), リーパー (Flea) and ビルブル (Bulla). Lower row: ガンヘッド (Beak), サンダークライ (Gloom) and マッドマン (Creep).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-mob1 -->
 
 <!-- illustration:bof1-art-mob2 -->
-![Upper row: グラニッド (P.Bug), スパイダー (Spider), Zard and Blurb. Lower row: ゾンビ (Zombie), Stool, S.Rider and G.Knight.](https://lparchive.org/Breath-of-Fire/Update%2047/4-bof1-mob02.jpg)
+![Upper row: グラニッド (P.Bug), スパイダー (Spider), リザードマン (Zard) and スラッグ (Blurb). Lower row: ゾンビ (Zombie), マイコニッド (Stool), スカルナイト (S.Rider) and センシノボウレイ (G.Knight).](https://lparchive.org/Breath-of-Fire/Update%2047/4-bof1-mob02.jpg)
 
-*Upper row: グラニッド (P.Bug), スパイダー (Spider), Zard and Blurb. Lower row: ゾンビ (Zombie), Stool, S.Rider and G.Knight.*
+*Upper row: グラニッド (P.Bug), スパイダー (Spider), リザードマン (Zard) and スラッグ (Blurb). Lower row: ゾンビ (Zombie), マイコニッド (Stool), スカルナイト (S.Rider) and センシノボウレイ (G.Knight).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-mob2 -->
 
 <!-- illustration:bof1-art-mob3 -->
-![Upper row: ボウマン (Bowman), ランサー (Lancer), WarHog and Midget. Lower row: Mage, Ameblob, Fungus and Tronk.](https://lparchive.org/Breath-of-Fire/Update%2047/5-bof1-mob03.jpg)
+![Upper row: ボウマン (Bowman), ランサー (Lancer), オーク (WarHog) and キラーヘルム (Midget). Lower row: マジシャン (Mage), グリーンブロブ (Ameblob), ジェルニッド (Fungus) and トレント (Tronk).](https://lparchive.org/Breath-of-Fire/Update%2047/5-bof1-mob03.jpg)
 
-*Upper row: ボウマン (Bowman), ランサー (Lancer), WarHog and Midget. Lower row: Mage, Ameblob, Fungus and Tronk.*
+*Upper row: ボウマン (Bowman), ランサー (Lancer), オーク (WarHog) and キラーヘルム (Midget). Lower row: マジシャン (Mage), グリーンブロブ (Ameblob), ジェルニッド (Fungus) and トレント (Tronk).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2047/).
 <!-- /illustration:bof1-art-mob3 -->
 
 <!-- illustration:bof1-art-mob4 -->
-![Upper row: シャドウ (Shadow), a fly, スカルピオ (Scorp) and Cactus. Lower row: Creon, E.Chest, Fishy and Tentacle.](https://lparchive.org/Breath-of-Fire/Update%2048/5-bof1-mob04.jpg)
+![Upper row: シャドウ (Shadow), ベルゼブ (Fly), スカルピオ (Scorp) and キサボ (Cactus). Lower row: ワーム (Creon), ミミック (E.Chest), キバウオ (Fishy) and アンモン (Tentacle).](https://lparchive.org/Breath-of-Fire/Update%2048/5-bof1-mob04.jpg)
 
-*Upper row: シャドウ (Shadow), a fly, スカルピオ (Scorp) and Cactus. Lower row: Creon, E.Chest, Fishy and Tentacle.*
+*Upper row: シャドウ (Shadow), ベルゼブ (Fly), スカルピオ (Scorp) and キサボ (Cactus). Lower row: ワーム (Creon), ミミック (E.Chest), キバウオ (Fishy) and アンモン (Tentacle).*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2048/).
 <!-- /illustration:bof1-art-mob4 -->
 
 <!-- illustration:bof1-art-mob5 -->
-![Upper row: a winged insect, Blaze, スライムデビル (SlimeX) and ICU. Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.](https://lparchive.org/Breath-of-Fire/Update%2051/3-bof1-mob05.jpg)
+![Upper row: a winged insect, バーニングアイ (Blaze), スライムデビル (SlimeX) and おおめだま (ICU). Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.](https://lparchive.org/Breath-of-Fire/Update%2051/3-bof1-mob05.jpg)
 
-*Upper row: a winged insect, Blaze, スライムデビル (SlimeX) and ICU. Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.*
+*Upper row: a winged insect, バーニングアイ (Blaze), スライムデビル (SlimeX) and おおめだま (ICU). Lower row: フェニックス (Phoenix), ガーゴイル (Gargoyle) and ブリーブ (Frog), the first boss.*
 
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2051/).
 <!-- /illustration:bof1-art-mob5 -->

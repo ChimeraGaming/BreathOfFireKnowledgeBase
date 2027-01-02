@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.222 - 2027-01-02
+
+- Breath of Fire I: added the Japanese names of 55 more enemies to the monster tables, matched by their values and drawings.
+
 ## 0.3.221 - 2027-01-02
 
 - Breath of Fire III: added where the ten parts for the ship are at Steel Beach, and the times and tricks of a Japanese speedrun.

@@ -6,7 +6,7 @@ HP, defense, agility, experience and GP come from Almar's Guides ([A to L](https
 
 Atk is attack, Def is defense, Agi is agility and EXP is experience. The shrine names one place for each enemy, and some also appear elsewhere or earlier. An empty field under GP means that the list gives no amount. The shrine often gives two or four times as much experience and GP as the table. It also has other HP for Bowman (180) and Peril (2,800). It is the only source for an enemy called D.Knight, in the dream of Mogu, with 180 HP.
 
-No source lists the Japanese and English names side by side. A Japanese name stands in the tables only when a fight in both languages shows that it is the same enemy, or when the names and the kind of enemy leave no doubt. All the others are in the [Japanese list](#11239). Bosses have [their own page](bosses.md).
+No source lists the Japanese and English names side by side, so we matched them ourselves. The [monster list of ピドリオ.com](https://bof1.pidlio.com/ene01.html) gives the Japanese names with values and a drawing. The same enemy has the same HP in both lists and almost always the same attack, and its experience and GP there are nearly always the same or an exact multiple, up to six times. In all eight cases where we compared the drawing with an English picture, the two agree down to the colors. Four names rest on less: トレント (Tronk) is a tree with an eye, しんえいたい (Soldier) means imperial guard, the second マッスル (Ruga) looks and fights like the first (Gremlin), and ゴーストロード (D.Knight) has the same 180 HP and looks like a blue センシノボウレイ (G.Knight). プチオーム is the only name left without an English one. Bosses have [their own page](bosses.md).
 
 Contents: [Drogen to Karma](#11218), [Romero to the cave before Auria](#11219), [Auria to Nabal Castle](#11228), [Wisdon to Gust](#11229), [the dream of Mogu to the end](#11238), [all Japanese names](#11239).
 
@@ -71,9 +71,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-bulla -->
 
 <!-- illustration:bof1-diary-m22151754-9-japanese -->
-![リュウ (Ryu) meets a Gloom in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/7/e/7e5015eb.jpg)
+![リュウ (Ryu) meets a サンダークライ (Gloom) in the castle of カンタベル (Camlon).](https://livedoor.blogimg.jp/muuniel/imgs/7/e/7e5015eb.jpg)
 
-*リュウ (Ryu) meets a Gloom in the castle of カンタベル (Camlon).*
+*リュウ (Ryu) meets a サンダークライ (Gloom) in the castle of カンタベル (Camlon).*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); motley notes (ブレスオブファイヤ 竜の戦士 プレイ日記 #5 〜城内に侵入したはいいけど). [Source](https://muuniel.livedoor.blog/archives/22151754.html).
 <!-- /illustration:bof1-diary-m22151754-9-japanese -->
@@ -103,9 +103,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-creep -->
 
 <!-- illustration:bof1-names-p3-21-japanese -->
-![リュウ (Ryu) meets a Beak on a bridge over the lava below ナナイ王国 (Nanai).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kantaberu-battle.jpg)
+![リュウ (Ryu) meets a ガンヘッド (Beak) on a bridge over the lava below ナナイ王国 (Nanai).](https://planet0.website/wp-content/uploads/2026/02/breath-of-fire-kantaberu-battle.jpg)
 
-*リュウ (Ryu) meets a Beak on a bridge over the lava below ナナイ王国 (Nanai).*
+*リュウ (Ryu) meets a ガンヘッド (Beak) on a bridge over the lava below ナナイ王国 (Nanai).*
 
 Japanese version on Nintendo Switch. Capcom (game imagery); 第0惑星 (【将軍かよぉおお!!!】ブレスオブファイア【画像多めのプレイ日記③】). [Source](https://planet0.website/game-diary/breath-of-fire-play3/).
 <!-- /illustration:bof1-names-p3-21-japanese -->
@@ -163,12 +163,12 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | スライム | Slime | 12 | 2 | 1 | 1 | 1 | 3 | Herb | Around Drogen |  |
 | リーパー | Flea | 15 | 5 | 1 | 2 | 3 | 4 | Herb | Around Camlon | Often acts first |
 | ビルブル | Bulla | 20 | 8 | 1 | 4 | 3 | 4 | Herb | Around Drogen | More HP than the others around Drogen |
-|  | Gloom | 12 | 18 | 13 | 9 | 5 |  | Herb | Camlon Castle | Casts T.Bolt |
+| サンダークライ | Gloom | 12 | 18 | 13 | 9 | 5 |  | Herb | Camlon Castle | Casts T.Bolt |
 | マッドマン | Creep | 25 | 8 | 1 | 4 | 8 | 8 | Herb | Camlon Castle | No special attack |
-|  | Beak | 14 | 18 | 1 | 9 | 8 | 8 | Herb | Camlon Castle | Often acts first |
+| ガンヘッド | Beak | 14 | 18 | 1 | 9 | 8 | 8 | Herb | Camlon Castle | Often acts first |
 | グラニッド | P.Bug | 8 | 5 | 14 | 2 | 5 | 12 | Herb | Camlon Castle | Slow and weak |
 | スパイダー | Spider | 40 | 40 | 12 | 20 | 10 | 12 | DK Kiss | Forest on the way to Karma | Often comes in pairs or with P.Bugs |
-|  | Zard | 35 | 55 | 1 | 27 | 60 | 45 | C.Stun, Life | Karma Tower | No special attack |
+| リザードマン | Zard | 35 | 55 | 1 | 27 | 60 | 45 | C.Stun, Life | Karma Tower | No special attack |
 
 ## [11219] From Romero to the cave before Auria
 
@@ -207,9 +207,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-warhog -->
 
 <!-- illustration:bof1-chihaya-b-9-japanese -->
-![Two S.Riders in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/fa/89/j/o1080071415707449512.jpg)
+![Two スカルナイト (S.Rider) in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).](https://stat.ameba.jp/user_images/20251101/18/chihayafuru0402/fa/89/j/o1080071415707449512.jpg)
 
-*Two S.Riders in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).*
+*Two スカルナイト (S.Rider) in 嘆きの森 (Forest of Despair). リュウ (Ryu) takes 9 damage beside ニーナ (Nina).*
 
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/10…ギリアム&ダンクを仲間に『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328846.html).
 <!-- /illustration:bof1-chihaya-b-9-japanese -->
@@ -263,9 +263,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-midget -->
 
 <!-- illustration:bof1-poppo-53618-04-japanese -->
-![ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green Ameblobs in a cave. It is the turn of ギリアム.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/e111bb60efae42bb7520b8e165dcf388.png)
+![ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green グリーンブロブ (Ameblob) in a cave. It is the turn of ギリアム.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/01/e111bb60efae42bb7520b8e165dcf388.png)
 
-*ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green Ameblobs in a cave. It is the turn of ギリアム.*
+*ギリアム (Bo), ニーナ (Nina) and リュウ (Ryu) fight three green グリーンブロブ (Ameblob) in a cave. It is the turn of ギリアム.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃10). [Source](https://studiopoppo.jp/poppoblog/game-play/53618/).
 <!-- /illustration:bof1-poppo-53618-04-japanese -->
@@ -321,19 +321,19 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | Japanese | English | HP | Atk | Def | Agi | EXP | GP | Drops | Place | What it does |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | ゾンビ | Zombie | 25 | 42 | 15 | 21 | 35 | 18 |  | Around Tantar | Can turn a member into a zombie |
-|  | Blurb | 50 | 46 | 1 | 23 | 40 | 20 | Cure | Around Nanai |  |
+| スラッグ | Blurb | 50 | 46 | 1 | 23 | 40 | 20 | Cure | Around Nanai |  |
 | オーク | WarHog | 50 | 60 | 1 | 30 | 80 | 40 |  | Around Romero | Slow, hits hard |
-|  | S.Rider | 45 | 60 | 1 | 30 | 60 | 45 | Life | Forest of Despair | Very fast |
-|  | G.Knight | 50 | 75 | 0 | 37 | 100 | 200 | C.Stun | Forest of Despair | Even faster than the S.Rider |
-|  | Stool | 25 | 20 | 17 | 10 | 40 | 20 |  | Around Forest of Despair | Puts members to sleep |
+| スカルナイト | S.Rider | 45 | 60 | 1 | 30 | 60 | 45 | Life | Forest of Despair | Very fast |
+| センシノボウレイ | G.Knight | 50 | 75 | 0 | 37 | 100 | 200 | C.Stun | Forest of Despair | Even faster than the S.Rider |
+| マイコニッド | Stool | 25 | 20 | 17 | 10 | 40 | 20 |  | Around Forest of Despair | Puts members to sleep |
 | ボウマン | Bowman | 80 | 64 | 1 | 32 | 140 | 100 |  | Forest of Despair |  |
 | ランサー | Lancer | 100 | 58 | 1 | 29 | 120 | 100 |  | Forest of Despair |  |
-|  | Midget | 55 | 88 | 0 | 44 | 80 | 40 | Meat | Forest of Despair | Hits hard |
-|  | Ameblob | 75 | 48 | 16 | 24 | 60 | 45 |  | Cave before Auria | Heals itself and casts fire magic. It shrinks when it is hit |
-|  | Mage | 85 | 40 | 18 | 20 | 140 | 70 | Acorn, M.Drop | Cave before Auria | Casts Blast and Spark |
-|  | Fly | 45 | 92 | 0 | 20 | 40 | 20 |  | Around 1st Dragon Shrine |  |
-|  | Fungus | 80 | 62 | 19 | 31 | 120 | 60 |  | Around Nabal Dungeon | Puts members to sleep and casts Quake |
-|  | Tronk | 40 | 26 | 22 | 13 | 35 | 18 |  | Around 1st Dragon Shrine | Puts members to sleep and silences them |
+| キラーヘルム | Midget | 55 | 88 | 0 | 44 | 80 | 40 | Meat | Forest of Despair | Hits hard |
+| グリーンブロブ | Ameblob | 75 | 48 | 16 | 24 | 60 | 45 |  | Cave before Auria | Heals itself and casts fire magic. It shrinks when it is hit |
+| マジシャン | Mage | 85 | 40 | 18 | 20 | 140 | 70 | Acorn, M.Drop | Cave before Auria | Casts Blast and Spark |
+| ベルゼブ | Fly | 45 | 92 | 0 | 20 | 40 | 20 |  | Around 1st Dragon Shrine |  |
+| ジェルニッド | Fungus | 80 | 62 | 19 | 31 | 120 | 60 |  | Around Nabal Dungeon | Puts members to sleep and casts Quake |
+| トレント | Tronk | 40 | 26 | 22 | 13 | 35 | 18 |  | Around 1st Dragon Shrine | Puts members to sleep and silences them |
 | シャドウ | Shadow | 100 | 30 | 23 | 15 | 120 | 60 |  | Cave before Auria | Very fast. Casts many spells that change status |
 
 ## [11228] From Auria to Nabal Castle
@@ -407,23 +407,23 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | Japanese | English | HP | Atk | Def | Agi | EXP | GP | Drops | Place | What it does |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | ゴールドスライム | G.Slime | 120 | 120 | 24 | 60 | 400 | 150 | Life2 | Around Bleak | Gives much experience |
-|  | Bully | 45 | 100 | 25 | 50 | 40 | 20 |  | Around Nabal Dungeon | Casts Fry, but acts late |
+| らいじゅう | Bully | 45 | 100 | 25 | 50 | 40 | 20 |  | Around Nabal Dungeon | Casts Fry, but acts late |
 | メタルスコーピオ | M.Scorp | 65 | 54 | 0 | 27 | 320 | 120 |  | Around Nabal Dungeon |  |
-|  | SandClod | 100 | 90 | 0 | 45 | 340 | 120 |  | Arad Desert | Hits hard |
+| サンドマン | SandClod | 100 | 90 | 0 | 45 | 340 | 120 |  | Arad Desert | Hits hard |
 | スカルピオ | Scorp | 70 | 70 | 0 | 35 | 120 | 60 |  | Arad Desert | Only a plain attack |
-|  | Prickle | 90 | 65 | 0 | 32 | 120 | 100 |  | Arad Desert |  |
-|  | Cactus | 54 | 90 | 21 | 45 | 130 | 50 |  | Arad Desert | Makes itself stronger |
-|  | Creon | 100 | 80 | 0 | 40 | 220 | 120 |  | Arad Desert |  |
-|  | E.Chest | 45 | 65 | 0 | 32 | 430 |  |  | Krypt | High defense, few HP. Gives much experience |
+| サボ | Prickle | 90 | 65 | 0 | 32 | 120 | 100 |  | Arad Desert |  |
+| キサボ | Cactus | 54 | 90 | 21 | 45 | 130 | 50 |  | Arad Desert | Makes itself stronger |
+| ワーム | Creon | 100 | 80 | 0 | 40 | 220 | 120 |  | Arad Desert |  |
+| ミミック | E.Chest | 45 | 65 | 0 | 32 | 430 |  |  | Krypt | High defense, few HP. Gives much experience |
 | シーボウマン | Archer | 180 | 92 | 0 | 46 | 280 | 90 |  | Nabal Dungeon |  |
-|  | BowManX | 110 | 30 | 0 | 15 | 280 | 90 |  | Dark Dragon ship |  |
-|  | CreonX | 120 | 100 | 1 | 50 | 600 | 400 |  | Ocean | High defense, strong attack |
-|  | Fishy | 65 | 60 | 0 | 30 | 120 | 100 |  | Ocean | No special attack |
-|  | CrawlerX | 80 | 80 | 1 | 40 | 50 | 30 |  | Ocean | Very fast, mostly in pairs |
-|  | CactusX | 70 | 60 | 1 | 30 | 60 | 45 |  | Ocean |  |
-|  | LancerX | 300 | 100 | 0 | 50 | 250 | 170 | Cure | Dark Dragon ship | No special attack |
-|  | SpearMan | 150 | 84 | 0 | 42 | 250 | 170 | Cure | Nabal Dungeon |  |
-|  | Sorcerer | 200 | 40 | 20 | 20 | 600 | 200 |  | Nabal Dungeon | A stronger Mage |
+| スナイパー | BowManX | 110 | 30 | 0 | 15 | 280 | 90 |  | Dark Dragon ship |  |
+| おおナマコ | CreonX | 120 | 100 | 1 | 50 | 600 | 400 |  | Ocean | High defense, strong attack |
+| キバウオ | Fishy | 65 | 60 | 0 | 30 | 120 | 100 |  | Ocean | No special attack |
+| おおふなむし | CrawlerX | 80 | 80 | 1 | 40 | 50 | 30 |  | Ocean | Very fast, mostly in pairs |
+| うに | CactusX | 70 | 60 | 1 | 30 | 60 | 45 |  | Ocean |  |
+| マスターランサー | LancerX | 300 | 100 | 0 | 50 | 250 | 170 | Cure | Dark Dragon ship | No special attack |
+| シーランサー | SpearMan | 150 | 84 | 0 | 42 | 250 | 170 | Cure | Nabal Dungeon |  |
+| マジシャンマミー | Sorcerer | 200 | 40 | 20 | 20 | 600 | 200 |  | Nabal Dungeon | A stronger Mage |
 
 ## [11229] From Wisdon to Gust
 
@@ -446,9 +446,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-monster-dogfish -->
 
 <!-- illustration:bof1-chihaya-c-70-japanese -->
-![Two Tentacles on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/47/7a/j/o1080071215708978970.jpg)
+![Two アンモン (Tentacle) on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.](https://stat.ameba.jp/user_images/20251103/21/chihayafuru0402/47/7a/j/o1080071215708978970.jpg)
 
-*Two Tentacles on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.*
+*Two アンモン (Tentacle) on the way through the 海底火山, the volcano under the sea. リュウ (Ryu), ビルダー (Ox), ニーナ (Nina) and ダンク (Karn) fight them.*
 
 Japanese Game Boy Advance version. Capcom (game imagery); 千早 (12/11…マニーロ&ビルダー&ディース加入『GBA：ブレスオブファイア』). [Source](https://ameblo.jp/chihayafuru0402/entry-12949328861.html).
 <!-- /illustration:bof1-chihaya-c-70-japanese -->
@@ -512,19 +512,19 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 | Japanese | English | HP | Atk | Def | Agi | EXP | GP | Drops | Place | What it does |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | ブラッドスライム | R.Slime | 66 | 84 | 26 | 42 | 240 | 150 |  | Wisdon |  |
-|  | Chopper | 100 | 130 | 0 | 65 | 240 | 150 |  | Around Nabal Dungeon | Very fast. Often three at once |
-|  | DogFish | 140 | 55 | 0 | 27 | 560 | 150 | Urchin | Ocean | High defense |
-|  | Tentacle | 60 | 60 | 28 | 30 | 240 | 150 |  | Ocean | Low defense, slow |
-|  | AmeblobX | 400 | 75 | 27 | 37 | 320 | 120 |  | Ocean | Heals itself, poisons and puts members to sleep |
-|  | Warlock | 250 | 80 | 29 | 40 | 320 | 120 | Herb | Around Gust | Always comes with Zombies. Lightning on everybody for over 100 damage |
-|  | Chimera | 180 | 78 | 0 | 39 | 280 | 90 | M.Drop | Outside Gust |  |
-|  | Buzzer | 100 | 100 | 32 | 50 | 130 | 50 | Cure | Around Gust | Slow and weak |
-|  | Mimic | 300 | 140 | 31 | 70 | 400 | 1,500 | Life2 | Wisdon | Up to 40 damage with each hit |
-|  | Blaze | 400 | 100 | 30 | 50 | 430 | 180 | Acorn | Laboratory in Gust | Fire magic for over 90 damage |
-|  | Rogue | 2,000 | 100 | 4 | 50 | 420 |  |  | Laboratory in Gust | Much HP, very low defense |
-|  | Peril | 250 | 100 | 33 | 40 | 720 | 140 |  | Laboratory in Gust |  |
-|  | Roach | 180 | 78 | 0 | 39 | 460 | 200 |  | Laboratory in Gust |  |
-|  | Crab | 300 | 180 | 0 | 90 | 340 |  |  | Around Carmen | High defense |
+| ヘルムナイト | Chopper | 100 | 130 | 0 | 65 | 240 | 150 |  | Around Nabal Dungeon | Very fast. Often three at once |
+| バラクーダ | DogFish | 140 | 55 | 0 | 27 | 560 | 150 | Urchin | Ocean | High defense |
+| アンモン | Tentacle | 60 | 60 | 28 | 30 | 240 | 150 |  | Ocean | Low defense, slow |
+| シーブロブ | AmeblobX | 400 | 75 | 27 | 37 | 320 | 120 |  | Ocean | Heals itself, poisons and puts members to sleep |
+| キングゾンビ | Warlock | 250 | 80 | 29 | 40 | 320 | 120 | Herb | Around Gust | Always comes with Zombies. Lightning on everybody for over 100 damage |
+| ワシヘビ | Chimera | 180 | 78 | 0 | 39 | 280 | 90 | M.Drop | Outside Gust |  |
+| リリフライ | Buzzer | 100 | 100 | 32 | 50 | 130 | 50 | Cure | Around Gust | Slow and weak |
+| ほうせきばこ | Mimic | 300 | 140 | 31 | 70 | 400 | 1,500 | Life2 | Wisdon | Up to 40 damage with each hit |
+| バーニングアイ | Blaze | 400 | 100 | 30 | 50 | 430 | 180 | Acorn | Laboratory in Gust | Fire magic for over 90 damage |
+| ホムンクルス | Rogue | 2,000 | 100 | 4 | 50 | 420 |  |  | Laboratory in Gust | Much HP, very low defense |
+| ファイアクライ | Peril | 250 | 100 | 33 | 40 | 720 | 140 |  | Laboratory in Gust |  |
+| ゴキブリ | Roach | 180 | 78 | 0 | 39 | 460 | 200 |  | Laboratory in Gust |  |
+| どうらくガニ | Crab | 300 | 180 | 0 | 90 | 340 |  |  | Around Carmen | High defense |
 
 ## [11238] From the dream of Mogu to the end
 
@@ -700,30 +700,30 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 
 | Japanese | English | HP | Atk | Def | Agi | EXP | GP | Drops | Place | What it does |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-|  | WraithX | 320 | 95 | 36 | 47 | 80 | 40 |  | Mogu's Dream | Changes speed on both sides and can turn a member into a zombie |
-|  | Wraith | 220 | 118 | 0 | 59 | 120 | 60 |  | Mogu's Dream |  |
-|  | Zoom | 300 | 80 | 35 | 40 | 800 | 200 | C.Stun | Mogu's Dream | Casts Shock, which kills at once |
+| ヘルランサー | WraithX | 320 | 95 | 36 | 47 | 80 | 40 |  | Mogu's Dream | Changes speed on both sides and can turn a member into a zombie |
+| デスライダー | Wraith | 220 | 118 | 0 | 59 | 120 | 60 |  | Mogu's Dream |  |
+| フライングヘッド | Zoom | 300 | 80 | 35 | 40 | 800 | 200 | C.Stun | Mogu's Dream | Casts Shock, which kills at once |
 | オークマスター | WarHogX | 280 | 140 | 42 | 70 | 340 | 120 |  | Mote's Dream | Casts Burn Out on everybody |
-|  | D.Flea | 200 | 100 | 39 | 50 | 280 | 90 | Acorn | Spring Tower |  |
-|  | M.Flea | 100 | 120 | 1 | 60 | 420 | 100 |  | Around Carmen | Casts Shock, so take it out first |
+| メイジリーパー | D.Flea | 200 | 100 | 39 | 50 | 280 | 90 | Acorn | Spring Tower |  |
+| メタルリーパー | M.Flea | 100 | 120 | 1 | 60 | 420 | 100 |  | Around Carmen | Casts Shock, so take it out first |
 | クロムデンデ | Nautulis | 200 | 128 | 1 | 64 | 700 | 300 |  | Around Carmen |  |
-|  | DogFishX | 300 | 120 | 1 | 60 | 280 | 90 |  | Around Carmen |  |
-|  | Flower | 700 | 140 | 99 | 70 | 600 | 200 | Life2 | Around Spring |  |
+| とびウオ | DogFishX | 300 | 120 | 1 | 60 | 280 | 90 |  | Around Carmen |  |
+| サラセニアン | Flower | 700 | 140 | 99 | 70 | 600 | 200 | Life2 | Around Spring |  |
 | ゼリーゴーレム | Golem | 3,000 | 160 | 0 | 80 | 430 |  |  | Mote's Dream | 60 to 70 damage with each hit |
 | フェニックス | Phoenix | 240 | 128 | 0 | 60 | 120 | 60 | Herb | Spring Tower | Slow. Its fire ignores defense |
 | デビルゴースト | BlazeX | 2,400 | 120 | 40 | 60 | 420 | 100 |  | Spring Tower | Magic on everybody for around 70 damage |
 | ファイアヘッド | FireHead | 240 | 140 | 44 | 67 | 700 | 500 |  | Spring Tower | Raises its defense and casts strong fire magic |
-|  | D.Rider | 44 | 65 | 47 | 32 | 50 | 30 |  | Tock | Weak for this place |
+| デビルホース | D.Rider | 44 | 65 | 47 | 32 | 50 | 30 |  | Tock | Weak for this place |
 | タランチュラ | Widow | 300 | 164 | 41 | 82 | 280 | 90 |  | Tyr's Tower | A stronger Spider |
 | ゴールデンキング | M.Slime | 2,000 | 510 | 0 | 255 | 9,999 |  |  | Outside Tyr's Tower | Gives the most experience of all |
-|  | Entity | 700 | 120 | 49 | 60 | 420 | 200 |  | Scande Tower | Casts Deflect on itself |
-|  | Claw | 2,500 | 168 | 43 | 84 | 600 | 200 |  | Scande Tower | Raises its own attack and defense |
-|  | Soldier | 600 | 160 | 0 | 80 | 220 | 120 |  | Scande Tower | Low defense |
-|  | ICU | 2,500 | 120 | 50 | 60 | 430 | 180 |  | Tyr's Tower | Casts Blast and Blizzard |
+| マジックアーマー | Entity | 700 | 120 | 49 | 60 | 420 | 200 |  | Scande Tower | Casts Deflect on itself |
+| アーマーイーター | Claw | 2,500 | 168 | 43 | 84 | 600 | 200 |  | Scande Tower | Raises its own attack and defense |
+| しんえいたい | Soldier | 600 | 160 | 0 | 80 | 220 | 120 |  | Scande Tower | Low defense |
+| おおめだま | ICU | 2,500 | 120 | 50 | 60 | 430 | 180 |  | Tyr's Tower | Casts Blast and Blizzard |
 | グール | Ghoul | 280 | 130 | 48 | 65 | 700 | 300 | T.Drop | Tyr's Tower | Always acts first and can silence members |
-|  | Ruga | 3,500 | 200 | 4 | 100 | 420 |  |  | Obelisk | Fights like the Gremlin |
+| マッスル | Ruga | 3,500 | 200 | 4 | 100 | 420 |  |  | Obelisk | Fights like the Gremlin |
 | ガーゴイル | Gargoyle | 2,200 | 84 | 0 | 42 | 600 | 200 |  | Obelisk | Only a plain attack |
-|  | PincherX | 1,700 | 155 | 45 | 77 | 600 | 200 | Life2 | Obelisk |  |
+| アンデッドクラブ | PincherX | 1,700 | 155 | 45 | 77 | 600 | 200 | Life2 | Obelisk |  |
 
 Almar's list also has Crawler (90 HP) and Ronk (100 HP), but no source names their place.
 
@@ -731,72 +731,72 @@ Almar's list also has Crawler (90 HP) and Ronk (100 HP), but no source names the
 
 These are the 126 enemies in the order of the game data, and the English list has exactly as many.
 
-The numbers are the ones that ゲームの里 gives for its codes. 60 and 69 are missing because they do not work. Some names belong to more than one enemy, and then the table gives every English name that fits. An empty field means that no source proves the English name.
+The numbers are the ones that ゲームの里 gives for its codes. 60 and 69 are missing because they do not work. Some names belong to more than one enemy, and then the table gives every English name that fits. An empty field means that we found no English name.
 
 | No. | Japanese | English | No. | Japanese | English |
 | --- | --- | --- | --- | --- | --- |
-| 00 | ブリーブ | Frog | 3F | デスライダー |  |
+| 00 | ブリーブ | Frog | 3F | デスライダー | Wraith |
 | 01 | しょうぐん | Knight or General | 40 | かいぞうニコル | RugaX |
 | 02 | まほうつかい | Wizard | 41 | コダイバナ | FlowerX |
 | 03 | まほうつかい | Wizard | 42 | デビマンダー | HornToad |
 | 04 | まほうつかい | Wizard | 43 | ジグムト | Mote |
 | 05 | リーパー | Flea | 44 | カーラ | Cerl |
 | 06 | セントクイナ | Avian | 45 | ドリーマー | Mothro |
-| 07 | マイコニッド |  | 46 | グラニッド | P.Bug |
-| 08 | サンダークライ |  | 47 | ワシヘビ |  |
-| 09 | ガンヘッド |  | 48 | ジェルニッド |  |
-| 0A | マッドマン | Creep | 49 | ヘルムナイト |  |
-| 0B | リザードマン |  | 4A | ゴキブリ | K.Roach or Roach |
+| 07 | マイコニッド | Stool | 46 | グラニッド | P.Bug |
+| 08 | サンダークライ | Gloom | 47 | ワシヘビ | Chimera |
+| 09 | ガンヘッド | Beak | 48 | ジェルニッド | Fungus |
+| 0A | マッドマン | Creep | 49 | ヘルムナイト | Chopper |
+| 0B | リザードマン | Zard | 4A | ゴキブリ | K.Roach or Roach |
 | 0C | てしたウゾー | Morte | 4B | フェニックス | Phoenix |
 | 0D | てしたムゾー | Mortea | 4C | しにがみ | Morteo |
-| 0E | セントネイル | Talon | 4D | マジシャンマミー |  |
+| 0E | セントネイル | Talon | 4D | マジシャンマミー | Sorcerer |
 | 0F | セントエルモ | Bain | 4E | ナイトブリーブ | Toad |
-| 10 | しょうぐん | Knight or General | 4F | ホムンクルス |  |
+| 10 | しょうぐん | Knight or General | 4F | ホムンクルス | Rogue |
 | 11 | マッスル | Gremlin | 50 | ゴダ | Goda |
 | 12 | ガーディアン(青) | Wisp or Cloud or Myst | 51 | ゾーゴン | Zog |
 | 13 | ぽち | Pog | 52 | ジュダス | Jade |
 | 14 | ゾンビ | Zombie | 53 | ミリア | Goddess |
 | 15 | スライム | Slime | 54 | ミリア | Goddess |
-| 16 | スカルナイト |  | 55 | シスタードラゴン | Sara |
-| 17 | スラッグ |  | 56 | キングゾンビ |  |
-| 18 | ランサー | Lancer | 57 | フライングヘッド |  |
+| 16 | スカルナイト | S.Rider | 55 | シスタードラゴン | Sara |
+| 17 | スラッグ | Blurb | 56 | キングゾンビ | Warlock |
+| 18 | ランサー | Lancer | 57 | フライングヘッド | Zoom |
 | 19 | ボウマン | Bowman | 58 | ガーゴイル | Gargoyle |
-| 1A | ホムンクルス |  | 59 | センシノボウレイ |  |
+| 1A | ホムンクルス | Rogue | 59 | センシノボウレイ | G.Knight |
 | 1B | オーク | WarHog | 5A | シャドウ | Shadow |
-| 1C | グリーンブロブ |  | 5B | ヘルランサー |  |
+| 1C | グリーンブロブ | Ameblob | 5B | ヘルランサー | WraithX |
 | 1D | ビルブル | Bulla | 5C | スパイダー | Spider |
-| 1E | ゴキブリ | K.Roach or Roach | 5D | バーニングアイ |  |
+| 1E | ゴキブリ | K.Roach or Roach | 5D | バーニングアイ | Blaze |
 | 1F | きんばえ | G.Fly | 5E | ゼリーゴーレム | Golem |
-| 20 | バックベアード | EyeSpy | 5F | ミミック |  |
-| 21 | テンタクルス | Octo | 61 | メイジリーパー |  |
-| 22 | シーナイト | Squid | 62 | どうらくガニ |  |
-| 23 | サンドウォーム | SandWorm | 63 | サラセニアン |  |
+| 20 | バックベアード | EyeSpy | 5F | ミミック | E.Chest |
+| 21 | テンタクルス | Octo | 61 | メイジリーパー | D.Flea |
+| 22 | シーナイト | Squid | 62 | どうらくガニ | Crab |
+| 23 | サンドウォーム | SandWorm | 63 | サラセニアン | Flower |
 | 24 | ガーディアン(赤) | Wisp or Cloud or Myst | 64 | ゴールドスライム | G.Slime |
 | 25 | スカルピオ | Scorp | 65 | ゴールデンキング | M.Slime |
-| 26 | マジシャン |  | 66 | リリフライ |  |
-| 27 | サボ |  | 67 | プチオーム |  |
-| 28 | シーボウマン | Archer | 68 | マッスル |  |
-| 29 | ベルゼブ |  | 6A | とびウオ |  |
-| 2A | シーランサー |  | 6B | デビルゴースト | BlazeX |
-| 2B | ワーム |  | 6C | シーブロブ |  |
+| 26 | マジシャン | Mage | 66 | リリフライ | Buzzer |
+| 27 | サボ | Prickle | 67 | プチオーム |  |
+| 28 | シーボウマン | Archer | 68 | マッスル | Ruga |
+| 29 | ベルゼブ | Fly | 6A | とびウオ | DogFishX |
+| 2A | シーランサー | SpearMan | 6B | デビルゴースト | BlazeX |
+| 2B | ワーム | Creon | 6C | シーブロブ | AmeblobX |
 | 2C | しょうぐん | Knight or General | 6D | クロムデンデ | Nautulis |
 | 2D | ドリーマー | Mothro | 6E | タランチュラ | Widow |
-| 2E | ジグムト | Mote | 6F | メタルリーパー |  |
-| 2F | しんえいたい |  | 70 | おおふなむし |  |
-| 30 | コカトリス | GrimFowl | 71 | ほうせきばこ |  |
+| 2E | ジグムト | Mote | 6F | メタルリーパー | M.Flea |
+| 2F | しんえいたい | Soldier | 70 | おおふなむし | CrawlerX |
+| 30 | コカトリス | GrimFowl | 71 | ほうせきばこ | Mimic |
 | 31 | デスクラブ | Pincher | 72 | オークマスター | WarHogX |
 | 32 | スライムデビル(合体) | SlimeX | 73 | ファイアヘッド | FireHead |
-| 33 | ガーディアン(緑) | Wisp or Cloud or Myst | 74 | らいじゅう |  |
-| 34 | ブラッドスライム | R.Slime | 75 | アーマーイーター |  |
-| 35 | キバウオ |  | 76 | アンデッドクラブ |  |
-| 36 | バラクーダ |  | 77 | おおナマコ |  |
-| 37 | キラーヘルム |  | 78 | ファイアクライ |  |
-| 38 | トレント |  | 79 | デビルホース |  |
-| 39 | サンドマン |  | 7A | グール | Ghoul |
-| 3A | アンモン |  | 7B | キサボ |  |
-| 3B | メタルスコーピオ | M.Scorp | 7C | うに |  |
-| 3C | かいぞうニコル | RugaX | 7D | おおめだま |  |
-| 3D | マスターランサー |  | 7E | マジックアーマー |  |
-| 3E | スナイパー |  | 7F | ゴーストロード |  |
+| 33 | ガーディアン(緑) | Wisp or Cloud or Myst | 74 | らいじゅう | Bully |
+| 34 | ブラッドスライム | R.Slime | 75 | アーマーイーター | Claw |
+| 35 | キバウオ | Fishy | 76 | アンデッドクラブ | PincherX |
+| 36 | バラクーダ | DogFish | 77 | おおナマコ | CreonX |
+| 37 | キラーヘルム | Midget | 78 | ファイアクライ | Peril |
+| 38 | トレント | Tronk | 79 | デビルホース | D.Rider |
+| 39 | サンドマン | SandClod | 7A | グール | Ghoul |
+| 3A | アンモン | Tentacle | 7B | キサボ | Cactus |
+| 3B | メタルスコーピオ | M.Scorp | 7C | うに | CactusX |
+| 3C | かいぞうニコル | RugaX | 7D | おおめだま | ICU |
+| 3D | マスターランサー | LancerX | 7E | マジックアーマー | Entity |
+| 3E | スナイパー | BowManX | 7F | ゴーストロード | D.Knight |
 
 [Combat and rewards](index.md) | [Bosses](bosses.md) | [Magic and abilities](spells.md) | [Items](../items/list.md) | [Master index](../master-index.md)

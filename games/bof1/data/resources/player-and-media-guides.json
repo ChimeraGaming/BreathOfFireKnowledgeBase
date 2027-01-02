@@ -3209,5 +3209,37 @@
     "evidence": [
       "https://ameblo.jp/drink592/entry-12769304593.html"
     ]
+  },
+  {
+    "id": "bof1-pidlio-monsters",
+    "name": "モンスター図鑑／SFC版ブレス オブ ファイア 竜の戦士攻略・全マップ完備",
+    "author": "ピドリオ.com",
+    "originalUrl": "https://bof1.pidlio.com/ene01.html",
+    "canonicalUrl": "https://bof1.pidlio.com/ene01.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese version; exact revision not stated"
+    ],
+    "platforms": [
+      "Super Famicom (Japan)"
+    ],
+    "description": "A Japanese list of the monsters of the Super Famicom version in six pages, each with a drawing, HP, AP, attack, defense, agility, wisdom, experience, money and treasure.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "The site allows links to every page and does not allow copying its information without permission.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://bof1.pidlio.com/ene01.html",
+    "limitations": [
+      "In Japanese.",
+      "The experience and money of some monsters are several times those of the English lists.",
+      "The bosses are mostly missing."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://bof1.pidlio.com/ene01.html"
+    ]
   }
 ]

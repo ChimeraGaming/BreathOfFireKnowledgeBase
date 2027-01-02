@@ -259,9 +259,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-seabed -->
 
 <!-- illustration:bof1-journey-crawler-japanese -->
-![マニーロ (Gobi) fights two green enemies (CrawlerX) alone on the sea floor.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4284a574a753b675a1f3435f92f16eff.png)
+![マニーロ (Gobi) fights two おおふなむし (CrawlerX) alone on the sea floor.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/05/4284a574a753b675a1f3435f92f16eff.png)
 
-*マニーロ (Gobi) fights two green enemies (CrawlerX) alone on the sea floor.*
+*マニーロ (Gobi) fights two おおふなむし (CrawlerX) alone on the sea floor.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃14). [Source](https://studiopoppo.jp/poppoblog/game-play/53776/).
 <!-- /illustration:bof1-journey-crawler-japanese -->
