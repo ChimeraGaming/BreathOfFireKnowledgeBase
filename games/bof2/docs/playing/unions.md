@@ -98,6 +98,14 @@ Official artwork shown in a playthrough; the source does not name the book or pa
 Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2097/).
 <!-- /illustration:bof2-art-fused-spar-bulb-in-22392 -->
 
+<!-- illustration:bof2-sfc2020-joined-katt-japanese -->
+![The status of リンプー (Katt) at level 44 in a joined form, with long blonde hair and a blue face: power 188, agility 170, attack 375. She holds the スネークスタッフ (SnakeST) and wears the すずのくびわ (Collar) and the ガッツベルト (GutsBT).](https://stat.ameba.jp/user_images/20261002/07/sfc-2020/fc/cb/j/o1080070915827561351.jpg)
+
+*The status of リンプー (Katt) at level 44 in a joined form, with long blonde hair and a blue face: power 188, agility 170, attack 375. She holds the スネークスタッフ (SnakeST) and wears the すずのくびわ (Collar) and the ガッツベルト (GutsBT).*
+
+Japanese version; photo of the screen. Capcom (game imagery); sfc-2020 (ポリシーなくしてブレスオブファイアを語れない‼Vtuber戦国時代突入か⁉). [Source](https://ameblo.jp/sfc-2020/entry-12977740177.html).
+<!-- /illustration:bof2-sfc2020-joined-katt-japanese -->
+
 | Friend | Shamans | AP | Attack | Defense | Speed | Wisdom |
 | --- | --- | --- | --- | --- | --- | --- |
 | ボッシュ (Bow) | holy + devil | 40 | 50 | 70 | 30 | 40 |

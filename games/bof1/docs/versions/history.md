@@ -4,6 +4,22 @@ This commercial chronology sits beside the [identified game inputs](index.md#103
 
 ## [10321] Original editions and GBA port
 
+<!-- illustration:bof1-sfc2020-box-japanese -->
+![The Japanese Super Famicom box from 1993: ニーナ (Nina) in front, with ディース (Bleu), ギリアム (Bo), ビルダー (Ox) and マニーロ (Gobi) with his abacus. A red dragon looms behind them. リュウ (Ryu) is not on it.](https://stat.ameba.jp/user_images/20230601/14/sfc-2020/6c/55/j/o0702091215292380217.jpg)
+
+*The Japanese Super Famicom box from 1993: ニーナ (Nina) in front, with ディース (Bleu), ギリアム (Bo), ビルダー (Ox) and マニーロ (Gobi) with his abacus. A red dragon looms behind them. リュウ (Ryu) is not on it.*
+
+Japanese Super Famicom version; photo of the box. Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイア 竜の戦士 71本目). [Source](https://ameblo.jp/sfc-2020/entry-12805522977.html).
+<!-- /illustration:bof1-sfc2020-box-japanese -->
+
+<!-- illustration:bof1-sfc2020-box-contents-japanese -->
+![The Japanese box with its manual and the gray Super Famicom cartridge, SHVC-BF. The manual has the same picture as the box, and the label shows the group beside the logo.](https://stat.ameba.jp/user_images/20230601/15/sfc-2020/83/5d/j/o1080081015292403827.jpg)
+
+*The Japanese box with its manual and the gray Super Famicom cartridge, SHVC-BF. The manual has the same picture as the box, and the label shows the group beside the logo.*
+
+Japanese Super Famicom version; photo of the box, manual and cartridge. Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイア 竜の戦士 71本目). [Source](https://ameblo.jp/sfc-2020/entry-12805522977.html).
+<!-- /illustration:bof1-sfc2020-box-contents-japanese -->
+
 | Market and platform | Publisher-reported date |
 | --- | --- |
 | Japan, Super Famicom | 1993-04-03 |

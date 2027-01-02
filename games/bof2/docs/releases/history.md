@@ -28,6 +28,22 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/07/221557).
 <!-- /illustration:bof2-kiroe-240707-0-japanese -->
 
+<!-- illustration:bof2-sfc2020-box-japanese -->
+![The Japanese Super Famicom box of II: リュウ (Ryu) in front, ニーナ (Nina) above him, and リンプー (Katt), ステン (Sten), ボッシュ (Bow), アスパー (Spar) and タペタ (Jean) around them. A red dragon flies behind.](https://stat.ameba.jp/user_images/20230530/07/sfc-2020/20/26/j/o0702091215291358594.jpg)
+
+*The Japanese Super Famicom box of II: リュウ (Ryu) in front, ニーナ (Nina) above him, and リンプー (Katt), ステン (Sten), ボッシュ (Bow), アスパー (Spar) and タペタ (Jean) around them. A red dragon flies behind.*
+
+Japanese Super Famicom version; photo of the box. Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイアⅡ 使命の子 56本目). [Source](https://ameblo.jp/sfc-2020/entry-12805227851.html).
+<!-- /illustration:bof2-sfc2020-box-japanese -->
+
+<!-- illustration:bof2-sfc2020-box-contents-japanese -->
+![The Japanese box of II with its manual, the cartridge SHVC-AF2J-JPN and a green sheet from Nintendo. The sheet warns that the game can leave a lasting image on a projection television.](https://stat.ameba.jp/user_images/20230530/07/sfc-2020/2b/53/j/o1080081015291359328.jpg)
+
+*The Japanese box of II with its manual, the cartridge SHVC-AF2J-JPN and a green sheet from Nintendo. The sheet warns that the game can leave a lasting image on a projection television.*
+
+Japanese Super Famicom version; photo of the box, manual and cartridge. Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイアⅡ 使命の子 56本目). [Source](https://ameblo.jp/sfc-2020/entry-12805227851.html).
+<!-- /illustration:bof2-sfc2020-box-contents-japanese -->
+
 | Market and platform | Publisher-reported date |
 | --- | --- |
 | Japan, Super Famicom | 1994-12-02 |

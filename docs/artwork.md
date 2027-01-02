@@ -6893,6 +6893,11 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: きんのたまご behind its shield | Japanese PlayStation version; photo of the screen | Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 古の都…ミリアを倒すため). [Source](https://ameblo.jp/sfc-2020/entry-12630279548.html) |
 | Breath of Fire III: ガードソウル loses a barrier | Japanese PlayStation version; photo of the screen | Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 クリア達成終わったあとにはじまるリュウ達の物語 後半). [Source](https://ameblo.jp/sfc-2020/entry-12630640547.html) |
 | Breath of Fire III: リュウ as a red dragon in the tower | Japanese PlayStation version; photo of the screen | Capcom (game imagery); sfc-2020 (ブレスオブファイアⅢ 攻略 子供の底力と勇気とたくましさ). [Source](https://ameblo.jp/sfc-2020/entry-12627479252.html) |
+| Breath of Fire I: The Japanese Super Famicom box | Japanese Super Famicom version; photo of the box | Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイア 竜の戦士 71本目). [Source](https://ameblo.jp/sfc-2020/entry-12805522977.html) |
+| Breath of Fire I: Box, manual and cartridge | Japanese Super Famicom version; photo of the box, manual and cartridge | Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイア 竜の戦士 71本目). [Source](https://ameblo.jp/sfc-2020/entry-12805522977.html) |
+| Breath of Fire II: The Japanese Super Famicom box | Japanese Super Famicom version; photo of the box | Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイアⅡ 使命の子 56本目). [Source](https://ameblo.jp/sfc-2020/entry-12805227851.html) |
+| Breath of Fire II: Box, manual and cartridge | Japanese Super Famicom version; photo of the box, manual and cartridge | Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイアⅡ 使命の子 56本目). [Source](https://ameblo.jp/sfc-2020/entry-12805227851.html) |
+| Breath of Fire II: Status of リンプー in a joined form | Japanese version; photo of the screen | Capcom (game imagery); sfc-2020 (ポリシーなくしてブレスオブファイアを語れない‼Vtuber戦国時代突入か⁉). [Source](https://ameblo.jp/sfc-2020/entry-12977740177.html) |
 <!-- illustrations:end -->
 
 ## Record details

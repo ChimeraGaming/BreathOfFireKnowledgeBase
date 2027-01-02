@@ -2585,5 +2585,37 @@
     "evidence": [
       "https://alexandria.rpgclassics.com/PS2/breathoffireV/breathoffireV_4.txt"
     ]
+  },
+  {
+    "id": "bof5-outi-asobi-diaries",
+    "name": "ブレスⅤを遊び尽くせ！！ブログ内サイトマップ/ブレスオブファイアⅤ//PS2",
+    "author": "outi-asobi",
+    "originalUrl": "https://ameblo.jp/outi-asobi/entry-12779899874.html",
+    "canonicalUrl": "https://ameblo.jp/outi-asobi/entry-12779899874.html",
+    "category": "Player guides",
+    "versions": [
+      "Japanese PlayStation 2 version"
+    ],
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "description": "Index of a player diary that goes through the game at least nine times. It follows the D値 (D-Ratio) from 1/1024 to 1/64 the third time through, then 1/16 and 1/8, and has pages with plans for the fifth and sixth time and one on how the ratio is worked out.",
+    "verification": "partial",
+    "status": "Accessible web page",
+    "lastUpdate": null,
+    "license": "No reuse license is stated. The writing keeps its own rights.",
+    "downloads": null,
+    "sourceCode": null,
+    "documentation": "https://ameblo.jp/outi-asobi/entry-12779899874.html",
+    "limitations": [
+      "In Japanese.",
+      "The first part of the diary for the first time through was deleted by mistake, as the author says.",
+      "The pictures are decoration and not from the game."
+    ],
+    "related": [],
+    "verifiedOn": "2027-01-02",
+    "evidence": [
+      "https://ameblo.jp/outi-asobi/entry-12779899874.html"
+    ]
   }
 ]

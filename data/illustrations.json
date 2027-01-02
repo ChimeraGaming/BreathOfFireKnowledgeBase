@@ -198658,5 +198658,148 @@
       "red dragon"
     ],
     "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-sfc2020-box-japanese",
+    "file": "games/bof1/docs/versions/history.md",
+    "section": "10321",
+    "title": "The Japanese Super Famicom box",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230601/14/sfc-2020/6c/55/j/o0702091215292380217.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12805522977.html",
+    "width": 702,
+    "height": 912,
+    "alt": "The Japanese Super Famicom box from 1993: ニーナ (Nina) in front, with ディース (Bleu), ギリアム (Bo), ビルダー (Ox) and マニーロ (Gobi) with his abacus. A red dragon looms behind them. リュウ (Ryu) is not on it.",
+    "caption": "The Japanese Super Famicom box from 1993: ニーナ (Nina) in front, with ディース (Bleu), ギリアム (Bo), ビルダー (Ox) and マニーロ (Gobi) with his abacus. A red dragon looms behind them. リュウ (Ryu) is not on it.",
+    "version": "Japanese Super Famicom version; photo of the box",
+    "credit": "Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイア 竜の戦士 71本目).",
+    "topics": [
+      "technical",
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "ディース",
+      "ギリアム",
+      "Super Famicom box"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof1",
+    "kind": "photograph",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof1-sfc2020-box-contents-japanese",
+    "file": "games/bof1/docs/versions/history.md",
+    "section": "10321",
+    "title": "Box, manual and cartridge",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230601/15/sfc-2020/83/5d/j/o1080081015292403827.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12805522977.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The Japanese box with its manual and the gray Super Famicom cartridge, SHVC-BF. The manual has the same picture as the box, and the label shows the group beside the logo.",
+    "caption": "The Japanese box with its manual and the gray Super Famicom cartridge, SHVC-BF. The manual has the same picture as the box, and the label shows the group beside the logo.",
+    "version": "Japanese Super Famicom version; photo of the box, manual and cartridge",
+    "credit": "Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイア 竜の戦士 71本目).",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "manual",
+      "cartridge"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-sfc2020-box-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/history.md",
+    "section": "20321",
+    "title": "The Japanese Super Famicom box",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230530/07/sfc-2020/20/26/j/o0702091215291358594.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12805227851.html",
+    "width": 702,
+    "height": 912,
+    "alt": "The Japanese Super Famicom box of II: リュウ (Ryu) in front, ニーナ (Nina) above him, and リンプー (Katt), ステン (Sten), ボッシュ (Bow), アスパー (Spar) and タペタ (Jean) around them. A red dragon flies behind.",
+    "caption": "The Japanese Super Famicom box of II: リュウ (Ryu) in front, ニーナ (Nina) above him, and リンプー (Katt), ステン (Sten), ボッシュ (Bow), アスパー (Spar) and タペタ (Jean) around them. A red dragon flies behind.",
+    "version": "Japanese Super Famicom version; photo of the box",
+    "credit": "Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイアⅡ 使命の子 56本目).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "technical",
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "ニーナ",
+      "Super Famicom box"
+    ],
+    "language": "japanese"
+  },
+  {
+    "id": "bof2-sfc2020-box-contents-japanese",
+    "gameId": "bof2",
+    "file": "games/bof2/docs/releases/history.md",
+    "section": "20321",
+    "title": "Box, manual and cartridge",
+    "kind": "photograph",
+    "imageUrl": "https://stat.ameba.jp/user_images/20230530/07/sfc-2020/2b/53/j/o1080081015291359328.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12805227851.html",
+    "width": 1080,
+    "height": 810,
+    "alt": "The Japanese box of II with its manual, the cartridge SHVC-AF2J-JPN and a green sheet from Nintendo. The sheet warns that the game can leave a lasting image on a projection television.",
+    "caption": "The Japanese box of II with its manual, the cartridge SHVC-AF2J-JPN and a green sheet from Nintendo. The sheet warns that the game can leave a lasting image on a projection television.",
+    "version": "Japanese Super Famicom version; photo of the box, manual and cartridge",
+    "credit": "Capcom (game imagery); sfc-2020 (スーファミ コンプリート企画 ブレスオブファイアⅡ 使命の子 56本目).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "technical"
+    ],
+    "subjects": [
+      "manual",
+      "cartridge",
+      "green sheet"
+    ],
+    "language": "japanese"
+  },
+  {
+    "gameId": "bof2",
+    "kind": "screenshot",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "id": "bof2-sfc2020-joined-katt-japanese",
+    "file": "games/bof2/docs/playing/unions.md",
+    "section": "22392",
+    "title": "Status of リンプー in a joined form",
+    "imageUrl": "https://stat.ameba.jp/user_images/20261002/07/sfc-2020/fc/cb/j/o1080070915827561351.jpg",
+    "sourcePage": "https://ameblo.jp/sfc-2020/entry-12977740177.html",
+    "width": 1080,
+    "height": 709,
+    "alt": "The status of リンプー (Katt) at level 44 in a joined form, with long blonde hair and a blue face: power 188, agility 170, attack 375. She holds the スネークスタッフ (SnakeST) and wears the すずのくびわ (Collar) and the ガッツベルト (GutsBT).",
+    "caption": "The status of リンプー (Katt) at level 44 in a joined form, with long blonde hair and a blue face: power 188, agility 170, attack 375. She holds the スネークスタッフ (SnakeST) and wears the すずのくびわ (Collar) and the ガッツベルト (GutsBT).",
+    "version": "Japanese version; photo of the screen",
+    "credit": "Capcom (game imagery); sfc-2020 (ポリシーなくしてブレスオブファイアを語れない‼Vtuber戦国時代突入か⁉).",
+    "topics": [
+      "characters",
+      "menus",
+      "transformations"
+    ],
+    "subjects": [
+      "リンプー",
+      "status"
+    ],
+    "language": "japanese"
   }
 ]

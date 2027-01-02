@@ -2,6 +2,12 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.286 - 2027-01-02
+
+- Added the Japanese Super Famicom boxes of Breath of Fire and Breath of Fire II, with manual and cartridge.
+- Added the Japanese status screen of Katt in a joined form to Breath of Fire II.
+- Added a Japanese player diary on raising the D-Ratio to Dragon Quarter.
+
 ## 0.3.285 - 2027-01-02
 
 - Added tested download links to the top of the page on the five Japanese phone games, and for each game whether it can still be had.
