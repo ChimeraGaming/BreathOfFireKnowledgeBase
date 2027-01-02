@@ -167364,5 +167364,221 @@
       "World map"
     ],
     "language": "japanese"
+  },
+  {
+    "id": "bof1-maze-dream-1f",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10951",
+    "title": "夢魔の塔 1F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/d9/c3/g/o0463051815194652558.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 463,
+    "height": 518,
+    "alt": "First floor of 夢魔の塔, the tower in the dream of モグ (Mogu). The entrance is at the bottom, the stairs A are inside on the right. Green squares are the buttons that hide the walls.",
+    "caption": "First floor of 夢魔の塔, the tower in the dream of モグ (Mogu). The entrance is at the bottom, the stairs A are inside on the right. Green squares are the buttons that hide the walls.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "夢魔の塔 1F"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-dream-2f",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10951",
+    "title": "夢魔の塔 2F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/81/6f/g/o0463051815194652566.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 463,
+    "height": 518,
+    "alt": "Second floor of 夢魔の塔, from the stairs A on the right to the stairs B in the middle.",
+    "caption": "Second floor of 夢魔の塔, from the stairs A on the right to the stairs B in the middle.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "夢魔の塔 2F"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-dream-3f",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10951",
+    "title": "夢魔の塔 3F and 4F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/2f/05/g/o0485034215194652587.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 485,
+    "height": 342,
+    "alt": "Third and fourth floor of 夢魔の塔. The stairs B lead up to the third floor, C to the fourth, where ドリーマー (Mothro) waits.",
+    "caption": "Third and fourth floor of 夢魔の塔. The stairs B lead up to the third floor, C to the fourth, where ドリーマー (Mothro) waits.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "夢魔の塔 3F and 4F"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-nightmare-space",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10952",
+    "title": "悪夢の塔, open space",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/96/b9/g/o0650070515194659639.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 650,
+    "height": 705,
+    "alt": "The way through open space to 悪夢の塔 (Mare Tower), from E at the bottom left to F at the top right. Green squares turn the picture.",
+    "caption": "The way through open space to 悪夢の塔 (Mare Tower), from E at the bottom left to F at the top right. Green squares turn the picture.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "悪夢の塔, open space"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-nightmare-floors",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10952",
+    "title": "悪夢の塔 1F to 5F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/cf/d0/g/o0562033115194659665.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 562,
+    "height": 331,
+    "alt": "The five floors of 悪夢の塔 (Mare Tower). On the second floor the green square at the lower right is the pitfall that drops to the part with the stairs H. ジグムト (Mote) is on 5F.",
+    "caption": "The five floors of 悪夢の塔 (Mare Tower). On the second floor the green square at the lower right is the pitfall that drops to the part with the stairs H. ジグムト (Mote) is on 5F.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "悪夢の塔 1F to 5F"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-tock-1f",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10953",
+    "title": "時空の塔 1F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/b8/ce/g/o0386060615194653124.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 386,
+    "height": 606,
+    "alt": "First floor of 時空の塔 (Tock) with its arrow panels. The entrance is at the bottom, and the stairs A are at the upper left.",
+    "caption": "First floor of 時空の塔 (Tock) with its arrow panels. The entrance is at the bottom, and the stairs A are at the upper left.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "時空の塔 1F"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-tock-2f",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10953",
+    "title": "時空の塔 2F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/89/41/g/o0386040815194653135.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 386,
+    "height": 408,
+    "alt": "Second floor of 時空の塔 (Tock), from the stairs A at the upper left to the stairs B at the lower right.",
+    "caption": "Second floor of 時空の塔 (Tock), from the stairs A at the upper left to the stairs B at the lower right.",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "時空の塔 2F"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-maze-tock-4f",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/maps/mazes.md",
+    "section": "10953",
+    "title": "時空の塔 4F",
+    "kind": "guide-map",
+    "imageUrl": "https://stat.ameba.jp/user_images/20221028/13/drink592/4a/62/g/o0210023215194653222.gif",
+    "sourcePage": "https://ameblo.jp/drink592/entry-12769304593.html",
+    "width": 210,
+    "height": 232,
+    "alt": "Fourth floor of 時空の塔 (Tock), full of arrow panels. The stairs C come up at the lower left, and D and E lead on to カーラ (Cerl).",
+    "caption": "Fourth floor of 時空の塔 (Tock), full of arrow panels. The stairs C come up at the lower left, and D and E lead on to カーラ (Cerl).",
+    "version": "Guide map for the Super Famicom version",
+    "credit": "Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "locations",
+      "world-maps"
+    ],
+    "subjects": [
+      "時空の塔 4F"
+    ],
+    "language": "none"
   }
 ]

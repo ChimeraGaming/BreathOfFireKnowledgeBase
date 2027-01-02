@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.219 - 2027-01-02
+
+- Breath of Fire I: added a page with floor maps and routes for the tower in the dream of Mogu, the nightmare of Mote and Tock.
+
 ## 0.3.218 - 2027-01-02
 
 - Breath of Fire I: added a world map with the Japanese names of all towns and dungeons, and a map of the wells, digging places and dragon plates.

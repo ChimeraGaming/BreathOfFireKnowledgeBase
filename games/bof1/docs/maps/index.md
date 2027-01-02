@@ -284,7 +284,7 @@ SNES version; exact region not stated. Capcom (game imagery); David Morris, Guar
 Japanese Super Famicom version. Capcom (game imagery); ピドリオ.com (map). [Source](https://bof1.pidlio.com/wmap01.html).
 <!-- /illustration:bof1-pidlio-world-map -->
 
-Some places never open in the normal game. They have their own page: [DrWarp and places you cannot reach](warp-and-unused-places.md).
+Some places never open in the normal game. They have their own page: [DrWarp and places you cannot reach](warp-and-unused-places.md). Three towers with mazes have floor maps and routes: [Ways through the mazes](mazes.md).
 
 
 

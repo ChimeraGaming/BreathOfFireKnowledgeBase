@@ -71,7 +71,7 @@ One rule helps in the whole game: most bosses get up again when their bar is emp
 ## [12346] Two dreams
 
 1. Get the ききみみずきん (Cowl) in グラモール (Gramor). With it and the めいじんのふえ (Maestro) the people of 音楽の国 (Tunlan) can be understood. The quarrel in the castle ends with the セラピのまくら (Bolster). The step right in front of each outer chest of the treasury is a pitfall.
-2. Keep a separate save before the dream of モグ (Mogu), because there is no way back for a while. Green buttons in the north tower hide the walls, and red ones show them.
+2. Keep a separate save before the dream of モグ (Mogu), because there is no way back for a while. Green buttons in the north tower hide the walls, and red ones show them. [Floor maps and the route](../maps/mazes.md#10951).
 3. Go through the wasteland with リュウ (Ryu) in front, wearing the いのちのよろい (LifeAR), because the gas hurts the first hero. モグ (Mogu) joins in the cave.
 4. ドリーマー (Mothro) dodges blows and can kill one hero at once. Use magic and items, and bring some きつけやく (Life).
 5. モグ (Mogu) can now dig at the dragon marks. Northeast of カンタベル (Camlon) ダンク (Karn) learns ランクル (Doof), which moves heavy shelves. Behind the shelves in 闇の町 (Bleak) are the にじのはごろも (ClearCL) and ぷかぎゅる (Puka). Under the one in 風の村 (Gust) is the ははなるよろい (EarthRB), which absorbs magic.

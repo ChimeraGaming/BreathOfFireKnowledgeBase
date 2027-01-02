@@ -5807,6 +5807,14 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire III: The board of the 共同体 | Japanese PlayStation version | Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16) |
 | Breath of Fire I: World map with Japanese names | Japanese guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
 | Breath of Fire I: Wells, digging places and dragon plates | Japanese guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 夢魔の塔 1F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 夢魔の塔 2F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 夢魔の塔 3F and 4F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 悪夢の塔, open space | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 悪夢の塔 1F to 5F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 時空の塔 1F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 時空の塔 2F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
+| Breath of Fire I: 時空の塔 4F | Guide map for the Super Famicom version | Capcom (game imagery); drink592 (ブレスオブファイア 攻略 SFC版). The maker of the map is not named. [Source](https://ameblo.jp/drink592/entry-12769304593.html) |
 <!-- illustrations:end -->
 
 ## Record details
