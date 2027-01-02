@@ -253,6 +253,8 @@ Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_03\_�
 
 **Who learns best.** pu2014 writes that リュウ (Ryu) and マスター (Ershin) learn more often than the others.
 
+**One skill, two spellings.** GAME大宝庫 writes 呪縛 where [bof4.kouryaku.red](https://bof4.kouryaku.red/entry8.html) writes 呪爆 (Curse). Both mean the move of カロン (Karon) that halves HP for 13 AP, so we use 呪爆 on all pages.
+
 Sources: pu2014, [chapter 1](https://ameblo.jp/pu2014/entry-12233170170.html), [chapter 2](https://ameblo.jp/pu2014/entry-12233188856.html) and [chapter 3](https://ameblo.jp/pu2014/entry-12233394115.html), and [bof4.kouryaku.red, rare skills](https://bof4.kouryaku.red/entry26.html). Daeren also writes that みずふうせん answers water with this skill and that カウントグミ grows stronger after a combo ([part 35](https://lparchive.org/Breath-of-Fire-IV/Update%2035/), [part 16](https://lparchive.org/Breath-of-Fire-IV/Update%2016/)).
 
 [Monsters](monsters.md) | [Learning enemy skills](learning.md) | [Masters and trades](../playing/index.md) | [Combat](index.md) | [Master index](../master-index.md)

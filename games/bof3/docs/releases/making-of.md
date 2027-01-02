@@ -2,7 +2,7 @@
 
 This page tells how Breath of Fire III came about and how it reached other countries. The facts come from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire-iii/), which draws on the developer interviews of 1997.
 
-Contents: [the plan](#30331), [battles, genes and dashing](#30332), [drawings and music](#30333), [the way to the shops](#30334).
+Contents: [the plan](#30331), [battles, genes and dashing](#30332), [drawings and music](#30333), [the way to the shops](#30334), [the voices](#30335).
 
 ## [30331] The plan
 
@@ -127,5 +127,34 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 - Whoever ordered the Japanese PSP version early got a guide of 48 pages.
 - Sony's American branch did not allow the PSP version at first, because it had too little that was new.
 - In 2011 Christian Svensson of Capcom USA said that the PlayStation version could not be sold again in the PlayStation Store. Some small sprites in it might belong to others, and the PSP version no longer has them.
+## [30335] The voices
+
+Breath of Fire III is the first game of the series with voices. These actors speak in the Japanese version:
+
+<!-- illustration:bof3-art-group-in-30335 -->
+![The heroes of the Japanese main picture: Ryu with his sword, ニーナ (Nina) with open wings and レイ (Rei) on one knee. ガーランド (Garr) stands behind them with his hands together.](https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Key-Art-Group-Artwork-Japan.png)
+
+*The heroes of the Japanese main picture: Ryu with his sword, ニーナ (Nina) with open wings and レイ (Rei) on one knee. ガーランド (Garr) stands behind them with his hands together.*
+
+Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/).
+<!-- /illustration:bof3-art-group-in-30335 -->
+
+| Character | Voice |
+| --- | --- |
+| リュウ (Ryu) as a child | 高井智子 |
+| リュウ (Ryu) as an adult | 山口勝平 (Kappei Yamaguchi) |
+| ニーナ (Nina) | 氷上恭子 (Kyoko Hikami) |
+| レイ (Rei) | 佐田修典 |
+| ティーポ (Teepo) | 松井陽子 (Yoko Matsui) |
+| モモ (Momo) | 斉藤佳織 |
+| ペコロス (Peco) | かみむら愛 |
+| ガーランド (Garr) | 藤本幸弘 |
+| バリオ (Balio) | 西村智博 (Tomohiro Nishimura) |
+| サント (Sunder) | 子安武人 (Takehito Koyasu) |
+
+山口勝平 and 氷上恭子 are リュウ and ニーナ again in [Breath of Fire IV](../../../bof4/docs/releases/making-of.md#40338) and in [Dragon Quarter](../../../bof5/docs/releases/making-of.md#50337). Who speaks on the radio play instead is under [the drama CD](books-and-music.md#30343).
+
+Source: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2III).
+
 
 [Game versions](index.md) | [Release history](history.md) | [Characters](../characters/index.md) | [Master index](../master-index.md)

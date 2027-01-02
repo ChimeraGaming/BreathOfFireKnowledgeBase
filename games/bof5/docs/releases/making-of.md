@@ -2,7 +2,7 @@
 
 This page tells how Breath of Fire V came about and how it reached other countries. The facts come from [Dragnier's history of the game](https://www.dragnier.net/breath-of-fire-v-dragon-quarter/), which names its sources one by one.
 
-Contents: [the plan](#50331), [drawings and figures](#50332), [battles and the D-Counter](#50333), [music](#50334), [the way to the shops](#50335).
+Contents: [the plan](#50331), [drawings and figures](#50332), [battles and the D-Counter](#50333), [music](#50334), [the way to the shops](#50335), [the voices and profiles](#50337).
 
 ## [50331] The plan
 
@@ -161,5 +161,28 @@ Each of five games stood for one city. The flyer says what each trip is about:
 - Each box held one ticket. One ticket could win one of 10 places, two tickets from different games one of 100, and three one of 300. That makes 410 places.
 - The trips were to last three nights and five days, from Narita airport, between late February and early March 2003.
 - They were called off. The article says that travel vouchers and other prizes took their place.
+## [50337] The voices and profiles
+
+<!-- illustration:bof5-art-ryu-in-50337 -->
+![リュウ (Ryu), the hero and a Ranger, with his sword, and smaller drawings of his head.](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/155-bof5-ryu1.jpg)
+
+*リュウ (Ryu), the hero and a Ranger, with his sword, and smaller drawings of his head.*
+
+Official artwork shown in a playthrough; the source does not name the book or page it was printed in. Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/).
+<!-- /illustration:bof5-art-ryu-in-50337 -->
+
+| Character | Voice | Age | Height |
+| --- | --- | --- | --- |
+| リュウ (Ryu) | 山口勝平 (Kappei Yamaguchi) | 16 | 166 cm |
+| ニーナ (Nina) | 氷上恭子 (Kyoko Hikami) | Not known, about 12 or 13 | 143 cm |
+| リン (Lin) | 渡辺久美子 (Kumiko Watanabe) | 21 | 170 cm |
+| ボッシュ (Bosch) | 伊藤健太郎 (Kentaro Ito) | 16 | 167 cm |
+| アジーン (Odjn) | 石塚運昇 (Unsho Ishizuka) | Not given | Not given |
+| タントラ (Tantra) | 矢薙直樹 (Naoki Yanagi) | Not given | Not given |
+
+Four of them also speak heroes of [Breath of Fire IV](../../../bof4/docs/releases/making-of.md#40338). There 渡辺久美子 is アースラ (Ursula) and 石塚運昇 is サイアス (Scias), while リュウ and ニーナ have the same voices in both games.
+
+Source: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2V_%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC).
+
 
 [Game versions](index.md) | [Release history](history.md) | [Official artwork](../graphics/artwork.md) | [Master index](../master-index.md)

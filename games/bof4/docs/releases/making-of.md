@@ -18,7 +18,7 @@ Official art book, September 14, 2000. Capcom (game artwork); Tatsuya Yoshikawa 
 | Hironobu Takeshita | Producer |
 | 吉川達哉 (Tatsuya Yoshikawa) | Character design |
 
-Contents: [plan](#40331), [what was left out](#40332), [names with a hidden meaning](#40333), [art](#40334), [battles and mini-games](#40335), [the way to the shops](#40336), [the looks of Nina](#40337).
+Contents: [plan](#40331), [what was left out](#40332), [names with a hidden meaning](#40333), [art](#40334), [battles and mini-games](#40335), [the way to the shops](#40336), [the looks of Nina](#40337), [the voices](#40338).
 
 ## [40331] The plan
 
@@ -228,5 +228,31 @@ Official artwork on Dragnier; the page does not say where it was first printed. 
 - It is the design of this game that Tatsuya Yoshikawa likes best.
 
 The facts come from [Dragnier's page on Nina](https://www.dragnier.net/breath-of-fire-iv/breath-of-fire-iv-characters/nina-breath-of-fire-iv/).
+## [40338] The voices
+
+These actors speak in the Japanese version:
+
+<!-- illustration:bof4-art-ryu-foulu-in-40338 -->
+![リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-011.jpg)
+
+*リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.*
+
+Artwork from an RPGFan gallery; original publication and date not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/).
+<!-- /illustration:bof4-art-ryu-foulu-in-40338 -->
+
+| Character | Voice |
+| --- | --- |
+| リュウ (Ryu) | 山口勝平 (Kappei Yamaguchi) |
+| フォウル (Fou-Lu) | 千葉一伸 (Isshin Chiba) |
+| ニーナ (Nina) | 氷上恭子 (Kyoko Hikami) |
+| クレイ (Cray) | 千葉一伸 (Isshin Chiba) |
+| マスター (Ershin) | 犬山犬子 (Inuko Inuyama) |
+| サイアス (Scias) | 石塚運昇 (Unsho Ishizuka) |
+| アースラ (Ursula) | 渡辺久美子 (Kumiko Watanabe) |
+
+フォウル and クレイ share one voice. リュウ and ニーナ have the same actors as in [Breath of Fire III](../../../bof3/docs/releases/making-of.md#30335).
+
+Source: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2IV_%E3%81%86%E3%81%A4%E3%82%8D%E3%82%8F%E3%81%96%E3%82%8B%E3%82%82%E3%81%AE).
+
 
 [Game versions](index.md) | [Scenes cut from the English version](../story/cut-scenes.md) | [Mini-games and puzzles](../playing/minigames.md) | [Master index](../master-index.md)

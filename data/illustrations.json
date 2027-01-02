@@ -196069,5 +196069,92 @@
       "Informant"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof3-art-group-in-30335",
+    "gameId": "bof3",
+    "file": "games/bof3/docs/releases/making-of.md",
+    "section": "30335",
+    "title": "Main picture with the heroes",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2025/11/Breath-of-Fire-III-PS1-Key-Art-Group-Artwork-Japan.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire-iii-artwork/",
+    "width": 598,
+    "height": 760,
+    "alt": "The heroes of the Japanese main picture: Ryu with his sword, ニーナ (Nina) with open wings and レイ (Rei) on one knee. ガーランド (Garr) stands behind them with his hands together.",
+    "caption": "The heroes of the Japanese main picture: Ryu with his sword, ニーナ (Nina) with open wings and レイ (Rei) on one knee. ガーランド (Garr) stands behind them with his hands together.",
+    "version": "Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "ニーナ",
+      "Nina",
+      "レイ",
+      "Rei",
+      "ガーランド",
+      "Garr"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof4-art-ryu-foulu-in-40338",
+    "gameId": "bof4",
+    "file": "games/bof4/docs/releases/making-of.md",
+    "section": "40338",
+    "title": "Ryu and Fou-Lu",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-IV-art-011.jpg",
+    "sourcePage": "https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/",
+    "width": 1024,
+    "height": 768,
+    "alt": "リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.",
+    "caption": "リュウ (Ryu) holds his sword in front of his face, and フォウル (Fou-Lu) stands before him. This is a wallpaper by Capcom from 2000.",
+    "version": "Artwork from an RPGFan gallery; original publication and date not stated there",
+    "credit": "Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page.",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "リュウ",
+      "Ryu",
+      "フォウル",
+      "Fou-Lu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof5-art-ryu-in-50337",
+    "gameId": "bof5",
+    "file": "games/bof5/docs/releases/making-of.md",
+    "section": "50337",
+    "title": "リュウ (Ryu)",
+    "kind": "official-artwork",
+    "imageUrl": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/155-bof5-ryu1.jpg",
+    "sourcePage": "https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/",
+    "width": 580,
+    "height": 800,
+    "alt": "リュウ (Ryu), the hero and a Ranger, with his sword, and smaller drawings of his head.",
+    "caption": "リュウ (Ryu), the hero and a Ranger, with his sword, and smaller drawings of his head.",
+    "version": "Official artwork shown in a playthrough; the source does not name the book or page it was printed in",
+    "credit": "Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
   }
 ]

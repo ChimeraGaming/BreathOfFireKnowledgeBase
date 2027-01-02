@@ -2,6 +2,11 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.279 - 2027-01-02
+
+- Added to Breath of Fire III, IV and Dragon Quarter: who speaks each character in the Japanese version, with the ages and heights of Dragon Quarter.
+- The skill Curse of Breath of Fire IV now has one Japanese spelling on all pages.
+
 ## 0.3.278 - 2027-01-02
 
 - Added to Breath of Fire, II and IV: what a night at each inn costs. Four more inns are on the list of Breath of Fire III.

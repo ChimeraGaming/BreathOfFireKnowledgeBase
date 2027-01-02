@@ -6804,6 +6804,9 @@ These images remain on their original hosts. Their rights are separate from this
 | Breath of Fire II: HomeTown gate | Japanese version on Nintendo Switch | Capcom (game imagery); 無類のゲーム好きがレビューや攻略法を書き綴る傑作RPG探求記 (rpgkessaku.com). [Source](https://rpgkessaku.com/jissenjyoho/bress2.html) |
 | Breath of Fire II: HomeTown | English screenshot from an RPGFan gallery; version and region not labeled | Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. Place identified by matching the VGMaps map: Hometown. [Source](https://www.rpgfan.com/gallery/breath-of-fire-ii-screenshots/) |
 | Breath of Fire IV: The informant in Sarai | English screenshot from a playthrough; region and revision not stated | Capcom (game imagery); Daeren (Breath of Fire IV playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-IV/Update%2005/) |
+| Breath of Fire III: Main picture with the heroes | Official artwork of the PlayStation version on Dragnier; the page does not say where it was first printed | Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire-iii-artwork/) |
+| Breath of Fire IV: Ryu and Fou-Lu | Artwork from an RPGFan gallery; original publication and date not stated there | Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-iv-artwork/) |
+| Breath of Fire V: Dragon Quarter: リュウ (Ryu) | Official artwork shown in a playthrough; the source does not name the book or page it was printed in | Capcom (artwork); Scintilla (Breath of Fire: Dragon Quarter playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-Dragon-Quarter/Update%2001/) |
 <!-- illustrations:end -->
 
 ## Record details

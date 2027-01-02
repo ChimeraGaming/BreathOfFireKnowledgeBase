@@ -621,7 +621,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | キンバエ | Gold Fly | 400 | 1,200 |  | 必殺の果実, 毒消し | かみつき (Snap), 毒撃 (Chlorine) | アスタナ丘の上の基地 (base on the hill in Astana) |
 | しをまねき | SaltClaw | 2,200 | 350 |  | デスおじや, ファイナルブロー | 逆転撃 | アスタナ丘の上の基地 (base on the hill in Astana) |
 | ボルトシャーマン | BoltMage | 900 | 230 |  | まがったネジ, さんかくぼうし |  | ダンの関南の? (? south of the checkpoint) |
-| ディムキン | Poppy | 1,600 | 300 |  | けんこうの果実, 知力の種 | 呪縛 | ババデルのいる山小屋への分疑点の？ (? on the way to the mountain hut of Bunyan) |
+| ディムキン | Poppy | 1,600 | 300 |  | けんこうの果実, 知力の種 | 呪爆 | ババデルのいる山小屋への分疑点の？ (? on the way to the mountain hut of Bunyan) |
 | ビルバオ | Bilbao | 2,800 | 230 |  | マンモにく, プロテイン | あばれる (Blitz) | ヨギ火山 (Mt. Yogy) |
 | マントル | Lavoid | changes | changes | water | マグマのよろい, 必殺の炎 | パム (Burn) | ヨギ火山 (Mt. Yogy) |
 | カイン | Cairn | changes | changes |  | 地雷玉, 純元気玉 | マジックボール (Magic Ball) | ヨギ火山 (Mt. Yogy) |
@@ -632,7 +632,7 @@ Sources: [GAME大宝庫](http://game.daihouko.com/bof/4/bof4.monster.htm), [Alma
 | ムツバ | Kolpum | 2,000 | 450 |  | 属性ミックス＋, スライサー | 烈火撃 (Flame Strike), 烈氷撃, 烈風撃, 烈砂撃 | 皇城 (imperial castle) |
 | カゲバシリ | Chingol | 2,300 | 380 |  | つまようじ, スニークシューズ | シャドウウォーク | 皇城 (imperial castle) |
 | ホシヨミ | StarGazr | 2,200 | 800 |  | 知力の種, シャーマンリング | 魔法ため (Concentrate) | 皇城 (imperial castle) |
-| カロン | Karon | 3,000 | 800 |  | デスサイズ, スターライト | 呪縛, みだれうち | 皇城 (imperial castle) |
+| カロン | Karon | 3,000 | 800 |  | デスサイズ, スターライト | 呪爆, みだれうち | 皇城 (imperial castle) |
 | アクィ | Shade | 4,500 | 20 | wind, holy | パワーフード, プロテイン | ネバネバ (Molasses), かみつき (Snap), ソードブレイカー (Swordbreaker) | 皇城 (imperial castle) |
 | オロチ | Orochi | 2,500 | 380 |  | 純元気玉, イノチノバングル |  | 皇城 (imperial castle) |
 | バシュラ | Horseman | 3,500 | 400 |  | 斬馬刀, ミストアーマー | 3連撃 (Triple Blow) | 皇城 (imperial castle) |
@@ -702,7 +702,7 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 | ミミック (Mimic) | Resists everything. More hits give more experience and zenny, but it runs away more often with each turn |
 | きんのたまご (GoldGang) | Each hit chips a piece off and halves its money. It often runs away |
 | チョパムプレート (Chopam) | Nothing hurts it for three turns. In the fourth turn it can be hurt, but then it runs away |
-| ディムキン (Poppy), ランプキン (Lampkin) | They appear with every status problem. Awake, they attack. A しずく (Croc Tear) makes ディムキン use 呪縛 and ランプキン use ヤプリフ (Palliate) |
+| ディムキン (Poppy), ランプキン (Lampkin) | They appear with every status problem. Awake, they attack. A しずく (Croc Tear) makes ディムキン use 呪爆 and ランプキン use ヤプリフ (Palliate) |
 
 The [strong enemies outside the story](../bosses/index.md#41308) have their own table.
 
