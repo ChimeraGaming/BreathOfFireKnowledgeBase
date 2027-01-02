@@ -87,6 +87,7 @@ The first survey inspected project source, build files, save-layout tables and p
 | [Master index](master-index.md) | Every published chapter |
 | [Resource directory](resources/index.md) | Existing work and its creators |
 | [Game versions](versions/index.md) | Distinct target images and fingerprints |
+| [Concept art and official artwork](assets/artwork.md) | The concept art from 1991, the drafts of the American box, the sketches for the Game Boy Advance, and drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys |
 | [How the Game Was Made](versions/making-of.md) | The plan, the first heroes and the way to America |
 | [Native ports](ports/index.md) | SNES and GBA recompilation projects |
 | [Decompilation](decompilation/index.md) | GBA disassembly and matching projects |
@@ -124,6 +125,5 @@ The first survey inspected project source, build files, save-layout tables and p
 | [The journey, part 10](story/journey-10.md) | The fruit for Cerl, Nina lost in time and the Great Bird |
 | [The journey, part 11](story/journey-11.md) | The last dragon gear, Rudra, Agni, Scande and Zog |
 | [The journey, part 12](story/journey-12.md) | Sara, Pagoda, Obelisk, Jade, Tyr and the ending |
-| [Official artwork](assets/artwork.md) | Drawings of the heroes, villains, dragons, fusions, monsters, bosses and keys, and the early art from 1991 |
 
 [Search](search.md) | [Master index](master-index.md)

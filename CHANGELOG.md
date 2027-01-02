@@ -2,6 +2,10 @@
 
 Versions track meaningful documentation milestones. Dates use UTC.
 
+## 0.3.181 - 2027-01-02
+
+- Breath of Fire I: concept art of the American box from the site of its artist, and two more early drawings of Ryu and Nina, and an illustration from CLUB CAPCOM of 1994. The concept art now comes first on the artwork page.
+
 ## 0.3.180 - 2027-01-01
 
 - Six more moving pictures: Rudra against BlazeX and Bo hunting in Breath of Fire I, and Nina pulling in items, three Eye Goos, D-Charge and a note in the Fairy Colony in V.

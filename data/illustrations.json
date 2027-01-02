@@ -38922,6 +38922,39 @@
     "language": "none"
   },
   {
+    "id": "bof1-art-club-capcom",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11017",
+    "title": "Illustration from CLUB CAPCOM",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/11/Breath-of-Fire-Ryuu-no-Senshi-SFC-Capcom-Illustration-Gallery-Artwork-Restored-1024x733.jpg",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 1024,
+    "height": 733,
+    "alt": "Nina and Ryu in front of a board with five drawings: ディース (Bleu) asleep with her head down, ビルダー (Ox) with a woman and a crying baby, モグ (Mogu) with a jar beside マニーロ (Gobi), ダンク (Karn) who cleans shoes, and ギリアム (Bo) on a hunt with Ryu in the grass.",
+    "caption": "Nina and Ryu in front of a board with five drawings: ディース (Bleu) asleep with her head down, ビルダー (Ox) with a woman and a crying baby, モグ (Mogu) with a jar beside マニーロ (Gobi), ダンク (Karn) who cleans shoes, and ギリアム (Bo) on a hunt with Ryu in the grass.",
+    "version": "CLUB CAPCOM, spring 1994, pages 38 and 39, restored scan",
+    "credit": "Capcom (artwork and magazine); Capcom Design Team (artists, named by Dragnier); Pedro Soares (restoration); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Nina",
+      "Ryu",
+      "Bleu",
+      "Ox",
+      "Mogu",
+      "Gobi",
+      "Karn",
+      "Bo"
+    ],
+    "language": "none"
+  },
+  {
     "id": "bof1-early-battle-famitsu",
     "gameId": "bof1",
     "file": "games/bof1/docs/assets/artwork.md",
@@ -39092,6 +39125,59 @@
     "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
     "usage": "remote-reference",
     "verifiedOn": "2027-01-01",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "ニーナ",
+      "Nina"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-early-ryu-standing",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11018",
+    "title": "Early Ryu from the front",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Ryu-Character-Art-Early-1-596x1024.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 596,
+    "height": 1024,
+    "alt": "An early Ryu with long, light blue hair, a white tunic and a red cape over one shoulder.",
+    "caption": "An early Ryu with long, light blue hair, a white tunic and a red cape over one shoulder.",
+    "version": "Early artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-early-nina-kick",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11018",
+    "title": "Early Nina with raised fists",
+    "kind": "official-artwork",
+    "imageUrl": "https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Nina-Character-Art-Early-3-1024x950.png",
+    "sourcePage": "https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/",
+    "width": 1024,
+    "height": 950,
+    "alt": "An early ニーナ (Nina) in the air with raised fists and spread wings, in a white headband and red boots.",
+    "caption": "An early ニーナ (Nina) in the air with raised fists and spread wings, in a white headband and red boots.",
+    "version": "Early artwork on Dragnier; the page does not say where it was first printed",
+    "credit": "Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
     "topics": [
       "characters"
     ],
@@ -161355,5 +161441,86 @@
       "Meat"
     ],
     "language": "english"
+  },
+  {
+    "id": "bof1-box-first-concept",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11020",
+    "title": "The first idea for the American box",
+    "kind": "official-artwork",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/543fd8e0e4b0166dd7ddca90/5cd80ac0-79a7-4577-a871-af382d8e1748/BoF_Original+Concept.jpg",
+    "sourcePage": "https://www.devmadan.com/bof",
+    "width": 1024,
+    "height": 768,
+    "alt": "The first idea for the American box: a horned dragon bends over Ryu, who holds the sword. Below it the same picture is tried out on a box. At the right is a page of pencil drawings with the dragon and Ryu.",
+    "caption": "The first idea for the American box: a horned dragon bends over Ryu, who holds the sword. Below it the same picture is tried out on a box. At the right is a page of pencil drawings with the dragon and Ryu.",
+    "version": "Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them",
+    "credit": "Dev Madan (artist, publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-box-color-studies",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11020",
+    "title": "Two color drafts of the American box",
+    "kind": "official-artwork",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/543fd8e0e4b0166dd7ddca90/34ca3bdc-77da-4c9c-a70d-ed9a2deec98c/BoF_Color.jpg",
+    "sourcePage": "https://www.devmadan.com/bof",
+    "width": 1024,
+    "height": 1365,
+    "alt": "Two color drafts of the American box. Above, Ryu has blue hair, with Ox, Bleu and Gobi behind. Below, Ryu has brown hair and a red mark on the forehead, and the sky is still light blue.",
+    "caption": "Two color drafts of the American box. Above, Ryu has blue hair, with Ox, Bleu and Gobi behind. Below, Ryu has brown hair and a red mark on the forehead, and the sky is still light blue.",
+    "version": "Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them",
+    "credit": "Dev Madan (artist, publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu",
+      "Ox",
+      "Bleu",
+      "Gobi"
+    ],
+    "language": "none"
+  },
+  {
+    "id": "bof1-box-pencil-ink",
+    "gameId": "bof1",
+    "file": "games/bof1/docs/assets/artwork.md",
+    "section": "11020",
+    "title": "Pencil and ink for the American box",
+    "kind": "official-artwork",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/543fd8e0e4b0166dd7ddca90/65216070-e61b-40ec-ac37-5206db932167/BoF_INKS.jpg",
+    "sourcePage": "https://www.devmadan.com/bof",
+    "width": 1024,
+    "height": 1365,
+    "alt": "The picture of the American box in pencil, above, and in ink, below. Ryu reaches forward, with the others among the rocks behind.",
+    "caption": "The picture of the American box in pencil, above, and in ink, below. Ryu reaches forward, with the others among the rocks behind.",
+    "version": "Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them",
+    "credit": "Dev Madan (artist, publication and host).",
+    "rights": "Game imagery remains with Capcom and the respective rights holders. Source-hosted reference; no reuse grant or ownership is claimed. Outside the project licenses.",
+    "usage": "remote-reference",
+    "verifiedOn": "2027-01-02",
+    "topics": [
+      "characters"
+    ],
+    "subjects": [
+      "Ryu"
+    ],
+    "language": "none"
   }
 ]

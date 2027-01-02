@@ -48,7 +48,7 @@ Official artwork on Dragnier; the page does not say where it was first printed. 
 
 Capcom then held a contest among its own artists for a new look. Tatsuya Yoshikawa won it and became the artist of the series. Yoshikawa kept a good part of Inafune's ideas in the new drawings.
 
-More of both is on [Official artwork](../assets/artwork.md#11018).
+More of both is on [Concept Art and Official Artwork](../assets/artwork.md#11018).
 
 ## [10333] The music
 
@@ -100,7 +100,7 @@ Photograph of the painting and the American Super NES box. Dev Madan (painting a
 - It was one of Madan's first jobs as a freelance artist. An agency picked Madan from several artists on behalf of Square. Madan never spoke with Capcom.
 - Square saw the readers of American comics as the people to reach, so the heroes were to look Western.
 - Madan worked from color copies of the Japanese drawings of the heroes and a few pictures of the game. There was no text about who they are.
-- First came small sketches, then a pencil drawing, then the painting. It all took three to four weeks.
+- First came small sketches, then a pencil drawing, then the painting. It all took three to four weeks. The [concept art of the box](../assets/artwork.md#11020) shows these steps.
 - The sky was a bright blue at first. On the last day it became a sunset, painted with a borrowed airbrush at Madan's old art school.
 - A designer told Madan that Nintendo gave special permission for Ryu's hand to reach over the edge of the picture.
 - Square thought that the picture helped the game to sell, and asked Madan to work on Final Fantasy III too.

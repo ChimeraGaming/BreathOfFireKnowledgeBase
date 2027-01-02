@@ -1,8 +1,118 @@
-# [11010] Official Artwork
+# [11010] Concept Art and Official Artwork
 
-Drawings of the heroes, villains, monsters and keys of Breath of Fire. They were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The pictures of bosses and the last shapes are story spoilers.
+Concept art comes first, then the finished drawings of the heroes, villains, monsters and keys of Breath of Fire. Most of the finished ones were collected by Scintilla in the extra parts of the playthrough at the Let's Play Archive. The source does not say in which book they were printed. The pictures of bosses and the last shapes are story spoilers.
 
-Contents: [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [early art from 1991](#11018), [sketches for the Game Boy Advance version](#11019).
+Contents: [concept art from 1991](#11018), [concept art of the American box](#11020), [heroes](#11011), [other characters](#11012), [dragons, fusions and animals](#11013), [monsters](#11014), [bosses](#11015), [keys](#11016), [larger pictures](#11017), [sketches for the Game Boy Advance version](#11019).
+
+## [11018] Concept art from 1991
+
+Famitsu showed the game on June 14, 1991, almost two years before it came out on April 3, 1993. The heroes did not have their final look yet.
+
+<!-- illustration:bof1-early-battle-famitsu -->
+![A battle as it was planned in 1991. Ryu, ビルダー (Ox), a snake woman with a staff and ギリアム (Bo) fight red monsters, a creature of slime and a worm.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Famitsu-133-June-14-1991-P.-167-Breath-of-Fire-Concept-Art-No-Caption.png)
+
+*A battle as it was planned in 1991. Ryu, ビルダー (Ox), a snake woman with a staff and ギリアム (Bo) fight red monsters, a creature of slime and a worm.*
+
+Famitsu no. 133, June 14, 1991, page 167. Capcom (artwork); Ayatomo Tanimoto (artist, named by Dragnier); Famitsu (magazine); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-battle-famitsu -->
+
+<!-- illustration:bof1-early-battle-forest -->
+![Ryu, ニーナ (Nina), モグ (Mogu) and ビルダー (Ox) fight blue flames, heaps of mud and a bird with a long neck in a forest. The box speaks of the damage of サンダー・クライ.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-Ryuu-no-Senshi-SFC-Combat-Screen-Concept-Art-2-1024x837.png)
+
+*Ryu, ニーナ (Nina), モグ (Mogu) and ビルダー (Ox) fight blue flames, heaps of mud and a bird with a long neck in a forest. The box speaks of the damage of サンダー・クライ.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-battle-forest -->
+
+<!-- illustration:bof1-early-heroes-famitsu -->
+![Early drawings of Ryu at the top, of ダンク (Karn), ギリアム (Bo) and モグ (Mogu) below him, and of ビルダー (Ox) in the circle.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Famitsu-133-June-14-1991-P.-216-Breath-of-Fire-Characters-Concept-Art.png)
+
+*Early drawings of Ryu at the top, of ダンク (Karn), ギリアム (Bo) and モグ (Mogu) below him, and of ビルダー (Ox) in the circle.*
+
+Famitsu no. 133, June 14, 1991, page 216. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Famitsu (magazine); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-heroes-famitsu -->
+
+<!-- illustration:bof1-early-ryu-sword -->
+![An early Ryu in a white tunic and a red cape swings a long sword.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Ryu-Character-Art-Early-2-1024x885.png)
+
+*An early Ryu in a white tunic and a red cape swings a long sword.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-ryu-sword -->
+
+<!-- illustration:bof1-early-nina-flying -->
+![An early ニーナ (Nina) in the air, with short hair, a white headband and a bird on her chest. Famitsu printed this drawing in June 1991.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Nina-Character-Art-Early-1-888x1024.png)
+
+*An early ニーナ (Nina) in the air, with short hair, a white headband and a bird on her chest. Famitsu printed this drawing in June 1991.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-nina-flying -->
+
+<!-- illustration:bof1-early-nina-standing -->
+![Another early ニーナ (Nina) with her hair tied up, armor on her chest and a bag on her leg.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Nina-Character-Art-Early-2-799x1024.png)
+
+*Another early ニーナ (Nina) with her hair tied up, armor on her chest and a bag on her leg.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-nina-standing -->
+
+<!-- illustration:bof1-early-ryu-standing -->
+![An early Ryu with long, light blue hair, a white tunic and a red cape over one shoulder.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Ryu-Character-Art-Early-1-596x1024.png)
+
+*An early Ryu with long, light blue hair, a white tunic and a red cape over one shoulder.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-ryu-standing -->
+
+<!-- illustration:bof1-early-nina-kick -->
+![An early ニーナ (Nina) in the air with raised fists and spread wings, in a white headband and red boots.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Nina-Character-Art-Early-3-1024x950.png)
+
+*An early ニーナ (Nina) in the air with raised fists and spread wings, in a white headband and red boots.*
+
+Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-early-nina-kick -->
+
+| What is different | In the early art |
+| --- | --- |
+| The names | The third window in the magazine drawing says シーラ. No hero of the finished game has this name. The figure has the tail of a snake, like ディース (Bleu) |
+| ギリアム (Bo) | He looks like a man with pointed ears, not like a wolf |
+| モグ (Mogu) | He wears a turban with a feather |
+| ニーナ (Nina) | She has short hair and a headband, or tied hair in the third drawing. Famitsu wrote next to her 空中を飛んで逃げられる!?, "can she flee through the air!?" |
+| The windows in battle | Each hero has a window with L, H and M. In the second drawing a red bar shows the damage |
+
+The artists are named by [Dragnier](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/), which also has Ryu standing, a third early ニーナ and the page of the magazine with her. It also shows a double page from the spring 1994 issue of the magazine Club Capcom with small scenes of the heroes, restored by Pedro Soares.
+
+Famitsu printed the flying ニーナ (Nina) with the words 空中を飛んで逃げられる!? (can she fly through the air and get away?). How the drawings came to be replaced is told in [Why the heroes were drawn again](../versions/making-of.md#10332).
+
+## [11020] Concept art of the American box
+
+Dev Madan painted the box of the American Super NES version and shows the steps on [a page about it](https://www.devmadan.com/bof). The first idea was a dragon. The box that was sold shows Ryu with an outstretched hand.
+
+<!-- illustration:bof1-box-first-concept -->
+![The first idea for the American box: a horned dragon bends over Ryu, who holds the sword. Below it the same picture is tried out on a box. At the right is a page of pencil drawings with the dragon and Ryu.](https://images.squarespace-cdn.com/content/v1/543fd8e0e4b0166dd7ddca90/5cd80ac0-79a7-4577-a871-af382d8e1748/BoF_Original+Concept.jpg)
+
+*The first idea for the American box: a horned dragon bends over Ryu, who holds the sword. Below it the same picture is tried out on a box. At the right is a page of pencil drawings with the dragon and Ryu.*
+
+Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them. Dev Madan (artist, publication and host). [Source](https://www.devmadan.com/bof).
+<!-- /illustration:bof1-box-first-concept -->
+
+<!-- illustration:bof1-box-color-studies -->
+![Two color drafts of the American box. Above, Ryu has blue hair, with Ox, Bleu and Gobi behind. Below, Ryu has brown hair and a red mark on the forehead, and the sky is still light blue.](https://images.squarespace-cdn.com/content/v1/543fd8e0e4b0166dd7ddca90/34ca3bdc-77da-4c9c-a70d-ed9a2deec98c/BoF_Color.jpg)
+
+*Two color drafts of the American box. Above, Ryu has blue hair, with Ox, Bleu and Gobi behind. Below, Ryu has brown hair and a red mark on the forehead, and the sky is still light blue.*
+
+Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them. Dev Madan (artist, publication and host). [Source](https://www.devmadan.com/bof).
+<!-- /illustration:bof1-box-color-studies -->
+
+<!-- illustration:bof1-box-pencil-ink -->
+![The picture of the American box in pencil, above, and in ink, below. Ryu reaches forward, with the others among the rocks behind.](https://images.squarespace-cdn.com/content/v1/543fd8e0e4b0166dd7ddca90/65216070-e61b-40ec-ac37-5206db932167/BoF_INKS.jpg)
+
+*The picture of the American box in pencil, above, and in ink, below. Ryu reaches forward, with the others among the rocks behind.*
+
+Working drawings for the American Super NES box of 1994, on the site of the artist, with the address of the site across them. Dev Madan (artist, publication and host). [Source](https://www.devmadan.com/bof).
+<!-- /illustration:bof1-box-pencil-ink -->
+
+Madan writes that it was an early job for a big client, and that there was little money for it. So one picture had to serve for both the box and the advertising. More is in [The American box](../versions/making-of.md#10335).
 
 ## [11011] The heroes
 
@@ -412,70 +522,15 @@ Official artwork on Dragnier; the page does not say where it was first printed. 
 Official artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
 <!-- /illustration:bof1-art-winlan -->
 
+<!-- illustration:bof1-art-club-capcom -->
+![Nina and Ryu in front of a board with five drawings: ディース (Bleu) asleep with her head down, ビルダー (Ox) with a woman and a crying baby, モグ (Mogu) with a jar beside マニーロ (Gobi), ダンク (Karn) who cleans shoes, and ギリアム (Bo) on a hunt with Ryu in the grass.](https://www.dragnier.net/wp-content/uploads/2026/11/Breath-of-Fire-Ryuu-no-Senshi-SFC-Capcom-Illustration-Gallery-Artwork-Restored-1024x733.jpg)
+
+*Nina and Ryu in front of a board with five drawings: ディース (Bleu) asleep with her head down, ビルダー (Ox) with a woman and a crying baby, モグ (Mogu) with a jar beside マニーロ (Gobi), ダンク (Karn) who cleans shoes, and ギリアム (Bo) on a hunt with Ryu in the grass.*
+
+CLUB CAPCOM, spring 1994, pages 38 and 39, restored scan. Capcom (artwork and magazine); Capcom Design Team (artists, named by Dragnier); Pedro Soares (restoration); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
+<!-- /illustration:bof1-art-club-capcom -->
+
 Covers and release dates are on [Game versions](../versions/index.md). [playthrough part 47](https://lparchive.org/Breath-of-Fire/Update%2047/), [playthrough part 53](https://lparchive.org/Breath-of-Fire/Update%2053/).
-
-
-## [11018] Early art from 1991
-
-Famitsu showed the game on June 14, 1991, almost two years before it came out on April 3, 1993. The heroes did not have their final look yet.
-
-<!-- illustration:bof1-early-battle-famitsu -->
-![A battle as it was planned in 1991. Ryu, ビルダー (Ox), a snake woman with a staff and ギリアム (Bo) fight red monsters, a creature of slime and a worm.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Famitsu-133-June-14-1991-P.-167-Breath-of-Fire-Concept-Art-No-Caption.png)
-
-*A battle as it was planned in 1991. Ryu, ビルダー (Ox), a snake woman with a staff and ギリアム (Bo) fight red monsters, a creature of slime and a worm.*
-
-Famitsu no. 133, June 14, 1991, page 167. Capcom (artwork); Ayatomo Tanimoto (artist, named by Dragnier); Famitsu (magazine); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
-<!-- /illustration:bof1-early-battle-famitsu -->
-
-<!-- illustration:bof1-early-battle-forest -->
-![Ryu, ニーナ (Nina), モグ (Mogu) and ビルダー (Ox) fight blue flames, heaps of mud and a bird with a long neck in a forest. The box speaks of the damage of サンダー・クライ.](https://www.dragnier.net/wp-content/uploads/2026/02/Breath-of-Fire-Ryuu-no-Senshi-SFC-Combat-Screen-Concept-Art-2-1024x837.png)
-
-*Ryu, ニーナ (Nina), モグ (Mogu) and ビルダー (Ox) fight blue flames, heaps of mud and a bird with a long neck in a forest. The box speaks of the damage of サンダー・クライ.*
-
-Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
-<!-- /illustration:bof1-early-battle-forest -->
-
-<!-- illustration:bof1-early-heroes-famitsu -->
-![Early drawings of Ryu at the top, of ダンク (Karn), ギリアム (Bo) and モグ (Mogu) below him, and of ビルダー (Ox) in the circle.](https://www.dragnier.net/wp-content/uploads/BreathofFire/Artwork/Famitsu-133-June-14-1991-P.-216-Breath-of-Fire-Characters-Concept-Art.png)
-
-*Early drawings of Ryu at the top, of ダンク (Karn), ギリアム (Bo) and モグ (Mogu) below him, and of ビルダー (Ox) in the circle.*
-
-Famitsu no. 133, June 14, 1991, page 216. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Famitsu (magazine); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
-<!-- /illustration:bof1-early-heroes-famitsu -->
-
-<!-- illustration:bof1-early-ryu-sword -->
-![An early Ryu in a white tunic and a red cape swings a long sword.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Ryu-Character-Art-Early-2-1024x885.png)
-
-*An early Ryu in a white tunic and a red cape swings a long sword.*
-
-Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
-<!-- /illustration:bof1-early-ryu-sword -->
-
-<!-- illustration:bof1-early-nina-flying -->
-![An early ニーナ (Nina) in the air, with short hair, a white headband and a bird on her chest. Famitsu printed this drawing in June 1991.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Nina-Character-Art-Early-1-888x1024.png)
-
-*An early ニーナ (Nina) in the air, with short hair, a white headband and a bird on her chest. Famitsu printed this drawing in June 1991.*
-
-Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
-<!-- /illustration:bof1-early-nina-flying -->
-
-<!-- illustration:bof1-early-nina-standing -->
-![Another early ニーナ (Nina) with her hair tied up, armor on her chest and a bag on her leg.](https://www.dragnier.net/wp-content/uploads/2026/01/Breath-of-Fire-Ryuu-no-Senshi-SFC-Nina-Character-Art-Early-2-799x1024.png)
-
-*Another early ニーナ (Nina) with her hair tied up, armor on her chest and a bag on her leg.*
-
-Early artwork on Dragnier; the page does not say where it was first printed. Capcom (artwork); Keiji Inafune (artist, named by Dragnier); Dragnier (publication and host). [Source](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/).
-<!-- /illustration:bof1-early-nina-standing -->
-
-| What is different | In the early art |
-| --- | --- |
-| The names | The third window in the magazine drawing says シーラ. No hero of the finished game has this name. The figure has the tail of a snake, like ディース (Bleu) |
-| ギリアム (Bo) | He looks like a man with pointed ears, not like a wolf |
-| モグ (Mogu) | He wears a turban with a feather |
-| ニーナ (Nina) | She has short hair and a headband, or tied hair in the third drawing. Famitsu wrote next to her 空中を飛んで逃げられる!?, "can she flee through the air!?" |
-| The windows in battle | Each hero has a window with L, H and M. In the second drawing a red bar shows the damage |
-
-The artists are named by [Dragnier](https://www.dragnier.net/breath-of-fire/breath-of-fire-artwork/), which also has Ryu standing, a third early ニーナ and the page of the magazine with her. It also shows a double page from the spring 1994 issue of the magazine Club Capcom with small scenes of the heroes, restored by Pedro Soares.
 
 
 ## [11019] Sketches for the Game Boy Advance version
@@ -538,6 +593,6 @@ Artwork of the Game Boy Advance version from an RPGFan gallery; original publica
 Artwork of the Game Boy Advance version from an RPGFan gallery; original publication not stated there. Capcom (game artwork); RPGFan (gallery publication and host). Artist not individually credited on the gallery page. [Source](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/).
 <!-- /illustration:bof1-gba-sketch-mogu -->
 
-モグ (Mogu) wears a turban with a feather here, as in the [early art from 1991](#11018). RPGFan's [gallery](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/) has no such sketch of ニーナ (Nina) and does not name the artist.
+モグ (Mogu) wears a turban with a feather here, as in the [concept art from 1991](#11018). RPGFan's [gallery](https://www.rpgfan.com/gallery/breath-of-fire-gba-artwork/) has no such sketch of ニーナ (Nina) and does not name the artist.
 
 [Graphics and assets](index.md) | [Bosses](../combat/bosses.md) | [Fusions](../combat/fusions.md) | [Story scenes](../story/index.md) | [Master index](../master-index.md)
