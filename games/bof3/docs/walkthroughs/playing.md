@@ -47,9 +47,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-play-dlonzo -->
 
 <!-- illustration:bof3-play-fahl-japanese -->
-![バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
+![バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
 
-*バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
+*バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
 <!-- /illustration:bof3-play-fahl-japanese -->

@@ -319,17 +319,17 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-secretweapon -->
 
 <!-- illustration:bof2-journey-jealous-japanese -->
-![トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey over him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154222.jpg)
+![トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey, ステン (Sten), over him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240908/20240908154222.jpg)
 
-*トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey over him.*
+*トゥルボー (Torubo) cannot bear that the princess chose such a soggy monkey, ステン (Sten), over him.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/09/08/160946).
 <!-- /illustration:bof2-journey-jealous-japanese -->
 
 <!-- illustration:bof2-journey-jealous -->
-![Torubo, called Turvoe in this translation, will not forgive the man whom the princess chose instead of him.](https://lparchive.org/Breath-of-Fire-II/Update%2052/28-Breath_of_Fire_II_%28USA%29025.png)
+![Torubo, called Turvoe in this translation, will not forgive Sten, whom the princess chose instead of him.](https://lparchive.org/Breath-of-Fire-II/Update%2052/28-Breath_of_Fire_II_%28USA%29025.png)
 
-*Torubo, called Turvoe in this translation, will not forgive the man whom the princess chose instead of him.*
+*Torubo, called Turvoe in this translation, will not forgive Sten, whom the princess chose instead of him.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2052/).
 <!-- /illustration:bof2-journey-jealous -->

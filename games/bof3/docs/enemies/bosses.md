@@ -339,9 +339,9 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 <!-- /illustration:bof3-botaoka-boss-stallion -->
 
 <!-- illustration:bof3-chihaya-a5-japanese -->
-![スタリオン (Stallion) faces ガーランド (Garr), the hero and モモ (Momo) on the PSP.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/6b/39/j/o1080078614962953765.jpg)
+![スタリオン (Stallion) faces ガーランド (Garr), リュウ (Ryu) and モモ (Momo) on the PSP.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/6b/39/j/o1080078614962953765.jpg)
 
-*スタリオン (Stallion) faces ガーランド (Garr), the hero and モモ (Momo) on the PSP.*
+*スタリオン (Stallion) faces ガーランド (Garr), リュウ (Ryu) and モモ (Momo) on the PSP.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
 <!-- /illustration:bof3-chihaya-a5-japanese -->
@@ -679,9 +679,9 @@ Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブ�
 <!-- /illustration:bof3-botaoka-boss-dragon-lord -->
 
 <!-- illustration:bof3-chihaya-b11-japanese -->
-![ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), the hero and ガーランド (Garr), on the PSP.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/b1/31/j/o1080081014967706897.jpg)
+![ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), リュウ (Ryu) and ガーランド (Garr), on the PSP.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/b1/31/j/o1080081014967706897.jpg)
 
-*ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), the hero and ガーランド (Garr), on the PSP.*
+*ミリア (Myria), the last boss, stretches out her wings over モモ (Momo), リュウ (Ryu) and ガーランド (Garr), on the PSP.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b11-japanese -->

@@ -329,17 +329,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-will-not-come -->
 
 <!-- illustration:bof3-journey-release-me-japanese -->
-![A figure in the light tells ガーランド (Garr) to free her if he wants to meet the god.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748706)
+![ディース (Deis), a figure in the light, tells ガーランド (Garr) to free her if he wants to meet the god.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1362748706)
 
-*A figure in the light tells ガーランド (Garr) to free her if he wants to meet the god.*
+*ディース (Deis), a figure in the light, tells ガーランド (Garr) to free her if he wants to meet the god.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 14日目 「ガーディアンと神」). [Source](https://labyrinthwalk.no-mania.com/Entry/789/).
 <!-- /illustration:bof3-journey-release-me-japanese -->
 
 <!-- illustration:bof3-journey-release-me -->
-![A figure in the light tells Garr to release her if he wants to meet God.](https://lparchive.org/Breath-of-Fire-III/Update%2016/88-SLUS_004.22_29012013_100931_0123.png)
+![Deis, a figure in the light, tells Garr to release her if he wants to meet God.](https://lparchive.org/Breath-of-Fire-III/Update%2016/88-SLUS_004.22_29012013_100931_0123.png)
 
-*A figure in the light tells Garr to release her if he wants to meet God.*
+*Deis, a figure in the light, tells Garr to release her if he wants to meet God.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2016/).
 <!-- /illustration:bof3-journey-release-me -->

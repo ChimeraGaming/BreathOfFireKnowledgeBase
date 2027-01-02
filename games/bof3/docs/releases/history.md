@@ -46,25 +46,25 @@ Japanese PSP version. Capcom (game imagery); pu2014 (BOF3\_釣り攻略). [Sourc
 <!-- /illustration:bof3-pu2014-lure-technique-in-30325-japanese -->
 
 <!-- illustration:bof3-chihaya-a3-japanese -->
-![A battle on the wide screen of the PSP. レイ (Rei), the hero and ティーポ (Teepo) fight a めだまグミ and a めつつき.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/18/1e/j/o1080081014962953760.jpg)
+![A battle on the wide screen of the PSP. レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight a めだまグミ and a めつつき.](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/18/1e/j/o1080081014962953760.jpg)
 
-*A battle on the wide screen of the PSP. レイ (Rei), the hero and ティーポ (Teepo) fight a めだまグミ and a めつつき.*
+*A battle on the wide screen of the PSP. レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) fight a めだまグミ and a めつつき.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
 <!-- /illustration:bof3-chihaya-a3-japanese -->
 
 <!-- illustration:bof3-chihaya-a4-japanese -->
-![The item menu on the PSP after 2 hours and 10 minutes, with the hero, ティーポ (Teepo) and レイ (Rei).](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/4d/fb/j/o1080081014962953762.jpg)
+![The item menu on the PSP after 2 hours and 10 minutes, with リュウ (Ryu), ティーポ (Teepo) and レイ (Rei).](https://stat.ameba.jp/user_images/20210626/00/chihayafuru0402/4d/fb/j/o1080081014962953762.jpg)
 
-*The item menu on the PSP after 2 hours and 10 minutes, with the hero, ティーポ (Teepo) and レイ (Rei).*
+*The item menu on the PSP after 2 hours and 10 minutes, with リュウ (Ryu), ティーポ (Teepo) and レイ (Rei).*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (6/26…プレイ開始｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12682154171.html).
 <!-- /illustration:bof3-chihaya-a4-japanese -->
 
 <!-- illustration:bof3-chihaya-b3-japanese -->
-![The screen for changing the party on the PSP. モモ (Momo), the hero and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/48/8b/j/o1080081014967706856.jpg)
+![The screen for changing the party on the PSP. モモ (Momo), リュウ (Ryu) and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/48/8b/j/o1080081014967706856.jpg)
 
-*The screen for changing the party on the PSP. モモ (Momo), the hero and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.*
+*The screen for changing the party on the PSP. モモ (Momo), リュウ (Ryu) and ペコロス (Peco) are in it. ニーナ (Nina), ガーランド (Garr) and レイ (Rei) wait.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b3-japanese -->

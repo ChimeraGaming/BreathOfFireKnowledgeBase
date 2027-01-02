@@ -19,9 +19,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-english-mcneil-manor -->
 
 <!-- illustration:bof3-capcom-scene-nina-captured -->
-![Capcom titles this scene ニーナ捕まる. The speaker says that the princess is worth more money.](https://www.4gamer.net/games/227/G022777/20150831057/SS/004.jpg)
+![Capcom titles this scene ニーナ捕まる. The speaker says that the princess, ニーナ (Nina), is worth more money.](https://www.4gamer.net/games/227/G022777/20150831057/SS/004.jpg)
 
-*Capcom titles this scene ニーナ捕まる. The speaker says that the princess is worth more money.*
+*Capcom titles this scene ニーナ捕まる. The speaker says that the princess, ニーナ (Nina), is worth more money.*
 
 Publisher image from an August 31, 2015 series announcement; pictured platform and revision unidentified. Capcom (game imagery and announcement); 4Gamer / Aetas (publication and host). Capturer not named. [Source](https://www.4gamer.net/games/227/G022777/20150831057/).
 <!-- /illustration:bof3-capcom-scene-nina-captured -->

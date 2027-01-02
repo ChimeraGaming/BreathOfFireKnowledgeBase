@@ -30,9 +30,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-sample-nue -->
 
 <!-- illustration:bof3-chihaya-b8-japanese -->
-![Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), the hero and モモ (Momo).](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/32/27/j/o1080081014967706885.jpg)
+![Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), リュウ (Ryu) and モモ (Momo).](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/32/27/j/o1080081014967706885.jpg)
 
-*Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), the hero and モモ (Momo).*
+*Two サンプル2 (Sample 2), copies of おばけなめくじ (Huge Slug), fill the room in front of ガーランド (Garr), リュウ (Ryu) and モモ (Momo).*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b8-japanese -->
@@ -70,9 +70,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-sample-four -->
 
 <!-- illustration:bof3-chihaya-b9-japanese -->
-![サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces the hero as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/fe/80/j/o1080081014967706890.jpg)
+![サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces リュウ (Ryu) as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/fe/80/j/o1080081014967706890.jpg)
 
-*サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces the hero as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.*
+*サンプル5 (Sample 5), a copy of the giant fish アングラ (Angler), faces リュウ (Ryu) as a dragon, ガーランド (Garr) and モモ (Momo). The letters EX stand next to his name.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b9-japanese -->
@@ -110,9 +110,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-sample-stallions -->
 
 <!-- illustration:bof3-chihaya-b7-japanese -->
-![The hero and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/74/68/j/o1080081014967706878.jpg)
+![リュウ (Ryu) and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.](https://stat.ameba.jp/user_images/20210705/15/chihayafuru0402/74/68/j/o1080081014967706878.jpg)
 
-*The hero and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.*
+*リュウ (Ryu) and ガーランド (Garr) at an open door of the last maze, with モモ (Momo) behind them. Old bosses wait in the rooms.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); 千早 (7/6…クリア｢PSP：ブレスオブファイア3｣). [Source](https://ameblo.jp/chihayafuru0402/entry-12684661809.html).
 <!-- /illustration:bof3-chihaya-b7-japanese -->
@@ -226,9 +226,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-lost-city -->
 
 <!-- illustration:bof3-journey-weapons-drawn-japanese -->
-![モモ (Momo), ガーランド (Garr) and レイ (Rei) draw their weapons against ミリア (Myria). ニーナ (Nina), ペコロス (Peco) and the hero stand between them.](https://assets.st-note.com/img/1771827553-IBSiAjOky83HMWPEGFQ5fLZg.png?width=1200)
+![モモ (Momo), ガーランド (Garr) and レイ (Rei) draw their weapons against ミリア (Myria). ニーナ (Nina), ペコロス (Peco) and リュウ (Ryu) stand between them.](https://assets.st-note.com/img/1771827553-IBSiAjOky83HMWPEGFQ5fLZg.png?width=1200)
 
-*モモ (Momo), ガーランド (Garr) and レイ (Rei) draw their weapons against ミリア (Myria). ニーナ (Nina), ペコロス (Peco) and the hero stand between them.*
+*モモ (Momo), ガーランド (Garr) and レイ (Rei) draw their weapons against ミリア (Myria). ニーナ (Nina), ペコロス (Peco) and リュウ (Ryu) stand between them.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-weapons-drawn-japanese -->
@@ -320,9 +320,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-the-choice -->
 
 <!-- illustration:bof3-journey-not-himself-japanese -->
-![The hero feels that he would no longer be himself without his power. ミリア (Myria) waits beside him.](https://assets.st-note.com/img/1771827553-oZr8NOtuabRh5k2gnCUsiXvI.png?width=1200)
+![リュウ (Ryu) feels that he would no longer be himself without his power. ミリア (Myria) waits beside him.](https://assets.st-note.com/img/1771827553-oZr8NOtuabRh5k2gnCUsiXvI.png?width=1200)
 
-*The hero feels that he would no longer be himself without his power. ミリア (Myria) waits beside him.*
+*リュウ (Ryu) feels that he would no longer be himself without his power. ミリア (Myria) waits beside him.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-not-himself-japanese -->
@@ -382,9 +382,9 @@ If he gives up his power, the game ends here: the Japanese diary shows リュウ
 After the fight the station begins to break apart.
 
 <!-- illustration:bof3-journey-garr-go-japanese -->
-![ガーランド (Garr) tells the hero and ニーナ (Nina) to go.](https://assets.st-note.com/img/1771827553-OsndH8SRVIcFYKGkETzf9QMj.png?width=1200)
+![ガーランド (Garr) tells リュウ (Ryu) and ニーナ (Nina) to go.](https://assets.st-note.com/img/1771827553-OsndH8SRVIcFYKGkETzf9QMj.png?width=1200)
 
-*ガーランド (Garr) tells the hero and ニーナ (Nina) to go.*
+*ガーランド (Garr) tells リュウ (Ryu) and ニーナ (Nina) to go.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-garr-go-japanese -->

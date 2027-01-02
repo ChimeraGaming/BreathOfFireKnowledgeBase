@@ -159,9 +159,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof5-journey-dark-rangers-order -->
 
 <!-- illustration:bof5-journey-mebeth-protect-japanese -->
-![メベト (Mebeth) says that トリニティ (Trinity) has to protect the girl.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL7F-2c3M02aJYde6pPEzosaRfsKOoLD-xxUOUlROyBq27Fm9btiu9a0KFypVZkn-CH6i-HYGD8prxtVJpCHVD2kMpnWdV6m3Uc-h13jpbu4KJOrSZYRSF4nMJHEwFrZasijdzZAro2Hsb/s512/BoF5-39.jpg)
+![メベト (Mebeth) says that トリニティ (Trinity) has to protect ニーナ (Nina).](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL7F-2c3M02aJYde6pPEzosaRfsKOoLD-xxUOUlROyBq27Fm9btiu9a0KFypVZkn-CH6i-HYGD8prxtVJpCHVD2kMpnWdV6m3Uc-h13jpbu4KJOrSZYRSF4nMJHEwFrZasijdzZAro2Hsb/s512/BoF5-39.jpg)
 
-*メベト (Mebeth) says that トリニティ (Trinity) has to protect the girl.*
+*メベト (Mebeth) says that トリニティ (Trinity) has to protect ニーナ (Nina).*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 10). [Source](https://sol-rappy.blogspot.com/2015/08/5-10.html).
 <!-- /illustration:bof5-journey-mebeth-protect-japanese -->

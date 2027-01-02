@@ -35,9 +35,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-hut -->
 
 <!-- illustration:bof3-journey-guard-japanese -->
-![In the garden of マクニール邸 (McNeil Manor), a guard does not mind if the three pass where he cannot see them.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173544)
+![In the garden of マクニール邸 (McNeil Manor), a guard does not mind if リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) pass where he cannot see them.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173544)
 
-*In the garden of マクニール邸 (McNeil Manor), a guard does not mind if the three pass where he cannot see them.*
+*In the garden of マクニール邸 (McNeil Manor), a guard does not mind if リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) pass where he cannot see them.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-journey-guard-japanese -->
@@ -67,17 +67,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-light -->
 
 <!-- illustration:bof3-journey-lazy-japanese -->
-![The guard who sits by the pool is afraid that he will look lazy if he lets the three pass.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173547)
+![The guard who sits by the pool is afraid that he will look lazy if he lets リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) pass.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173547)
 
-*The guard who sits by the pool is afraid that he will look lazy if he lets the three pass.*
+*The guard who sits by the pool is afraid that he will look lazy if he lets リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) pass.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-journey-lazy-japanese -->
 
 <!-- illustration:bof3-journey-lazy -->
-![The guard who sits by the pool is not sure if he can let the three pass.](https://lparchive.org/Breath-of-Fire-III/Update%2005/31-SLUS_004.22_29122012_102654_0165.jpg)
+![The guard who sits by the pool is not sure if he can let Ryu, Rei and Teepo pass.](https://lparchive.org/Breath-of-Fire-III/Update%2005/31-SLUS_004.22_29122012_102654_0165.jpg)
 
-*The guard who sits by the pool is not sure if he can let the three pass.*
+*The guard who sits by the pool is not sure if he can let Ryu, Rei and Teepo pass.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
 <!-- /illustration:bof3-journey-lazy -->
@@ -187,17 +187,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-back -->
 
 <!-- illustration:bof3-journey-flames-japanese -->
-![The ghosts appear as flames. The first マクニール (McNeil) wants to fight in place of the man on the floor.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173591)
+![The ghosts appear as flames. The first マクニール (McNeil) wants to fight in place of his descendant マクニール, who lies on the floor.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358173591)
 
-*The ghosts appear as flames. The first マクニール (McNeil) wants to fight in place of the man on the floor.*
+*The ghosts appear as flames. The first マクニール (McNeil) wants to fight in place of his descendant マクニール, who lies on the floor.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 3日目 「マクニール邸の幽霊」). [Source](https://labyrinthwalk.no-mania.com/Entry/750/).
 <!-- /illustration:bof3-journey-flames-japanese -->
 
 <!-- illustration:bof3-journey-flames -->
-![The ghosts appear as flames and call the man on the floor a disgrace to the McNeils.](https://lparchive.org/Breath-of-Fire-III/Update%2006/58-SLUS_004.22_29122012_130959_0542.png)
+![The ghosts appear as flames and call McNeil, who lies on the floor, a disgrace to the McNeils.](https://lparchive.org/Breath-of-Fire-III/Update%2006/58-SLUS_004.22_29122012_130959_0542.png)
 
-*The ghosts appear as flames and call the man on the floor a disgrace to the McNeils.*
+*The ghosts appear as flames and call McNeil, who lies on the floor, a disgrace to the McNeils.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2006/).
 <!-- /illustration:bof3-journey-flames -->
@@ -413,9 +413,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 On the mountain リュウ (Ryu) runs into バリオ (Balio) and サント (Sunder), and they strike him down again.
 
 <!-- illustration:bof3-journey-ghost-japanese -->
-![バリオ (Balio) sees the hero on モーランジ山 (Mt. Myrneg) and wonders if they failed to kill him.](https://assets.st-note.com/img/1770534544-oyH8bnqecW45uDOZfGpm3liR.png?width=1200)
+![バリオ (Balio) sees リュウ (Ryu) on モーランジ山 (Mt. Myrneg) and wonders if they failed to kill him.](https://assets.st-note.com/img/1770534544-oyH8bnqecW45uDOZfGpm3liR.png?width=1200)
 
-*バリオ (Balio) sees the hero on モーランジ山 (Mt. Myrneg) and wonders if they failed to kill him.*
+*バリオ (Balio) sees リュウ (Ryu) on モーランジ山 (Mt. Myrneg) and wonders if they failed to kill him.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-ghost-japanese -->

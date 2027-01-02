@@ -182,9 +182,9 @@ Japanese version on Nintendo Switch Online. Capcom (game imagery); eriomura.com 
 <!-- /illustration:bof2-erio-13-01-japanese -->
 
 <!-- illustration:bof2-journey-whalebell-in-21336-english -->
-![The old man gives the Whale Bell to Ryu and Katt in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
+![The old man Malliol (マイヨール) gives the Whale Bell to Ryu and Katt in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
 
-*The old man gives the Whale Bell to Ryu and Katt in his cave.*
+*The old man Malliol (マイヨール) gives the Whale Bell to Ryu and Katt in his cave.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 <!-- /illustration:bof2-journey-whalebell-in-21336-english -->

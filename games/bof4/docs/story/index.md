@@ -181,9 +181,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 The party enters the heart of マスター (Ershin), who is called a sealed god, and breaks the pillars of the seal. [Report](https://dengekionline.com/elem/000/001/141/1141618/).
 
 <!-- illustration:bof4-memory-seal -->
-![The woman inside マスター says the seal is gone at last.](https://dengekionline.com/elem/000/001/141/1141732/bof_016_cs1w1_700x504.jpg)
+![ディース (Deis), who is sealed inside マスター (Ershin), says the seal is gone at last.](https://dengekionline.com/elem/000/001/141/1141732/bof_016_cs1w1_700x504.jpg)
 
-*The woman inside マスター says the seal is gone at last.*
+*ディース (Deis), who is sealed inside マスター (Ershin), says the seal is gone at last.*
 
 Japanese picture from たびのきろく on the series site, published October 21, 2015; platform not stated. Capcom (game imagery and scene title); Dengeki Online (publication and host). Capturer not named. [Source](https://dengekionline.com/elem/000/001/141/1141618/).
 <!-- /illustration:bof4-memory-seal -->

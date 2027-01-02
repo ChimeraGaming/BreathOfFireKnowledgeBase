@@ -11,9 +11,9 @@ English screenshot from an RPGFan gallery; version and region not labeled. Capco
 <!-- /illustration:bof1-rpgfan-shop-counter -->
 
 <!-- illustration:bof1-poppo-shop-counter -->
-![The shopkeeper welcomes the hero to the ぶきや (weapon shop) in the town at ナナイ (Nanai).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/4a60a0739e2219222213912a634dfa63.png)
+![The shopkeeper welcomes リュウ (Ryu) to the ぶきや (weapon shop) in the town at ナナイ (Nanai).](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/02/4a60a0739e2219222213912a634dfa63.png)
 
-*The shopkeeper welcomes the hero to the ぶきや (weapon shop) in the town at ナナイ (Nanai).*
+*The shopkeeper welcomes リュウ (Ryu) to the ぶきや (weapon shop) in the town at ナナイ (Nanai).*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃2). [Source](https://studiopoppo.jp/poppoblog/game-play/52875/).
 <!-- /illustration:bof1-poppo-shop-counter -->

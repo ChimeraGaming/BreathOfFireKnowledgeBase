@@ -109,17 +109,17 @@ The dragon burns every miner who attacks it. In the last room a crane knocks it 
 レイ (Rei) hunts in the woods and finds a small boy without clothes beside the broken cage.
 
 <!-- illustration:bof3-journey-woods-japanese -->
-![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside a small boy with blue hair. The broken cage lies at the left.](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
+![In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left.](https://assets.st-note.com/img/1770534542-n1G9iU2N6FqyftSYQcvaLAIO.png?width=1200)
 
-*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside a small boy with blue hair. The broken cage lies at the left.*
+*In シーダの森 (Cedar Woods), レイ (Rei) finds two wild dogs beside リュウ (Ryu), here a small boy with blue hair. The broken cage lies at the left.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-woods-japanese -->
 
 <!-- illustration:bof3-journey-woods -->
-![In Cedar Woods, Rei finds two Currs beside a small boy with blue hair. The broken cage lies at the left.](https://lparchive.org/Breath-of-Fire-III/Update%2001/27-SLUS_004.22_14122012_113724_0793.jpg)
+![In Cedar Woods, Rei finds two Currs beside Ryu, here a small boy with blue hair. The broken cage lies at the left.](https://lparchive.org/Breath-of-Fire-III/Update%2001/27-SLUS_004.22_14122012_113724_0793.jpg)
 
-*In Cedar Woods, Rei finds two Currs beside a small boy with blue hair. The broken cage lies at the left.*
+*In Cedar Woods, Rei finds two Currs beside Ryu, here a small boy with blue hair. The broken cage lies at the left.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2001/).
 <!-- /illustration:bof3-journey-woods -->
@@ -141,9 +141,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-orphan -->
 
 <!-- illustration:bof3-journey-bed-japanese -->
-![In the tree house, レイ (Rei) tells ティーポ (Teepo) that he found the boy lying in the forest.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476101)
+![In the tree house, レイ (Rei) tells ティーポ (Teepo) that he found リュウ (Ryu) lying in the forest.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476101)
 
-*In the tree house, レイ (Rei) tells ティーポ (Teepo) that he found the boy lying in the forest.*
+*In the tree house, レイ (Rei) tells ティーポ (Teepo) that he found リュウ (Ryu) lying in the forest.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 1日目 「この物語を竜に捧ぐ」). [Source](https://labyrinthwalk.no-mania.com/Entry/742/).
 <!-- /illustration:bof3-journey-bed-japanese -->
@@ -157,33 +157,33 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-bed -->
 
 <!-- illustration:bof3-journey-dream-japanese -->
-![In the boy's dream a woman with green wings stands by his bed and says his name. This player named him オボカタ.](https://assets.st-note.com/img/1770534542-DLidw3RonPbS87tHFkK2lzcm.png?width=1200)
+![In the dream of リュウ (Ryu) a woman with green wings stands by his bed and says his name. This player named him オボカタ.](https://assets.st-note.com/img/1770534542-DLidw3RonPbS87tHFkK2lzcm.png?width=1200)
 
-*In the boy's dream a woman with green wings stands by his bed and says his name. This player named him オボカタ.*
+*In the dream of リュウ (Ryu) a woman with green wings stands by his bed and says his name. This player named him オボカタ.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-dream-japanese -->
 
 <!-- illustration:bof3-journey-dream -->
-![In the boy's dream a woman with green wings appears in a beam of light by his bed.](https://lparchive.org/Breath-of-Fire-III/Update%2001/37-SLUS_004.22_14122012_113914_0912.jpg)
+![In the dream of Ryu a woman with green wings appears in a beam of light by his bed.](https://lparchive.org/Breath-of-Fire-III/Update%2001/37-SLUS_004.22_14122012_113914_0912.jpg)
 
-*In the boy's dream a woman with green wings appears in a beam of light by his bed.*
+*In the dream of Ryu a woman with green wings appears in a beam of light by his bed.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2001/).
 <!-- /illustration:bof3-journey-dream -->
 
 <!-- illustration:bof3-journey-name-japanese -->
-![In マクニール村 (McNeil), ティーポ (Teepo) wonders why he knows the boy's name. Maybe he saw it in a dream.](https://assets.st-note.com/img/1770534542-9c4bjYhwKpTxAIgRs23Jnma0.png?width=1200)
+![In マクニール村 (McNeil), ティーポ (Teepo) wonders why he knows the name of リュウ (Ryu). Maybe he saw it in a dream.](https://assets.st-note.com/img/1770534542-9c4bjYhwKpTxAIgRs23Jnma0.png?width=1200)
 
-*In マクニール村 (McNeil), ティーポ (Teepo) wonders why he knows the boy's name. Maybe he saw it in a dream.*
+*In マクニール村 (McNeil), ティーポ (Teepo) wonders why he knows the name of リュウ (Ryu). Maybe he saw it in a dream.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-name-japanese -->
 
 <!-- illustration:bof3-journey-name -->
-![In McNeil, Teepo tells the boy to wait while Rei goes to the shop. This player named the boy Ken.](https://lparchive.org/Breath-of-Fire-III/Update%2002/15-SLUS_004.22_17122012_113745_0616.jpg)
+![In McNeil, Teepo tells Ryu to wait while Rei goes to the shop. This player named him Ken.](https://lparchive.org/Breath-of-Fire-III/Update%2002/15-SLUS_004.22_17122012_113745_0616.jpg)
 
-*In McNeil, Teepo tells the boy to wait while Rei goes to the shop. This player named the boy Ken.*
+*In McNeil, Teepo tells Ryu to wait while Rei goes to the shop. This player named him Ken.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2002/).
 <!-- /illustration:bof3-journey-name -->
@@ -211,9 +211,9 @@ He takes the boy home to the tree house, where he lives with the orphan ティ�
 The harvest was bad, and the three try to rob a traveler on ウールオル街道 (Yraall Road).
 
 <!-- illustration:bof3-journey-goblins-japanese -->
-![ティーポ (Teepo), レイ (Rei) and the hero fight three goblins on a field path. One goblin is pink.](https://assets.st-note.com/img/1770534543-GeacJkt6j3DRVPwinrM2WF0b.png?width=1200)
+![ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) fight three goblins on a field path. One goblin is pink.](https://assets.st-note.com/img/1770534543-GeacJkt6j3DRVPwinrM2WF0b.png?width=1200)
 
-*ティーポ (Teepo), レイ (Rei) and the hero fight three goblins on a field path. One goblin is pink.*
+*ティーポ (Teepo), レイ (Rei) and リュウ (Ryu) fight three goblins on a field path. One goblin is pink.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-goblins-japanese -->
@@ -243,17 +243,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-blind -->
 
 <!-- illustration:bof3-journey-robbery-japanese -->
-![On ウールオル街道 (Yraall Road), ババデル (Bunyan) asks the boy on the ground if he is trying to rob him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476125)
+![On ウールオル街道 (Yraall Road), ババデル (Bunyan) asks リュウ (Ryu) on the ground if he is trying to rob him.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1357476125)
 
-*On ウールオル街道 (Yraall Road), ババデル (Bunyan) asks the boy on the ground if he is trying to rob him.*
+*On ウールオル街道 (Yraall Road), ババデル (Bunyan) asks リュウ (Ryu) on the ground if he is trying to rob him.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 1日目 「この物語を竜に捧ぐ」). [Source](https://labyrinthwalk.no-mania.com/Entry/742/).
 <!-- /illustration:bof3-journey-robbery-japanese -->
 
 <!-- illustration:bof3-journey-robbery -->
-![On Yraall Road, Bunyan talks to the boy about the trouble in the area. Rei hides at the upper left.](https://lparchive.org/Breath-of-Fire-III/Update%2002/47-SLUS_004.22_17122012_152726_0632.jpg)
+![On Yraall Road, Bunyan talks to Ryu about the trouble in the area. Rei hides at the upper left.](https://lparchive.org/Breath-of-Fire-III/Update%2002/47-SLUS_004.22_17122012_152726_0632.jpg)
 
-*On Yraall Road, Bunyan talks to the boy about the trouble in the area. Rei hides at the upper left.*
+*On Yraall Road, Bunyan talks to Ryu about the trouble in the area. Rei hides at the upper left.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2002/).
 <!-- /illustration:bof3-journey-robbery -->
@@ -399,9 +399,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-jump -->
 
 <!-- illustration:bof3-journey-slide-japanese -->
-![レイ (Rei), the hero and ティーポ (Teepo) float down the stream toward the waterfall.](https://assets.st-note.com/img/1770534543-gd80QAeCXpSWiRD24TVnYhNF.png?width=1200)
+![レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) float down the stream toward the waterfall.](https://assets.st-note.com/img/1770534543-gd80QAeCXpSWiRD24TVnYhNF.png?width=1200)
 
-*レイ (Rei), the hero and ティーポ (Teepo) float down the stream toward the waterfall.*
+*レイ (Rei), リュウ (Ryu) and ティーポ (Teepo) float down the stream toward the waterfall.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-slide-japanese -->
@@ -549,17 +549,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-mygas -->
 
 <!-- illustration:bof3-journey-loki-japanese -->
-![A man in a green hood tells the three that they are like heroes who saved the village.](https://assets.st-note.com/img/1770534543-0nm1EzjD5FKxuw7aUQXTk3fC.png?width=1200)
+![ズルスル (Loki), in a green hood, tells リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) that they are like heroes who saved the village.](https://assets.st-note.com/img/1770534543-0nm1EzjD5FKxuw7aUQXTk3fC.png?width=1200)
 
-*A man in a green hood tells the three that they are like heroes who saved the village.*
+*ズルスル (Loki), in a green hood, tells リュウ (Ryu), レイ (Rei) and ティーポ (Teepo) that they are like heroes who saved the village.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-journey-loki-japanese -->
 
 <!-- illustration:bof3-journey-loki -->
-![A man in a green hood flatters the three in McNeil. He is Loki.](https://lparchive.org/Breath-of-Fire-III/Update%2005/11-SLUS_004.22_26122012_145017_0998.jpg)
+![Loki, in a green hood, flatters Ryu, Rei and Teepo in McNeil.](https://lparchive.org/Breath-of-Fire-III/Update%2005/11-SLUS_004.22_26122012_145017_0998.jpg)
 
-*A man in a green hood flatters the three in McNeil. He is Loki.*
+*Loki, in a green hood, flatters Ryu, Rei and Teepo in McNeil.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2005/).
 <!-- /illustration:bof3-journey-loki -->

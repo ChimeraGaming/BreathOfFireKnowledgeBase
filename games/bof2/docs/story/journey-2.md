@@ -409,9 +409,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-kiroe-240818-2-japanese -->
 
 <!-- illustration:bof2-journey-prisoner-japanese -->
-![A prisoner under the house of トラウト (Trout) says that the man took his くじらまんじゅう from him and locked him up.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164807.jpg)
+![A prisoner under the house of トラウト (Trout) says that トラウト took his くじらまんじゅう from him and locked him up.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240818/20240818164807.jpg)
 
-*A prisoner under the house of トラウト (Trout) says that the man took his くじらまんじゅう from him and locked him up.*
+*A prisoner under the house of トラウト (Trout) says that トラウト took his くじらまんじゅう from him and locked him up.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/08/18/171118).
 <!-- /illustration:bof2-journey-prisoner-japanese -->
@@ -621,9 +621,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-asleep-japanese -->
 
 <!-- illustration:bof2-journey-asleep -->
-![The old man inside the mouth of the whale explains that he cannot wake him up.](https://lparchive.org/Breath-of-Fire-II/Update%2042/5-Breath_of_Fire_II_%28USA%29002.png)
+![The old man Malliol (マイヨール) inside the mouth of the whale explains that he cannot wake him up.](https://lparchive.org/Breath-of-Fire-II/Update%2042/5-Breath_of_Fire_II_%28USA%29002.png)
 
-*The old man inside the mouth of the whale explains that he cannot wake him up.*
+*The old man Malliol (マイヨール) inside the mouth of the whale explains that he cannot wake him up.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
 <!-- /illustration:bof2-journey-asleep -->
@@ -637,9 +637,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-dolphins-japanese -->
 
 <!-- illustration:bof2-journey-dolphins -->
-![The old man asks the two in the water for a ride home. This translation calls them Poe and Sydon. In Capcom's English text they are Tree and Ton.](https://lparchive.org/Breath-of-Fire-II/Update%2042/22-Breath_of_Fire_II_%28USA%29016.png)
+![The old man Malliol (マイヨール) asks the two in the water for a ride home. This translation calls them Poe and Sydon. In Capcom's English text they are Tree and Ton.](https://lparchive.org/Breath-of-Fire-II/Update%2042/22-Breath_of_Fire_II_%28USA%29016.png)
 
-*The old man asks the two in the water for a ride home. This translation calls them Poe and Sydon. In Capcom's English text they are Tree and Ton.*
+*The old man Malliol (マイヨール) asks the two in the water for a ride home. This translation calls them Poe and Sydon. In Capcom's English text they are Tree and Ton.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
 <!-- /illustration:bof2-journey-dolphins -->
@@ -653,9 +653,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-dolphinride-japanese -->
 
 <!-- illustration:bof2-journey-dolphinride -->
-![The old man rides out of the mouth of the whale on the back of one of the two.](https://lparchive.org/Breath-of-Fire-II/Update%2042/25-Breath_of_Fire_II_%28USA%29019.png)
+![The old man Malliol (マイヨール) rides out of the mouth of the whale on the back of one of the two.](https://lparchive.org/Breath-of-Fire-II/Update%2042/25-Breath_of_Fire_II_%28USA%29019.png)
 
-*The old man rides out of the mouth of the whale on the back of one of the two.*
+*The old man Malliol (マイヨール) rides out of the mouth of the whale on the back of one of the two.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2042/).
 <!-- /illustration:bof2-journey-dolphinride -->
@@ -749,9 +749,9 @@ Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); �
 <!-- /illustration:bof2-journey-whalebell-japanese -->
 
 <!-- illustration:bof2-journey-whalebell -->
-![The old man gives the Whale Bell to Ryu and Katt in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
+![The old man Malliol (マイヨール) gives the Whale Bell to Ryu and Katt in his cave.](https://lparchive.org/Breath-of-Fire-II/Update%2044/17-Breath_of_Fire_II_%28USA%29012.png)
 
-*The old man gives the Whale Bell to Ryu and Katt in his cave.*
+*The old man Malliol (マイヨール) gives the Whale Bell to Ryu and Katt in his cave.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2044/).
 <!-- /illustration:bof2-journey-whalebell -->

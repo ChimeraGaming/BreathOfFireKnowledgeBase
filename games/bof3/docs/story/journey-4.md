@@ -153,9 +153,9 @@ Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日
 <!-- /illustration:bof3-journey-worry-japanese -->
 
 <!-- illustration:bof3-journey-worry -->
-![Balio asks Garr what he wants. Garr wonders who the boy is that he will fight.](https://lparchive.org/Breath-of-Fire-III/Update%2010/82-SLUS_004.22_11012013_130153_0153.png)
+![Balio asks Garr what he wants. Garr wonders who Ryu is, the boy that he will fight.](https://lparchive.org/Breath-of-Fire-III/Update%2010/82-SLUS_004.22_11012013_130153_0153.png)
 
-*Balio asks Garr what he wants. Garr wonders who the boy is that he will fight.*
+*Balio asks Garr what he wants. Garr wonders who Ryu is, the boy that he will fight.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2010/).
 <!-- /illustration:bof3-journey-worry -->

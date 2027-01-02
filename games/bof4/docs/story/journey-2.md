@@ -444,9 +444,9 @@ She sees that only one eye of リュウ (Ryu) is 竜眼 (a Dragon's Eye). She te
 サイアス (Scias) has told ルディア (Ludia) where the party is going and takes his pay.
 
 <!-- illustration:bof4-journey-scias-report-japanese -->
-![The man from ルディア (Ludia) who paid サイアス (Scias) hears his report. His helpers sit along the wall.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitQcTQFBlp4-72P8UR_3mwVApCgPPYEyqLblH1rFduCVX0qdAYetb17l4dby4funnOGDYgTAINq2dVqMuz4CT_XnpBSZkTmFLTymu_0dUhSd8B_Pt-HXc7CrEyqRzUV1gbIKZB3VGR7QRm/s800/BoF4-069.jpg)
+![The man from ルディア (Ludia) who paid サイアス (Scias), called Ilgor in English, hears his report. His helpers sit along the wall.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitQcTQFBlp4-72P8UR_3mwVApCgPPYEyqLblH1rFduCVX0qdAYetb17l4dby4funnOGDYgTAINq2dVqMuz4CT_XnpBSZkTmFLTymu_0dUhSd8B_Pt-HXc7CrEyqRzUV1gbIKZB3VGR7QRm/s800/BoF4-069.jpg)
 
-*The man from ルディア (Ludia) who paid サイアス (Scias) hears his report. His helpers sit along the wall.*
+*The man from ルディア (Ludia) who paid サイアス (Scias), called Ilgor in English, hears his report. His helpers sit along the wall.*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 13). [Source](https://sol-rappy.blogspot.com/2016/06/4-13.html).
 <!-- /illustration:bof4-journey-scias-report-japanese -->
@@ -460,9 +460,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 <!-- /illustration:bof4-journey-scias-report -->
 
 <!-- illustration:bof4-journey-ilgor-tower-japanese -->
-![The man from ルディア (Ludia) calls リュウ (Ryu) アルカイの竜 (the Yorae Dragon) at the top of 風の塔 (the Tower of Wind). クレイ (Cray) and ニーナ (Nina) stand beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeoleQI1Y5q94JFO9Tn0gY2vDxJWjOaXKK_B4NilJcjtPREQxafiYZXl4ZgPqEGkKdVyravIfd_Uig4LQd-elh5-ixC7A6PX-BylMk5s_FAJ90Jzf_3-5Ghh0V69DKrBPcbH8YElvnHOjH/s800/BoF4-070.jpg)
+![The man from ルディア (Ludia), called Ilgor in English, calls リュウ (Ryu) アルカイの竜 (the Yorae Dragon) at the top of 風の塔 (the Tower of Wind). クレイ (Cray) and ニーナ (Nina) stand beside him.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeoleQI1Y5q94JFO9Tn0gY2vDxJWjOaXKK_B4NilJcjtPREQxafiYZXl4ZgPqEGkKdVyravIfd_Uig4LQd-elh5-ixC7A6PX-BylMk5s_FAJ90Jzf_3-5Ghh0V69DKrBPcbH8YElvnHOjH/s800/BoF4-070.jpg)
 
-*The man from ルディア (Ludia) calls リュウ (Ryu) アルカイの竜 (the Yorae Dragon) at the top of 風の塔 (the Tower of Wind). クレイ (Cray) and ニーナ (Nina) stand beside him.*
+*The man from ルディア (Ludia), called Ilgor in English, calls リュウ (Ryu) アルカイの竜 (the Yorae Dragon) at the top of 風の塔 (the Tower of Wind). クレイ (Cray) and ニーナ (Nina) stand beside him.*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア4 うつろわざるもの 14). [Source](https://sol-rappy.blogspot.com/2016/06/4-14.html).
 <!-- /illustration:bof4-journey-ilgor-tower-japanese -->
@@ -628,9 +628,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 The soldiers of the empire have come to the village for フォウル (Fou-Lu).
 
 <!-- illustration:bof4-journey-mami-japanese -->
-![The woman who took フォウル (Fou-Lu) in tells him of her dream as the soldiers stand outside the door.](https://stat.ameba.jp/user_images/20161230/11/pu2014/52/78/j/o0620041313833315165.jpg?caw=800)
+![マミ (Mami), who took フォウル (Fou-Lu) in, tells him of her dream as the soldiers stand outside the door.](https://stat.ameba.jp/user_images/20161230/11/pu2014/52/78/j/o0620041313833315165.jpg?caw=800)
 
-*The woman who took フォウル (Fou-Lu) in tells him of her dream as the soldiers stand outside the door.*
+*マミ (Mami), who took フォウル (Fou-Lu) in, tells him of her dream as the soldiers stand outside the door.*
 
 Japanese version; release not stated. Capcom (game imagery); pu2014 (BOF4\_04\_第二章). [Source](https://ameblo.jp/pu2014/entry-12233188856.html).
 <!-- /illustration:bof4-journey-mami-japanese -->

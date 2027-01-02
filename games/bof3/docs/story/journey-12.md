@@ -104,9 +104,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-desert-edge -->
 
 <!-- illustration:bof3-journey-last-camp-japanese -->
-![At his tent, ホイス (Horis) tells レイ (Rei), ニーナ (Nina) and the hero, named オボカタ here, that they will cross the desert.](https://assets.st-note.com/img/1771827552-9TznsaVPrZe6GiWEwR1xf3UI.png?width=1200)
+![At his tent, ホイス (Horis) tells レイ (Rei), ニーナ (Nina) and リュウ (Ryu), named オボカタ here, that they will cross the desert.](https://assets.st-note.com/img/1771827552-9TznsaVPrZe6GiWEwR1xf3UI.png?width=1200)
 
-*At his tent, ホイス (Horis) tells レイ (Rei), ニーナ (Nina) and the hero, named オボカタ here, that they will cross the desert.*
+*At his tent, ホイス (Horis) tells レイ (Rei), ニーナ (Nina) and リュウ (Ryu), named オボカタ here, that they will cross the desert.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-last-camp-japanese -->
@@ -246,9 +246,9 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-nina-falls -->
 
 <!-- illustration:bof3-journey-not-her-fault-japanese -->
-![レイ (Rei) tells リュウ (Ryu) that it is not the fault of the girl. They were just out of luck.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180218/20180218170018.jpg)
+![レイ (Rei) tells リュウ (Ryu) that it is not the fault of ニーナ (Nina). They were just out of luck.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20180218/20180218170018.jpg)
 
-*レイ (Rei) tells リュウ (Ryu) that it is not the fault of the girl. They were just out of luck.*
+*レイ (Rei) tells リュウ (Ryu) that it is not the fault of ニーナ (Nina). They were just out of luck.*
 
 Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア3プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2018/02/18/170813).
 <!-- /illustration:bof3-journey-not-her-fault-japanese -->

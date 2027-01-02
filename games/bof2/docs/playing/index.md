@@ -334,9 +334,9 @@ Japanese Wii Virtual Console version. Capcom (game imagery); Nintendo (VC ブレ
 <!-- /illustration:bof2-nintendo-prologue -->
 
 <!-- illustration:bof2-nintendo-prologue-english -->
-![Ganer, Ryu's father, stands with a child in front of the dragon near Gate and says to go home before it gets dark.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_06.bmp)
+![Ganer, Ryu's father, stands with Ryu as a child in front of the dragon near Gate and says to go home before it gets dark.](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_breathoffireii/WiiUVC_BreathOfFireII_06.bmp)
 
-*Ganer, Ryu's father, stands with a child in front of the dragon near Gate and says to go home before it gets dark.*
+*Ganer, Ryu's father, stands with Ryu as a child in front of the dragon near Gate and says to go home before it gets dark.*
 
 European Wii U Virtual Console version, which is the US version of the game. Capcom (game imagery); Nintendo UK (Breath of Fire II product page). [Source](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Breath-of-Fire-II--798907.html).
 <!-- /illustration:bof2-nintendo-prologue-english -->

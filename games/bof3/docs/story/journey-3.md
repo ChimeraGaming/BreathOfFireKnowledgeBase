@@ -59,17 +59,17 @@ In the town they ask about レイ (Rei) and ティーポ (Teepo) and hear of a b
 The brothers bring the two to 闘都 (Genmel), the town of the arena.
 
 <!-- illustration:bof3-journey-fahl-japanese -->
-![バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
+![バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1358255486)
 
-*バリオ (Balio) leaves the two children to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
+*バリオ (Balio) leaves リュウ (Ryu) and ニーナ (Nina) to ファール (Fahl), who sits at the bar. ガーランド (Garr) stands on the right.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 4日目 「誘拐、逃亡、誘拐、また逃亡」). [Source](https://labyrinthwalk.no-mania.com/Entry/751/).
 <!-- /illustration:bof3-journey-fahl-japanese -->
 
 <!-- illustration:bof3-journey-fahl -->
-![Balio leaves the two children to Fahl, who sits at the bar. Garr stands on the right.](https://lparchive.org/Breath-of-Fire-III/Update%2008/51-SLUS_004.22_07012013_112158_0658.png)
+![Balio leaves Ryu and Nina to Fahl, who sits at the bar. Garr stands on the right.](https://lparchive.org/Breath-of-Fire-III/Update%2008/51-SLUS_004.22_07012013_112158_0658.png)
 
-*Balio leaves the two children to Fahl, who sits at the bar. Garr stands on the right.*
+*Balio leaves Ryu and Nina to Fahl, who sits at the bar. Garr stands on the right.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2008/).
 <!-- /illustration:bof3-journey-fahl -->

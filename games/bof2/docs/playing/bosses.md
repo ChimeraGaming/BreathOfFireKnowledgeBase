@@ -583,9 +583,9 @@ Japanese Game Boy Advance version. Capcom (game imagery); pu2014 (BOF2\_プレ�
 <!-- /illustration:bof2-pu2014-70404-01-japanese -->
 
 <!-- illustration:bof2-boss-guardeye -->
-![Three Guardeyes surround the old man tied to the machine. Ryu, Rand, Bow and Bleu must not hit him.](https://lparchive.org/Breath-of-Fire-II/Update%2083/55-Breath_of_Fire_II_%28USA%29047.png)
+![Three Guardeyes surround Ganer, the father of Ryu, who is tied to the machine. Ryu, Rand, Bow and Bleu must not hit him.](https://lparchive.org/Breath-of-Fire-II/Update%2083/55-Breath_of_Fire_II_%28USA%29047.png)
 
-*Three Guardeyes surround the old man tied to the machine. Ryu, Rand, Bow and Bleu must not hit him.*
+*Three Guardeyes surround Ganer, the father of Ryu, who is tied to the machine. Ryu, Rand, Bow and Bleu must not hit him.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2083/).
 <!-- /illustration:bof2-boss-guardeye -->

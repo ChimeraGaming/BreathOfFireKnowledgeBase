@@ -126,17 +126,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-tower-east -->
 
 <!-- illustration:bof3-journey-wall-of-light-japanese -->
-![In 天使の塔 (Angel Tower), ガーランド (Garr), ニーナ (Nina) and リュウ (Ryu) see a woman lying behind a wall of light.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235456)
+![In 天使の塔 (Angel Tower), ガーランド (Garr), ニーナ (Nina) and リュウ (Ryu) see ディース (Deis) lying behind a wall of light.](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1360235456)
 
-*In 天使の塔 (Angel Tower), ガーランド (Garr), ニーナ (Nina) and リュウ (Ryu) see a woman lying behind a wall of light.*
+*In 天使の塔 (Angel Tower), ガーランド (Garr), ニーナ (Nina) and リュウ (Ryu) see ディース (Deis) lying behind a wall of light.*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 11日目 「竜を狩るモノ」). [Source](https://labyrinthwalk.no-mania.com/Entry/774/).
 <!-- /illustration:bof3-journey-wall-of-light-japanese -->
 
 <!-- illustration:bof3-journey-wall-of-light -->
-![In Angel Tower, Garr, Nina and Ryu see a woman lying behind a wall of light.](https://lparchive.org/Breath-of-Fire-III/Update%2013/95-SLUS_004.22_21012013_190450_0716.png)
+![In Angel Tower, Garr, Nina and Ryu see Deis lying behind a wall of light.](https://lparchive.org/Breath-of-Fire-III/Update%2013/95-SLUS_004.22_21012013_190450_0716.png)
 
-*In Angel Tower, Garr, Nina and Ryu see a woman lying behind a wall of light.*
+*In Angel Tower, Garr, Nina and Ryu see Deis lying behind a wall of light.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2013/).
 <!-- /illustration:bof3-journey-wall-of-light -->

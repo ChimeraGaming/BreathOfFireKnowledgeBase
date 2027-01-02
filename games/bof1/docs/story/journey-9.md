@@ -411,9 +411,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-journey-thatsalan-japanese -->
 
 <!-- illustration:bof1-journey-thatsalan -->
-![Cerl sees somebody moving in Carmen and asks if it is Alan.](https://lparchive.org/Breath-of-Fire/Update%2036/54-043.png)
+![Cerl sees Alan moving in Carmen and asks if it is really Alan.](https://lparchive.org/Breath-of-Fire/Update%2036/54-043.png)
 
-*Cerl sees somebody moving in Carmen and asks if it is Alan.*
+*Cerl sees Alan moving in Carmen and asks if it is really Alan.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2036/).
 <!-- /illustration:bof1-journey-thatsalan -->

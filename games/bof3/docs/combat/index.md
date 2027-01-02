@@ -11,9 +11,9 @@ Guide image labeled ULES00193; executable revision unverified. Capcom Co., Ltd. 
 <!-- /illustration:bof3-gameplay-00040 -->
 
 <!-- illustration:bof3-botaoka-nue-battle -->
-![The hero, ティーポ (Teepo) and レイ (Rei) face ぬえ (Nue). The same command cross has 攻撃 selected.](https://assets.st-note.com/img/1770534543-15r4KvHDoZf9acpYSONLVFnC.png?width=1200)
+![リュウ (Ryu), ティーポ (Teepo) and レイ (Rei) face ぬえ (Nue). The same command cross has 攻撃 selected.](https://assets.st-note.com/img/1770534543-15r4KvHDoZf9acpYSONLVFnC.png?width=1200)
 
-*The hero, ティーポ (Teepo) and レイ (Rei) face ぬえ (Nue). The same command cross has 攻撃 selected.*
+*リュウ (Ryu), ティーポ (Teepo) and レイ (Rei) face ぬえ (Nue). The same command cross has 攻撃 selected.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記1). [Source](https://note.com/quirky_mimosa779/n/nca9926c3a42a).
 <!-- /illustration:bof3-botaoka-nue-battle -->

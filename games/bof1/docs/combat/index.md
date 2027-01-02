@@ -19,9 +19,9 @@ Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブ�
 <!-- /illustration:bof1-poppo-frog-battle -->
 
 <!-- illustration:bof1-rpgfan-battle-commands -->
-![Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-03.gif)
+![Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of Ryu, named Gdn here.](https://www.rpgfan.com/wp-content/uploads/2020/05/Breath-of-Fire-ss-03.gif)
 
-*Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of the hero, named Gdn.*
+*Ryu, Ox, Bleu and Karn face a fiery enemy. Six command icons sit beside the level, HP and AP of Ryu, named Gdn here.*
 
 English screenshot from an RPGFan gallery; version and region not labeled. Capcom (game imagery); RPGFan (gallery publication and host). Individual screenshot capture credit is not established. [Source](https://www.rpgfan.com/gallery/breath-of-fire-screenshots/).
 <!-- /illustration:bof1-rpgfan-battle-commands -->

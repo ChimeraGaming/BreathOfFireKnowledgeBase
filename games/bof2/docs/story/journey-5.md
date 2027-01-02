@@ -261,17 +261,17 @@ He holds them apart and sends the others on. デイジイ comes back for him, pu
 An old man is chained to a machine deep in the 大教会.
 
 <!-- illustration:bof2-journey-machineman-japanese -->
-![The old man in the machine asks the party to kill him, because the machine sends his energy to the evil god.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172604.jpg)
+![ガナー (Ganer), the father of リュウ (Ryu), is tied to the machine and asks the party to kill him, because the machine sends his energy to the evil god.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250211/20250211172604.jpg)
 
-*The old man in the machine asks the party to kill him, because the machine sends his energy to the evil god.*
+*ガナー (Ganer), the father of リュウ (Ryu), is tied to the machine and asks the party to kill him, because the machine sends his energy to the evil god.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/02/11/190153).
 <!-- /illustration:bof2-journey-machineman-japanese -->
 
 <!-- illustration:bof2-journey-machineman -->
-![The old man in the machine asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.](https://lparchive.org/Breath-of-Fire-II/Update%2083/50-Breath_of_Fire_II_%28USA%29043.png)
+![Ganer, the father of Ryu, is tied to the machine and asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.](https://lparchive.org/Breath-of-Fire-II/Update%2083/50-Breath_of_Fire_II_%28USA%29043.png)
 
-*The old man in the machine asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.*
+*Ganer, the father of Ryu, is tied to the machine and asks Bow, Ryu and Bleu to kill him, because the machine feeds the Dark God.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2083/).
 <!-- /illustration:bof2-journey-machineman -->

@@ -285,9 +285,9 @@ English screenshot from a playthrough; region and revision not stated. Capcom (g
 A masked woman from トリニティ (Trinity) wants ニーナ (Nina), but ニーナ (Nina) runs back to リュウ (Ryu).
 
 <!-- illustration:bof5-journey-lin-masked-gun-japanese -->
-![リン (Lin), still masked, tells リュウ (Ryu) to leave the girl and go.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkgVA8RGnYbb2qBe-xsvgA14DJItfsaGlqcJWzzdhT-eADZMDah3CEXrLDcH3SyNxp8KgSldUKC2LyF1dx3nGWdVr83DzAM0EZMq1Tu9jDvQ57Jq_XngTNkRO8wKxqO39zGmztrhbLrMkq/s512/BoF5-15.jpg)
+![リン (Lin), still masked, tells リュウ (Ryu) to leave ニーナ (Nina) and go.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkgVA8RGnYbb2qBe-xsvgA14DJItfsaGlqcJWzzdhT-eADZMDah3CEXrLDcH3SyNxp8KgSldUKC2LyF1dx3nGWdVr83DzAM0EZMq1Tu9jDvQ57Jq_XngTNkRO8wKxqO39zGmztrhbLrMkq/s512/BoF5-15.jpg)
 
-*リン (Lin), still masked, tells リュウ (Ryu) to leave the girl and go.*
+*リン (Lin), still masked, tells リュウ (Ryu) to leave ニーナ (Nina) and go.*
 
 Japanese version; release not stated. Capcom (game imagery); そるらっぴー (ブレスオブファイア5 ドラゴンクォーター 5). [Source](https://sol-rappy.blogspot.com/2015/08/5-5.html).
 <!-- /illustration:bof5-journey-lin-masked-gun-japanese -->

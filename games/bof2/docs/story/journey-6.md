@@ -7,9 +7,9 @@ The party goes down to the evil god. The Japanese pictures are photos of the Gam
 If リュウ (Ryu) chooses to fight, the dragon turns into a woman with wings.
 
 <!-- illustration:bof2-journey-itrustyou-japanese -->
-![The woman with wings, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165930.jpg)
+![バレリー, his mother, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721165930.jpg)
 
-*The woman with wings, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.*
+*バレリー, his mother, who was the dragon until now, tells リュウ (Ryu) behind ゲイト村 (Gate) that she believes in him.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
 <!-- /illustration:bof2-journey-itrustyou-japanese -->
@@ -23,9 +23,9 @@ English fan translation, shown in a playthrough; not the official English text. 
 <!-- /illustration:bof2-journey-itrustyou -->
 
 <!-- illustration:bof2-journey-gateprice-japanese -->
-![ランド (Rand) understands that the woman at the gate means to die.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170010.jpg)
+![ランド (Rand) understands that バレリー, the mother of リュウ (Ryu), who stands at the gate, means to die.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20250721/20250721170010.jpg)
 
-*ランド (Rand) understands that the woman at the gate means to die.*
+*ランド (Rand) understands that バレリー, the mother of リュウ (Ryu), who stands at the gate, means to die.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2025/07/21/172248).
 <!-- /illustration:bof2-journey-gateprice-japanese -->

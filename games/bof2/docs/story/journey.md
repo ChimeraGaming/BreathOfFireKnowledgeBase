@@ -350,17 +350,17 @@ The gang of ジョーカー has taken ミイナ (Mina), the sister of ニーナ,
 ミイナ (Mina) leads everyone through the secret tunnels into the castle.
 
 <!-- illustration:bof2-journey-queen-japanese -->
-![ニーナ (Nina) talks to her own mother, the queen of ウインディア (Windia), like a stranger.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163650.jpg)
+![ニーナ (Nina) talks to her own mother ヒーナ, the queen of ウインディア (Windia), like a stranger.](https://cdn-ak.f.st-hatena.com/images/fotolife/k/kiroe/20240721/20240721163650.jpg)
 
-*ニーナ (Nina) talks to her own mother, the queen of ウインディア (Windia), like a stranger.*
+*ニーナ (Nina) talks to her own mother ヒーナ, the queen of ウインディア (Windia), like a stranger.*
 
 Japanese Game Boy Advance version; photo of the screen. Capcom (game imagery); きろえつれづれ (ブレスオブファイア2プレイ日記). [Source](https://kiroe.hatenablog.com/entry/2024/07/21/165010).
 <!-- /illustration:bof2-journey-queen-japanese -->
 
 <!-- illustration:bof2-journey-queen -->
-![Nina apologizes to the queen of Windia, her own mother, like a stranger.](https://lparchive.org/Breath-of-Fire-II/Update%2014/32-Breath_of_Fire_II_%28USA%29025.png)
+![Nina apologizes to her own mother, the queen of Windia, like a stranger.](https://lparchive.org/Breath-of-Fire-II/Update%2014/32-Breath_of_Fire_II_%28USA%29025.png)
 
-*Nina apologizes to the queen of Windia, her own mother, like a stranger.*
+*Nina apologizes to her own mother, the queen of Windia, like a stranger.*
 
 English fan translation, shown in a playthrough; not the official English text. Capcom (game imagery); Scintilla (Breath of Fire II playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-II/Update%2014/).
 <!-- /illustration:bof2-journey-queen -->

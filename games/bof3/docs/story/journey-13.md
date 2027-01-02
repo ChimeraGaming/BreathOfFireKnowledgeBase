@@ -103,17 +103,17 @@ North American PlayStation version, SLUS-00422, named in the picture file. Capco
 <!-- /illustration:bof3-journey-eden -->
 
 <!-- illustration:bof3-journey-stranger-japanese -->
-![In エデン (Eden), someone with long hair has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848757)
+![In エデン (Eden), ティーポ (Teepo), now with long hair, has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).](https://nblog.cnobi.jp/v1/blog/user/816e2cead1c6bb7c1ffd4621b991000b/1367848757)
 
-*In エデン (Eden), someone with long hair has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).*
+*In エデン (Eden), ティーポ (Teepo), now with long hair, has expected リュウ (Ryu), モモ (Momo) and レイ (Rei).*
 
 Japanese PlayStation version; photo of the screen. Capcom (game imagery); 今日も迷宮を往く (ブレスオブファイアⅢを今更プレイ 25日目 「女神の伏竜」). [Source](https://labyrinthwalk.no-mania.com/Entry/844/).
 <!-- /illustration:bof3-journey-stranger-japanese -->
 
 <!-- illustration:bof3-journey-stranger -->
-![In Eden, someone with long hair tells Ryu, Rei and Peco that the birds do not know they are inside a room.](https://lparchive.org/Breath-of-Fire-III/Update%2023/5-SLUS_004.22_03022013_223628_0830.png)
+![In Eden, Teepo, now with long hair, tells Ryu, Rei and Peco that the birds do not know they are inside a room.](https://lparchive.org/Breath-of-Fire-III/Update%2023/5-SLUS_004.22_03022013_223628_0830.png)
 
-*In Eden, someone with long hair tells Ryu, Rei and Peco that the birds do not know they are inside a room.*
+*In Eden, Teepo, now with long hair, tells Ryu, Rei and Peco that the birds do not know they are inside a room.*
 
 North American PlayStation version, SLUS-00422, named in the picture file. Capcom (game imagery); Rabbi Raccoon (Breath of Fire III playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire-III/Update%2023/).
 <!-- /illustration:bof3-journey-stranger -->
@@ -307,9 +307,9 @@ Japanese PSP version; photo of the screen. Capcom (game imagery); きろえつ�
 <!-- /illustration:bof3-kiroe-180610-6-japanese -->
 
 <!-- illustration:bof3-journey-rei-and-teepo-japanese -->
-![ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and the hero and モモ (Momo) look on.](https://assets.st-note.com/img/1771827553-g9bcJsGwiZ5POBtvDXnl4CQe.png?width=1200)
+![ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and リュウ (Ryu) and モモ (Momo) look on.](https://assets.st-note.com/img/1771827553-g9bcJsGwiZ5POBtvDXnl4CQe.png?width=1200)
 
-*ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and the hero and モモ (Momo) look on.*
+*ティーポ (Teepo) lies in エデン (Eden) as a small dragon. レイ (Rei) stands beside him, and リュウ (Ryu) and モモ (Momo) look on.*
 
 Japanese PlayStation version. Capcom (game imagery); ぼたおか (PS1版【ブレスオブファイアIII】振り返るプレイ日記2). [Source](https://note.com/quirky_mimosa779/n/n3fede5319a16).
 <!-- /illustration:bof3-journey-rei-and-teepo-japanese -->

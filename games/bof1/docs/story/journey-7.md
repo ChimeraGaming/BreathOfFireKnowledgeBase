@@ -377,17 +377,17 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-intodream -->
 
 <!-- illustration:bof1-journey-whoareyou-japanese -->
-![Someone in the dream of モグ (Mogu) asks who the party is.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/3703fa3b5100d67af4e156493286d564.png)
+![シャイアン (Shin) wakes up in a bed in the dream of モグ (Mogu). Someone beside the bed asks who the heroes are and where they come from.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/3703fa3b5100d67af4e156493286d564.png)
 
-*Someone in the dream of モグ (Mogu) asks who the party is.*
+*シャイアン (Shin) wakes up in a bed in the dream of モグ (Mogu). Someone beside the bed asks who the heroes are and where they come from.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-whoareyou-japanese -->
 
 <!-- illustration:bof1-journey-whoareyou -->
-![Someone in the dream of Mogu asks who the party is.](https://lparchive.org/Breath-of-Fire/Update%2032/20-011.png)
+![Ryu wakes up in a bed in the dream of Mogu. Someone beside the bed asks who the heroes are and where they come from.](https://lparchive.org/Breath-of-Fire/Update%2032/20-011.png)
 
-*Someone in the dream of Mogu asks who the party is.*
+*Ryu wakes up in a bed in the dream of Mogu. Someone beside the bed asks who the heroes are and where they come from.*
 
 English screenshot with Game Boy Advance colors from a playthrough; region not stated. Capcom (game imagery); Scintilla (Breath of Fire playthrough); the Let's Play Archive (host). [Source](https://lparchive.org/Breath-of-Fire/Update%2032/).
 <!-- /illustration:bof1-journey-whoareyou -->
@@ -473,9 +473,9 @@ English screenshot with Game Boy Advance colors from a playthrough; region not s
 <!-- /illustration:bof1-journey-nowalls -->
 
 <!-- illustration:bof1-journey-scattered-japanese -->
-![The monster in the shape of a child asks if Shin, Nina and Ox have come to beat him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b6ffb67a1f1408b9fefb53a7249ccf3b.png)
+![ドリーマー (Mothro), the monster in the shape of a child, asks if Shin, Nina and Ox have come to beat him.](https://studiopoppo.jp/poppoblog/wp-content/uploads/2019/07/b6ffb67a1f1408b9fefb53a7249ccf3b.png)
 
-*The monster in the shape of a child asks if Shin, Nina and Ox have come to beat him.*
+*ドリーマー (Mothro), the monster in the shape of a child, asks if Shin, Nina and Ox have come to beat him.*
 
 Japanese Super Famicom version. Capcom (game imagery); ぽっぽブログ (ブレスオブファイア：スーパーファミコンのプレイ日記＃24). [Source](https://studiopoppo.jp/poppoblog/game-play/54922/).
 <!-- /illustration:bof1-journey-scattered-japanese -->
